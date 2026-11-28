@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-11-29T00:08+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-11-29T05:09+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 37 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-11-29 00:03:06]   ! 769/770 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-11-29 05:08:51]   ! 30/30 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-11-29",
   "rss_body_checked": {
@@ -1515,7 +1515,8 @@
    "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-30-11-4-12-co-tuc-tien-mat-cao-nhat-3200-dong-cp-188261128151944274.chn": "2026-11-29",
    "https://cafef.vn/dong-cua-nha-may-trung-quoc-hang-dien-tu-my-tang-gap-doi-quy-mo-o-viet-nam-doanh-thu-tang-hon-100-188261128113919512.chn": "2026-11-29",
    "https://cafef.vn/xe-tang-viet-nam-gan-19-tan-co-kha-nang-boi-tren-bien-ung-pho-may-bay-uav-trang-bi-phao-762-mm-dong-co-470-ma-luc-do-nha-may-quoc-phong-doanh-thu-hon-800-ty-phat-trien-188261128181303939.chn": "2026-11-29",
-   "https://cafef.vn/dien-bien-thi-truong-vang-chuyen-gia-phan-tich-nha-dau-tu-can-tranh-tam-ly-dam-dong-188261126103305532.chn": "2026-11-29"
+   "https://cafef.vn/dien-bien-thi-truong-vang-chuyen-gia-phan-tich-nha-dau-tu-can-tranh-tam-ly-dam-dong-188261126103305532.chn": "2026-11-29",
+   "https://cafef.vn/vua-phat-hanh-160-ty-dong-trai-phieu-lai-suat-12-nam-vesco-doi-mat-ap-luc-tai-chinh-ra-sao-188261129003626144.chn": "2026-11-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6459,7 +6460,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6478,7 +6479,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6497,7 +6498,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6516,7 +6517,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6535,7 +6536,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6554,7 +6555,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6573,7 +6574,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6592,7 +6593,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6611,7 +6612,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6630,7 +6631,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -6649,7 +6650,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "e59bdcf0f6e59bd6",
@@ -6668,7 +6669,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "4d514c981eb177c8",
@@ -6687,7 +6688,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "2e5409fa1375d8f6",
@@ -6717,7 +6718,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "b159270bee6304f9",
     "body": "5e20aabcd3c474a1",
@@ -6736,7 +6737,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "397a9439d0ffe5f0",
@@ -6755,7 +6756,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "11816c6080a9cf33",
@@ -6774,7 +6775,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "8116917ae4391de6",
@@ -28328,7 +28329,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33662,7 +33663,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33692,7 +33693,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33723,7 +33724,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33761,7 +33762,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33799,7 +33800,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -33837,7 +33838,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -33897,7 +33898,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -33958,7 +33959,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34034,7 +34035,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34110,7 +34111,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34154,7 +34155,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34192,7 +34193,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-11-29T00:03+07:00",
+   "checked": "2026-11-29T05:08+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -34715,6 +34716,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-c9dc4cb2e642",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Video bàn thắng CATPHCM vs HAGL: Ngược dòng mãn nhãn (LPBank V.League 1-2026/27)",
+   "url": "https://bongda24h.vn/video/ket-qua-catphcm-vs-hagl-hom-nay-189-465945.html",
+   "source": "bongda24h.vn",
+   "source_name": "Bongda24h",
+   "published": "2026-11-28T22:57+07:00",
+   "date_precision": "minute",
+   "excerpt": "HAGL đã có màn trình diễn kiên cường để lội ngược dòng đánh bại Công an TP.HCM ngay tại sân Bình Dương.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82S2prWTgydXB3cHQ3WTFjVVNSWG1qcjF4OXFoSFVaUEREdFU1LWpOV25qdmdNZFNUNVJHVHhUamxiQWlIVjFnUFc5S2lpQ29FNzgtV19wRTFBSktlV3E1S2FncVBaR1Vud1Q1Vjd6bThmT0pDd1ZveHFWclhtTWc?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-bf6359d4796c",
    "party": "LPB",
@@ -38669,22 +38686,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUpzMWZZaThSUzF6aHlDZlhVRzZpU1VKa0xYU2pRaGl6M3pENDdvLUpGU1dVSFZldXJCbkVMOTVLWVdVbGpJajVJNVZSd2VhYVI3d3UyZW5iblM1RzF1WmVfQlVpTVJpcnNFV1NvUjZXRW81UWtJRmowM3FnYzFJcUtkV016WnRMT004Y29mVGljSXltQk9leXpLZk9CeWJPUGV5aC0weG1RQnZzT3NCa1NfeUNzajRZYi1KUEgwR3JCdGQ2ZXNHcXlR?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-40dc000949ac",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Bức tranh tài chính LPBank sau 9 tháng năm 2026 có gì đáng chú ý?",
-   "url": "https://doanhnhantrevietnam.vn/buc-tranh-tai-chinh-lpbank-sau-9-thang-nam-2026-co-gi-dang-chu-y-d29138.html",
-   "source": "doanhnhantrevietnam.vn",
-   "source_name": "Doanh Nhân Trẻ",
-   "published": "2026-10-21T10:24+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng TMCP Lộc Phát Việt Nam (LPBank) ghi nhận lợi nhuận sau thuế 3.561,5 tỷ đồng trong quý III/2026, tăng 28,9% so với cùng kỳ năm trước. Lũy kế 9 tháng, lợi nhuận sau thuế đạt hơn 8.361 tỷ đồng, tăng 8,7%. Nợ xấu của ngân hàng cũng tăng mạnh 36,5%, lên hơn 9.000 tỷ đồng vào cuối tháng 9/2026.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTlN0VTJGcndWeU1Dc3hVNDcyLTZ4MERzRFE5cDZhd0FLTU9pUTlZTFVXRGcyV2F5RWk0aWxINGdjbXhnYTNLd3pmRFB2YzU5S0hodWRzT05td2lrRGhZT3JqbnJPY1pCb2NKdWlkMUMzQVhfQnk2NmZlZzdnaVFOdC16aENXR1BKWXNUZFZfMEdVS3RnOVRIajl3d0FjcUZ1Nm16RUh2M3h2YmM?oc=5",
    "meta_tried": true
   },
   {
