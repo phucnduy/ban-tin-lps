@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-11-29T09:31+07:00",
+  "last_updated": "2026-11-29T10:01+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-11-29 09:30:26]   ! 30/30 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-11-29 10:00:25]   ! 30/30 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-11-29",
   "rss_body_checked": {
@@ -1531,7 +1531,10 @@
    "https://cafef.vn/gia-vang-tuan-toi-lieu-da-phuc-hoi-co-duoc-duy-tri-188261129074705366.chn": "2026-11-29",
    "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-29-11-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261128230158263.chn": "2026-11-29",
    "https://cafef.vn/bo-xuong-phim-truyen-thong-chuc-ty-dong-dao-dien-u50-chuyen-sang-duc-phim-bang-ai-cong-suat-500-tap-ngay-he-lo-don-hang-10000-tap-188261129091808167.chn": "2026-11-29",
-   "https://www.tinnhanhchungkhoan.vn/nhin-lai-du-bao-chung-khoan-tuan-qua-post402206.html": "2026-11-29"
+   "https://www.tinnhanhchungkhoan.vn/nhin-lai-du-bao-chung-khoan-tuan-qua-post402206.html": "2026-11-29",
+   "https://cafef.vn/gia-dinh-doanh-nhan-viet-dac-biet-co-3-anh-hung-lao-dong-con-gai-la-dai-bieu-quoc-hoi-dieu-hanh-tap-doan-nghin-ty-cam-ket-gop-150-ty-dong-lam-tu-thien-18826112909444831.chn": "2026-11-29",
+   "https://cafef.vn/vietcombank-vietinbank-bidv-agribank-dong-loat-canh-bao-iphone-chua-lam-dieu-nay-co-the-bi-lay-sach-tien-trong-tai-khoan-188261129092154079.chn": "2026-11-29",
+   "https://vneconomy.vn/vn-index-hoi-phuc-nhe-nhung-can-thoi-gian-xac-nhan-tinh-ben-vung.htm": "2026-11-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6475,7 +6478,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6494,7 +6497,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6513,7 +6516,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6532,7 +6535,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6551,7 +6554,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6570,7 +6573,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6589,7 +6592,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6608,7 +6611,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6627,7 +6630,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6646,7 +6649,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -6665,7 +6668,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "e59bdcf0f6e59bd6",
@@ -6684,7 +6687,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "4d514c981eb177c8",
@@ -6703,7 +6706,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "2e5409fa1375d8f6",
@@ -6733,7 +6736,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "b159270bee6304f9",
     "body": "5e20aabcd3c474a1",
@@ -6752,7 +6755,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "397a9439d0ffe5f0",
@@ -6771,7 +6774,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "11816c6080a9cf33",
@@ -6790,7 +6793,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "8116917ae4391de6",
@@ -28344,7 +28347,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33678,7 +33681,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33708,7 +33711,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33739,7 +33742,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33777,7 +33780,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33815,7 +33818,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -33853,7 +33856,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -33913,7 +33916,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -33974,7 +33977,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34050,7 +34053,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34126,7 +34129,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34170,7 +34173,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34208,7 +34211,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-11-29T09:30+07:00",
+   "checked": "2026-11-29T10:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -34731,6 +34734,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-7d7dc137aef6",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBANK V.LEAGUE 1 ROUND 9 2026/2027: Hanoi FC and Hoang Anh Gia Lai stage spectacular comebacks.",
+   "url": "https://www.vietnam.vn/en/vong-9-giai-bong-da-lpbank-v-league-1-2026-2027-ha-noi-fc-hoang-anh-gia-lai-nguoc-dong-ngoan-muc",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-11-29T09:51+07:00",
+   "date_precision": "minute",
+   "excerpt": "The latest, official, and accurate news.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRWVKejd6SC0ySGtBakRBQ1lMa0dVckZ3S2ljd3JTN2xwU1ZkaFZyNGFDTDZ2U09JYXIyS1lCU2p0UVFuSUJPY0syWFVMdngwaTd0OXp3cVVQdGRabGtYckQ2ZExMRkRlVHB5MWFVNm5Ta1dBM0pxTUx3T0QzNFdrcTZ1MXlDeGMtbFkxa2J1Q2JSR2NZNzVNZ1l2X1VFZnB4OVp4d3hVbW1MbWRpWGVqeGd2bE93VVl4WlNLLXdnTQ?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-4ae2fb1922d0",
    "party": "LPB",
@@ -38685,22 +38704,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeW9DZzRZSC1nUnNocFNfUFhYTFRSeXJTZm94VElFdHlEb0Vzb1ltLTdSYXRLN3lyRG1pdzRBVXZhTzVMeVd3cjFrV1R4UDJ0VjBwUW1NRW1tX2NHZGxMX3huc3d6aWtKcGdxUDFNQ1daQjh5ZzBsVmtXb2ZsYmYxdnVGQWlzSWFxaC04VVNzZzBJcDc0alFQM19jU2Z0UksycVBOM3ltZ0c4UERSSWc4NnlfdFVmTWhvNUJhTklaVnVnQzJvdDlkS3hoSVF0Uzc2SlB4X1o2Zk9mZw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-35e2006c0c98",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Trước vòng 5 LPBank V.League 2026/27: Thể Công và Đồng Nai đối mặt sức ép lớn",
-   "url": "https://bongdaplus.vn/v-league/truoc-vong-5-lpbank-v-league-2026-27-the-cong-va-dong-nai-doi-mat-suc-ep-lon-5267772610.html",
-   "source": "bongdaplus.vn",
-   "source_name": "Tạp chí Bóng đá",
-   "published": "2026-10-21T11:01+07:00",
-   "date_precision": "minute",
-   "excerpt": "Vòng 5 LPBank V.League 2026/27 hứa hẹn nhiều cuộc so kè hấp dẫn với những trận đấu đáng chú ý. Trong đó, hai cuộc đối đầu giữa Thể Công vs Bắc Ninh và Đồng Nai vs Nam Định được xem là tâm điểm, bởi đây là những thử thách lớn đối với các HLV đội chủ nhà.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSDZhcDBGUUp4UzE1b0p5a092YjlmVFRxcTlBZE1uTkVsWFA5cWRDQUREUmMxZ0dpaVpaNDR6eW9McEZ6YnRqcEJOaW1sYmw0eWhLYVlCSlZRTUl1LXR2TnlkakhXMjJuZXI0QUdNOXItbVBRd01aWEFFZF9RV1NjV1plTmhhbGhNbmFzdm0teWQ3TzVPN0xOaVprTnpuYW1sOVJMU252YnF5SkR1WWtBWUxFQ3REaW9GcE14NDQwYWE?oc=5",
    "meta_tried": true
   },
   {
