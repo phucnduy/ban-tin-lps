@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-11-29T20:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-11-29T21:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-11-29 20:30:20]   ! 30/30 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-11-29 21:00:35]   ! 30/30 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-11-29",
   "rss_body_checked": {
@@ -1558,7 +1558,8 @@
    "https://cafef.vn/thu-doan-cua-ong-trum-nguoi-dai-loan-trong-vu-rua-tien-373-ty-dong-danh-bac-o-tphcm-188261129180706881.chn": "2026-11-29",
    "https://cafef.vn/big-kien-toan-ban-tong-giam-doc-voi-bo-ba-sang-lap-188261128084424017.chn": "2026-11-29",
    "https://cafef.vn/ha-noi-lua-chon-20-doanh-nghiep-cong-nghe-so-thuc-day-xuat-khau-18826112918083037.chn": "2026-11-29",
-   "https://cafef.vn/no-xau-ngan-hang-hien-ra-sao-188261129201426536.chn": "2026-11-29"
+   "https://cafef.vn/no-xau-ngan-hang-hien-ra-sao-188261129201426536.chn": "2026-11-29",
+   "https://cafef.vn/ong-lon-bia-sabeco-sab-doi-mat-ap-luc-kep-tu-thue-tieu-thu-dac-biet-va-chi-phi-tang-cao-18826112920324518.chn": "2026-11-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6516,7 +6517,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6535,7 +6536,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6554,7 +6555,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6573,7 +6574,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6592,7 +6593,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6611,7 +6612,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6630,7 +6631,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6649,7 +6650,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6668,7 +6669,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6687,7 +6688,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -6706,7 +6707,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "e59bdcf0f6e59bd6",
@@ -6725,7 +6726,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "4d514c981eb177c8",
@@ -6744,7 +6745,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "2e5409fa1375d8f6",
@@ -6774,7 +6775,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "b159270bee6304f9",
     "body": "5e20aabcd3c474a1",
@@ -6793,7 +6794,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "397a9439d0ffe5f0",
@@ -6812,7 +6813,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "11816c6080a9cf33",
@@ -6831,7 +6832,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "8116917ae4391de6",
@@ -28385,7 +28386,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33719,7 +33720,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33749,7 +33750,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33780,7 +33781,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33818,7 +33819,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33856,7 +33857,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -33894,7 +33895,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -33954,7 +33955,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34015,7 +34016,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34091,7 +34092,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34167,7 +34168,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34211,7 +34212,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34249,7 +34250,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-11-29T20:30+07:00",
+   "checked": "2026-11-29T21:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -42688,22 +42689,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYm9FNWdXdHppbjFRWFdqT3RlMUM2U25oN2RXdTd2UmVSWm5HbjVzeVVyOW9UMDR2OUpzNkZNSXUtUjEtdTdRd0hoN1V3dERxd0xxMGpVRXBCUXFBcmlpS3l0cEtuSm5JR2dDTG5zWERKaXpEWUxwclVwY2NKSGV0VkdVaTNIUDFscDQ4djlxU1RGRlhla0ZtTVVXZjBENUJ0VTJxbnc1bGljUDY0ZlN2TjB6VWdiX3Nsd1pmbXZ1Zml2SHVKaGtUZWZGRlpieDA?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-5c73145d2d89",
-   "party": "STB",
-   "kind": "news",
-   "title": "Lãi suất tiết kiệm ngày 1/11 tại Agribank, Vietcombank, BIDV, VietinBank, MB, VPBank, Techcombank, Sacombank, HDBank,...",
-   "url": "https://cafef.vn/lai-suat-tiet-kiem-ngay-1-11-tai-agribank-vietcombank-bidv-vietinbank-mb-vpbank-techcombank-sacombank-hdbank-188261101145758111.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-01T14:55+07:00",
-   "date_precision": "minute",
-   "excerpt": "Mặt bằng lãi suất tiết kiệm trực tuyến tiếp tục phân hóa mạnh giữa các ngân hàng và kỳ hạn. Nếu như nhóm dẫn đầu ở kỳ hạn 12 tháng cùng niêm yết 7%/năm thì tại kỳ hạn 18 tháng, VPBank đưa ra mức 7,4%/năm, cao nhất trong bảng lãi suất tổng hợp.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd0dwellQZFFYcGxFdXJNRG9IaldJZExIZWlsMWZqdmlGbllnaDNOM2VuUURwcmJpR3V3M3A3T3VGb2ZWZjhLWjEwUjJUNWtIY1ZnX1VPQ1JhTTVUNjdlLXlNdjRsMG5wZkNnODhBOXRSUEhTTkFMVXpJbzNNNmtBMDFXYm9kQ3N1Z1l2TkZ3UjNpQXJHM25qb1UwM1N6OTE2dWFtVkNMVTVHcUtqbll0czJ0T045Q2liRjNiRFlvQ3NNQzJmM1hZa3VjV2szcFc0WnNiNi1mRzRvVDNfQndRUWxn?oc=5",
    "meta_tried": true
   },
   {
