@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-11-30T11:01+07:00",
+  "last_updated": "2026-11-30T11:31+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-11-30 11:00:27]   ! 26/26 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-11-30 11:30:21]   ! 26/26 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-11-30",
   "rss_body_checked": {
@@ -1570,7 +1570,13 @@
    "https://cafef.vn/xep-do-hai-an-muon-vay-hop-von-nuoc-ngoai-hon-121-trieu-usd-188261130101548722.chn": "2026-11-30",
    "https://cafef.vn/ndt-sap-cang-mat-hong-chung-khoan-my-ca-ngay-188261130103745613.chn": "2026-11-30",
    "https://cafef.vn/tro-ly-sinh-nam-1990-cua-bau-thuy-vua-duoc-bo-nhiem-lam-pho-tong-thu-ky-vff-188261130104027358.chn": "2026-11-30",
-   "http://vietstock.vn/2026/11/tuan-3011-04122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1518862.htm": "2026-11-30"
+   "http://vietstock.vn/2026/11/tuan-3011-04122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1518862.htm": "2026-11-30",
+   "https://cafef.vn/tien-doan-nhung-linh-vuc-se-thang-giai-hon-110-ty-dong-cua-ty-phu-pham-nhat-vuong-se-co-bat-ngo-lon-188261130105446026.chn": "2026-11-30",
+   "https://cafef.vn/sau-o-to-ong-pham-nhat-vuong-va-ong-vu-van-tien-vao-cuoc-dua-moi-nguoi-rot-2500-ty-tu-lam-robot-nguoi-bat-tay-trung-quoc-san-xuat-12000-robot-nam-188261130110716982.chn": "2026-11-30",
+   "http://vietstock.vn/2026/11/lilama-10-uoc-lai-truoc-thue-2026-gap-64-lan-ke-hoach-dat-muc-tieu-2027-giam-74-737-1518997.htm": "2026-11-30",
+   "http://vietstock.vn/2026/11/thanh-vien-hdqt-ctp-chi-gom-thanh-cong-nua-luong-co-phieu-dang-ky-739-1519004.htm": "2026-11-30",
+   "https://vneconomy.vn/cac-ngan-hang-trung-uong-lon-duoc-du-bao-tiep-tuc-tang-lai-suat.htm": "2026-11-30",
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-sang-3011-thi-truong-than-trong-vn-index-quay-dau-giam-post402321.html": "2026-11-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6542,7 +6548,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6561,7 +6567,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6580,7 +6586,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6599,7 +6605,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6618,7 +6624,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6637,7 +6643,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6656,7 +6662,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6675,7 +6681,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6694,7 +6700,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6713,7 +6719,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -6732,7 +6738,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "e59bdcf0f6e59bd6",
@@ -6751,7 +6757,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "4d514c981eb177c8",
@@ -6770,7 +6776,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "2e5409fa1375d8f6",
@@ -28411,7 +28417,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33745,7 +33751,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33775,7 +33781,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33806,7 +33812,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33844,7 +33850,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33882,7 +33888,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -33920,7 +33926,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -33980,7 +33986,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34041,7 +34047,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34117,7 +34123,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34193,7 +34199,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34237,7 +34243,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34275,7 +34281,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-11-30T11:00+07:00",
+   "checked": "2026-11-30T11:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -38807,15 +38813,17 @@
    "party": "STB",
    "kind": "news",
    "title": "Ngày 30/11, lãi suất tiết kiệm tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB là bao nhiêu?",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORExlSF9JYWpXaHkzbXZNT0tkOXFXY1BWRGlLVWQ5ZkpFcUpnQTJydTE5bjFxZm1nLWxZcVhjM3IwanZ6S3JXV3J3UTZoZVdqdlBJVEpZcDQyNmp3Nk5KcC1BdUV0ejc0VVhGOEgzQlRkQ3V4LUl3NUdUUy1fSkpGTmQ3cEYzME03elVidFV3bDZYV2FJSF9LSUctVDRWVGhfOVlz?oc=5",
+   "url": "https://tin.skydoor.net/news/ngan-hang/ngay-3011-lai-suat-tiet-kiem-tai-mb-vpbank-techcombank-8459137",
    "source": "tin.skydoor.net",
    "source_name": "tin.skydoor.net",
    "published": "2026-11-30T06:01+07:00",
    "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
+   "excerpt": "Lãi suất tiết kiệm tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB có sự phân hóa đáng kể giữa các kỳ hạn và hình thức gửi tiền. Trong khi",
+   "excerpt_origin": "meta",
    "via": "google",
-   "decode_failed": 1
+   "decode_failed": 1,
+   "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORExlSF9JYWpXaHkzbXZNT0tkOXFXY1BWRGlLVWQ5ZkpFcUpnQTJydTE5bjFxZm1nLWxZcVhjM3IwanZ6S3JXV3J3UTZoZVdqdlBJVEpZcDQyNmp3Nk5KcC1BdUV0ejc0VVhGOEgzQlRkQ3V4LUl3NUdUUy1fSkpGTmQ3cEYzME03elVidFV3bDZYV2FJSF9LSUctVDRWVGhfOVlz?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-2b47363687d8",
@@ -39155,21 +39163,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-022fffc3c34e",
-   "party": "STB",
-   "kind": "news",
-   "title": "Từ SCB, LPBank đến SACOMBANK: Những cuộc dịch chuyển trên ghế nóng ngân hàng",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbFZxeE02eEtlSGltbjgzYUVFQm13SXJLMVBBU291Uk92b1B5NDd5c2RHZVQyQ3A2aWxBT1dzdXpiUVU2aU1hLXh6cHp5SFltb3o5TjdpbGhQNFhGcVVPVVdpNVNMU29FRVlqQjUyeDBvaXdmOFJtdlE5NGpRU2d0T3FfUTREaEJjdEdzbkF1SWY1QmhhaHpKWHlrdm5lSk5Vb0NWajNIZ2NiVnBvNUNV?oc=5",
-   "source": "nguoiquansat.vn",
-   "source_name": "nguoiquansat.vn",
-   "published": "2026-11-25T14:30+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
-  },
-  {
    "id": "rel-767bdc56007d",
    "party": "STB",
    "kind": "news",
@@ -39280,21 +39273,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNTI1R25jSGozdkpIRmZnelJpb2xhOUt0SGNYWWVIbGhyOG1qeThRZXRzRG92OG1oZFhMbDJwd2lWZXlwanE4bHFadFVXSkNWYVBwVUk0djliUDU1dS1aN292OVQ0LWlfYkJ0a2xMcmlEQUJ6WTcyWU1nS1hibXdKVmc1Y0JYbUpVZllxRVBtT0IxU1M2UjI5OVhtTkM2Y1hDZTlRWWc0dkhQNHpYMVJpeGdwVWNBZEVnaFZDUzE4VG81eEtoRHRwRE5HaXk4RTd5cmY0UmVOUUVtdmJFMmtHaE9jSXFxWW92TXNuTDlwMC1GdFZLVVltWkM5dU9SXy1zRThn?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-d3be2f5418c3",
-   "party": "STB",
-   "kind": "news",
-   "title": "Cổ phiếu Vietcombank không còn được định giá cao nhất ngành ngân hàng, 8 mã bank đang giao dịch dưới giá trị sổ sách, LPBank và Sacombank bỏ xa phần còn lại",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNHJyLXRxVUx1Y0UtaEJWNTBHXzQwaUtfdV9uaFRMRWdiRVFLTWRCVHFveGFiQ3ZBT1ZyRkFnSmNLWENJcTZCenhKRG41cmJaQ0twdmNMMkk3a3lUd2g2VEF2azlDYkJmaWl2LVl6bHU1T2xxbG0zdUVlNzN6c0hNOWppbEpQUFVwR1RUM09UbU1PbDFSWkxwREVBa21Da2gyYlhpSDI2bjJsNXQ3OXN5OVFHZ1g1V20xUkw3U1ByelRQYWU2RU1yWHd0TVJ4MUwwVEFBWTdVWkZra3VOazVaRV96bnNyYVA0cERYaEZTRGk0d0xUSUtWS2hRQUJDTHFqSGNDbkVQZXN3LTNJNDhUOHg3LXZnZXNOTFJJck03dw?oc=5",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-22T09:12+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
   },
   {
    "id": "rel-89ed0dc7e185",
@@ -42098,15 +42076,17 @@
    "party": "STB",
    "kind": "news",
    "title": "Vòng 6 SACOMBANK V.League 2-2026/27: Hàng loạt ứng viên lỡ nhịp!",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM1ZfQ09wRUVDdlVJWkZNMFZPZDg0MVFfYjZtMGhBRVpGOXZVQU1KR3E4WnU3UnZoRmxJRXNzY3J1dHFSMVkzNjdoVlNqQkd6Z0R1RUdFc2RSVUVCdGVnS0hwU1R2UW1ua3MxTFJkRjJ4SEVzd0xkVWkzVEZHS2tVaEZYSUpvLUZsSEd3ZlNHZw?oc=5",
+   "url": "https://www.vff.org.vn/vong-6-sacombank-v-league-2-2026-27-hang-loat-ung-vien-lo-nhip/",
    "source": "vff.org.vn",
    "source_name": "VFF",
    "published": "2026-11-02T15:00+07:00",
    "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
+   "excerpt": "Liên đoàn Bóng đá Việt Nam",
+   "excerpt_origin": "meta",
    "via": "google",
-   "decode_failed": 1
+   "decode_failed": 1,
+   "google_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM1ZfQ09wRUVDdlVJWkZNMFZPZDg0MVFfYjZtMGhBRVpGOXZVQU1KR3E4WnU3UnZoRmxJRXNzY3J1dHFSMVkzNjdoVlNqQkd6Z0R1RUdFc2RSVUVCdGVnS0hwU1R2UW1ua3MxTFJkRjJ4SEVzd0xkVWkzVEZHS2tVaEZYSUpvLUZsSEd3ZlNHZw?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-86f4b0bd4a93",
