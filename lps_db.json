@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-11-30T08:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-11-30T09:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-11-30 08:30:30]   ! 26/26 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-11-30 09:00:23]   ! 26/26 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-11-30",
   "rss_body_checked": {
@@ -1541,7 +1541,13 @@
    "https://vneconomy.vn/chung-khoan-kb-viet-nam-kbsv-phat-hanh-20-ma-chung-quyen-co-bao-dam-moi.htm": "2026-11-30",
    "https://cafef.vn/tu-dien-dan-cong-nghe-den-he-sinh-thai-ai-dnse-dinh-hinh-trai-nghiem-dau-tu-the-he-moi-188261129220553524.chn": "2026-11-30",
    "https://cafef.vn/viet-nam-vua-ban-giao-linh-kien-dau-tien-cho-boeing-737-max-tai-nha-may-500-ty-cong-nhan-viet-nam-sang-han-quoc-hoc-chua-day-1-nam-da-co-san-pham-xuat-xuong-18826113007502767.chn": "2026-11-30",
-   "https://vneconomy.vn/chung-khoan-kb-viet-nam-phat-hanh-20-ma-chung-quyen-co-bao-dam-moi.htm": "2026-11-30"
+   "https://vneconomy.vn/chung-khoan-kb-viet-nam-phat-hanh-20-ma-chung-quyen-co-bao-dam-moi.htm": "2026-11-30",
+   "https://cafef.vn/lich-chot-quyen-tra-co-tuc-trong-tuan-tu-ngay-30-11-4-12-ty-le-cao-nhat-32-188261130073625752.chn": "2026-11-30",
+   "https://cafef.vn/dai-gia-bat-dong-san-singapore-muon-day-nhanh-ban-tai-san-o-trung-quoc-ky-9-du-an-tai-viet-nam-trong-nua-nam-188261130085359468.chn": "2026-11-30",
+   "https://cafef.vn/khach-san-muong-thanh-dau-tien-cua-ong-le-thanh-than-dong-cua-188261130085002185.chn": "2026-11-30",
+   "https://cafef.vn/mot-cong-ty-phan-mem-len-ke-hoach-cat-giam-10000-viec-lam-188261130081613487.chn": "2026-11-30",
+   "http://vietstock.vn/2026/11/top-co-phieu-dang-chu-y-dau-phien-3011-830-1518694.htm": "2026-11-30",
+   "https://vneconomy.vn/gioi-phan-tich-giu-quan-diem-than-trong-du-gia-vang-giu-da-phuc-hoi-manh.htm": "2026-11-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6513,7 +6519,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6532,7 +6538,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6551,7 +6557,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6570,7 +6576,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6589,7 +6595,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6608,7 +6614,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6627,7 +6633,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6646,7 +6652,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6665,7 +6671,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6684,7 +6690,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -6703,7 +6709,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "e59bdcf0f6e59bd6",
@@ -6722,7 +6728,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "4d514c981eb177c8",
@@ -6741,7 +6747,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "2e5409fa1375d8f6",
@@ -28382,7 +28388,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33716,7 +33722,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33746,7 +33752,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33777,7 +33783,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33815,7 +33821,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33853,7 +33859,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -33891,7 +33897,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -33951,7 +33957,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34012,7 +34018,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34088,7 +34094,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34164,7 +34170,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34208,7 +34214,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34246,7 +34252,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-11-30T08:30+07:00",
+   "checked": "2026-11-30T09:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -34769,6 +34775,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-673ac865a2fc",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Vòng 9 LPBank V.League 1-2026/27: Cuộc đua thêm hấp dẫn!",
+   "url": "https://www.vff.org.vn/vong-9-lpbank-v-league-1-2026-27-cuoc-dua-them-hap-dan/",
+   "source": "vff.org.vn",
+   "source_name": "VFF",
+   "published": "2026-11-30T08:41+07:00",
+   "date_precision": "minute",
+   "excerpt": "Liên đoàn Bóng đá Việt Nam",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaVlaVVNhaV9hOFU1OXYweHhlZFpDOU1XSEc1OUhvQmNlNnpla0JkclR6YWllcUZBZjdlWi0yS2F4R09aV2hjMkhXRXYyQ1JLZEVvRFRJLXZPSFBkWE1WMGVtdVctQ0xNTmdlZ052SUduQnVUVWtfNmczUHhMRmlvZmFIUTY?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-7d7dc137aef6",
    "party": "LPB",
@@ -38726,19 +38748,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-2f967eac8a1c",
-   "party": "LPB",
+   "id": "rel-326084e45a70",
+   "party": "STB",
    "kind": "news",
-   "title": "LPBank reported a pre-tax profit of VND 10,421 billion in the first nine months of 2026.",
-   "url": "https://www.vietnam.vn/en/lpbank-lai-10-421-ty-dong-loi-nhuan-truoc-thue-sau-9-thang-dau-nam-2026",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-10-21T11:05+07:00",
+   "title": "Vòng 9 SACOMBANK V.League 2-2026/27: Ngôi đầu đổi chủ",
+   "url": "https://vff.org.vn/vong-9-sacombank-v-league-2-2026-27-ngoi-dau-doi-chu/",
+   "source": "vff.org.vn",
+   "source_name": "VFF",
+   "published": "2026-11-30T08:45+07:00",
    "date_precision": "minute",
-   "excerpt": "Loc Phat Vietnam Bank (LPBank – HOSE code: LPB) has just announced its Q3 Financial Report with several noteworthy highlights. As of September 30, 2026, the Bank achieved cumulative pre-tax profit of VND 10,421 billion, and total assets reached VND 694,183 billion, representing growth of nearly 9% and 29% respectively compared to the same period last year.",
+   "excerpt": "Liên đoàn Bóng đá Việt Nam",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVC1yNDZYUktsX1lDb1ZnV0xNbHJHcjJLUGZHUDFzNzMxQS1sZlBoRHFQbThZel9pZnJBRXoxZ2ZoT3dRSDBvWWR0QlZ0MXB3RTNmTnJXMlUyd0ZxU2hMRDJwZ1hneWNfR3RiclBGUjBYSF9FQ3dlVTFwV3REcXV2NER1X0ZVSFNqaHpzUUZ2aXpsNV9STUpGM21NRmhuQQ?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WOGlNVGljdGl0azg1RU56aEpJTmFDNk9DNDVIQUdheFFxZlNHUGp1SVZFcEFpQ1dkVU9EeVJPNUIxTnl4NUZQUlhzc3k5c0JzZjl2MDBUUE85OXlWbVVndlFsRHVOSTBvVEpWTTQ5S2drVFNJeldCOXl6U24?oc=5",
    "meta_tried": true
   },
   {
