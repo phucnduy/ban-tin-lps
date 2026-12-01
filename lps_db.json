@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-01T15:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-01T16:01+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,8 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-01 15:30:21]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'",
-   "[2026-12-01 15:31:11] Google News lỗi (\"LPBS\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22LPBS%22&hl=vi&gl=VN&ceid=VN:vi"
+   "[2026-12-01 16:00:27]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-01",
   "rss_body_checked": {
@@ -1639,7 +1638,16 @@
    "https://cafef.vn/mo-rong-quy-mo-nhanh-hon-bidv-va-vietcombank-tai-san-sacombank-vpbank-mb-tang-hon-100000-ty-chi-trong-3-thang-188261127205212565.chn": "2026-12-01",
    "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0112-da-tang-duoc-duy-tri-1636-1519500.htm": "2026-12-01",
    "http://vietstock.vn/2026/12/tuan-loc-muon-ban-het-von-tai-kcn-hiep-phuoc-sau-10-nam-739-1519553.htm": "2026-12-01",
-   "https://www.tinnhanhchungkhoan.vn/mua-bao-cao-ben-vung-2026-khi-chat-luong-bat-kip-so-luong-post402278.html": "2026-12-01"
+   "https://www.tinnhanhchungkhoan.vn/mua-bao-cao-ben-vung-2026-khi-chat-luong-bat-kip-so-luong-post402278.html": "2026-12-01",
+   "https://cafef.vn/khoi-ngoai-chi-hon-200-ty-dong-gom-hai-co-phieu-ngan-hang-trong-phien-vn-index-tang-manh-dau-thang-12-188261201152144618.chn": "2026-12-01",
+   "https://cafef.vn/lan-dau-tien-12-dh-hang-dau-viet-nam-chung-tay-lam-mot-viec-voi-giai-thuong-cua-ty-phu-pham-nhat-vuong-188261201152831824.chn": "2026-12-01",
+   "https://cafef.vn/tap-doan-san-xuat-dien-tu-lon-nhat-the-gioi-duyet-chi-hon-2000-ty-dong-de-mua-48-ha-dat-tai-bac-ninh-188261201151824984.chn": "2026-12-01",
+   "https://cafef.vn/hanh-trinh-dua-nong-san-tro-thanh-dac-san-gia-tri-cao-188261201151513488.chn": "2026-12-01",
+   "http://vietstock.vn/2026/12/pv-oil-phu-yen-cap-nhat-ho-so-chao-ban-14-trieu-cp-du-giam-tien-dau-tu-5-nam-toi-764-1519570.htm": "2026-12-01",
+   "http://vietstock.vn/2026/12/pnj-chuyen-sang-thu-doi-theo-gia-thi-truong-voi-trang-suc-mua-tu-0112-737-1519564.htm": "2026-12-01",
+   "https://vneconomy.vn/lai-suat-giam-dam-phan-thuong-mai-ho-tro-thi-truong-thang-12-mot-co-phieu-duoc-du-bao-tang-manh-72.htm": "2026-12-01",
+   "https://vneconomy.vn/blue-chips-dong-thuan-vn-index-va-day-thanh-cong.htm": "2026-12-01",
+   "https://www.tinnhanhchungkhoan.vn/khoi-dau-thang-moi-thuan-loi-vn-index-tang-gan-25-diem-post402428.html": "2026-12-01"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6590,6 +6598,20 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "gn-fbc78dceb144",
+   "title": "LPBS tăng vốn điều lệ vượt 12.600 tỷ đồng sau đợt chào bán cổ phiếu",
+   "url": "https://cafef.vn/lpbs-tang-von-dieu-le-vuot-12600-ty-dong-sau-dot-chao-ban-co-phieu-188251022140818406.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2025-10-22T14:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Đến ngày 15/10, LPBS đã hoàn tất phân phối toàn bộ 878 triệu cổ phiếu cho cổ đông, qua đó nâng vốn điều lệ lên mức 12.668 tỷ đồng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQzVQZGxaLU9DbjdNeThQWEgtRFN6ZHRNOU81ZENNTlpGM2RlbkVWRTFmYjF0RG5WT0MxM1hXQW96bkxCNG9CN3JhOFZobmZlT0VpdzB3c3RON2RrT2pDS3BGZHB0YktiWkZ1RFVUa3lXMUZnY2c2cmZYeTl0REFfUDgwTmZMMEVYVG9ROG9hbjlOS1UzRFRKYzRBSk1kbVZIbjlCRTRRbzZQQQ?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
@@ -6623,7 +6645,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6642,7 +6664,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6661,7 +6683,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6680,7 +6702,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6699,7 +6721,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6718,7 +6740,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6737,7 +6759,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6756,7 +6778,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6775,7 +6797,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6794,7 +6816,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28492,7 +28514,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33826,7 +33848,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33856,7 +33878,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33887,7 +33909,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33925,7 +33947,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33963,7 +33985,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34001,7 +34023,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34061,7 +34083,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34122,7 +34144,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34198,7 +34220,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34274,7 +34296,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34318,7 +34340,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34356,7 +34378,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-01T15:30+07:00",
+   "checked": "2026-12-01T16:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -38832,6 +38854,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-b5bb7cc01853",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK lan tỏa kiến thức tài chính số và tinh thần chủ động đến hàng nghìn sinh viên Đà Nẵng",
+   "url": "https://www.24h.com.vn/ngan-hang/sacombank-lan-toa-kien-thuc-tai-chinh-so-va-tinh-than-chu-dong-den-hang-nghin-sinh-vien-da-nang-c850a1815532.html",
+   "source": "24h.com.vn",
+   "source_name": "Tin tức 24h",
+   "published": "2026-12-01T15:58+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 28/11/2026, tại Đại học Duy Tân (TP. Đà Nẵng), SACOMBANK và Trung ương Hội Sinh viên Việt Nam phối hợp cùng Hội Sinh viên Việt Nam TP. Đà Nẵng và Đại học Duy Tân tổ chức Ngày hội Tài chính số S-FinFest 2026. Kết hợp kiến thức tài chính, trải nghiệm công nghệ và âm nhạc trong cùng một không gian, ngày hội thu hút 7.000 lượt sinh viên tham gia.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa0ZlaVJKa3p4WGl2QlRCOC1JSERoVGxNSzVaMWUyOF83X0tuLWE2ZWwyM1Y3NElYejNrZmdPeXJtenU0WUhNVno3NzEtUVRRSW5PdU9UX2JnYVJ6TkdwcGRTbTRFQnhoR2QzS0RwSXFId2lpcmczcmMzeVgtMW5VTjdCZzItTmN4LVVNN2FDVDFtZUdhWWlnS29vZmVPYnF2bHdESXJacWVNOXdjS1VvbVpNcUwyWjVNWmJvdXhQX1Z1eVk2RDRkNUNLQ21xbThyTTREWmctQm9ra19LZFVj?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-8f62b7c87ac3",
    "party": "STB",
    "kind": "news",
@@ -42432,6 +42470,38 @@
    "meta_tried": true
   },
   {
+   "id": "rel-4fc1b5bdffb1",
+   "party": "STB",
+   "kind": "news",
+   "title": "Nữ thạc sỹ sinh năm 1983 làm quyền Tổng giám đốc Sacombank",
+   "url": "https://vietnamfinance.vn/nu-thac-sy-sinh-nam-1983-lam-quyen-tong-giam-doc-sacombank-d153077.html",
+   "source": "vietnamfinance.vn",
+   "source_name": "VietnamFinance",
+   "published": "2026-11-02T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "(VNF) - Bà Nguyễn Thị Kiều Anh (sinh năm 1983) được bổ nhiệm làm quyền Tổng giám đốc, phụ trách điều hành hoạt động của ngân hàng Sacombank từ ngày 2/11.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9zYUJsaXVacXVhOERseWRMX1FlZGx3NGtLbnFjSlRRMnhRTmJHOHU4QnFVSjFKUm9FM2dsRldfS1AwSnhZdldKeGFUWWQwdWRYS2QtazJkZXpIRVFYV0NhQjNkWTUzazMzVUw3WmlSeGpCczBMaXpaTFZRZC12TXhQZHQycGszWXF1N1ZGeEJDSE53eHBPSGszVmpPZw?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-cbb53fa8a699",
+   "party": "STB",
+   "kind": "news",
+   "title": "Ông Loic Faussier thôi làm Tổng giám đốc, SACOMBANK có quyền Tổng giám đốc mới",
+   "url": "https://tuoitre.vn/ong-loic-faussier-thoi-lam-tong-giam-doc-sacombank-co-quyen-tong-giam-doc-moi-100261102114328474.htm",
+   "source": "tuoitre.vn",
+   "source_name": "Tuổi Trẻ",
+   "published": "2026-11-02T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "SACOMBANK vừa bổ nhiệm bà Nguyễn Thị Kiều Anh - Phó tổng giám đốc - làm quyền Tổng giám đốc phụ trách điều hành hoạt động của ngân hàng kể từ hôm nay, 2-11.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakxuT0RGRmpqUTBoak45ejhXLVNHam1jUnhsbjIwU2pBem9BWUNMYWtleFdmWHNMVkhXVUtBQ1l5UXZIbzl0aDZUX2FXa2dfMjRCUDVNZFl2V1UycFRpZ3Y4NVg3dVBBd3NQQU05MG1rSnpqLXo4eWFydXRqbHUweGdkbGZVTVFBdzVSR1JMaVNxNFE4SEhIMDZ3VkFRZEs5VktBb0VKQmlsWEtWMGlvSURINGcwV3BZQWxV?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-86f4b0bd4a93",
    "party": "STB",
    "kind": "news",
@@ -42745,54 +42815,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOG1oZVZnZFh3NDFCT3Fmd0hmVnJGdzkxUDY3WGg0alEzUUNJR3dvVmtUX19pZkxBLThRYXM5bmJJcjEyMUJsSHpJVnlJMktwUzFmZWdxS2Z6UkFSVFN1WW11dUJtM0lLWG0wRS01d0wyT2ZIZTVsbTJBN0RKdWIwZGJBWFl1WjVFU0JsUnJuTTlNNGg3UUlOSHl6Z19OcFJINFRhcTBfdWVjMFEwUFV2MHJHWC1sWjBncDFRSnNjNDE?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-1e092e190a9a",
-   "party": "STB",
-   "kind": "news",
-   "title": "Bà Nguyễn Thị Kiều Anh: Từ chuyên viên tín dụng đến ghế điều hành SACOMBANK",
-   "url": "https://nhaquanly.vn/ba-nguyen-thi-kieu-anh-tu-chuyen-vien-tin-dung-den-ghe-dieu-hanh-sacombank-a19805.html",
-   "source": "nhaquanly.vn",
-   "source_name": "Nhaquanly",
-   "published": "2026-11-02T12:23+07:00",
-   "date_precision": "minute",
-   "excerpt": "Từ chuyên viên tín dụng tại VPBank, bà Nguyễn Thị Kiều Anh từng bước đảm nhiệm các vị trí quản lý kinh doanh, tham gia bộ máy quản trị cấp cao tại LPBank trước khi chuyển sang SACOMBANK. Chưa đầy 11 tháng sau khi gia nhập ngân hàng này, nữ lãnh đạo sinh năm 1983 được giao quyền điều hành tổ chức tín dụng có tổng tài sản hơn 1,05 triệu tỷ đồng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdG1WUEVRWVU4bUJkMEQyczYtYkVzMFRyZ3VESUxDd2g3Mzh2cFhYNGRTSHNCQVJZNm9qUG1sSXN2ZnkxMEVua25GalItYkJGQmZaQ3RqUU5UUTNNMG55dlpnNXN2VGNfeVY3NmNqRjR0Z0VSNFczbWdjTHZZd09OZThfRUs1OUZGNkN0Q2tnQXpJdmlrNDJBWVBvdGtyWkxTRkljV005ZWVsUHM?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-df166afd598a",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank thay tổng giám đốc sau chưa đầy 4 tháng",
-   "url": "https://znews.vn/sacombank-thay-tong-giam-doc-sau-chua-day-4-thang-post1693723.html",
-   "source": "znews.vn",
-   "source_name": "Znews",
-   "published": "2026-11-02T12:22+07:00",
-   "date_precision": "minute",
-   "excerpt": "HĐQT Sacombank bổ nhiệm bà Nguyễn Thị Kiều Anh, Phó tổng giám đốc ngân hàng giữ chức Quyền Tổng giám đốc, phụ trách điều hành hoạt động của nhà băng kể từ ngày 2/11.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMzhBd0QwdkNYU2VzSlJfWVdPbDdrNUppOWFIWFUtcDNLT1N0SVBLaEFEU01SSGtPYXFaM2FnSVRWT0dpbmdrV2FXRk50WE9NVG1WYW5aYW8yUmZBUUxGUGNpcTZHR0Rud2F2UG43YlhsNWF1VUYxVXFnRFFoMF8teWtHVmJFM09RWVpR?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-0471842a323c",
-   "party": "STB",
-   "kind": "news",
-   "title": "Bà Nguyễn Thị Kiều Anh làm Quyền Tổng giám đốc Sacombank",
-   "url": "https://znews.vn/ba-nguyen-thi-kieu-anh-lam-quyen-tong-giam-doc-sacombank-post1693723.html",
-   "source": "znews.vn",
-   "source_name": "Znews",
-   "published": "2026-11-02T12:22+07:00",
-   "date_precision": "minute",
-   "excerpt": "HĐQT Sacombank bổ nhiệm bà Nguyễn Thị Kiều Anh, Phó tổng giám đốc ngân hàng giữ chức Quyền Tổng giám đốc, phụ trách điều hành hoạt động của nhà băng kể từ ngày 2/11.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOREtiOTVZc2VRQUJQMXdLcndaakltbXI5VFNUSUdGZHpkSlZ6UTZhNnhRdU5tQjY2a0NIT3RJdFVHWmlJbXBndl9UbzRfVldNOUU0U2hXMlRoVXJwZmFFWTh0Y1VhOXhSclJzcUptUjE0NmxyZEFMWUwwUHlhMUVHQXM1cTI3MjJkdzdHaFZWRjdMMk1J?oc=5",
    "meta_tried": true
   },
   {
