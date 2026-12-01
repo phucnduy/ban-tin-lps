@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-01T11:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-01T11:36+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,16 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-01 11:00:22]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-01 11:31:38] Google News lỗi (\"cổ phiếu LPS\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22c%E1%BB%95%20phi%E1%BA%BFu%20LPS%22&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-01 11:31:59] Google News lỗi (\"LPBS\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22LPBS%22&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-01 11:32:26] Google News lỗi (\"Chứng khoán LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ch%E1%BB%A9ng%20kho%C3%A1n%20LPBank%22&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-01 11:33:10] Google News lỗi (\"LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LPBank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-01 11:33:37] Google News lỗi (\"Ngân hàng Lộc Phát\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ng%C3%A2n%20h%C3%A0ng%20L%E1%BB%99c%20Ph%C3%A1t%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-01 11:34:15] Google News lỗi (\"Sacombank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sacombank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-01 11:34:46] Google News lỗi (\"SCEX\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SCEX%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-01 11:35:15] Google News lỗi (\"tài sản mã hóa Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22t%C3%A0i%20s%E1%BA%A3n%20m%C3%A3%20h%C3%B3a%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-01 11:35:36] Google News lỗi (\"Sacom Life\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Sacom%20Life%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-01 11:36:05] Google News lỗi (\"Nhân thọ Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Nh%C3%A2n%20th%E1%BB%8D%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
   ],
   "last_full_verify": "2026-12-01",
   "rss_body_checked": {
@@ -1593,7 +1602,14 @@
    "https://cafef.vn/may-bay-khong-lo-gan-400-tan-tung-chay-dong-co-tai-my-vua-den-noi-bai-cao-20-m-18-banh-chua-200000-lit-xang-mo-ca-phan-mui-de-cho-hang-188261201103128453.chn": "2026-12-01",
    "http://vietstock.vn/2026/12/ngay-01122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1519286.htm": "2026-12-01",
    "http://vietstock.vn/2026/12/vonfram-viet-nam-truoc-co-hoi-tu-nganh-cong-nghiep-ban-dan-loi-the-cua-msr-la-gi-737-1519455.htm": "2026-12-01",
-   "http://vietstock.vn/2026/11/novaland-dung-von-tai-dia-oc-gia-huy-bao-dam-khoan-vay-gan-2200-ty-cho-2-cong-ty-con-737-1519152.htm": "2026-12-01"
+   "http://vietstock.vn/2026/11/novaland-dung-von-tai-dia-oc-gia-huy-bao-dam-khoan-vay-gan-2200-ty-cho-2-cong-ty-con-737-1519152.htm": "2026-12-01",
+   "https://cafef.vn/ong-do-minh-phu-chu-tich-doji-neu-co-kiep-sau-toi-khong-muon-lam-doanh-nhan-188261201100141829.chn": "2026-12-01",
+   "https://cafef.vn/ty-phu-pham-nhat-vuong-mat-hon-2-nam-dung-lai-tuyen-cap-treo-co-tru-hinh-thap-eiffel-tru-moi-cao-67-m-gan-10000-bong-led-120-cabin-cho-5280-khach-moi-gio-lot-top-dep-nhat-chau-a-188261201112718934.chn": "2026-12-01",
+   "https://cafef.vn/mot-cong-ty-thuoc-he-sinh-thai-petrolimex-thieu-tien-tra-no-ngan-hang-can-bo-nhan-vien-ho-tro-vay-8-ty-dong-van-can-bo-sung-100-ty-dong-de-phuc-hoi-kinh-doanh-188261201104826377.chn": "2026-12-01",
+   "https://cafef.vn/mo-dau-khi-khong-lo-cua-viet-nam-du-kien-mang-ve-hon-520000-ty-tap-doan-200-ty-usd-cua-malaysia-chinh-thuc-thay-cong-ty-my-dieu-hanh-188261201110421143.chn": "2026-12-01",
+   "https://cafef.vn/sang-1-12-co-phieu-techcombank-bat-ngo-tang-tran-khoi-luong-giao-dich-cao-dot-bien-188261201112129823.chn": "2026-12-01",
+   "https://vneconomy.vn/thi-truong-bitcoin-mat-350-ty-usd-von-hoa-trong-thang-11.htm": "2026-12-01",
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-112-co-phieu-vic-dan-dat-vn-index-co-tin-hieu-phuc-hoi-post402404.html": "2026-12-01"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6577,7 +6593,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6596,7 +6612,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6615,7 +6631,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6634,7 +6650,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6653,7 +6669,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6672,7 +6688,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6691,7 +6707,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6710,7 +6726,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6729,7 +6745,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6748,7 +6764,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28446,7 +28462,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33780,7 +33796,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33810,7 +33826,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33841,7 +33857,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33879,7 +33895,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33917,7 +33933,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -33955,7 +33971,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34015,7 +34031,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34076,7 +34092,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34152,7 +34168,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34228,7 +34244,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34272,7 +34288,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34310,7 +34326,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-01T11:00+07:00",
+   "checked": "2026-12-01T11:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -42760,6 +42776,18 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnllRVpSS3owZkZHQmpubDd4b0FYNW5NN2xoaUFHcHNhb0Z5NUQ2ejVGUFBhY1VjU2FpRV9TQVV2a1lfcjlOeXUwN243RUc2TWJvU1JDamxaelNDNWJjd280a1lxNkg0c21NZFEwZnBVR2M4Q1JDVnhOWG1qRmNlTlZjUnBBaHVJWHN5N1ZJMHN0dFZjdE1kUGFLVVZObUFqbW13Y3BWcEg4RUE?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-hose-2508861",
+   "party": "STB",
+   "kind": "hose",
+   "title": "STB: Nghị quyết HĐQT về việc thuận chủ trương thay đổi tên gọi Phòng GD Đào Tấn",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2508861",
+   "source": "hsx.vn",
+   "published": "2026-10-28T16:15",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo Nghị quyết HĐQT về việc thuận chủ trương thay đổi tên gọi Phòng GD Đào Tấn như sau:",
+   "excerpt_origin": "hose"
   },
   {
    "id": "rel-45c1cd645c4b",
