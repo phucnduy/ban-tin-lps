@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-01T10:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-01T10:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-01 10:00:23]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-01 10:30:23]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-01",
   "rss_body_checked": {
@@ -1576,7 +1576,19 @@
    "https://cafef.vn/thay-gi-sau-chuyen-thi-sat-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-phu-quoc-188261130142926001.chn": "2026-12-01",
    "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-1-12-tai-sjc-pnj-doji-bao-tin-manh-hai-bao-tin-minh-chau-dong-loat-giam-manh-188261130233856014.chn": "2026-12-01",
    "http://vietstock.vn/2026/12/ir-awards-lich-cong-bo-thong-tin-thang-122026-can-nho-830-1497382.htm": "2026-12-01",
-   "http://vietstock.vn/2026/12/nhom-da-lap-loat-ky-luc-dan-da-tang-lai-nganh-vat-lieu-xay-dung-737-1519309.htm": "2026-12-01"
+   "http://vietstock.vn/2026/12/nhom-da-lap-loat-ky-luc-dan-da-tang-lai-nganh-vat-lieu-xay-dung-737-1519309.htm": "2026-12-01",
+   "https://cafef.vn/hinh-anh-dau-tien-cua-shark-thuy-trong-ngay-hau-toa-188261201100940598.chn": "2026-12-01",
+   "https://cafef.vn/nhieu-thuong-vu-mua-ban-sap-nhap-bat-dong-san-mac-ket-188261201100516835.chn": "2026-12-01",
+   "https://cafef.vn/mot-doanh-nghiep-choi-lon-thuong-co-phieu-ty-le-100-188261130153302607.chn": "2026-12-01",
+   "https://cafef.vn/gia-vang-lai-giam-sau-6-phien-tang-188261201095230078.chn": "2026-12-01",
+   "https://cafef.vn/hoa-phat-ky-ket-cung-cap-660000-tan-thep-cuon-can-nong-cho-dai-gia-han-quoc-188261201100711645.chn": "2026-12-01",
+   "https://cafef.vn/dien-may-xanh-giai-the-4-chi-nhanh-tai-tphcm-co-cua-hang-da-kinh-doanh-hon-15-nam-188261201095701214.chn": "2026-12-01",
+   "https://cafef.vn/tu-giac-mo-bay-den-cuoc-dua-thu-hut-nhan-su-tai-nang-cua-vietnam-airlines-188261201093638264.chn": "2026-12-01",
+   "https://cafef.vn/tu-hom-nay-1-12-quy-dinh-quan-trong-bac-nhat-nganh-ngan-hang-chinh-thuc-co-hieu-luc-truc-tiep-anh-huong-toi-hang-trieu-ty-dong-188261201102246072.chn": "2026-12-01",
+   "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-tang-tran-142-188261201101616256.chn": "2026-12-01",
+   "https://cafef.vn/gia-vang-nhan-9999-tai-pnj-bat-ngo-rot-manh-mua-vao-con-hon-125-trieu-dong-luong-188261201100043107.chn": "2026-12-01",
+   "https://cafef.vn/vietinbank-premium-duoc-vinh-danh-xuat-sac-trong-doi-moi-dich-vu-ngan-hang-uu-tien-viet-nam-2026-188261130210608214.chn": "2026-12-01",
+   "https://www.tinnhanhchungkhoan.vn/co-phieu-ai-van-la-diem-den-ua-thich-cua-gioi-dau-tu-post402152.html": "2026-12-01"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6560,7 +6572,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6579,7 +6591,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6598,7 +6610,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6617,7 +6629,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6636,7 +6648,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6655,7 +6667,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6674,7 +6686,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6693,7 +6705,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6712,7 +6724,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6731,7 +6743,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28429,7 +28441,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33763,7 +33775,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33793,7 +33805,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33824,7 +33836,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33862,7 +33874,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33900,7 +33912,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -33938,7 +33950,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -33998,7 +34010,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34059,7 +34071,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34135,7 +34147,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34211,7 +34223,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34255,7 +34267,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34293,7 +34305,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-01T10:00+07:00",
+   "checked": "2026-12-01T10:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -38769,6 +38781,38 @@
    "meta_tried": true
   },
   {
+   "id": "rel-a7e9471965b8",
+   "party": "STB",
+   "kind": "news",
+   "title": "Hiện thực hóa nhu cầu an cư nhờ chính sách vay mua nhà mới của SACOMBANK",
+   "url": "https://vietstock.vn/2026/12/hien-thuc-hoa-nhu-cau-an-cu-nho-chinh-sach-vay-mua-nha-moi-cua-sacombank-757-1519450.htm",
+   "source": "vietstock.vn",
+   "source_name": "Vietstock",
+   "published": "2026-12-01T10:03+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) triển khai gói tín dụng 10.\\,000 tỷ đồng dành cho khách hàng cá nhân có nhu cầu vay mua nhà để ở, xây dựng, sửa chữa nhà, hoàn vốn mua bất động sản hoặc chuyển khoản vay bất động sản từ tổ chức tín dụng khác về SACOMBANK, với lãi suất ưu đãi từ 10.35%/năm và thời gian cố định lãi suất lên đến 3 năm. Chương trình kéo dài đến hết ngày 31/12/2026 hoặc đến khi hết hạn mức.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbHNvbk01NkRlOXdiS21PZWFuS19vS2d1b0NtZHoxUFkySHRPUGpQSlJlelVhLVRDdVhKWXZaTXZvaENIRTNoSnBmd0ozSUh6UG94dXIzZi1aSmlzN0FFUWtZM1FwX1RzVUgtLTJmekxQdGtKZFhiLWVSM1gzQkFITlNDQ3h2eEN6TWxPczlpYXl0SGltMDY2dGtneVh4cG1xbm1CLWZCbjUyX3R2UlJBa1ZuX2d3OW1O?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-22d326d4379d",
+   "party": "STB",
+   "kind": "news",
+   "title": "Sacombank dành 10.000 tỉ đồng cho vay nhà ở với lãi suất từ 10,35%/năm",
+   "url": "https://thanhnien.vn/sacombank-danh-10000-ti-dong-cho-vay-nha-o-voi-lai-suat-tu-1035-nam-185261201091310739.htm",
+   "source": "thanhnien.vn",
+   "source_name": "Thanh Niên",
+   "published": "2026-12-01T09:46+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng TMCP Sài Gòn Tài Lộc (Sacombank) dành 10.000 tỉ đồng cho khách hàng vay mua nhà với lãi suất từ 10,35%/năm trong khoảng thời gian cố định 3 năm.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOHUxWUFwZG5WVXBRdlZHQ2pKbFBmcXJJaFMydUUtNER5Q0F6WDE3MTAtanItbTZZMmhkTXpYdVkyODkxWEtsUGlxSVliLWJTVVRoQkhYX01hQmxFbGxpOWM0c0F2VFYwdUV3M2FDMWMtUlo4MzVNMklDc1JfTXlYdlM5MGd3V2t3MHczSGl4cnFBdGtKR00xTm5GNEg3ekFUcFJZN2FiR1BydUljZFMxSQ?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-5dcc84a59328",
    "party": "STB",
    "kind": "news",
@@ -42698,38 +42742,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnllRVpSS3owZkZHQmpubDd4b0FYNW5NN2xoaUFHcHNhb0Z5NUQ2ejVGUFBhY1VjU2FpRV9TQVV2a1lfcjlOeXUwN243RUc2TWJvU1JDamxaelNDNWJjd280a1lxNkg0c21NZFEwZnBVR2M4Q1JDVnhOWG1qRmNlTlZjUnBBaHVJWHN5N1ZJMHN0dFZjdE1kUGFLVVZObUFqbW13Y3BWcEg4RUE?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-e7dc3a9ebc2f",
-   "party": "STB",
-   "kind": "news",
-   "title": "Người cũ VPBank làm Quyền Tổng giám đốc Sacombank",
-   "url": "https://doanhnhantrevietnam.vn/nguoi-cu-vpbank-lam-quyen-tong-giam-doc-sacombank-d29459.html",
-   "source": "doanhnhantrevietnam.vn",
-   "source_name": "Doanh Nhân Trẻ",
-   "published": "2026-11-02T10:53+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng TMCP Sài Gòn Tài Lộc (Sacombank, mã chứng khoán: STB) vừa công bố thông tin về việc thay đổi nhân sự cấp cao ở vị trí Quyền Tổng Giám đốc.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkxNMnZsSlVVcFlfMXBPUFlGYXRKUmtSUC0zTFgtMVQwUTd2ZzY5cUlmcWpWX3NpY0NOUEk3YnVTZjg4dVpDcHNPRmpndjhKeG5IcVdzeTBhRWphVHhOalRiYTRCaHBqYnZuYjYzSFdrQTNRRXpVWUloeU92MllhSG1rcUlWdnNzUlhRSUh1VHR6QUVQcVk4?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-05ea580f1aa8",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK bất ngờ bổ nhiệm Quyền Tổng giám đốc 8X, chồng Shark Lê Hàn Tuệ Lâm rời 'ghế nóng' sau chưa đầy 4 tháng",
-   "url": "https://cafebiz.vn/sacombank-bat-ngo-bo-nhiem-quyen-tong-giam-doc-8x-chong-shark-le-han-tue-lam-roi-ghe-nong-sau-chua-day-4-thang-176261102105308671.chn",
-   "source": "cafebiz.vn",
-   "source_name": "CafeBiz",
-   "published": "2026-11-02T10:52+07:00",
-   "date_precision": "minute",
-   "excerpt": "SACOMBANK vừa bổ nhiệm Quyền Tổng giám đốc mới là một nữ lãnh đạo sinh năm 1983.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcTI1Ym81R2xoWTh0OVpNeFFGZG04MWdvZmN0TEZWaTdia292NTlrMEtDb1JQb1pUTkY3QlVEOUl6eXd4UTFKTUtNa01uMXQ1VS1DbjVDVFROeXhOVE00X2NDT3VmRHo0YW5GMWtWaTBTdWtBZ2tsM1VxQktuZ3BCRXphZkxpVVJJQmtJakxvTXBvSjBmSXZuY0lNSEtNV2tSUkZiRGN6UFFoUXZQOWdIdUhrX1ZkNVNianN1VXlUSDJUcGZUNkloY3dMWFNMME5EZklrWVhGNjZFX2c5MktFX3ZaRnVZZWM?oc=5",
    "meta_tried": true
   },
   {
