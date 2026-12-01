@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-01T09:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-01T09:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-01 09:00:22]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-01 09:30:21]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-01",
   "rss_body_checked": {
@@ -1568,7 +1568,9 @@
    "https://cafef.vn/hang-duoc-pham-nhat-ban-130-nam-tuoi-doanh-thu-toan-cau-370000-ty-dong-vua-bat-tay-voi-benh-vien-hang-dau-viet-nam-188261201074818301.chn": "2026-12-01",
    "http://vietstock.vn/2026/12/pinetree-tung-dua-top-giao-dich-cung-loat-goi-margin-dip-cuoi-nam-830-1518840.htm": "2026-12-01",
    "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-0112-830-1519305.htm": "2026-12-01",
-   "https://www.tinnhanhchungkhoan.vn/khi-tien-khong-con-re-dong-von-tim-ve-gia-tri-thuc-post402354.html": "2026-12-01"
+   "https://www.tinnhanhchungkhoan.vn/khi-tien-khong-con-re-dong-von-tim-ve-gia-tri-thuc-post402354.html": "2026-12-01",
+   "https://cafef.vn/dang-sau-20-trieu-nguoi-dung-tammi-la-mot-tai-san-viettel-da-xay-dung-hon-20-nam-188261201090154313.chn": "2026-12-01",
+   "https://cafef.vn/acb-duoc-moodys-nang-hang-len-ba2-chi-sau-6-thang-ghi-nhan-trien-vong-tich-cuc-188261201090006052.chn": "2026-12-01"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6552,7 +6554,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6571,7 +6573,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6590,7 +6592,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6609,7 +6611,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6628,7 +6630,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6647,7 +6649,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6666,7 +6668,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6685,7 +6687,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6704,7 +6706,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6723,7 +6725,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28421,7 +28423,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33755,7 +33757,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33785,7 +33787,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33816,7 +33818,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33854,7 +33856,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33892,7 +33894,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -33930,7 +33932,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -33990,7 +33992,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34051,7 +34053,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34127,7 +34129,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34203,7 +34205,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34247,7 +34249,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34285,7 +34287,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-01T09:00+07:00",
+   "checked": "2026-12-01T09:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -34808,6 +34810,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-4a0b232ded52",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank 3 năm liên tiếp được Visa vinh danh về tăng trưởng thẻ",
+   "url": "https://vietnamnet.vn/lpbank-3-nam-lien-tiep-duoc-visa-vinh-danh-ve-tang-truong-the-2580531.html",
+   "source": "vietnamnet.vn",
+   "source_name": "Báo VietNamNet",
+   "published": "2026-12-01T09:10+07:00",
+   "date_precision": "minute",
+   "excerpt": "Với doanh số giao dịch thẻ Visa tăng 85% trong 9 tháng năm 2026, LPBank tiếp tục được Visa vinh danh, đánh dấu năm thứ ba liên tiếp nhận giải thưởng từ tổ chức thẻ quốc tế này.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS2ppclJBMEIxcTgwZ3NLLWMzN2xRaGRHbkpwMTQ2SVZOVkZrMmdaU3hGQWhaMi1vRW1SbjhWaWx0LVFVaTZmdGRqMkI1YUJRNEhLZ1EtRkppbnNZcUV6MEV2dklFUmRnWUt4UUJCVEtLcUxPWDBJclkwN3BGZnNaTkJkczQ3aV85NFJzamp1Q1h5eUEzRjFOU29ZZzE?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-f39a914c4f00",
    "party": "LPB",
@@ -38761,16 +38779,20 @@
    "meta_tried": true
   },
   {
-   "id": "rel-hose-2506330",
-   "party": "LPB",
-   "kind": "hose",
-   "title": "LPB: Giải trình biến động LNST quý 3/2026 so với cùng kỳ năm trước",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2506330",
-   "source": "hsx.vn",
-   "published": "2026-10-21T09:23",
+   "id": "rel-5dcc84a59328",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK tung gói vay 10.000 tỷ đồng: Thêm cơ hội an cư, giảm áp lực tài chính cho người mua nhà",
+   "url": "https://nongthonviet.vn/sacombank-tung-goi-vay-10-000-ty-dong-them-co-hoi-an-cu-giam-ap-luc-tai-chinh-cho-nguoi-mua-nha-46831.html",
+   "source": "nongthonviet.vn",
+   "source_name": "Tạp chí Nông Thôn Việt",
+   "published": "2026-12-01T09:04+07:00",
    "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam giải trình biến động LNST quý 3/2026 so với cùng kỳ năm trước như sau:",
-   "excerpt_origin": "hose"
+   "excerpt": "Với chính sách lãi suất cố định trong những năm đầu, thời gian ân hạn nợ gốc lên đến 36 tháng và phương án trả nợ linh hoạt, SACOMBANK kỳ vọng giúp người dân chủ động hơn trong kế hoạch an cư.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTUt0ODdpck1TRGlWQWltc19XVUh6ZThwZkoxQk56WmpDcG9ISnJLMG1KaDFRcVB3aTlKNTdCMzA0VWZTUnBaZ0Y4LXg1X0NnVHhrcFJjcl9lX25SdGdlVzNZdXFuWlNVbFRISnU0Y1ZKcTBFbzl5ZXRFRUJQcnlJUkhvWWdJZHpTM3JaZlBLeElzNWY1MmpKUUhVRmlCdDRwTW9Jd2V3OFp5QmM1VVJWbUQtTnhhVWJ4djNsT2NTRFFlT21yRlR1VWxB?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-b3b12f210347",
@@ -42718,22 +42740,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcTI1Ym81R2xoWTh0OVpNeFFGZG04MWdvZmN0TEZWaTdia292NTlrMEtDb1JQb1pUTkY3QlVEOUl6eXd4UTFKTUtNa01uMXQ1VS1DbjVDVFROeXhOVE00X2NDT3VmRHo0YW5GMWtWaTBTdWtBZ2tsM1VxQktuZ3BCRXphZkxpVVJJQmtJakxvTXBvSjBmSXZuY0lNSEtNV2tSUkZiRGN6UFFoUXZQOWdIdUhrX1ZkNVNianN1VXlUSDJUcGZUNkloY3dMWFNMME5EZklrWVhGNjZFX2c5MktFX3ZaRnVZZWM?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-3bdb849ad3ce",
-   "party": "STB",
-   "kind": "news",
-   "title": "Lãi suất Sacombank cao nhất, gửi 300 triệu đồng nhận lãi tới 63 triệu đồng",
-   "url": "https://laodong.vn/tien-te-dau-tu/lai-suat-sacombank-cao-nhat-gui-300-trieu-dong-nhan-lai-toi-63-trieu-dong-1792591.ldo",
-   "source": "laodong.vn",
-   "source_name": "Laodong.vn",
-   "published": "2026-11-01T14:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaTBXQW9pYzFzWHBUOHhjOTkyaHdaZ2dRdmJ3Q0NVMEpQZ3RUUmdIM3JFRzI2WHB0R1ZuYmRFTUNlcHAwa3Ztc2htQURHU20wQ0I4YjN5YTVEQ1FsUWM5eXRvQjJxVVlBUXFadElWYk9KYWdnTnBJTjFQa0lUUkF1N3p2T1IyVGNzSmxzekxSNU5XNVdQcEZReVlpbENOYUd4SEFoRmtOMWVQaTFDaElTRWNoWHotenNWZ1R3?oc=5",
    "meta_tried": true
   },
   {
