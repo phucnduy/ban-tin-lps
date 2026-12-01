@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-01T21:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-01T21:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-01 21:00:56]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-01 21:30:48]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-01",
   "rss_body_checked": {
@@ -1684,7 +1684,8 @@
    "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-0112-khoi-ngoai-va-tu-doanh-trai-chieu-o-fuevfvnd-830-1519815.htm": "2026-12-01",
    "http://vietstock.vn/2026/12/szc-muon-tang-von-kcn-chau-duc-them-gan-4800-ty-tach-khu-do-thi-va-san-golf-737-1519647.htm": "2026-12-01",
    "http://vietstock.vn/2026/12/dxg-duoc-giao-hon-10ha-dat-lam-khu-nha-o-cao-tang-tai-tphcm-4222-1519809.htm": "2026-12-01",
-   "https://cafef.vn/thong-tu-50-2026-tt-nhnn-mo-them-du-dia-can-doi-nguon-von-cho-ngan-hang-188261201202753499.chn": "2026-12-01"
+   "https://cafef.vn/thong-tu-50-2026-tt-nhnn-mo-them-du-dia-can-doi-nguon-von-cho-ngan-hang-188261201202753499.chn": "2026-12-01",
+   "https://cafef.vn/bat-giam-doc-pho-giam-doc-mot-cong-ty-tnhh-188261201133205108.chn": "2026-12-01"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6682,7 +6683,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6701,7 +6702,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6720,7 +6721,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6739,7 +6740,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6758,7 +6759,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6777,7 +6778,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6796,7 +6797,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6815,7 +6816,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6834,7 +6835,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6853,7 +6854,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28551,7 +28552,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33885,7 +33886,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33915,7 +33916,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33946,7 +33947,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33984,7 +33985,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34011,9 +34012,9 @@
     {
      "label": "Tại đây/Here",
      "url": "https://www.lpbs.com.vn/upload/files/20261104%20-%20LPS%20-%20NQ%20HQDT%20bo%20nhiem%20ke%20toan%20truong%20(che%20thong%20tin)_signed.pdf",
-     "etag": "W/\"372a58-65f727939b740\"",
-     "lm": "Wed, 04 Nov 2026 12:25:25 GMT",
-     "size": 3615320,
+     "etag": "",
+     "lm": "",
+     "size": 7240,
      "sha256": "16a46053b6458f4e4d31b0cece6ed362939833066c81c2fd128904273e3d310b",
      "hashed_at": "2026-11-06T00:05+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/16a46053b645_20261104_-_LPS_-_NQ_HQDT_bo_nhiem_ke_toan_truong_che_thong_tin__signed.pdf",
@@ -34022,7 +34023,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34060,7 +34061,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34098,9 +34099,9 @@
     {
      "label": "+ Chứng quyền có bảo đảm mã CVNM2617/Covered warrants with codes CVNM2617;",
      "url": "https://www.lpbs.com.vn/upload/files/20261111%20-%20CVNM2617%20-%20CBTT%20Dieu%20chinh%20chung%20quyen_signed.pdf",
-     "etag": "W/\"17049f-65ffb7c3fabf3\"",
-     "lm": "Wed, 11 Nov 2026 07:53:06 GMT",
-     "size": 1508511,
+     "etag": "",
+     "lm": "",
+     "size": 7240,
      "sha256": "c4e6dd4f1d1a922e0c2ff73885145f0a93c88f6c3d9a6806473adde67417dfc6",
      "hashed_at": "2026-11-11T15:00+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/c4e6dd4f1d1a_20261111_-_CVNM2617_-_CBTT_Dieu_chinh_chung_quyen_signed.pdf",
@@ -34120,7 +34121,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34181,7 +34182,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34257,7 +34258,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34333,7 +34334,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34377,7 +34378,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34415,7 +34416,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-01T21:00+07:00",
+   "checked": "2026-12-01T21:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35000,6 +35001,22 @@
    "excerpt_origin": "",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xcmJlT1dpT0pmcFJ6SjJ5Mi16aXpaMEh4SEx6aVpQbmNWZDRFSXZ6bE4tOGxqdHQ1cUt3SjdjYUpWMkVZNEx4Y09MNEdEejNNM19z?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-07ce4c8b4c3e",
+   "party": "LPB",
+   "kind": "news",
+   "title": "حصل بنك LPBank على جائزة من شركة Visa لثلاث سنوات متتالية:",
+   "url": "https://www.vietnam.vn/ar/lpbank-3-nam-lien-tiep-duoc-visa-vinh-danh",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-01T00:34+07:00",
+   "date_precision": "minute",
+   "excerpt": "في الآونة الأخيرة، وفي إطار منتدى عملاء فيزا فيتنام 2026 الذي عقد في مدينة هوي، تشرف بنك لوك فات التجاري المشترك (LPBank) بالحصول على جائزة \"الريادة في حجم المدفوعات والنمو المتميز\" من فيزا، تقديراً لنتائجه المبهرة في تطوير بطاقات ائتمان فيزا.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wZkdtVUNvdktmQU04ak90YTFkbTlTX1RUTmtfN2YwVExYX1AwTHg1enBBTUtMbTd0M29WNmZGNEgtS0ZkWG1MSXhLU1FCTFlCZlcxeE0ydDZ5OFNuSzc5dndxdlNkSFNBM0FpZWJDa3d2aElUZUk4?oc=5",
    "meta_tried": true
   },
   {
@@ -38873,34 +38890,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVRadnFfSW82VkJhSGIzSlBxSjNramQtUVhaN2E3S2ROUUJRM2pxZDdsZ0pBaFVpUTlhSEtpeVBNQVZzdlNmWHF1X0pLcGFSVldNd293SVB2WXY1TF9jNno0MUtPNHpITFBQbGxfUnhLdHhuWDloRTA2WHhLWXloUTNQUkk4SFB5V0s4V21hb2hORDBkSExfaW5wNUJSUWVpQmV0VmNKR3JiS0k?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-eaac16a0423e",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank lãi 10.421 tỷ đồng lợi nhuận trước thuế trong 9 tháng năm 2026",
-   "url": "https://hanoimoi.vn/lpbank-lai-10-421-ty-dong-loi-nhuan-truoc-thue-trong-9-thang-nam-2026-1762141.html",
-   "source": "hanoimoi.vn",
-   "source_name": "Báo Hànộimới",
-   "published": "2026-10-21T16:04+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Lộc Phát Việt Nam (LPBank - mã HOSE: LPB) vừa công bố Báo cáo Tài chính Quý III với nhiều điểm nhấn đáng chú ý. Tính đến ngày 30/9/2026, Ngân hàng đạt 10.421 tỷ đồng lợi nhuận trước thuế lũy kế, tổng tài sản đạt 694.183 tỷ đồng, tăng trưởng tương ứng gần 9% và 29% so với cùng kỳ.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS1NlN0FPU3AwTVZLaVZTbHVxYVYtY3NYemp3RFFrSnU3ejVJU2dSaElOaVJFTV9QbDZVREtITnpjTXBvUTNwN0hkS09OMmZoWXNDT2ttc2JFS1NBSzk1SmVuOFRPaDVpNDVsU2gwQ1VLQ3RWZ0JMdjNta3pCTVUyQ3c0Um1OZXBaOEhRYmJRMU9yTGFsYkdJZTlmREt2VG5KZldVZg?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2506330",
-   "party": "LPB",
-   "kind": "hose",
-   "title": "LPB: Giải trình biến động LNST quý 3/2026 so với cùng kỳ năm trước",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2506330",
-   "source": "hsx.vn",
-   "published": "2026-10-21T09:23",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam giải trình biến động LNST quý 3/2026 so với cùng kỳ năm trước như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-b5bb7cc01853",
