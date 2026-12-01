@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-01T12:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-01T13:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-01 12:30:20]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-01 13:00:21]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-01",
   "rss_body_checked": {
@@ -1610,7 +1610,12 @@
    "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-112-co-phieu-ngan-hang-va-vic-dan-dat-vn-index-phuc-hoi-post402404.html": "2026-12-01",
    "https://cafef.vn/soc-voi-gia-vang-pnj-188261201113641062.chn": "2026-12-01",
    "https://cafef.vn/bi-hai-ke-chuyen-bi-nhan-vien-cua-shark-thuy-du-do-dau-tu-lai-cao-188261201122507867.chn": "2026-12-01",
-   "https://vneconomy.vn/tien-do-manh-vao-co-phieu-ngan-hang.htm": "2026-12-01"
+   "https://vneconomy.vn/tien-do-manh-vao-co-phieu-ngan-hang.htm": "2026-12-01",
+   "https://cafef.vn/dien-may-xanh-bat-ngo-dung-hoat-dong-4-chi-nhanh-tai-tphcm-188261201113504882.chn": "2026-12-01",
+   "https://cafef.vn/pnj-lai-doi-chinh-sach-tra-tien-khi-mua-lai-vang-kim-cuong-188261201125436165.chn": "2026-12-01",
+   "https://cafef.vn/cac-mau-iphone-bi-bidv-chan-dang-nhap-ung-dung-nguoi-dung-can-nam-ro-188261201094559748.chn": "2026-12-01",
+   "http://vietstock.vn/2026/12/dai-gia-ban-hang-cong-nghe-van-hot-bac-du-luong-tieu-thu-tang-cham-737-1519127.htm": "2026-12-01",
+   "http://vietstock.vn/2026/12/lap-97-hoa-don-sai-thoi-diem-va-khai-thieu-thue-vla-bi-xu-phat-737-1519525.htm": "2026-12-01"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6594,7 +6599,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6613,7 +6618,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6632,7 +6637,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6651,7 +6656,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6670,7 +6675,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6689,7 +6694,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6708,7 +6713,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6727,7 +6732,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6746,7 +6751,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6765,7 +6770,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28463,7 +28468,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33797,7 +33802,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33827,7 +33832,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33858,7 +33863,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33896,7 +33901,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33934,7 +33939,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -33972,7 +33977,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34032,7 +34037,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34093,7 +34098,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34169,7 +34174,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34245,7 +34250,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34289,7 +34294,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34327,7 +34332,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-01T12:30+07:00",
+   "checked": "2026-12-01T13:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -38815,6 +38820,22 @@
    "excerpt_origin": "hose"
   },
   {
+   "id": "rel-f9dec80ebe9c",
+   "party": "STB",
+   "kind": "news",
+   "title": "Hiện thực hoá nhu cầu an cư nhờ chính sách vay mua nhà mới của SACOMBANK",
+   "url": "https://twaslnews1.twaslnews.com/8584461/",
+   "source": "twaslnews1.twaslnews.com",
+   "source_name": "شبكة تواصل الإخبارية",
+   "published": "2026-12-01T12:24+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0ZlpTY1FxZllQQ2E5SUktWFZMMEdYblMxR0tmX01KODA5U0tKUk1OX2FYSFdQSTJQR1hPX1NkeXZ1Z0didWg2QUVoQkUwTnNWS0tN?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-1918487da892",
    "party": "STB",
    "kind": "news",
@@ -38828,6 +38849,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdklsbUpmNzdySWo0REpUTnBIdGRzRm1Tel9EQzBJc2N0M1dwXzVoS29BTm9UR1B2LVFOaHJsMEtORy1tM1RBa1BoR2pOa2hackduemdUMW5KdlU3bHRHY3o2NWl6VTBGZWFkVnJ3TlFUdFJDdmExUllfcldBRXhSb0FqaVVKTHZyR1R0bGdLRzQxS0Q5eWZMTlR0WlJlVFRqZlUyUUVZQUoteFZfQ0pwdlp0MDhXZWQ0Y2JRSG0weDc0RVdQMnZOeWFR?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-fac696a33b49",
+   "party": "STB",
+   "kind": "news",
+   "title": "Sacombank has allocated 10,000 billion VND for housing loans with interest rates starting from 10.35% per year.",
+   "url": "https://www.vietnam.vn/en/sacombank-danh-10-000-ti-dong-cho-vay-nha-o-voi-lai-suat-tu-10-35-nam",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-01T11:36+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sacombank (Saigon Tai Loc Commercial Joint Stock Bank) is allocating 10,000 billion VND for home purchase loans with interest rates starting from 10.35% per year for a fixed period of 3 years.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOUhfN0lBZHFwa21naDQwQnU5ZFZobms0RXQ0dk1SbDktZ2lkTVotb2JNZDRsN2ZSZkpyOVFwOUwwV0hmdlo5ajJQZVk2ZDNPYjZzWXZNUWJ6Nm43Z0RCdURpempsTHdkN1ZYbVFJbnFnZ2FtcW9kS1ZXVjM5TEFHemp5dktoMjkwYnU3OFpIWEhNUlpkUHJJVGZycw?oc=5",
    "meta_tried": true
   },
   {
@@ -42744,38 +42781,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM1Jta0o4dDNYSG1wTnQ5X0RKMy1oLThCejVsQjFkRXhCZTdGUDJrZ2ZEZFhqWHdmdDJZeXp0R182UXF0c09NelBkVmxWZ0xySFUxVVFuQm93dWgtNlYwZjBaRVBPOWhqZXBJeFp2cWVnTk1tbkRTaVF5NFdTVGFBSS1GUEpXVWtoaG9SaGI3U2d3c1pI?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-a118b0864b18",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank thay Tổng Giám đốc, bà Nguyễn Thị Kiều Anh nhận nhiệm vụ mới",
-   "url": "https://moneyf.vn/sacombank-thay-tong-giam-doc-ba-nguyen-thi-kieu-an-eivsssz8",
-   "source": "moneyf.vn",
-   "source_name": "MoneyF",
-   "published": "2026-11-02T10:59+07:00",
-   "date_precision": "minute",
-   "excerpt": "Bà Nguyễn Thị Kiều Anh được bổ nhiệm làm Quyền Tổng Giám đốc Sacombank từ ngày 02/11/2026. Trong khi đó, ông Loic Faussier thôi giữ chức Tổng Giám đốc, chuyển sang làm Cố vấn cấp cao Hội đồng quản trị.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLWxIZDBBMU14WUZHZEYyaEZvUUdTRnV6M3FjbFVGb1dCal94U3RyN2YyMlFvV29pdlE5eWlHeXY3WWl1QTJsYVVBWmVRSDR4b1NOaWp4V2VIdm14YUFmQUNzUXpVVGVtbmltNWVWekR0NWVGaWNQS3pzemJPRmdoREdBNA?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-943ac58a6b19",
-   "party": "STB",
-   "kind": "news",
-   "title": "Người dùng Agribank, BIDV, VietinBank, Techcombank, Sacombank,... sẽ bị trừ 15.000 - 60.000 đồng từ tài khoản trong trường hợp này",
-   "url": "https://kenh14.vn/nguoi-dung-agribank-bidv-vietinbank-techcombank-sacombank-se-bi-tru-15000-60000-dong-tu-tai-khoan-trong-truong-hop-nay-215261102105533793.chn",
-   "source": "kenh14.vn",
-   "source_name": "Kenh14.vn",
-   "published": "2026-11-02T10:55+07:00",
-   "date_precision": "minute",
-   "excerpt": "Phí thường niên thẻ ghi nợ nội địa (thẻ ATM) là khoản tiền khách hàng phải trả định kỳ hằng năm để duy trì việc sử dụng thẻ. Tại Agribank, BIDV, VietinBank, Techcombank, Sacombank,... khoản phí này hiện dao động từ 20.000 - 66.000 đồng/năm tùy từng loại thẻ.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWDliamhxVVV5cFc4MDI0RDJvQzJQMDduYnNqblJHdlEzNzFTbkJvenVMQWoyeHhhVHpsbEVXdHFKYXdSOEVNdGxmZ01BRU9RaHd3M2N3UFQ5bFJxWUJTYUkwNkI5RFV4aUlwdEI1VFNtSERMckFqQmlvcjVseTVVYzFPRWE3YnFWLVhFQTN5ZnQxR19iR083Q2NsRGZqY1FmUkMwdWpkUmF0SlhxWmRWRFBlS1FTZ3FYOFp4c1NDUm9qaE5OMk5FSk1SNEZGNjJMSEczNWZNSVRveTFHUkFRQUQ4U2t1cUR3UXVVcExLekM?oc=5",
    "meta_tried": true
   },
   {
