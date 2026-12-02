@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-02T10:01+07:00",
+  "last_updated": "2026-12-02T10:32+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-02 10:00:32]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-02 10:31:00]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-02",
   "rss_body_checked": {
@@ -1590,7 +1590,12 @@
    "https://cafef.vn/ocb-mastercard-world-2in1-tich-hop-dac-quyen-song-cao-cap-va-giai-phap-tai-chinh-linh-hoat-188261202093133831.chn": "2026-12-02",
    "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-0212-830-1519893.htm": "2026-12-02",
    "http://vietstock.vn/2026/12/nguoi-mua-tra-tien-truoc-cho-doanh-nghiep-bat-dong-san-tang-manh-737-1519237.htm": "2026-12-02",
-   "https://www.tinnhanhchungkhoan.vn/gioi-dau-tu-tiep-tuc-mua-vao-co-phieu-ai-post402437.html": "2026-12-02"
+   "https://www.tinnhanhchungkhoan.vn/gioi-dau-tu-tiep-tuc-mua-vao-co-phieu-ai-post402437.html": "2026-12-02",
+   "https://cafef.vn/gia-vang-hom-nay-2-12-dong-loat-di-xuong-vang-nhan-pnj-giam-sau-nhat-thi-truong-mat-27-trieu-dong-luong-18826120209550402.chn": "2026-12-02",
+   "https://cafef.vn/he-lo-de-che-kinh-doanh-cua-ty-phu-warren-buffett-tai-viet-nam-tu-doanh-nghiep-3500-ky-su-san-xuat-giay-the-thao-oc-vit-ban-kem-den-thuong-vu-gan-10-ty-usd-18826120210195327.chn": "2026-12-02",
+   "https://cafef.vn/dai-gia-cp-thai-lan-thu-gan-62000-ty-dong-tai-viet-nam-trong-khi-doanh-thu-que-nha-sut-giam-nham-ipo-dau-nam-2027-188261202095754062.chn": "2026-12-02",
+   "http://vietstock.vn/2026/12/qua-bong-margin-co-can-duoc-xi-hoi-bot-khong-830-1519839.htm": "2026-12-02",
+   "https://www.tinnhanhchungkhoan.vn/phien-giao-dich-sang-212-vn-index-thu-thach-moc-1700-diem-dgc-bat-ngo-tang-tran-post402466.html": "2026-12-02"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6630,7 +6635,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6649,7 +6654,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6668,7 +6673,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6687,7 +6692,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6706,7 +6711,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6725,7 +6730,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6744,7 +6749,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6763,7 +6768,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6782,7 +6787,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6801,7 +6806,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28499,7 +28504,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33833,7 +33838,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33863,7 +33868,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33894,7 +33899,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33932,7 +33937,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33970,7 +33975,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34008,7 +34013,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34068,7 +34073,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34129,7 +34134,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34205,7 +34210,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34281,7 +34286,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34325,7 +34330,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34363,7 +34368,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-02T10:00+07:00",
+   "checked": "2026-12-02T10:31+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -42627,6 +42632,54 @@
    "meta_tried": true
   },
   {
+   "id": "rel-191697981a4e",
+   "party": "STB",
+   "kind": "news",
+   "title": "Sacombank tăng quy mô nhưng nợ xấu bào mòn lợi nhuận",
+   "url": "https://vov.vn/kinh-te/sacombank-tang-quy-mo-nhung-no-xau-bao-mon-loi-nhuan-post1346383.vov",
+   "source": "vov.vn",
+   "source_name": "VOV.VN",
+   "published": "2026-11-02T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX25CckxHYWFGZXhESzkzRmt0SEp2UjZhSzROcmZfdjV6dER3c01zWUlNb01ySXA2cWtJNmNuRGhQVHRWdmxwSDNXQUJOWkdwdTUwZ0N6cGF1SkJJRXpnZVRmSzJVSDFEc3p0MjAyY2JNbVZ3bWY5OVZ3cVRHcUhVenZUbGZqREdmdVdud0wzTWRlYVM5Mnc?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-fe2c85724d40",
+   "party": "STB",
+   "kind": "news",
+   "title": "Ông Dương Công Minh trở lại làm người đại diện theo pháp luật của SACOMBANK",
+   "url": "https://nguoiquansat.vn/ong-duong-cong-minh-tro-lai-lam-nguoi-dai-dien-theo-phap-luat-cua-sacombank-325628.html",
+   "source": "nguoiquansat.vn",
+   "source_name": "nguoiquansat.vn",
+   "published": "2026-11-02T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Đây là lần thứ hai trong năm 2026 ông Dương Công Minh đảm nhiệm vai trò người đại diện theo pháp luật của SACOMBANK.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS24tMkFOQkZGM1F0anJTM01zRUwwcE11dE03NHdqMWpaSGxMWTdyUHhyTi0yMWhBM2FkT29rcjBFWlVxVWRheTlEOWhnb0hBdjlRaHRqU1RIS2JRSGM3ZV9QUEJsczZjUzBQTnpVeEFoYzlTUzd3RU9wWTNEdUhsVkJ5dDZFWVo3R2ZUNXBtVGpXWllsU2JCVGhHampvUl9hWEVTajlNTzBWRGZpN2QzeQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-8eb5388414c4",
+   "party": "STB",
+   "kind": "news",
+   "title": "Sacombank thay Tổng giám đốc",
+   "url": "https://vtcnews.vn/sacombank-thay-tong-giam-doc-ar1048711.html",
+   "source": "vtcnews.vn",
+   "source_name": "VTC News",
+   "published": "2026-11-02T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bà Nguyễn Thị Kiều Anh, Phó Tổng giám đốc Sacombank được bổ nhiệm giữ chức quyền Tổng giám đốc, phụ trách điều hành hoạt động ngân hàng kể từ ngày 2/11.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tOG5KOFoxYUtJRll0Qkw2RHh4QVVGZFlPcWtCTloybEJHZG1EQVV1cmZNU0RJb0pmdGtMaE9hZnR3SmFYU256MmFNNGNqTU9GbVgyYVhZc3BNZnRtSnNpSV9OUDdwYWVCd0wzY0xJYw?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-86f4b0bd4a93",
    "party": "STB",
    "kind": "news",
@@ -42784,50 +42837,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3ZwZjdVck9oTERGMWZtZGNPLVRzbUs3UHdRenh3dWhwRlhZd0gydFdZdElYS3pCc0NjWVRkZU0tQ1g1YWtFU3J3dTJoUlVueUFDMTZBMUtoY0haSkN1ZkdyTGRJcUF1YnFfQXdPYzhPcnVjWHRiSVFjbGZpMjctbA?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-177a9ed07e22",
-   "party": "STB",
-   "kind": "news",
-   "title": "Ông Dương Công Minh làm người đại diện theo pháp luật của SACOMBANK",
-   "url": "https://cafef.vn/ong-duong-cong-minh-lam-nguoi-dai-dien-theo-phap-luat-cua-sacombank-18826110213454454.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-02T13:45+07:00",
-   "date_precision": "minute",
-   "excerpt": "SACOMBANK vừa có loạt thay đổi nhân sự cấp cao, trong đó Chủ tịch HĐQT Dương Công Minh kiêm thêm vai trò người đại diện theo pháp luật, còn ghế điều hành được giao cho một nữ Phó Tổng giám đốc.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYUU0N1kyZXF4LWN6Zzc0bHE5YUtxUXVsbEtjYzRLcWs0RGFkb0p4Z0tKZXAxMk5YNXRuYlJtbnNDTWJFQl9IbGNlbUNTMmZIam43WkgyX3JON3F5Q244UmJsR1AtMUhpLWdmVEE3QXgyT1FzOU5JdFF0RV8xY05tcHo3Ylc4OURMVnlrNnk2Y2lyMVhiOHk4UFZUNXNFT3NNMThWVEtDTWI4UQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2510662",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Thông báo thay đổi nhân sự",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2510662",
-   "source": "hsx.vn",
-   "published": "2026-11-02T13:39",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo thay đổi nhân sự như sau:",
-   "excerpt_origin": "hose"
-  },
-  {
-   "id": "rel-2d9b6b709f9b",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank has a new CEO.",
-   "url": "https://www.vietnam.vn/en/sacombank-co-quyen-tong-giam-doc-moi",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-02T13:26+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sacombank (Saigon Tai Loc Commercial Joint Stock Bank) has just announced the appointment of Ms. Nguyen Thi Kieu Anh, Deputy General Director, as Acting General Director, in charge of managing banking operations, effective from November 2nd.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11SFZ2UmE2ZjFzS3kxTUx4ZzJENDdZc1ZqOENiZm5uYUExeE9kUWgzNGdtSERWSEVzeU54YmJJdXFsUjlSb0JSekZWOVFyd3VNR1RjN2laR3FHNlZYM196MV9VenMwQXQxOHo4QTVxZw?oc=5",
    "meta_tried": true
   },
   {
