@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-02T08:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-02T08:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-02 08:00:39]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-02 08:30:35]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-02",
   "rss_body_checked": {
@@ -1566,7 +1566,15 @@
    "https://cafef.vn/co-phieu-dgc-cua-hoa-chat-duc-giang-duoc-dua-ra-khoi-dien-han-che-giao-dich-188261202074807911.chn": "2026-12-02",
    "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-2-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-188261202075719372.chn": "2026-12-02",
    "https://cafef.vn/dau-an-vpbank-trong-dong-chay-tai-chinh-va-van-hoa-quoc-te-emagazine-vpbank-188261201214603987.chn": "2026-12-02",
-   "https://vneconomy.vn/cuoc-doi-warren-buffett-nha-dau-tu-huyen-thoai-vua-qua-doi-o-tuoi-96.htm": "2026-12-02"
+   "https://vneconomy.vn/cuoc-doi-warren-buffett-nha-dau-tu-huyen-thoai-vua-qua-doi-o-tuoi-96.htm": "2026-12-02",
+   "https://cafef.vn/gia-vang-9999-sjc-hom-nay-2-12-2026-bao-nhieu-1-chi-188261202074614601.chn": "2026-12-02",
+   "https://cafef.vn/5-nguoi-nuoc-ngoai-sap-vao-hoi-dong-quan-tri-tap-doan-thien-long-188261202074457026.chn": "2026-12-02",
+   "https://cafef.vn/viet-nam-vuot-brazil-tro-thanh-nuoc-xuat-khau-ca-phe-hoa-tan-lon-nhat-the-gioi-mot-loai-ca-phe-dang-duoc-cac-dn-san-lung-vuot-nang-luc-san-xuat-188261130213842972.chn": "2026-12-02",
+   "https://cafef.vn/ong-dang-le-nguyen-vu-tung-tinh-chuyen-xay-nha-may-tai-trung-quoc-nay-trien-khai-gan-2200-ty-dong-mo-rong-san-xuat-o-viet-nam-188261201223226275.chn": "2026-12-02",
+   "https://cafef.vn/dau-tu-vao-con-nguoi-la-bai-toan-dai-han-cua-bat-ki-to-chuc-nao-dac-biet-la-giao-duc-188261201160821028.chn": "2026-12-02",
+   "https://cafef.vn/ha-tang-gelex-mot-thap-ky-tich-luy-nang-luc-18826120115540433.chn": "2026-12-02",
+   "https://cafef.vn/dau-tu-cong-tang-toc-nha-thau-can-von-theo-vong-doi-du-an-188261201134650666.chn": "2026-12-02",
+   "https://vneconomy.vn/gia-vang-bap-benh-moc-3600-usdoz-vi-ap-luc-tu-trien-vong-lai-suat-cao-hon-lau-hon.htm": "2026-12-02"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6606,7 +6614,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6625,7 +6633,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6644,7 +6652,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6663,7 +6671,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6682,7 +6690,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6701,7 +6709,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6720,7 +6728,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6739,7 +6747,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6758,7 +6766,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6777,7 +6785,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28475,7 +28483,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33809,7 +33817,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33839,7 +33847,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33870,7 +33878,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33908,7 +33916,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33946,7 +33954,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -33984,7 +33992,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34044,7 +34052,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34105,7 +34113,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34181,7 +34189,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34257,7 +34265,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34301,7 +34309,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34339,7 +34347,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-02T08:00+07:00",
+   "checked": "2026-12-02T08:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35822,6 +35830,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmMtS3h5SjZjbU5kSFJnZWlZTkJHZU9COXRMVzU1VnVPYkFZcURkT3JtVFhpd2JoVkxIMldSTDFFY3hhOXJTaFAwS0lHMWd0cU9Ld2ZaWl9sS3pXWlVSeVZqblRfNHBTcGNycnMwcXh4UU5KQ1F1bVM2MzdOM3FMN1dQWHVHMk5ReWtqU19Od2ZsSnVzRmh0Unl2a1A3T0E?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-c38a5f4c82ea",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank (LPB) bổ nhiệm bà Vũ Nam Hương làm quyền Tổng Giám đốc, sẵn sàng cho chu kỳ tăng trưởng mới",
+   "url": "https://nguoiquansat.vn/lpbank-lpb-bo-nhiem-ba-vu-nam-huong-lam-quyen-tong-giam-doc-san-sang-cho-chu-ky-tang-truong-moi-329652.html",
+   "source": "nguoiquansat.vn",
+   "source_name": "Người Quan Sát",
+   "published": "2026-11-23T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bà Vũ Nam Hương có hơn 20 năm kinh nghiệm trong lĩnh vực tài chính - ngân hàng và thị trường vốn.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlNhTHh6VW5WMElEWWhERGU5QUZQQ0YxQk82U0x2cVVXYVBJMmY2QmtySmJyT19LLU94Mlk1U3FidmFiTUJKQzd5SFROSXZsNjUtWmhTc1Q5bG9Sdlh1aDFXRnRuRl96R0VKSURadU1rdTJUSW8tM0dkMW9Vd0dMQ2ZyZkE1eGVjLU9fdVk5aG91akltRS1mUWNERXZmS3hJUFhtaGVKWG5rLVByMExLWHRNUTA2T25oeHR6dHhURGZMOFB5X0x1amFHNA?oc=5",
    "meta_tried": true
   },
   {
@@ -38813,18 +38837,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVRadnFfSW82VkJhSGIzSlBxSjNramQtUVhaN2E3S2ROUUJRM2pxZDdsZ0pBaFVpUTlhSEtpeVBNQVZzdlNmWHF1X0pLcGFSVldNd293SVB2WXY1TF9jNno0MUtPNHpITFBQbGxfUnhLdHhuWDloRTA2WHhLWXloUTNQUkk4SFB5V0s4V21hb2hORDBkSExfaW5wNUJSUWVpQmV0VmNKR3JiS0k?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2506330",
-   "party": "LPB",
-   "kind": "hose",
-   "title": "LPB: Giải trình biến động LNST quý 3/2026 so với cùng kỳ năm trước",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2506330",
-   "source": "hsx.vn",
-   "published": "2026-10-21T09:23",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam giải trình biến động LNST quý 3/2026 so với cùng kỳ năm trước như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-b5bb7cc01853",
