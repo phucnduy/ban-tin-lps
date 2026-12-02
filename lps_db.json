@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-02T13:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-02T13:34+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-02 13:00:44]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-02 13:32:25]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-02",
   "rss_body_checked": {
@@ -1620,7 +1620,10 @@
    "https://www.tinnhanhchungkhoan.vn/phien-giao-dich-sang-212-vn-index-khong-vuot-qua-thu-thach-dgc-bat-ngo-tang-tran-post402466.html": "2026-12-02",
    "https://cafef.vn/nhnn-de-xuat-bai-bo-hai-nghi-dinh-ve-dieu-kien-kinh-doanh-dich-vu-ngoai-hoi-18826120211382588.chn": "2026-12-02",
    "http://vietstock.vn/2026/12/bat-dong-dai-dang-tai-ong-lon-khai-thac-nhieu-mat-bang-dac-dia-o-tphcm-737-1518944.htm": "2026-12-02",
-   "https://www.tinnhanhchungkhoan.vn/doanh-nghiep-niem-yet-don-chu-ky-tang-truong-moi-post402230.html": "2026-12-02"
+   "https://www.tinnhanhchungkhoan.vn/doanh-nghiep-niem-yet-don-chu-ky-tang-truong-moi-post402230.html": "2026-12-02",
+   "https://cafef.vn/nhung-thuong-vu-dau-tu-ty-usd-cua-huyen-thoai-warren-buffett-188261202131741057.chn": "2026-12-02",
+   "https://cafef.vn/doanh-nhan-viet-nam-dau-tien-duoc-trao-tang-huan-chuong-pushkin-188261202105714695.chn": "2026-12-02",
+   "https://cafef.vn/dot-tien-gianh-thi-phan-bom-von-dua-margin-cuoc-chien-giua-cac-ctck-ngay-cang-nong-ai-dang-chiem-the-thuong-phong-188261201234609039.chn": "2026-12-02"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6660,7 +6663,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6679,7 +6682,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6698,7 +6701,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6717,7 +6720,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6736,7 +6739,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6755,7 +6758,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6774,7 +6777,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6793,7 +6796,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6812,7 +6815,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6831,7 +6834,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28529,7 +28532,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33863,7 +33866,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33893,7 +33896,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33924,7 +33927,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33962,7 +33965,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34000,7 +34003,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34038,7 +34041,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34098,7 +34101,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34149,7 +34152,7 @@
      "label": "Here",
      "url": "https://www.lpbs.com.vn/upload/files/VI_ThongbaochotdanhsachNSHtraiphieuCA%20(1).pdf",
      "sha256": "fa4efb4d9df9fa5506d729e21e31f6b8e6a46a92a1dd2bc4fdfd97881c743ffe",
-     "size": 7746,
+     "size": 7239,
      "etag": "",
      "lm": "",
      "hashed_at": "2026-11-16T09:00+07:00",
@@ -34159,7 +34162,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34235,7 +34238,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34311,7 +34314,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34344,9 +34347,9 @@
     {
      "label": "Tại đây/Here",
      "url": "https://www.lpbs.com.vn/upload/files/VI_ThongbaodaidienchoNSHTPCA.pdf",
-     "etag": "W/\"263f6f-6605aa6ede26b\"",
-     "lm": "Mon, 16 Nov 2026 01:25:24 GMT",
-     "size": 2506607,
+     "etag": "",
+     "lm": "",
+     "size": 7239,
      "sha256": "df5d066c18bca5451b0cb4d39091b1e86353e6d1af26eb3926b34042e5e1171a",
      "hashed_at": "2026-11-16T09:00+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/df5d066c18bc_VI_ThongbaodaidienchoNSHTPCA.pdf",
@@ -34355,7 +34358,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34382,9 +34385,9 @@
     {
      "label": "Tại đây/Here",
      "url": "https://www.lpbs.com.vn/upload/files/20261118%20-%20LPS%20-%20NQ%20ky%20hop%20dong%20voi%20CTCP%20quan%20ly%20quy%20LPB_signed.pdf",
-     "etag": "W/\"1a3282-66085260e9a16\"",
-     "lm": "Wed, 18 Nov 2026 04:07:25 GMT",
-     "size": 1716866,
+     "etag": "",
+     "lm": "",
+     "size": 7741,
      "sha256": "71cbc85449971b4f6d6565c2786d663da6f127e82421664671e38f0d615ec14b",
      "hashed_at": "2026-11-18T11:30+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/71cbc8544997_20261118_-_LPS_-_NQ_ky_hop_dong_voi_CTCP_quan_ly_quy_LPB_signed.pdf",
@@ -34393,7 +34396,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-02T13:00+07:00",
+   "checked": "2026-12-02T13:32+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -34916,6 +34919,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-a1abb6a7ea91",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank được vinh danh Thương hiệu truyền cảm hứng tại APEA 2026",
+   "url": "https://anninhthudo.vn/lpbank-duoc-vinh-danh-thuong-hieu-truyen-cam-hung-tai-apea-2026-post677790.antd",
+   "source": "anninhthudo.vn",
+   "source_name": "Báo Điện tử An ninh Thủ đô",
+   "published": "2026-12-02T13:20+07:00",
+   "date_precision": "minute",
+   "excerpt": "ANTD.VN - LPBank được vinh danh Thương hiệu truyền cảm hứng tại Giải thưởng Doanh nghiệp Châu Á – Thái Bình Dương (APEA) 2026, ghi nhận hành trình tái định vị thương hiệu, đổi mới sản phẩm, nâng cao trải nghiệm khách hàng và tạo ra những giá trị tích cực cho cộng đồng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLWw2Xzc3SUpkNGdxXzZIU3Zpc2NROFhOeHZEWllULUgwZFlZRk00bkx1dGpUXzNYN3RyZld0WWVueUZJNjY5aHZ2VnVNbXAwbW1zVWJDNnMxQ1AtVURvVTlXZ3lZTEo2UXd1bEg2QlJPVXBjcEFFNkNQTWlXWnVPMVJSazZZdk1vVEUxNkZLSGZGUFFJSk9ka2syem5tUFlkMFp3Wg?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-56bddbfe4388",
    "party": "LPB",
@@ -38850,22 +38869,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIOThjeV91TTFtQndSU2hHSVAwaTg2YlF1WVhnR1VJRUNGSDd4NUg2NmhMOHR4X1czTk1MLXNaLVQ2VThZQV9PcmYzZEowMXRkbE52NzN6T2RJeDhkM2RnNzFsNnM0QmFTRHBEcm1ZMHRHbUdDUm1PbWVYT1RUZw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-a9efe950c04f",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank lãi 10,421 tỷ đồng lợi nhuận trước thuế trong 9 tháng đầu năm 2026 Theo Vietstock",
-   "url": "https://vn.investing.com/news/economy-news/lpbank-lai-10421-ty-dong-loi-nhuan-truoc-thue-trong-9-thang-dau-nam-2026-2739797",
-   "source": "vn.investing.com",
-   "source_name": "Investing.com Việt Nam",
-   "published": "2026-10-21T16:16+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM29SMVkxck51MFBKTE1JYW85V3Z0VUF1OXJnUjJoQ0pkakJOTEh3UGloVE5YZmR1WEVyMTBDa1k0ZGF1Y2lnVXlWZTZCWFVWZWp1bmpGWDZRYzlNRE9WWEJZcF8zdnNaX3czMFZCU0t5UFhhVkhnbTVhVGFmbllRb1pHRUp3YUdGZFB4eVMtTzJad1p1TW1FOTFJLWQtaV94LXlzQ3JFNjhvN0VjaUFTTC1kVXZYaEQ2c2Y3UndtSVc?oc=5",
    "meta_tried": true
   },
   {
