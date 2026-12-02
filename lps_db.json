@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-02T06:31+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 31 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-02T07:02+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,8 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-02 06:30:36]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-02 07:01:04]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'",
+   "[2026-12-02 07:02:04] RSS lỗi https://www.tinnhanhchungkhoan.vn/rss/chung-khoan-1.rss: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   ],
   "last_full_verify": "2026-12-02",
   "rss_body_checked": {
@@ -1557,7 +1558,8 @@
    "https://cafef.vn/ong-dang-le-nguyen-vu-khong-chi-muon-mo-1000-quan-ca-phe-tai-trung-quoc-bao-kinh-te-nuoc-nay-tung-he-lo-mot-tham-vong-khac-188261201223226275.chn": "2026-12-02",
    "https://cafef.vn/phat-dat-muon-chi-3000-ty-dong-thau-tom-resort-ven-bien-40-ha-tai-tphcm-tung-thuoc-dai-gia-hoang-cao-tri-188261201204556883.chn": "2026-12-02",
    "https://cafef.vn/tong-tai-san-cua-mot-ngan-hang-big4-bat-ngo-giam-hon-10000-ty-dong-lan-dau-tien-thu-hep-quy-mo-sau-5-nam-188261201234139013.chn": "2026-12-02",
-   "http://vietstock.vn/2026/12/hoa-phat-lap-cong-ty-100-ty-dong-con-trai-ty-phu-tran-dinh-long-duoc-giao-quan-ly-von-737-1519821.htm": "2026-12-02"
+   "http://vietstock.vn/2026/12/hoa-phat-lap-cong-ty-100-ty-dong-con-trai-ty-phu-tran-dinh-long-duoc-giao-quan-ly-von-737-1519821.htm": "2026-12-02",
+   "http://vietstock.vn/2026/12/0212-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1519818.htm": "2026-12-02"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6577,9 +6579,9 @@
     {
      "label": "Tại đây",
      "url": "https://www.lpbs.com.vn/upload/files/20261022%20-%20LPS%20-%20NQ%20Phe%20duyet%20dieu%20chinh%20dieu%20kien%20cap%20tin%20dung%20LPBank_signed.pdf",
-     "etag": "\"239a29-66129a8589c4d\"",
-     "lm": "Thu, 26 Nov 2026 08:23:26 GMT",
-     "size": 2333225,
+     "etag": "",
+     "lm": "",
+     "size": 7238,
      "sha256": "0883322b0eea789de29eb738730430a3e9d9790854f058b8d3c175b2775fa84a",
      "hashed_at": "2026-12-01T16:30+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/0883322b0eea_20261022_-_LPS_-_NQ_Phe_duyet_dieu_chinh_dieu_kien_cap_tin_dung_LPBank_signed.pdf"
@@ -6597,7 +6599,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6616,7 +6618,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6635,7 +6637,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6654,7 +6656,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6673,7 +6675,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6692,7 +6694,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6711,7 +6713,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6730,7 +6732,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6749,7 +6751,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6768,7 +6770,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28466,7 +28468,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33800,7 +33802,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33830,7 +33832,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33861,7 +33863,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33888,9 +33890,9 @@
     {
      "label": "Chi tiết/Details: Tại đây/Here",
      "url": "https://www.lpbs.com.vn/upload/files/20261102%20-%20LPS%20-%20CBTT%20GCN%20du%20dkkd%20chung%20khoan%20phai%20sinh_signed.pdf",
-     "etag": "W/\"1c08ec-65f487399b080\"",
-     "lm": "Mon, 02 Nov 2026 10:17:22 GMT",
-     "size": 1837292,
+     "etag": "",
+     "lm": "",
+     "size": 7239,
      "sha256": "1f9ade5c379e37b82b8c54ff29ff45e8432a0fcd25c1cac850cc4dd46089d60d",
      "hashed_at": "2026-11-06T00:05+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/1f9ade5c379e_20261102_-_LPS_-_CBTT_GCN_du_dkkd_chung_khoan_phai_sinh_signed.pdf",
@@ -33899,7 +33901,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33937,7 +33939,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -33975,7 +33977,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34035,7 +34037,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34096,7 +34098,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34172,7 +34174,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34248,7 +34250,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34292,7 +34294,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34330,7 +34332,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-02T06:30+07:00",
+   "checked": "2026-12-02T07:01+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -38806,18 +38808,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-hose-2506330",
-   "party": "LPB",
-   "kind": "hose",
-   "title": "LPB: Giải trình biến động LNST quý 3/2026 so với cùng kỳ năm trước",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2506330",
-   "source": "hsx.vn",
-   "published": "2026-10-21T09:23",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam giải trình biến động LNST quý 3/2026 so với cùng kỳ năm trước như sau:",
-   "excerpt_origin": "hose"
-  },
-  {
    "id": "rel-b5bb7cc01853",
    "party": "STB",
    "kind": "news",
@@ -42498,6 +42488,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-6b59c1051112",
+   "party": "STB",
+   "kind": "news",
+   "title": "Chân dung bà Nguyễn Thị Kiều Anh vừa được bổ nhiệm Quyền Tổng Giám đốc Sacombank: Hành trình hơn 20 năm từ chuyên viên tín dụng đến vị trí điều hành ngân hàng",
+   "url": "https://vietnambusinessinsider.vn/chan-dung-ba-nguyen-thi-kieu-anh-vua-duoc-bo-nhiem-quyen-tong-giam-doc-sacombank-hanh-trinh-hon-20-nam-tu-chuyen-vien-tin-dung-den-vi-tri-dieu-hanh-ngan-hang-a56616.html",
+   "source": "vietnambusinessinsider.vn",
+   "source_name": "Cộng đồng Kinh doanh Việt Nam",
+   "published": "2026-11-02T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 2/11/2026, Ngân hàng TMCP Sài Gòn Thương Tín (SACOMBANK) công bố quyết định bổ nhiệm bà Nguyễn Thị Kiều Anh giữ chức Quyền Tổng Giám đốc, phụ trách điều hành hoạt động ngân hàng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSlA5VFFKYWdFTDlZS1FyQm5uTmhOVndXUHc5NXYxUS1kNTN1NzkzNlVpdFNMYVB5NVJIbmhzeC0wSTk1SjJvaWF4N1R1OUdYWTk0aThMZEs1SHRQc1c5dV9QNTRlbzBaTHM3NzRRdWNPT1BvWDFZZGI2ZzZyNEZpVmU0c3dBRy1KaXdEa2liay1RY2ZhRVJSZ1ZqTHBkd3ozOFRYakJJVVBNc1UxeXVRcEdJb0M0emFZS3dMY0tQbHJhWno4MjByeV9SVHBsXzlHUnM0YUFtUDdYTmlzLUkzX0lVVG1Wa3YzWTlHbUl0alkxMUlhSFZweWcwZl9QSnp3NzFKNXZTWG1MeGhoYWtUM0N6RVpsbWRoRm54c2ZKYmh3c1RrdjE5Y3dqWQ?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-86f4b0bd4a93",
    "party": "STB",
    "kind": "news",
@@ -42780,18 +42786,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TaVBsZWhqbmViTEhxbXVtWlJGaXd0Z0xPYzN2UjFKVVFVUUxReXd4UE5ycnFhMUtkVDdEVEhJdGdaX2VZLXJZdTVCMmhJZEEwUGRtcTlBYVZNdEd2d3p0RWdKT1hqUk5EYzZ1VndLRkg2SkxNODQ1ZmJRbw?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2508861",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Nghị quyết HĐQT về việc thuận chủ trương thay đổi tên gọi Phòng GD Đào Tấn",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2508861",
-   "source": "hsx.vn",
-   "published": "2026-10-28T16:15",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo Nghị quyết HĐQT về việc thuận chủ trương thay đổi tên gọi Phòng GD Đào Tấn như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-45c1cd645c4b",
