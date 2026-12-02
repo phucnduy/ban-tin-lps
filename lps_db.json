@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-02T07:02+07:00",
+  "last_updated": "2026-12-02T07:31+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,8 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-02 07:01:04]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'",
-   "[2026-12-02 07:02:04] RSS lỗi https://www.tinnhanhchungkhoan.vn/rss/chung-khoan-1.rss: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+   "[2026-12-02 07:30:32]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-02",
   "rss_body_checked": {
@@ -1559,7 +1558,10 @@
    "https://cafef.vn/phat-dat-muon-chi-3000-ty-dong-thau-tom-resort-ven-bien-40-ha-tai-tphcm-tung-thuoc-dai-gia-hoang-cao-tri-188261201204556883.chn": "2026-12-02",
    "https://cafef.vn/tong-tai-san-cua-mot-ngan-hang-big4-bat-ngo-giam-hon-10000-ty-dong-lan-dau-tien-thu-hep-quy-mo-sau-5-nam-188261201234139013.chn": "2026-12-02",
    "http://vietstock.vn/2026/12/hoa-phat-lap-cong-ty-100-ty-dong-con-trai-ty-phu-tran-dinh-long-duoc-giao-quan-ly-von-737-1519821.htm": "2026-12-02",
-   "http://vietstock.vn/2026/12/0212-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1519818.htm": "2026-12-02"
+   "http://vietstock.vn/2026/12/0212-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1519818.htm": "2026-12-02",
+   "https://cafef.vn/xuat-hien-7-nha-dau-tu-moi-nam-hon-32-co-phan-von-tai-pvcombank-petrovietnam-giam-so-huu-con-39-188261201201813685.chn": "2026-12-02",
+   "https://www.tinnhanhchungkhoan.vn/luc-hut-dong-von-ngoai-post402295.html": "2026-12-02",
+   "https://www.tinnhanhchungkhoan.vn/kinh-te-2027-tim-loi-giai-cho-bai-toan-von-dai-han-post402224.html": "2026-12-02"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6579,9 +6581,9 @@
     {
      "label": "Tại đây",
      "url": "https://www.lpbs.com.vn/upload/files/20261022%20-%20LPS%20-%20NQ%20Phe%20duyet%20dieu%20chinh%20dieu%20kien%20cap%20tin%20dung%20LPBank_signed.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 7238,
+     "etag": "\"239a29-66129a8589c4d\"",
+     "lm": "Thu, 26 Nov 2026 08:23:26 GMT",
+     "size": 2333225,
      "sha256": "0883322b0eea789de29eb738730430a3e9d9790854f058b8d3c175b2775fa84a",
      "hashed_at": "2026-12-01T16:30+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/0883322b0eea_20261022_-_LPS_-_NQ_Phe_duyet_dieu_chinh_dieu_kien_cap_tin_dung_LPBank_signed.pdf"
@@ -6599,7 +6601,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6618,7 +6620,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6637,7 +6639,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6656,7 +6658,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6675,7 +6677,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6694,7 +6696,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6713,7 +6715,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6732,7 +6734,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6751,7 +6753,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6770,7 +6772,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28468,7 +28470,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33802,7 +33804,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33832,7 +33834,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33863,7 +33865,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33901,7 +33903,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33939,7 +33941,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -33977,7 +33979,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34037,7 +34039,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34098,7 +34100,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34174,7 +34176,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34250,7 +34252,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34294,7 +34296,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34332,7 +34334,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-02T07:01+07:00",
+   "checked": "2026-12-02T07:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -38806,6 +38808,18 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVRadnFfSW82VkJhSGIzSlBxSjNramQtUVhaN2E3S2ROUUJRM2pxZDdsZ0pBaFVpUTlhSEtpeVBNQVZzdlNmWHF1X0pLcGFSVldNd293SVB2WXY1TF9jNno0MUtPNHpITFBQbGxfUnhLdHhuWDloRTA2WHhLWXloUTNQUkk4SFB5V0s4V21hb2hORDBkSExfaW5wNUJSUWVpQmV0VmNKR3JiS0k?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-hose-2506330",
+   "party": "LPB",
+   "kind": "hose",
+   "title": "LPB: Giải trình biến động LNST quý 3/2026 so với cùng kỳ năm trước",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2506330",
+   "source": "hsx.vn",
+   "published": "2026-10-21T09:23",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam giải trình biến động LNST quý 3/2026 so với cùng kỳ năm trước như sau:",
+   "excerpt_origin": "hose"
   },
   {
    "id": "rel-b5bb7cc01853",
