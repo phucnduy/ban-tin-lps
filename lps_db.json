@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-02T15:05+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-02T15:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-02 15:02:13]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-02 15:31:30]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-02",
   "rss_body_checked": {
@@ -1644,7 +1644,15 @@
    "https://cafef.vn/tong-giam-doc-shb-danh-cong-tai-so-giao-dich-chung-khoan-lon-nhat-dong-nam-a-mo-ra-mot-chang-duong-moi-tren-thi-truong-von-khu-vuc-18826120212134512.chn": "2026-12-02",
    "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0212-lui-ve-duoi-moc-tham-chieu-thi-truong-phan-hoa-ro-net-1636-1519894.htm": "2026-12-02",
    "http://vietstock.vn/2026/12/lo-dien-4-nha-dau-tu-chuyen-nghiep-mua-10-trieu-cp-car-chao-ban-rieng-le-739-1519945.htm": "2026-12-02",
-   "https://www.tinnhanhchungkhoan.vn/dam-bao-duy-tri-on-dinh-lien-tuc-thi-truong-co-phieu-trong-giai-doan-chuyen-tiep-post402487.html": "2026-12-02"
+   "https://www.tinnhanhchungkhoan.vn/dam-bao-duy-tri-on-dinh-lien-tuc-thi-truong-co-phieu-trong-giai-doan-chuyen-tiep-post402487.html": "2026-12-02",
+   "https://cafef.vn/dai-kbs-cua-han-quoc-an-tuong-voi-thanh-tich-cong-ty-cua-ty-phu-pham-nhat-vuong-188261202150854558.chn": "2026-12-02",
+   "https://cafef.vn/hoa-phat-duoc-mien-tien-thue-dat-gan-17-nam-de-lam-nha-may-ray-duong-sat-hon-10000-ty-dong-188261202150009103.chn": "2026-12-02",
+   "https://cafef.vn/mot-ngan-hang-tu-nhan-hut-duoc-them-127000-ty-dong-tien-gui-khach-hang-chi-trong-3-thang-vuot-xa-bidv-va-bang-ca-vietcombank-vietinbank-cong-lai-188261202153041882.chn": "2026-12-02",
+   "https://cafef.vn/kienlongbank-lot-top-3-ngan-hang-sinh-loi-tren-von-cao-nhat-he-thong-188261202152831779.chn": "2026-12-02",
+   "https://cafef.vn/toan-canh-du-phong-bao-no-xau-cua-28-ngan-hang-nha-bang-top-3-gay-bat-ngo-khong-phai-techcombank-mb-hay-acb-188261202152108347.chn": "2026-12-02",
+   "https://cafef.vn/mot-ngan-hang-thay-tong-giam-doc-188261202150853122.chn": "2026-12-02",
+   "https://vneconomy.vn/ap-luc-ngan-han-lai-tang-cao-khoi-ngoai-xa-rong-dot-bien-gan-1500-ty.htm": "2026-12-02",
+   "https://vneconomy.vn/thi-truong-trai-phieu-my-phat-tin-hieu-canh-bao-moi-ve-con-sot-ai.htm": "2026-12-02"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6684,7 +6692,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6703,7 +6711,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6722,7 +6730,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6741,7 +6749,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6760,7 +6768,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6779,7 +6787,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6798,7 +6806,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6817,7 +6825,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6836,7 +6844,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6855,7 +6863,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28553,7 +28561,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33887,7 +33895,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33917,7 +33925,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33948,7 +33956,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33986,7 +33994,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34024,7 +34032,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34062,7 +34070,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34122,7 +34130,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34183,7 +34191,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34259,7 +34267,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34324,9 +34332,9 @@
     {
      "label": "Here",
      "url": "https://www.lpbs.com.vn/upload/files/VI_ThongbaochotdanhsachNSHtraiphieuCA%20(1).pdf",
-     "etag": "W/\"44c00e-6605aaec8f21c\"",
-     "lm": "Mon, 16 Nov 2026 01:27:35 GMT",
-     "size": 4505614,
+     "etag": "",
+     "lm": "",
+     "size": 7743,
      "sha256": "fa4efb4d9df9fa5506d729e21e31f6b8e6a46a92a1dd2bc4fdfd97881c743ffe",
      "hashed_at": "2026-11-16T09:00+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/fa4efb4d9df9_VI_ThongbaochotdanhsachNSHtraiphieuCA_1_.pdf",
@@ -34335,7 +34343,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34370,7 +34378,7 @@
      "url": "https://www.lpbs.com.vn/upload/files/VI_ThongbaodaidienchoNSHTPCA.pdf",
      "etag": "",
      "lm": "",
-     "size": 7244,
+     "size": 7743,
      "sha256": "df5d066c18bca5451b0cb4d39091b1e86353e6d1af26eb3926b34042e5e1171a",
      "hashed_at": "2026-11-16T09:00+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/df5d066c18bc_VI_ThongbaodaidienchoNSHTPCA.pdf",
@@ -34379,7 +34387,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34417,7 +34425,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-02T15:02+07:00",
+   "checked": "2026-12-02T15:31+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -42870,22 +42878,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMnVWLTA4Ylk1eC1Qc0tFcVlvUVFuN3VXd3ZWcVNLOGdyTG9xOTBGZEEybVZ2djYydGF4RFlVS1BIeGhBUHRuNmFJTkZrMGtQWnAwT2c0ODJkTVVkXzJYY1pSTWM0emhuYkd2a0c0eXlEcjlDZ05QTDE5ZEJ5WDFSS3pJMUV3ZTcxYzBB?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-f032c89a9eef",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK bổ nhiệm Quyền Tổng Giám đốc mới, đẩy nhanh tiến độ hoàn thành Đề án tái cơ cấu",
-   "url": "https://thoibaotaichinhvietnam.vn/sacombank-bo-nhiem-quyen-tong-giam-doc-moi-day-nhanh-tien-do-hoan-thanh-de-an-tai-co-cau-206265.html",
-   "source": "thoibaotaichinhvietnam.vn",
-   "source_name": "Thời báo Tài chính Việt Nam",
-   "published": "2026-11-02T13:57+07:00",
-   "date_precision": "minute",
-   "excerpt": "SACOMBANK vừa bổ nhiệm bà Nguyễn Thị Kiều Anh giữ chức Quyền Tổng Giám đốc từ ngày 2/11/2026, thay ông Loic Faussier. Việc kiện toàn nhân sự cấp cao đặt trong bối cảnh ngân hàng đang đẩy nhanh tiến độ, sớm hoàn tất Đề án tái cơ cấu, nâng cao hiệu quả hoạt động.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT1JvUlBSamUxRm5hOUxzU3lQVF9UeWtiay1DaF9WTnZQV3BXMm9UUFpnTmh4Z0d6ZXd0ekxXQVdpek5manZDUXdKVmd6RTJnZXdLMmdfRVI2a01CQ2pOcWNEblc3a041SUNjbGFiM0J2cFZoSlpmWm5mWnIySFJZUlVhRjVnWnZDLUZYS2RfTE1KdEd2RzZ6UTIyMkRWYzBlc1pqYTROd21WOE4zcndFVnd3eFVjbTVvZnQtTWdkRkVwWmNCM0htX290UjItY3c?oc=5",
    "meta_tried": true
   },
   {
