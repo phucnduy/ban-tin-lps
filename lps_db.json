@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-02T18:31+07:00",
+  "last_updated": "2026-12-02T19:01+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,7 +26,8 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-02 18:30:25]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-02 19:00:33]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'",
+   "[2026-12-02 19:01:12] Google News lỗi (\"cổ phiếu LPS\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22c%E1%BB%95%20phi%E1%BA%BFu%20LPS%22&hl=vi&gl=VN&ceid=VN:vi"
   ],
   "last_full_verify": "2026-12-02",
   "rss_body_checked": {
@@ -1683,7 +1684,9 @@
    "https://www.tinnhanhchungkhoan.vn/su-kien-chung-khoan-dang-chu-y-ngay-312-post402507.html": "2026-12-02",
    "https://www.tinnhanhchungkhoan.vn/nhan-dinh-thi-truong-phien-giao-dich-ngay-312-cho-doi-tin-hieu-cai-thien-ro-net-ve-dong-tien-post402506.html": "2026-12-02",
    "https://www.tinnhanhchungkhoan.vn/thi-truong-tai-chinh-24h-ty-gia-tiep-tuc-nhich-len-post402494.html": "2026-12-02",
-   "https://www.tinnhanhchungkhoan.vn/goc-nhin-ky-thuat-phien-giao-dich-chung-khoan-ngay-312-giang-co-quanh-vung-1650-1690-diem-post402505.html": "2026-12-02"
+   "https://www.tinnhanhchungkhoan.vn/goc-nhin-ky-thuat-phien-giao-dich-chung-khoan-ngay-312-giang-co-quanh-vung-1650-1690-diem-post402505.html": "2026-12-02",
+   "https://cafef.vn/ubcknn-dua-ai-vao-he-thong-giam-sat-thi-truong-chung-khoan-1882612021819266.chn": "2026-12-02",
+   "http://vietstock.vn/2026/12/vietstock-daily-03122026-dong-tien-de-dat-1636-1520066.htm": "2026-12-02"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6723,7 +6726,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6742,7 +6745,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6761,7 +6764,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6780,7 +6783,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6799,7 +6802,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6818,7 +6821,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6837,7 +6840,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6856,7 +6859,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6875,7 +6878,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6894,7 +6897,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28592,7 +28595,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33926,7 +33929,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33956,7 +33959,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33987,7 +33990,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34025,7 +34028,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34063,7 +34066,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34101,7 +34104,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34161,7 +34164,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34222,7 +34225,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34298,7 +34301,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34374,7 +34377,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34418,7 +34421,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34456,7 +34459,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-02T18:30+07:00",
+   "checked": "2026-12-02T19:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -38963,6 +38966,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-2facfbc11796",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK allocates VND 10,000 billion for individual customers to borrow for home purchases.",
+   "url": "https://www.vietnam.vn/en/sacombank-danh-10-000-ty-dong-cho-khach-hang-ca-nhan-vay-mua-nha",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-02T18:05+07:00",
+   "date_precision": "minute",
+   "excerpt": "SACOMBANK is launching a 10,000 billion VND loan package for buying, building, and renovating homes, with interest rates starting from 10.35% per year, fixed for up to 3 years, and support for loan refinancing.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWXI1cXNSTjNJYTJBREJyZHlicGhReXo5WThxZjY5V0ZmcFdFRXJic2RTeGU2NklxNmc5RzFVUE5UeUNpZjFSTWxKcXRKYmRKeGdhYW0yYlJKS0lBcGgzc1FobVhLRUZNOVE4MWYyLVA5cEJYc2pKd09BekxHTUlSOTFiQlZTODktVUJUdDRsYjdmQ3Nf?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-854e035e9c29",
    "party": "STB",
    "kind": "news",
@@ -39731,21 +39750,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNTI1R25jSGozdkpIRmZnelJpb2xhOUt0SGNYWWVIbGhyOG1qeThRZXRzRG92OG1oZFhMbDJwd2lWZXlwanE4bHFadFVXSkNWYVBwVUk0djliUDU1dS1aN292OVQ0LWlfYkJ0a2xMcmlEQUJ6WTcyWU1nS1hibXdKVmc1Y0JYbUpVZllxRVBtT0IxU1M2UjI5OVhtTkM2Y1hDZTlRWWc0dkhQNHpYMVJpeGdwVWNBZEVnaFZDUzE4VG81eEtoRHRwRE5HaXk4RTd5cmY0UmVOUUVtdmJFMmtHaE9jSXFxWW92TXNuTDlwMC1GdFZLVVltWkM5dU9SXy1zRThn?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-d3be2f5418c3",
-   "party": "STB",
-   "kind": "news",
-   "title": "Cổ phiếu Vietcombank không còn được định giá cao nhất ngành ngân hàng, 8 mã bank đang giao dịch dưới giá trị sổ sách, LPBank và Sacombank bỏ xa phần còn lại",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNHJyLXRxVUx1Y0UtaEJWNTBHXzQwaUtfdV9uaFRMRWdiRVFLTWRCVHFveGFiQ3ZBT1ZyRkFnSmNLWENJcTZCenhKRG41cmJaQ0twdmNMMkk3a3lUd2g2VEF2azlDYkJmaWl2LVl6bHU1T2xxbG0zdUVlNzN6c0hNOWppbEpQUFVwR1RUM09UbU1PbDFSWkxwREVBa21Da2gyYlhpSDI2bjJsNXQ3OXN5OVFHZ1g1V20xUkw3U1ByelRQYWU2RU1yWHd0TVJ4MUwwVEFBWTdVWkZra3VOazVaRV96bnNyYVA0cERYaEZTRGk0d0xUSUtWS2hRQUJDTHFqSGNDbkVQZXN3LTNJNDhUOHg3LXZnZXNOTFJJck03dw?oc=5",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-22T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
   },
   {
    "id": "rel-89ed0dc7e185",
@@ -42927,22 +42931,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZURtZjZCNDE4TTFYQ2Z1VGYtVTlsXzktdjRrdVVrVkZiaUZkOElHd0pUd3dIS3phaUs4ZXV1MHo0RFJoTS1pUTF5eS0yejg0T25XdERPTEpQNHRMRHBqczdHOUlCbktBQUEtcHZidkxGUWhGSXZfVkFpdGs2THdRSUJxb1NYaW9BanI1NjVtekI5dHhMWEhUNG5BRW9Sbm9DRkV5ZF80ZG5qRkRSZ0NIVF9lZw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-e46261bc9b9f",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank thay tổng giám đốc lần thứ 3 trong năm",
-   "url": "https://vnexpress.net/sacombank-thay-tong-giam-doc-lan-thu-3-trong-nam-5139733.html",
-   "source": "vnexpress.net",
-   "source_name": "VnExpress",
-   "published": "2026-11-02T14:03+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sacombank bổ nhiệm bà Nguyễn Thị Kiều Anh làm Quyền tổng giám đốc từ ngày 2/11, thay ông Loic Faussier vừa thôi chức sau gần 4 tháng đương nhiệm.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMnVWLTA4Ylk1eC1Qc0tFcVlvUVFuN3VXd3ZWcVNLOGdyTG9xOTBGZEEybVZ2djYydGF4RFlVS1BIeGhBUHRuNmFJTkZrMGtQWnAwT2c0ODJkTVVkXzJYY1pSTWM0emhuYkd2a0c0eXlEcjlDZ05QTDE5ZEJ5WDFSS3pJMUV3ZTcxYzBB?oc=5",
    "meta_tried": true
   },
   {
