@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T00:04+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T05:06+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 00:03:01]   ! 769/770 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-04 05:05:19]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1589,7 +1589,14 @@
    "https://cafef.vn/co-phieu-vietnam-airlines-bat-ngo-nam-san-von-hoa-boc-hoi-5000-ty-sau-1-ngay-188261203205008108.chn": "2026-12-03",
    "http://vietstock.vn/2026/12/dhdcd-drh-doi-muc-tieu-tu-lo-sang-lai-hen-tra-het-no-trai-phieu-vao-thang-12027-737-1520633.htm": "2026-12-03",
    "http://vietstock.vn/2026/12/gia-lai-chap-thuan-dieu-chinh-du-an-chan-nuoi-bo-thaco-agri-tong-von-7355-ty-dong-737-1520675.htm": "2026-12-03",
-   "https://cafef.vn/chung-khoan-viet-nam-hoi-tu-nhieu-yeu-to-tich-cuc-nhung-khong-tang-dieu-gi-dang-niu-chan-thi-truong-188261203230102942.chn": "2026-12-04"
+   "https://cafef.vn/chung-khoan-viet-nam-hoi-tu-nhieu-yeu-to-tich-cuc-nhung-khong-tang-dieu-gi-dang-niu-chan-thi-truong-188261203230102942.chn": "2026-12-04",
+   "https://cafef.vn/ty-phu-tran-dinh-long-dang-trien-khai-du-an-dac-biet-tai-dung-quat-du-kien-tao-ra-115-trieu-kwh-dien-sach-moi-nam-188261203233556881.chn": "2026-12-04",
+   "https://cafef.vn/con-trai-ty-phu-pham-nhat-vuong-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn": "2026-12-04",
+   "https://cafef.vn/doanh-nghiep-bat-dong-san-sap-doi-dien-phep-thu-lon-trong-nam-2027-188261203165447585.chn": "2026-12-04",
+   "https://cafef.vn/don-dau-chu-ky-tang-truong-moi-cua-nganh-thep-maybank-goi-ten-co-phieu-ua-thich-nhat-nam-2027-188261203145423961.chn": "2026-12-04",
+   "https://cafef.vn/bat-ngo-tai-fpt-va-cmc-188261203160013745.chn": "2026-12-04",
+   "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-4-12-tai-sjc-pnj-doji-bao-tin-minh-chau-va-bao-tin-manh-hai-18826120323500751.chn": "2026-12-04",
+   "https://cafef.vn/ty-gia-usd-bat-ngo-tang-vot-chuyen-gi-dang-xay-ra-188261204003330219.chn": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6669,7 +6676,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6688,7 +6695,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6707,7 +6714,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6726,7 +6733,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6745,7 +6752,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6764,7 +6771,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6783,7 +6790,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28538,7 +28545,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33872,7 +33879,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33902,7 +33909,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33933,7 +33940,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33971,7 +33978,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34009,7 +34016,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34047,7 +34054,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34107,7 +34114,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34168,7 +34175,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34244,7 +34251,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34320,7 +34327,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34364,7 +34371,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34402,7 +34409,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T00:03+07:00",
+   "checked": "2026-12-04T05:05+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
