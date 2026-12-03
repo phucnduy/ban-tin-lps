@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-03T10:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 31 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-03T10:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,10 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-03 10:00:21]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'",
-   "[2026-12-03 10:00:56] RSS lỗi https://cafef.vn/thi-truong-chung-khoan.rss: 502 Server Error: Bad Gateway for url: https://cafef.vn/thi-truong-chung-khoan.rss",
-   "[2026-12-03 10:01:26] RSS lỗi https://cafef.vn/doanh-nghiep.rss: 502 Server Error: Bad Gateway for url: https://cafef.vn/doanh-nghiep.rss",
-   "[2026-12-03 10:02:12] RSS lỗi https://cafef.vn/tai-chinh-ngan-hang.rss: HTTPSConnectionPool(host='cafef.vn', port=443): Read timed out. (read timeout=25)"
+   "[2026-12-03 10:30:21]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-03",
   "rss_body_checked": {
@@ -1607,7 +1604,21 @@
    "https://cafef.vn/may-bay-belarus-khong-lo-gan-187-tan-vua-den-viet-nam-tung-phuc-vu-2-tong-thong-cua-2-quoc-gia-2-dong-co-ge-suc-day-56-tan-bay-voi-toc-do-850-km-h-188261203090122212.chn": "2026-12-03",
    "https://www.tinnhanhchungkhoan.vn/vps-duoc-vinh-danh-nha-tu-van-tai-chinh-ma-tieu-bieu-nam-2025-2026-post402542.html": "2026-12-03",
    "http://vietstock.vn/2026/12/toan-canh-kinh-doanh-quy-32026-tang-truong-loi-nhuan-bo-xa-doanh-thu-737-1518393.htm": "2026-12-03",
-   "https://www.tinnhanhchungkhoan.vn/buoc-tien-quan-tri-cong-ty-post402256.html": "2026-12-03"
+   "https://www.tinnhanhchungkhoan.vn/buoc-tien-quan-tri-cong-ty-post402256.html": "2026-12-03",
+   "https://cafef.vn/vua-dong-cua-4-chi-nhanh-tai-tphcm-dien-may-xanh-tiep-tuc-co-dong-thai-moi-188261203100049475.chn": "2026-12-03",
+   "https://cafef.vn/viettel-post-khoi-cong-to-hop-logistics-quan-trong-tong-muc-dau-tu-860-ty-188261203093843732.chn": "2026-12-03",
+   "https://cafef.vn/gia-vang-hom-nay-3-12-dong-loat-tang-gia-pnj-van-mua-vao-vang-nhan-thap-hon-thi-truong-3-7-trieu-dong-luong-18826120309455322.chn": "2026-12-03",
+   "https://cafef.vn/sau-thuong-vu-370-trieu-usd-tai-mexico-vinfast-nham-den-mot-quoc-gia-dna-de-xay-them-nha-may-o-to-cong-suat-50000-xe-nam-18826120309445378.chn": "2026-12-03",
+   "https://cafef.vn/kinh-te-truong-vinacapital-viet-nam-se-bung-no-trong-5-nam-toi-so-huu-loi-the-ve-toan-hoc-thuoc-nhom-dan-dau-the-gioi-188261203100204835.chn": "2026-12-03",
+   "https://cafef.vn/dat-bike-tang-truong-gap-10-lan-mo-rong-tham-vong-xe-dien-viet-188261203095220656.chn": "2026-12-03",
+   "https://cafef.vn/chuyen-gia-ve-thau-tom-doanh-nghiep-nhac-kheo-toi-pnj-188261203093308407.chn": "2026-12-03",
+   "https://cafef.vn/mot-thuong-hieu-noi-tieng-giam-san-10-phien-lien-tiep-thi-gia-mat-gan-mot-nua-chi-sau-hai-tuan-188261203083640244.chn": "2026-12-03",
+   "https://cafef.vn/viet-nam-da-co-danh-muc-phan-loai-xanh-lieu-tai-chinh-xanh-co-the-thuc-day-doi-moi-sang-tao-188261203101952046.chn": "2026-12-03",
+   "https://cafef.vn/pnj-dot-ngot-tang-manh-gia-vang-nhan-muc-tang-gap-nhieu-lan-cac-doanh-nghiep-khac-188261203100002668.chn": "2026-12-03",
+   "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-3-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-dong-loat-tang-188261202234403265.chn": "2026-12-03",
+   "http://vietstock.vn/2026/12/doc-bctc-mau-moi-ky-1-nhung-chuyen-dong-hang-chuc-ngan-ty-tren-so-sach-ke-toan-737-1520175.htm": "2026-12-03",
+   "https://www.tinnhanhchungkhoan.vn/nhom-co-phieu-cong-nghe-van-dang-can-buoc-pho-wall-post402509.html": "2026-12-03",
+   "https://www.tinnhanhchungkhoan.vn/ctcp-chung-khoan-rong-viet-7-lan-lien-tiep-nhan-giai-thuong-nha-tu-van-ma-tieu-bieu-post402543.html": "2026-12-03"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6675,7 +6686,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6694,7 +6705,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6713,7 +6724,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6732,7 +6743,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6751,7 +6762,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6770,7 +6781,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6789,7 +6800,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6808,7 +6819,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6827,7 +6838,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6846,7 +6857,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28544,7 +28555,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33878,7 +33889,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33908,7 +33919,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33939,7 +33950,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33977,7 +33988,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34015,7 +34026,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34053,7 +34064,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34113,7 +34124,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34174,7 +34185,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34250,7 +34261,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34326,7 +34337,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34370,7 +34381,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34408,7 +34419,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-03T10:00+07:00",
+   "checked": "2026-12-03T10:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -38915,6 +38926,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-6bd2bf9e0bbb",
+   "party": "STB",
+   "kind": "news",
+   "title": "Giá bạc ngày 3/12 bật tăng tại Phú Quý, DOJI, Bảo Tín Mạnh Hải, Sacombank - hiện bao nhiêu 1 kg?",
+   "url": "https://cafef.vn/gia-bac-ngay-3-12-bat-tang-tai-phu-quy-doji-bao-tin-manh-hai-sacombank-hien-bao-nhieu-1-kg-18826120310104229.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-03T10:10+07:00",
+   "date_precision": "minute",
+   "excerpt": "Giá bạc trong nước bật tăng hơn 2% so với phiên hôm qua.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQclJuVEhPNVQ4WFFTVXlKajdsRXBoeWRKcERNeE9KaGxlWkNhNHFRYkZJZFJHczdPdGo4bjh6c21ZdVB4ekRpWU5HM3NodWlxWnE0RWhKYlA2emRQN194a2FNeTZKQ0tYbTFGYWlBa3ZIS3VTdkV0UllCaGtzT2lfbExXYjVsSnFsYmtCNGEwY3VkWFMxSnRidTljeThOTGl0TmxERjJBWlR2NWNMeXBleEhoNTFNYkQ0UFNaRVgzX3pjVXI4RTJheA?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-2facfbc11796",
    "party": "STB",
    "kind": "news",
@@ -42881,18 +42908,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZURtZjZCNDE4TTFYQ2Z1VGYtVTlsXzktdjRrdVVrVkZiaUZkOElHd0pUd3dIS3phaUs4ZXV1MHo0RFJoTS1pUTF5eS0yejg0T25XdERPTEpQNHRMRHBqczdHOUlCbktBQUEtcHZidkxGUWhGSXZfVkFpdGs2THdRSUJxb1NYaW9BanI1NjVtekI5dHhMWEhUNG5BRW9Sbm9DRkV5ZF80ZG5qRkRSZ0NIVF9lZw?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2510662",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Thông báo thay đổi nhân sự",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2510662",
-   "source": "hsx.vn",
-   "published": "2026-11-02T13:39",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo thay đổi nhân sự như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-45c1cd645c4b",
