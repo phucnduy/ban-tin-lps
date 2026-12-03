@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-03T12:01+07:00",
+  "last_updated": "2026-12-03T12:31+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-03 12:00:21]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-03 12:30:20]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-03",
   "rss_body_checked": {
@@ -1636,7 +1636,10 @@
    "https://cafef.vn/hang-hang-khong-cua-con-trai-bau-hien-bat-ngo-tang-von-gan-90-len-4250-ty-dong-dat-muc-tieu-khai-thac-30-may-bay-trong-nam-2027-188261203110122561.chn": "2026-12-03",
    "https://cafef.vn/tat-ca-nguoi-dan-co-tai-khoan-ngan-hang-chu-y-thong-bao-moi-nhat-tu-bo-cong-an-188261203070703821.chn": "2026-12-03",
    "https://cafef.vn/techcombank-shb-vpbank-hdbank-vib-mang-ve-hang-ty-usd-cho-viet-nam-18826120311292203.chn": "2026-12-03",
-   "http://vietstock.vn/2026/12/hdb-va-msb-ghi-nhan-giao-dich-thoa-thuan-tong-gan-2000-ty-dau-thang-12-830-1520236.htm": "2026-12-03"
+   "http://vietstock.vn/2026/12/hdb-va-msb-ghi-nhan-giao-dich-thoa-thuan-tong-gan-2000-ty-dau-thang-12-830-1520236.htm": "2026-12-03",
+   "https://cafef.vn/chu-nhan-giai-thuong-3-trieu-usd-cua-ty-phu-pham-nhat-vuong-se-co-anh-huong-rat-lon-mang-lai-loi-ich-toan-cau-188261203110557347.chn": "2026-12-03",
+   "https://cafef.vn/dai-tuong-phan-van-giang-truc-tiep-kiem-tra-du-an-nha-hat-quan-doi-tai-ha-noi-lo-dien-them-nha-thau-tham-gia-xay-dung-tung-hop-tac-voi-sun-group-188261203103158832.chn": "2026-12-03",
+   "https://vneconomy.vn/co-phieu-von-hoa-lon-ep-cuc-manh-tien-bat-day-cho-doi.htm": "2026-12-03"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6704,7 +6707,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6723,7 +6726,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6742,7 +6745,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6761,7 +6764,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6780,7 +6783,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6799,7 +6802,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6818,7 +6821,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6837,7 +6840,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6856,7 +6859,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6875,7 +6878,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28573,7 +28576,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33907,7 +33910,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33937,7 +33940,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33968,7 +33971,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34006,7 +34009,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34044,7 +34047,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34082,7 +34085,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34142,7 +34145,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34203,7 +34206,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34279,7 +34282,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34355,7 +34358,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34399,7 +34402,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34437,7 +34440,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-03T12:00+07:00",
+   "checked": "2026-12-03T12:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -34989,6 +34992,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMEJ5aEFHaDBFMkQwY2VqeUxoc1I5WFdQNkNwcFBsNmdaMDhqS3JsR3Z2SDNuaFVPOXVVTTRJSGsyVWdGWHRwd1JMdW5IWU9Cb2g3UUpEN05SVXdvYjlMNExzRDhOMWl6V3ZneU1fcC1vMFZtZy14TS01ODBvSlk2VzVHUXhCVTNORWZ6bVFzcGczUWRiMFFv?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-4c4c5addcaa0",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Bà Đinh Thị Thu Hương làm Chủ tịch kiêm Tổng Giám đốc Bảo hiểm LPBank",
+   "url": "https://vietnambiz.vn/ba-dinh-thi-thu-huong-lam-chu-tich-kiem-tong-giam-doc-bao-hiem-lpbank-2026123113211935.htm",
+   "source": "vietnambiz.vn",
+   "source_name": "VietnamBiz",
+   "published": "2026-12-03T11:32+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trước đó, bà Hương được bổ nhiệm vào vị trí Chủ tịch Hội đồng quản trị thay thế cho ông Nguyễn Văn Thùy (em trai ông Nguyễn Đức Thụy) từ tháng 8/2023.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNDJPWTFyT044SGE3emJabHJ3MWJ0NlVvc2ZQWEZ1VU1UbVJHdFN6bG8tY2pSOHlwNUtLNEl1S1QwVEc0TF9VNy13ZEtCTkRnb1M1MTlWRFgxMldxWTNaNThXWjRSVWRpdW56XzNfbWUyQXBMdVpMR1ZCcWdfaHpWUklOcFhoQzY4cWQya2FMMVVXZDZ4VEJTZmJfemF6cTBHX0lERnpuVnEzb0xRYmlaRUh3?oc=5",
    "meta_tried": true
   },
   {
@@ -38925,22 +38944,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFRfdlRPUlZxOU5EcDF1cTRlMW5LLVdWY21PbUJjSFdlYU05b1hfdTR4bW9lYk16TlB3S1prMzQ5ZWh1Z3hCODJ3Rlk3NzFQbE80ajZSMlBfYmN6ZXBJVEcxUE9PRGc2MENrV0s4bEFyQm41bEZMRHcwMHMwOURuU0NBczdnT00?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-ebcbf060f781",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Bầu Thuỵ và các sếp lớn Sacombank, LpBank tham gia cuộc đua tới ghế nóng VFF",
-   "url": "https://doanhnhantrevietnam.vn/bau-thuy-va-cac-sep-lon-sacombank-lpbank-tham-gia-cuoc-dua-toi-ghe-nong-vff-d29163.html",
-   "source": "doanhnhantrevietnam.vn",
-   "source_name": "Doanh Nhân Trẻ",
-   "published": "2026-10-22T07:56+07:00",
-   "date_precision": "minute",
-   "excerpt": "Cuộc đua tới ghế nóng Chủ tịch VFF khóa mới là cuộc chạm trán đầy thú vị giữa lãnh đạo dày dạn kinh nghiệm và doanh nhân tầm cỡ.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYm5Wc1h3SDNBdUtNNHNHd0tESjVBUUZEbFBIMGNiTncxellJYjVuSzNyeWp0RGFGVUMyMVRYVklMZDBDbmpLWXNDbWxTUE1WLS1vMVEzeGl0WHM3N2NfLTVhaEFYekJGNUQ4bnpuVG9zdVdXWlRnU2VyVWV1dF9Dak0yQ3pMa2pQQ1NRQ0h0Qlg1bjgtREhLRjJ2b1k1SS0xLWVNMkh3RktSeF9DQ043UFlQQVpHbUlfb2c?oc=5",
    "meta_tried": true
   },
   {
