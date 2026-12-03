@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-03T06:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-03T07:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,8 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-03 06:30:24]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-03 07:00:21]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'",
+   "[2026-12-03 07:01:11] Google News lỗi (\"Sacombank\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Sacombank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
   ],
   "last_full_verify": "2026-12-03",
   "rss_body_checked": {
@@ -1577,7 +1578,13 @@
    "https://cafef.vn/ong-nguyen-tu-quang-chi-ra-co-hoi-ngan-nam-co-mot-de-viet-nam-vuon-len-thanh-cuong-quoc-188261202212920224.chn": "2026-12-03",
    "https://cafef.vn/ngan-hang-nha-nuoc-san-sang-can-thiep-thi-truong-ngoai-te-khi-can-thiet-188261202141433663.chn": "2026-12-03",
    "https://cafef.vn/tu-15-12-ngan-hang-sau-co-quy-dinh-moi-ve-the-18826120300181501.chn": "2026-12-03",
-   "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-3-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261202234403265.chn": "2026-12-03"
+   "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-3-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261202234403265.chn": "2026-12-03",
+   "https://cafef.vn/xuan-cau-holdings-dang-ky-thoai-toan-bo-von-viwaseen-gan-86-trieu-co-phieu-viw-sang-tay-dung-gia-san-188261202235632708.chn": "2026-12-03",
+   "https://cafef.vn/shark-thuy-ly-giai-nguyen-do-tieu-het-hon-8459-ty-dong-188261203064351464.chn": "2026-12-03",
+   "http://vietstock.vn/2026/12/0312-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1520171.htm": "2026-12-03",
+   "https://www.tinnhanhchungkhoan.vn/hut-von-dai-han-hau-nang-hang-thi-truong-post402263.html": "2026-12-03",
+   "https://www.tinnhanhchungkhoan.vn/theo-dau-dong-von-sau-phat-hanh-post402269.html": "2026-12-03",
+   "https://www.tinnhanhchungkhoan.vn/doanh-nghiep-niem-yet-nang-chuan-quan-tri-tang-suc-hut-von-ngoai-post402232.html": "2026-12-03"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6645,7 +6652,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6664,7 +6671,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6683,7 +6690,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6702,7 +6709,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6721,7 +6728,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6740,7 +6747,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6759,7 +6766,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6778,7 +6785,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6797,7 +6804,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6816,7 +6823,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28514,7 +28521,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33848,7 +33855,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33878,7 +33885,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33909,7 +33916,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33947,7 +33954,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -33985,7 +33992,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34023,7 +34030,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34083,7 +34090,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34144,7 +34151,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34220,7 +34227,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34296,7 +34303,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34340,7 +34347,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34378,7 +34385,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-03T06:30+07:00",
+   "checked": "2026-12-03T07:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -34916,6 +34923,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-6cfc706b1956",
+   "party": "LPB",
+   "kind": "news",
+   "title": "The LPBank V.League 1 hot seat paradox: Foreign coaches struggle, domestic 'generals' rise to prominence.",
+   "url": "https://www.vietnam.vn/en/nghich-ly-ghe-nong-lpbank-v-league-1-thay-ngoai-chat-vat-tuong-noi-len-ngoi",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-03T06:55+07:00",
+   "date_precision": "minute",
+   "excerpt": "TPO - Viettel's streak of 14 consecutive matches without a win, including the last 6 under new coach Guilherme Almeida, is becoming the most accurate reflection of the harshness of the LPBank V.League 1 2026/27 season. It seems that foreign coaches are losing ground to their domestic counterparts in recent times.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1c2NlVvWmNLVG9HMlN1aXZDNF9nZlQ1LWtGOWwxTTN5cnNjb1B2QjlHVHhFR1NRcXVna3pHSzhNbXdqNlpJMWVNNk9DUXY4NE43eGxzMkNlX2JxZlQyUm5IRU9VSl9OOFBxQ2lVVE8zcUE5alI4T2RaZXdTWXJndXpIQ2hYOU1WMm5aN1h6dVlVaVNGVnlRZmctYUZGdWwwRENZ?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-822e8a846b73",
    "party": "LPB",
@@ -38866,22 +38889,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZkswUTVTcUpPbkstM3phWW9VMlRRVWlLS2ZuRkhkempDZ2NxLW1pYnhLUE5QaC16NGxiYy16OTRUc3R2NkJ5RWpkbk43V1lFcEF2V0NmMDZLSzFKelJIak9QaElUblBMMDVKVGQ0X0wxemwtbEVWb1VWX3RQckpzM0ZtN0pxRFhFanVTVER2WnBGbGdaWkJWaWFVMA?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-772a38299b64",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank lãi 10.421 tỷ đồng lợi nhuận trước thuế sau 9 tháng đầu năm 2026",
-   "url": "https://www.vietnam.vn/lpbank-lai-10-421-ty-dong-loi-nhuan-truoc-thue-sau-9-thang-dau-nam-2026",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-10-21T22:23+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Lộc Phát Việt Nam (LPBank – mã HOSE: LPB) vừa công bố Báo cáo Tài chính Quý III với nhiều điểm nhấn đáng chú ý. Tính đến ngày 30/9/2026, Ngân hàng đạt 10.421 tỷ đồng lợi nhuận trước thuế lũy kế, tổng tài sản đạt 694.183 tỷ đồng, tăng trưởng tương ứng gần 9% và 29% so với cùng kỳ.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVjk1aGQwdkpFbjdac0xnTzgwWjlVb1BIT29lSXRmUWF1WVFhbzJBNzNkSkQ0S0NKY0xXbHpCV1NYOGdwbTEzYS1nbkhnN1FaYVNGZ00zdFgtekhwMmphVUxfLTVwMXdPZXdQRzh3NWl2OTBpUURQQXVjcmZZdHoyTTFPd21lN0U3LTBadEdUMkJvME9SMmdYTTBB?oc=5",
    "meta_tried": true
   },
   {
@@ -42851,6 +42858,18 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZURtZjZCNDE4TTFYQ2Z1VGYtVTlsXzktdjRrdVVrVkZiaUZkOElHd0pUd3dIS3phaUs4ZXV1MHo0RFJoTS1pUTF5eS0yejg0T25XdERPTEpQNHRMRHBqczdHOUlCbktBQUEtcHZidkxGUWhGSXZfVkFpdGs2THdRSUJxb1NYaW9BanI1NjVtekI5dHhMWEhUNG5BRW9Sbm9DRkV5ZF80ZG5qRkRSZ0NIVF9lZw?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-hose-2510662",
+   "party": "STB",
+   "kind": "hose",
+   "title": "STB: Thông báo thay đổi nhân sự",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2510662",
+   "source": "hsx.vn",
+   "published": "2026-11-02T13:39",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo thay đổi nhân sự như sau:",
+   "excerpt_origin": "hose"
   },
   {
    "id": "rel-45c1cd645c4b",
