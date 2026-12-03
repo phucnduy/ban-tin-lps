@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-03T13:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-03T13:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-03 13:00:25]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-03 13:30:23]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-03",
   "rss_body_checked": {
@@ -1642,7 +1642,10 @@
    "https://vneconomy.vn/co-phieu-von-hoa-lon-ep-cuc-manh-tien-bat-day-cho-doi.htm": "2026-12-03",
    "https://cafef.vn/moi-gioi-cen-landban-lich-tet-chuyen-gi-dang-xay-ra-188261203110237462.chn": "2026-12-03",
    "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-trua-3-12-tang-vot-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261202234403265.chn": "2026-12-03",
-   "https://www.tinnhanhchungkhoan.vn/them-lua-chon-cho-nha-dau-tu-quy-post402237.html": "2026-12-03"
+   "https://www.tinnhanhchungkhoan.vn/them-lua-chon-cho-nha-dau-tu-quy-post402237.html": "2026-12-03",
+   "https://cafef.vn/nha-dau-tu-than-mat-nha-shark-thuy-khoc-xin-loi-bi-hai-188261203124944862.chn": "2026-12-03",
+   "https://cafef.vn/dong-tho-trung-tam-du-lieu-hon-480-trieu-usd-tai-tphcm-doanh-nghiep-viet-nam-nam-51-von-188261203132340575.chn": "2026-12-03",
+   "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-0312-rui-ro-ngan-han-hien-huu-585-1520292.htm": "2026-12-03"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6710,7 +6713,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6729,7 +6732,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6748,7 +6751,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6767,7 +6770,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6786,7 +6789,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6805,7 +6808,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6824,7 +6827,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6843,7 +6846,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6862,7 +6865,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6881,7 +6884,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28579,7 +28582,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33913,7 +33916,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33943,7 +33946,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33974,7 +33977,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34012,7 +34015,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34050,7 +34053,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34088,7 +34091,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34148,7 +34151,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34209,7 +34212,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34285,7 +34288,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34361,7 +34364,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34405,7 +34408,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34443,7 +34446,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-03T13:00+07:00",
+   "checked": "2026-12-03T13:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -34981,6 +34984,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-a367b7cd6271",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Chân dung lãnh đạo sinh năm 1990 vừa làm Chủ tịch, vừa làm Tổng Giám đốc Bảo hiểm LPBank",
+   "url": "https://etime.danviet.vn/chan-dung-lanh-dao-sinh-nam-1990-vua-lam-chu-tich-vua-lam-tong-giam-doc-bao-hiem-lpbank-d1479737.html",
+   "source": "etime.danviet.vn",
+   "source_name": "Báo Dân Việt",
+   "published": "2026-12-03T13:07+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bà Đinh Thị Thu Hương vừa được Bộ Tài chính chấp thuận đảm nhiệm chức danh Tổng Giám đốc Bảo hiểm LPBank. Nữ lãnh đạo sinh năm 1990 đã có 14 năm gắn bó với doanh nghiệp này, từ lĩnh vực tài chính, kế toán trước khi trở thành Chủ tịch HĐQT vào năm 2023.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYm44akxPcUNtT1M1b0pIbkRxY1BaQWktQjdDN0hVT0IyRG92cjJ4TGw0WDVsQVJ5d0hiT3k1NzZmODMzZ3hEVkU3bVRBbmlkN2I4Y0xaUFhaU0VKNWxnZ3hyV2JiTVVGWWtESmlkMmxPbldCaG5SM0M2Y3VzM1VFWnJsZmtaMlU0ZV9OWTFxQUw0eEVmMWxVRnl3NURjd1dPbXNTeVhXUGxxUXltVHhQa3NBVVd1ZFd2R0ZFbnVwaEhPNGF4?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-d809cbd6b21d",
    "party": "LPB",
@@ -38931,22 +38950,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVhLRThLUHhZT0NiYVVYOHZ4NUo0QWVLZnZrajBGejF4Z00wdlMwelVWMjFMWFB3cXhQNVhFX2Mwci1PVHJJYUQtX3hxU3hqZlV6NTBieVktSTlRYVZ3aVJMX0NBZEhvWUlnWm1zLTFBUmoyNFFBR3RUZFRPZUNaOVE5N2lpdHBqU3ZTeDFZTGZaelA4M3VTMzNlVlRQUVRyXy1YcQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-4a8604820e20",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank lãi quý III tăng 29% nhờ phí dịch vụ tăng gấp bốn lần",
-   "url": "https://bbw.vn/lpbank-lai-quy-iii-tang-29-nho-phi-dich-vu-gap-bon-lan-61096.html",
-   "source": "bbw.vn",
-   "source_name": "Bloomberg Businessweek Vietnam",
-   "published": "2026-10-22T09:35+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank lãi trước thuế quý III đạt 4.448 tỉ đồng, tăng 29%, nhờ lãi dịch vụ gần gấp bốn lần, bù đắp thu nhập lãi giảm và chi phí dự phòng tăng mạnh.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFRfdlRPUlZxOU5EcDF1cTRlMW5LLVdWY21PbUJjSFdlYU05b1hfdTR4bW9lYk16TlB3S1prMzQ5ZWh1Z3hCODJ3Rlk3NzFQbE80ajZSMlBfYmN6ZXBJVEcxUE9PRGc2MENrV0s4bEFyQm41bEZMRHcwMHMwOURuU0NBczdnT00?oc=5",
    "meta_tried": true
   },
   {
@@ -42915,22 +42918,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb0JqdWJPWEZ4ZkxFSWJRS0RUNUg3NU4tbnF2dzNXMXE2NWsydlF6cTZZZHRGclFhQjEwcFNuTnhkWHRreTVCclRfTU9rNGFKdDVBdm1YS09ZQVZWanp0MG5IQ3BGQ1ZVNzJ6UGJvX1RSOTVqZ1YxZjBpTzRqa1R3MkRCOW9ucFM1NzBhamI3N2c1VkU5enZ0dm5lRThJSkJiVjhhOTJTSGZaRkk?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-d6fd58849f4c",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK appoints new Acting General Director",
-   "url": "https://www.vietnam.vn/en/sacombank-bo-nhiem-quyen-tong-giam-doc-moi",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-02T14:16+07:00",
-   "date_precision": "minute",
-   "excerpt": "Saigon Tai Loc Commercial Joint Stock Bank (SACOMBANK, stock code: STB) has just announced the appointment of a senior executive to the position of Acting General Director.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wcmMzVWhFWWd2a1RmMktrclJkNmFGMEptYTRBOUtEV0FUOVNZMnQ3ZVZBbFk4SHV1eFI3S2F1NWRXaVh0SkxTc1hWQ2FSVlBkTlJzbmFUUFlkaUkxNW5PRkV2NXZKSWU2MklGdW8wQzlQaHU5Um9J?oc=5",
    "meta_tried": true
   },
   {
