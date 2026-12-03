@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-03T10:31+07:00",
+  "last_updated": "2026-12-03T11:01+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-03 10:30:21]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-03 11:00:19]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-03",
   "rss_body_checked": {
@@ -1618,7 +1618,16 @@
    "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-3-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-dong-loat-tang-188261202234403265.chn": "2026-12-03",
    "http://vietstock.vn/2026/12/doc-bctc-mau-moi-ky-1-nhung-chuyen-dong-hang-chuc-ngan-ty-tren-so-sach-ke-toan-737-1520175.htm": "2026-12-03",
    "https://www.tinnhanhchungkhoan.vn/nhom-co-phieu-cong-nghe-van-dang-can-buoc-pho-wall-post402509.html": "2026-12-03",
-   "https://www.tinnhanhchungkhoan.vn/ctcp-chung-khoan-rong-viet-7-lan-lien-tiep-nhan-giai-thuong-nha-tu-van-ma-tieu-bieu-post402543.html": "2026-12-03"
+   "https://www.tinnhanhchungkhoan.vn/ctcp-chung-khoan-rong-viet-7-lan-lien-tiep-nhan-giai-thuong-nha-tu-van-ma-tieu-bieu-post402543.html": "2026-12-03",
+   "https://cafef.vn/ceo-phan-quoc-cong-cam-ket-mua-lai-kim-cuong-cu-dat-len-pnj-mot-rui-ro-gia-qua-lon-va-keo-dai-188261203103244813.chn": "2026-12-03",
+   "https://cafef.vn/nha-dau-tu-chung-khoan-luu-y-hang-tram-co-phieu-niem-yet-se-tam-ngung-giao-dich-trong-hai-ngay-24-25-12-188261203102712605.chn": "2026-12-03",
+   "https://cafef.vn/bay-thang-ahmedabad-phu-quoc-du-khach-an-do-duoc-tang-qua-dac-biet-188261203103804592.chn": "2026-12-03",
+   "http://vietstock.vn/2026/12/ngay-03122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1520078.htm": "2026-12-03",
+   "http://vietstock.vn/2026/12/duc-long-gia-lai-gop-von-thanh-lap-cong-ty-nang-luong-737-1520197.htm": "2026-12-03",
+   "http://vietstock.vn/2026/12/vps-duoc-vinh-danh-nha-tu-van-tai-chinh-ma-tieu-bieu-nam-202582112026-737-1520194.htm": "2026-12-03",
+   "https://vneconomy.vn/ban-thao-co-phieu-ai-co-the-de-doa-xu-huong-tang-cua-dong-usd.htm": "2026-12-03",
+   "https://www.tinnhanhchungkhoan.vn/acbs-duoc-vinh-danh-nha-tu-van-phat-hanh-trai-phieu-tieu-bieu-post402534.html": "2026-12-03",
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-sang-312-co-phieu-lon-tang-ap-luc-vn-index-tiep-tuc-giam-sau-post402553.html": "2026-12-03"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6686,7 +6695,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6705,7 +6714,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6724,7 +6733,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6743,7 +6752,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6762,7 +6771,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6781,7 +6790,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6800,7 +6809,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6819,7 +6828,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6838,7 +6847,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6857,7 +6866,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28555,7 +28564,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33889,7 +33898,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33919,7 +33928,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33950,7 +33959,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33988,7 +33997,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34026,7 +34035,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34064,7 +34073,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34124,7 +34133,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34185,7 +34194,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34261,7 +34270,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34337,7 +34346,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34381,7 +34390,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34419,7 +34428,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-03T10:30+07:00",
+   "checked": "2026-12-03T11:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
