@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-03T15:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-03T15:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,8 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-03 15:00:22]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'",
-   "[2026-12-03 15:01:42] Google News lỗi (\"Ngân hàng Lộc Phát\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Ng%C3%A2n%20h%C3%A0ng%20L%E1%BB%99c%20Ph%C3%A1t%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
+   "[2026-12-03 15:30:25]   ! 23/23 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-03",
   "rss_body_checked": {
@@ -1664,7 +1663,14 @@
    "https://cafef.vn/vinfast-doi-mat-con-khat-chip-nho-cua-cac-trung-tam-ai-tinh-du-tru-linh-kien-toi-6-thang-188261203145039184.chn": "2026-12-03",
    "https://cafef.vn/ngan-hang-lon-nhat-viet-nam-sap-tra-co-tuc-chot-quyen-vao-tuan-toi-188261203145735716.chn": "2026-12-03",
    "https://cafef.vn/truy-to-bi-can-dang-bo-tron-trong-vu-an-tien-so-antex-cua-shark-binh-188261203141513798.chn": "2026-12-03",
-   "https://vneconomy.vn/chung-khoan-yuanta-dinh-gia-hien-tai-chua-phan-anh-dung-nen-tang-co-ban-cua-nhieu-ngan-hang.htm": "2026-12-03"
+   "https://vneconomy.vn/chung-khoan-yuanta-dinh-gia-hien-tai-chua-phan-anh-dung-nen-tang-co-ban-cua-nhieu-ngan-hang.htm": "2026-12-03",
+   "https://cafef.vn/pnj-da-chi-181-ty-dong-mua-bat-dong-san-tu-cong-ty-cua-dien-vien-truong-ngoc-anh-188261203150721615.chn": "2026-12-03",
+   "https://cafef.vn/co-phieu-vinhomes-bat-ngo-giam-cham-san-sau-thong-tin-dieu-chinh-tien-do-nhieu-du-an-188261203150344107.chn": "2026-12-03",
+   "https://cafef.vn/chu-tich-fiinratings-tiet-lo-nhung-thuong-vu-huy-dong-von-1020-nam-voi-lai-suat-chi-55575-188261203111820479.chn": "2026-12-03",
+   "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-3-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261202234403265.chn": "2026-12-03",
+   "http://vietstock.vn/2026/12/dhdcd-bms-tra-loi-ly-do-hoan-niem-yet-kha-nang-hoan-thanh-ke-hoach-nam-737-1520294.htm": "2026-12-03",
+   "https://vneconomy.vn/dong-tien-cho-gia-co-phieu-giam-sau-la-liet-khoi-ngoai-ban-rong-tiep-hon-970-ty.htm": "2026-12-03",
+   "https://www.tinnhanhchungkhoan.vn/ba-co-phieu-co-kha-nang-bi-loai-khoi-marketvector-vietnam-local-index-post402573.html": "2026-12-03"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6732,7 +6738,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6751,7 +6757,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6770,7 +6776,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6789,7 +6795,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6808,7 +6814,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6827,7 +6833,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6846,7 +6852,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -6865,7 +6871,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "f9630f04dc24d4c8",
@@ -6884,7 +6890,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "19186cc0eedc0a84",
@@ -6903,7 +6909,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "1c30174fb95a0389",
@@ -28601,7 +28607,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33935,7 +33941,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33965,7 +33971,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33996,7 +34002,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34034,7 +34040,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34072,7 +34078,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34110,7 +34116,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34170,7 +34176,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34231,7 +34237,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34307,7 +34313,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34383,7 +34389,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34427,7 +34433,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34465,7 +34471,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-03T15:00+07:00",
+   "checked": "2026-12-03T15:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35004,6 +35010,38 @@
  ],
  "related": [
   {
+   "id": "rel-381d34513ceb",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Nữ lãnh đạo sinh năm 1990 làm Chủ tịch kiêm Tổng Giám đốc Bảo hiểm LPBank",
+   "url": "https://nhipsongkinhdoanh.vn/nu-lanh-dao-sinh-nam-1990-lam-chu-tich-kiem-tong-giam-doc-bao-hiem-lpbank-35708.htm",
+   "source": "nhipsongkinhdoanh.vn",
+   "source_name": "Nhịp sống kinh doanh",
+   "published": "2026-12-03T14:55+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau hơn 3 năm giữ chức Chủ tịch HĐQT, bà Đinh Thị Thu Hương vừa được Bộ Tài chính chấp thuận đảm nhiệm thêm vị trí Tổng Giám đốc Tổng CTCP Bảo hiểm LPBank.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObTNoWC01UGJtemZLNmpGYUZTcDNFLXBWOS1iUEpGQTZ4angyUHVHRFBkRDdlalZFSElWN0ZnbGJJX3RpNW5IM3pGRFdUR0dYUkJZcjItYVRrVmRXYS1yaVhGLU03TWNyOTgtcHhUS1NqOC04OVE0TW5UdnB3bUphZkNEZllpdVFBYy1nNHVLQ1ZoOTVzc1QtWGplcUs0UWQxZUE5WVdQbGdnX1U5Zmd1Qkdn?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-897240c5092d",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Bà Đinh Thị Thu Hương làm Chủ tịch kiêm TGĐ Bảo hiểm LPBank",
+   "url": "https://24hmoney.vn/news/ba-dinh-thi-thu-huong-lam-chu-tich-kiem-tgd-bao-hiem-lpbank-c2a2866004.html",
+   "source": "24hmoney.vn",
+   "source_name": "24HMoney",
+   "published": "2026-12-03T14:23+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 02/12/2026, Bộ Tài chính đã ban hành Công văn số 19523/BTC-QLBH về việc thay đổi Tổng Giám đốc của Tổng Công ty Cổ phần Bảo hiểm LPBank (LPBI), theo đó chấp thuận bà Đinh Thị Thu Hương đảm nhiệm chức danh Tổng Giám đốc Tổng Công ty.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYzAwTlZCZmxVTE9waWRpOFVHRjhpLTk3R0ZhVnJyYUZUTFI4NVVDQlQydFkyZGRSS2dQbXdIUDRGUlo4N2lhSFlBcVpIbVRSaDZwU0xGdTRsWmVZbUZ3SkwyLUVMTGU2REFHZWFmaFFMcW4zVVB0NFBORVJMVENNc2hIX19aeGZUR01rdWt0NEdJUzJMS3NDZXdVQlUwOHdLRXc?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-5333e2b0aacc",
    "party": "LPB",
    "kind": "news",
@@ -35017,6 +35055,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhFSkpJRmJQa0JYdGdnMklzRmZpQnM5Vk8yOTNfRzE1UVdfc09FY1pWc1MySmljTWJwRUQ0M2RmUE9oVkkxNkRCX1lfanNwZkhIbW00MGxMbEZWMkFYdjNIOFo0TnRMVlBRQWN1WlpMYl9sSzJ1ZXFFR0ZaY1lhNlVsUXZkZEdiczdIVVZEMUk0NHN6TUxNM0lDdUVBSnZMVWtMVnNFV1JoWkU?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-1c955bbfbf32",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Nữ thạc sĩ sinh năm 1990 làm Chủ tịch, Tổng Giám đốc Bảo hiểm LPBank",
+   "url": "https://doanhnhantrevietnam.vn/nu-thac-si-sinh-nam-1990-lam-chu-tich-tong-giam-doc-bao-hiem-lpbank-d30426.html",
+   "source": "doanhnhantrevietnam.vn",
+   "source_name": "Tạp chí Doanh nhân trẻ",
+   "published": "2026-12-03T13:44+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau hơn 3 năm giữ vị trí Chủ tịch HĐQT, bà Đinh Thị Thu Hương vừa được Bộ Tài chính chấp thuận đảm nhiệm chức danh Tổng Giám đốc Tổng CTCP Bảo hiểm LPBank.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaXE4WWxhMm11WEVKc2pMd01Za3FHWXJCcFRtZlM4S0RBXzNaZ1F2cTQycTlUWTJJTjU2TExkYjZwZ1FOZW1fdkZUdlJUbVNNN1NQbEN2UjlfQUY5TmJ5TXV1MTdEUlhxbkxSODl3SmJjQ0F3RG9Rblltck9XUlFwaUZpR3R6MzdnOGdBZXpHclFmR25oYVByaThreWVpTGtXUUtNVWpfSUhrcDlzalQ4?oc=5",
    "meta_tried": true
   },
   {
@@ -38921,54 +38975,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWkJsTWFveW1lYi1xVU5td3lCTzNPbG9jNHdJUG8xUC1wNm1rcUlpX2dZYWlBUWVnYUxobUEwUUNOMmcxVl9SbTlacDZFdWJrNV9uMEI5OTd2UkcyOUlsc3RvcWJSdGJRVUVLVERVSWV6RnppS25CYmw3RFJObFJQbXppY0tZTVh1cXV6N2V3ZElkeVZ1Mi1RbGZwV1I?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-6f49cc24f971",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Lãi dịch vụ tăng gần 4 lần, LPBank báo 4.448 tỷ đồng lợi nhuận quý 3",
-   "url": "https://mekongasean.vn/lai-dich-vu-tang-gan-4-lan-lpbank-bao-4448-ty-dong-loi-nhuan-quy-3-60988.html",
-   "source": "mekongasean.vn",
-   "source_name": "Mekong ASEAN",
-   "published": "2026-10-22T18:07+07:00",
-   "date_precision": "minute",
-   "excerpt": "Lãi thuần từ hoạt động dịch vụ quý 3/2026 của LPBank đạt gần 3.395 tỷ đồng, gấp gần bốn lần cùng kỳ năm trước, góp phần bù đắp mức giảm 7,4% của thu nhập lãi thuần và hỗ trợ tăng trưởng lợi nhuận.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT3pBdVZNQzgyQkJobDVsZEpZeU1jb3B0dUpidUlidkdoUm9SVGlRalRqM3pCakxMWVNaY05zcnFEM3R5N0JyUVowdXlweE53alo0NTMxLUNQUUhrR3FDUnllM2t1UllOWFR1V3VKYTF1WFNlMjk3RG1rYk13NUpmOUw2M18yb1FwWmF0RmxVZXBwTFhCcVBzQkFyM0RnalY1Vnc?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-b1fde0c0ed92",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Tài sản LPBank tiệm cận mốc 700.000 tỷ đồng, dư nợ cho vay khách hàng tăng gần 23% sau 9 tháng",
-   "url": "https://nhipsongkinhdoanh.vn/tai-san-lpbank-tiem-can-moc-700-000-ty-dong--du-no-cho-vay-khach-hang-tang-gan-23--sau-9-thang-34330.htm",
-   "source": "nhipsongkinhdoanh.vn",
-   "source_name": "Nhịp sống kinh doanh",
-   "published": "2026-10-22T17:45+07:00",
-   "date_precision": "minute",
-   "excerpt": "Cùng với sự gia tăng về quy mô tài sản, hoạt động kinh doanh của LPBank cũng tăng trưởng tích cực",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNlhqbU50QVg5ZTB0RThJUWV0M2dzcG5hVDA0OHIwUUF4QnN1c3EwTmFHekJta29NX29LMnZ4R0hXRVJUU1VMcTh2ejViV2NpYVhnWllMQlBNNklER3hTVzBsRUlRVWMxVk4yVWs5enlrSENQQzJsTlpmR04taDhuVDRLb25wV3k5VVFiMnR2M0NwanRQa0ZJYllsZF9nZ0l5RmxGY0ZmUGpSdllFRFhYWkxDeTFLUFZEalhFVU9qM3gwRE91R3JpdUl0QVQ2QQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-6ff916fd87ca",
-   "party": "LPB",
-   "kind": "news",
-   "title": "CBTT về việc đăng ký giao dịch trái phiếu LPBL12611 của Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam (tên cũ: Ngân hàng Thương mại cổ phần Bưu Điện Liên Việt)",
-   "url": "https://vietstock.vn/2026/10/cbtt-ve-viec-dang-ky-giao-dich-trai-phieu-lpbl12611-cua-ngan-hang-thuong-mai-co-phan-loc-phat-viet-nam-ten-cu-ngan-hang-thuong-mai-co-phan-buu-dien-3118-1508490.htm",
-   "source": "vietstock.vn",
-   "source_name": "Vietstock",
-   "published": "2026-10-22T14:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "CBTT về việc đăng ký giao dịch trái phiếu LPBL12611 của Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam (tên cũ: Ngân hàng Thương mại cổ phần Bưu Điện Liên Việt)",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOWU45OXdQeW5qa1hrTk05TEFUY0NQSHM3aHRiLWoxYkhwLWpGOS1DbUlFbzFNMjBsVzlvVEhMZkl6cTkxakpZWTlTTlVpaV9ad2hIem9mSE1jR1FZTFB3S3h2cEJyYUpmQk9UZ0EwZ2haNy12NDNtYzhyRkRYZUFyOWRDbC1WYktzM3dpOVhlYlhYajkyd3Zuakc5WmVWd2kta1lHWTFsR1ZaZFp4dGlILWRqSjZYSW9kT0otSTRlQy1YejUyQ0EwSVZZQ3g2RnVLeEhxV2FfU1U5ZmxYeE82cTlYZmJDaEJlMFdHYnBSWGRkZ3NBNDNhLXB6dUYwMDVLeTNBS0dxdjZuTy02ZjJUYU54dzlvWjlraUlNR0xR?oc=5",
    "meta_tried": true
   },
   {
@@ -42937,22 +42943,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVGdsY3JBT0NtakNucWowbVZPSVpJcWtqekxYY1V0RG9Cb0l5Sl9tLUNLdXp0LWM0cFN3ZHZlTTgzOHp1WjdUQTlIYW1rUlUxWWZlZ0lGekdKRzB0S1E1dlA5M1RISl9sZXpSM29YV2dQWFpJV3NBVGg5OVdGX0ZGN1loZ3VkQUFDNjlpMEdIS1hNM0tjRnhFcUZBN1dqSWx4RVYwS0dydGdjQVlpZDV4X0JDQTI5Y2VIbVFoY1BhLUtWajRMNTd4QnlFWk50RHFaSUItZHd3?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-ffc78f45f1f7",
-   "party": "STB",
-   "kind": "news",
-   "title": "Bà Nguyễn Thị Kiều Anh được bổ nhiệm quyền Tổng giám đốc Sacombank",
-   "url": "https://dttc.sggp.org.vn/ba-nguyen-thi-kieu-anh-duoc-bo-nhiem-quyen-tong-giam-doc-sacombank-post138965.html",
-   "source": "dttc.sggp.org.vn",
-   "source_name": "Báo Sài Gòn Đầu Tư Tài Chính",
-   "published": "2026-11-02T14:27+07:00",
-   "date_precision": "minute",
-   "excerpt": "(ĐTTCO) - Ngân hàng TMCP Sài Gòn Tài Lộc (Sacombank) vừa công bố thông tin về việc bổ nhiệm nhân sự cấp cao vào vị trí quyền Tổng giám đốc.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb0JqdWJPWEZ4ZkxFSWJRS0RUNUg3NU4tbnF2dzNXMXE2NWsydlF6cTZZZHRGclFhQjEwcFNuTnhkWHRreTVCclRfTU9rNGFKdDVBdm1YS09ZQVZWanp0MG5IQ3BGQ1ZVNzJ6UGJvX1RSOTVqZ1YxZjBpTzRqa1R3MkRCOW9ucFM1NzBhamI3N2c1VkU5enZ0dm5lRThJSkJiVjhhOTJTSGZaRkk?oc=5",
    "meta_tried": true
   },
   {
