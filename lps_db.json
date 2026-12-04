@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T17:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T18:01+07:00",
+  "last_result": "0 văn bản mới, 2 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 17:30:18]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-04 18:00:19]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1702,7 +1702,11 @@
    "https://cafef.vn/nam-a-bank-cung-he-sinh-thai-thuc-day-hop-tac-chien-luoc-viet-nhat-phat-trien-da-linh-vuc-188261204155809606.chn": "2026-12-04",
    "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0412-vn-index-phuc-hoi-trong-phien-chieu-khoi-ngoai-quay-lai-mua-rong-1636-1520725.htm": "2026-12-04",
    "http://vietstock.vn/2026/12/vietnam-airlines-tiep-tuc-ke-hoach-thoai-hon-30-von-tai-doanh-nghiep-nhua-hang-khong-739-1520868.htm": "2026-12-04",
-   "https://www.tinnhanhchungkhoan.vn/hoi-nghi-doanh-nghiep-niem-yet-2026-phan-bang-co-phieu-mot-trong-4-nhiem-vu-trong-tam-cua-hose-post402636.html": "2026-12-04"
+   "https://www.tinnhanhchungkhoan.vn/hoi-nghi-doanh-nghiep-niem-yet-2026-phan-bang-co-phieu-mot-trong-4-nhiem-vu-trong-tam-cua-hose-post402636.html": "2026-12-04",
+   "http://vietstock.vn/2026/12/ita-hop-nhat-hai-du-an-hon-522ha-tai-tay-ninh-du-kien-van-hanh-vao-cuoi-nam-2029-4222-1520863.htm": "2026-12-04",
+   "https://www.tinnhanhchungkhoan.vn/nhin-lai-dien-bien-nhom-co-phieu-duoc-cac-cong-ty-chung-khoan-khuyen-nghi-tuan-qua-post402633.html": "2026-12-04",
+   "https://www.tinnhanhchungkhoan.vn/tieu-chi-de-doanh-nghiep-vao-bang-chinh-hose-von-toi-thieu-1000-ty-dong-free-float-toi-thieu-50-fol-toi-thieu-50-post402638.html": "2026-12-04",
+   "https://www.tinnhanhchungkhoan.vn/day-manh-gom-fpt-va-tcb-khoi-ngoai-tro-lai-mua-rong-gan-220-ty-dong-trong-phien-412-post402637.html": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6761,6 +6765,34 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "gn-e722139b90fc",
+   "title": "LPS: Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng",
+   "url": "https://vietstock.vn/2026/12/lps-giay-chung-nhan-dang-ky-chao-ban-trai-phieu-ra-cong-chung-739-1520816.amp",
+   "source": "vietstock.vn",
+   "source_name": "Vietstock",
+   "published": "2026-12-04T14:24+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPS: Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc3hYTDFJbVM4bWgzQ0JPQWphalFKeWhEclpRMzN6VXVwMUJ4Mm1MRzBKQ2lWS3NCNXZpR05GRk9BWFFydjhjRk02NjdISmVtQjRwM1V2dVRFU2tSU1d2ZHZyaDY1YlhYNUwxZGdsUVJiRFc4TGpIZUxfakRWcV8zVFpmSlFlODJma0tHWGJrcWh0MnZ4TVJ2STRBYkl6blR1UUNBNE1OMmx2UQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "gn-2e1eb5308e3d",
+   "title": "[Nhật Ký Đầu Tư - Thứ Hai, 02/11/2026]: VNINDEX bốc hơi hơn 30 điểm, cổ phiếu LPS chịu áp lực điều chỉnh ...",
+   "url": "https://24hmoney.vn/news/nhat-ky-dau-tu-thu-hai-02-11-2026-vnindex-boc-hoi-hon-30-diem-co-phieu-lps-chiu-ap-luc-dieu-c-c55a2853410.html?from_source=social",
+   "source": "24hmoney.vn",
+   "source_name": "24HMoney",
+   "published": "2026-11-02T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Thông tin và dữ liệu kinh tế, thị trường tài chính, chứng khoán, bất động sản cập nhật 24/7. Tham gia ngay cùng hàng nghìn chuyên gia.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa1ZPMGlLajc3ZDhsYkJLSkxCWjZIT2oxN2pfX29qVFRDd0VCcGNMUmlMSXNtOVotby0tT3R3WFpDenF4dHJsSW1xdi0tNlhqbzBXV1JfNEgwYnViYy0zYjdZWU5lV29raTlSQkx1VXE4Yk5rM1ZFb282T1FVeUFacjF6Mk1kbklzZjFSRnE2bG9lYzhMS1lCY3dqeGNFcDhXVWFsZUppYkdPX3RLZnpVSnlBQWVWT0xhUmJjY2syYnQzZnhOSERZcFFtYmQ0amY5bjJ6NnNqZndlQmF5NW9PWm8xd3NleHZtNGc?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
@@ -6794,7 +6826,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6813,7 +6845,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6832,7 +6864,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6851,7 +6883,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6870,7 +6902,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6889,7 +6921,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6908,7 +6940,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28663,7 +28695,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33997,7 +34029,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34027,7 +34059,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34058,7 +34090,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34096,7 +34128,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34134,7 +34166,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34172,7 +34204,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34232,7 +34264,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34293,7 +34325,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34369,7 +34401,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34445,7 +34477,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34489,7 +34521,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34527,7 +34559,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T17:30+07:00",
+   "checked": "2026-12-04T18:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35080,6 +35112,18 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-hose-2519197",
+   "party": "LPB",
+   "kind": "hose",
+   "title": "LPB: Thông báo thay đổi nhân sự",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2519197",
+   "source": "hsx.vn",
+   "published": "2026-12-04T17:39",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam thông báo thay đổi nhân sự như sau:",
+   "excerpt_origin": "hose"
+  },
   {
    "id": "rel-hose-2519183",
    "party": "LPB",
@@ -39029,20 +39073,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-aeca4ac6d665",
-   "party": "LPB",
+   "id": "rel-ece6b7c6f999",
+   "party": "STB",
    "kind": "news",
-   "title": "Tin tức sáng 25/10: Cuộc đua nhóm đầu LPBank V.League 2026/27 thêm hấp dẫn",
-   "url": "https://vtvgo.vn/watch/56Mz",
-   "source": "vtvgo.vn",
-   "source_name": "VTVgo",
-   "published": "2026-10-25T09:42+07:00",
+   "title": "Sacombank phát hành thêm 2 lô trái phiếu, huy động 5.500 tỷ đồng",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdVk4NDRsZHZzV3MySjZFRVV1VWNPc3BITjBpYXVORmlkeGh2WDl2NWN6REMxSjB0N2EtOTM3WUd4M3ZDNmtORWx0QmZsQ19CdUlUejQxSHMwOGpYVVQtSzl6YnpVYmxiS0dWRjd1RzlDeldlMUdrVWx5ZTFVcXRheDd3RTBvR2xNSThmTkJZSC1GS3VNM1FjVUdVZm1MTlJ3b3VxSTNB?oc=5",
+   "source": "nhipsongkinhdoanh.vn",
+   "source_name": "Nhịp sống kinh doanh",
+   "published": "2026-12-04T17:42+07:00",
    "date_precision": "minute",
-   "excerpt": "Tối 24/10, vòng 5 giải VĐQG LPBank V.League đã tiếp tục diễn ra. Đến thời điểm này thì tân binh CLB Đồng Nai đã thật sự cảm nhận được sự khắc nghiệt của V.League.",
-   "excerpt_origin": "meta",
+   "excerpt": "",
+   "excerpt_origin": "",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5KQ05VNFBkRnZQYnhYc1pfeUhGSWZhWjFzazVkNVRwWnBKVmRTR0F1eG5NZGRKUEpKamF6eGlpbnY?oc=5",
-   "meta_tried": true
+   "decode_failed": 1
   },
   {
    "id": "rel-8818ee26a576",
@@ -43012,22 +43055,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOSlA5VFFKYWdFTDlZS1FyQm5uTmhOVndXUHc5NXYxUS1kNTN1NzkzNlVpdFNMYVB5NVJIbmhzeC0wSTk1SjJvaWF4N1R1OUdYWTk0aThMZEs1SHRQc1c5dV9QNTRlbzBaTHM3NzRRdWNPT1BvWDFZZGI2ZzZyNEZpVmU0c3dBRy1KaXdEa2liay1RY2ZhRVJSZ1ZqTHBkd3ozOFRYakJJVVBNc1UxeXVRcEdJb0M0emFZS3dMY0tQbHJhWno4MjByeV9SVHBsXzlHUnM0YUFtUDdYTmlzLUkzX0lVVG1Wa3YzWTlHbUl0alkxMUlhSFZweWcwZl9QSnp3NzFKNXZTWG1MeGhoYWtUM0N6RVpsbWRoRm54c2ZKYmh3c1RrdjE5Y3dqWQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-576f5ec84f04",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK thay Tổng Giám đốc, bổ nhiệm nữ lãnh đạo 8X",
-   "url": "https://hangthat.thuonghieucongluan.com.vn/sacombank-thay-tong-giam-doc-bo-nhiem-nu-lanh-dao-8x-a295015.html",
-   "source": "hangthat.thuonghieucongluan.com.vn",
-   "source_name": "Hangthat.vn",
-   "published": "2026-11-02T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "SACOMBANK bổ nhiệm bà Nguyễn Thị Kiều Anh, Phó Tổng Giám đốc, giữ chức Quyền Tổng Giám đốc từ ngày 2/11/2026. Cùng thời điểm, ông Loic Faussier thôi điều hành ngân hàng, chuyển sang đảm nhiệm vai trò Cố vấn cấp cao Hội đồng Quản trị.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVdUMWFzZU1MRVlfMmt0MVVVY1RqQlg4TFlDV0pUWEktbzg0aURzZVZCQTRJX3B6S3Vmd1V3WkhqQXJPa2w2aWptRjN5R3M3b3JKMXpBMHprcVE3Y1hPZk0wS24xSm9PV0F2d0JFazZIcDFpdm1YX09ILUZYbHpoenZnWG8weWN6MHNsNGFxemdKanlxMzVNSW5nZVFELVJSRGRHSG94Qm5ad0ZU?oc=5",
    "meta_tried": true
   },
   {
