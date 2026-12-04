@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T16:31+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T17:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 16:30:34]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-04 17:00:24]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1691,7 +1691,13 @@
    "http://vietstock.vn/2026/12/cong-ty-thep-cua-vingroup-ky-thoa-thuan-voi-tap-doan-cong-nghe-luyen-kim-hang-dau-the-gioi-737-1520823.htm": "2026-12-04",
    "http://vietstock.vn/2026/12/shs-duoc-vinh-danh-tai-deal-awards-2025-2026-phat-trien-nang-luc-ngan-hang-dau-tu-kien-tao-gia-tri-cho-doanh-nghiep-737-1520818.htm": "2026-12-04",
    "https://www.tinnhanhchungkhoan.vn/cong-cu-ho-tro-thanh-khoan-cua-ngan-hang-nha-nuoc-nhom-co-phieu-nao-huong-loi-post402628.html": "2026-12-04",
-   "https://www.tinnhanhchungkhoan.vn/vn-index-dao-chieu-tang-diem-trong-phien-cuoi-tuan-412-post402632.html": "2026-12-04"
+   "https://www.tinnhanhchungkhoan.vn/vn-index-dao-chieu-tang-diem-trong-phien-cuoi-tuan-412-post402632.html": "2026-12-04",
+   "https://cafef.vn/ocb-mo-rong-giai-phap-tai-chinh-dong-hanh-cung-tang-truong-kinh-te-188261204165709674.chn": "2026-12-04",
+   "https://cafef.vn/ngay-4-12-gui-duoi-300-trieu-dong-ky-han-6-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261204165804376.chn": "2026-12-04",
+   "https://cafef.vn/vietabank-dieu-chinh-ke-hoach-kinh-doanh-uu-tien-giam-lai-suat-va-dong-hanh-cung-khach-hang-18826120415554604.chn": "2026-12-04",
+   "http://vietstock.vn/2026/12/bamboo-airways-du-kien-bay-lai-tu-thang-12-dat-muc-tieu-tra-het-no-luong-truoc-tet-nguyen-dan-737-1520837.htm": "2026-12-04",
+   "http://vietstock.vn/2026/12/sowatco-tinh-bien-bai-container-suoi-tien-thanh-khu-nha-o-9-ngan-ty-dong-4222-1520629.htm": "2026-12-04",
+   "https://vneconomy.vn/blog-chung-khoan-phai-sinh-hut-tien-ngan-han.htm": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6783,7 +6789,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6802,7 +6808,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6821,7 +6827,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6840,7 +6846,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6859,7 +6865,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6878,7 +6884,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6897,7 +6903,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28652,7 +28658,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33986,7 +33992,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34016,7 +34022,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34047,7 +34053,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34085,7 +34091,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34123,7 +34129,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34161,7 +34167,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34221,7 +34227,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34282,7 +34288,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34358,7 +34364,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34434,7 +34440,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34478,7 +34484,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34516,7 +34522,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T16:30+07:00",
+   "checked": "2026-12-04T17:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39199,6 +39205,21 @@
    "meta_tried": true
   },
   {
+   "id": "rel-c5723f4bf192",
+   "party": "STB",
+   "kind": "news",
+   "title": "Vòng 10 SACOMBANK V.League 2-2026/27: Hấp dẫn cả hai đầu bảng xếp hạng!",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQREFJOG00TjdqYTNyVGFYRENfUUstWkRCWGJPenQ4aGtOLWRGUjFSWEhlZ0hGY1h4c052VUlfdWpaY0NmMk9lYU53eHV1bUVrRTFGOWIzN25iWTMtS3IybGR5c090VzlLaDd4a0daM2Y1TlM0X1ozekxSaG0zdWR3aVJvendOSFl3WERINHl5anZSVVkwLVFPZg?oc=5",
+   "source": "vff.org.vn",
+   "source_name": "VFF",
+   "published": "2026-12-03T07:47+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
+  },
+  {
    "id": "rel-2facfbc11796",
    "party": "STB",
    "kind": "news",
@@ -43007,20 +43028,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-191697981a4e",
-   "party": "STB",
+   "id": "rel-5e2bf9be1c04",
+   "party": "SCEX",
    "kind": "news",
-   "title": "Sacombank tăng quy mô nhưng nợ xấu bào mòn lợi nhuận",
-   "url": "https://vov.vn/kinh-te/sacombank-tang-quy-mo-nhung-no-xau-bao-mon-loi-nhuan-post1346383.vov",
-   "source": "vov.vn",
-   "source_name": "VOV.VN",
-   "published": "2026-11-02T15:00+07:00",
+   "title": "SACOMBANK - SCEX hợp tác, tiên phong kết nối ngân hàng với hệ sinh thái tài sản số",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd1Vib1VrTWhLWXozUEk2ck1FYjJfUkdmWENMTEFpNE1jSFJyeU9FemJPbXc1TWlmU09MU1NHNk5HQk9nei1vT1BPTkJfOVU3bzRSdDktUkJCSlRIZWtRZU5JaTVuaXJHUEtXM203V0dlVWwzLURFMXVhLVgta0d5Z28tTC1udkx0WUZyaVIxeHZ2MGFCeEQ0M0gwaGdSa1BScHZ3TjJObkZ0UWVBTEZnUzRXYXBZV2pyTVE?oc=5",
+   "source": "amp.baodautu.vn",
+   "source_name": "Baodautu.vn",
+   "published": "2026-12-04T15:00+07:00",
    "date_precision": "minute",
    "excerpt": "",
    "excerpt_origin": "",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX25CckxHYWFGZXhESzkzRmt0SEp2UjZhSzROcmZfdjV6dER3c01zWUlNb01ySXA2cWtJNmNuRGhQVHRWdmxwSDNXQUJOWkdwdTUwZ0N6cGF1SkJJRXpnZVRmSzJVSDFEc3p0MjAyY2JNbVZ3bWY5OVZ3cVRHcUhVenZUbGZqREdmdVdud0wzTWRlYVM5Mnc?oc=5",
-   "meta_tried": true
+   "decode_failed": 1
   },
   {
    "id": "rel-d3998632458b",
