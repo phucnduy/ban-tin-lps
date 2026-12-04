@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T18:01+07:00",
-  "last_result": "0 văn bản mới, 2 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T18:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 18:00:19]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-04 18:30:20]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1706,7 +1706,8 @@
    "http://vietstock.vn/2026/12/ita-hop-nhat-hai-du-an-hon-522ha-tai-tay-ninh-du-kien-van-hanh-vao-cuoi-nam-2029-4222-1520863.htm": "2026-12-04",
    "https://www.tinnhanhchungkhoan.vn/nhin-lai-dien-bien-nhom-co-phieu-duoc-cac-cong-ty-chung-khoan-khuyen-nghi-tuan-qua-post402633.html": "2026-12-04",
    "https://www.tinnhanhchungkhoan.vn/tieu-chi-de-doanh-nghiep-vao-bang-chinh-hose-von-toi-thieu-1000-ty-dong-free-float-toi-thieu-50-fol-toi-thieu-50-post402638.html": "2026-12-04",
-   "https://www.tinnhanhchungkhoan.vn/day-manh-gom-fpt-va-tcb-khoi-ngoai-tro-lai-mua-rong-gan-220-ty-dong-trong-phien-412-post402637.html": "2026-12-04"
+   "https://www.tinnhanhchungkhoan.vn/day-manh-gom-fpt-va-tcb-khoi-ngoai-tro-lai-mua-rong-gan-220-ty-dong-trong-phien-412-post402637.html": "2026-12-04",
+   "http://vietstock.vn/2026/12/mot-co-phieu-ngan-hang-thoa-thuan-gan-1926-ty-phien-0412-ma-khac-tang-hon-51-sau-8-phien-830-1520939.htm": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6826,7 +6827,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6845,7 +6846,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6864,7 +6865,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6883,7 +6884,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6902,7 +6903,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6921,7 +6922,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6940,7 +6941,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28695,7 +28696,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -34029,7 +34030,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34059,7 +34060,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34090,7 +34091,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34128,7 +34129,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34166,7 +34167,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34204,7 +34205,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34264,7 +34265,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34325,7 +34326,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34401,7 +34402,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34477,7 +34478,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34521,7 +34522,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34559,7 +34560,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T18:00+07:00",
+   "checked": "2026-12-04T18:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35112,6 +35113,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-fc65620ebaaa",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank lập cú đúp thăng hạng, khẳng định vị thế ngân hàng tư nhân hàng đầu",
+   "url": "https://hanoimoi.vn/lpbank-lap-cu-dup-thang-hang-khang-dinh-vi-the-ngan-hang-tu-nhan-hang-dau-1769021.html",
+   "source": "hanoimoi.vn",
+   "source_name": "Báo Hànộimới",
+   "published": "2026-12-04T18:20+07:00",
+   "date_precision": "minute",
+   "excerpt": "Năm 2026, LPBank được xếp hạng Top 3 Công ty Đại chúng uy tín và hiệu quả, tăng 8 bậc so với năm 2025; đồng thời vươn lên Top 6 Ngân hàng TMCP Việt Nam uy tín.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPam9Yc041bkQ3eXlzS21tWG1tWlF2WWVVcXlrNHhCeGJSbldRdDZQMFdpRjdYdWJCNG1lNENZNWZpcUJodnhwYzhTWmdaRUpucTljWV9TeUwtR25QeFFDUDljSnpZY3hNcE9TbDhOa01tdlJsS2tLemFJY1NTNGtBUVd3LWZtT0FPWC1yTG9reHpLM3ppY3R1dlVVTGpwbWVrZk1lNFRZSERpdw?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-hose-2519197",
    "party": "LPB",
@@ -35690,6 +35707,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWE1GZjUxYkZILTJzYVdYUEE5N2VPQ01FV2ppaTFKeXVWZTlOM3RFNWRkWGx5MlMxWmtXcW1QOTRVQ1hzRlJVbFhaQ2pYM1ZWSUJxaHRjNzlDRTFzS1hzUXlCc191RVcwMEtSRGVXaUUwc1hYUUdYVnRWcHdOR2RkVUpON3FjejhIc3ZwWXMxR3d3bkNPc3hXVE13a1Fkc2wyME56MUdwTzc2eXk5ckE?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-9a240e35c74d",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Tin tức sáng 25/10: Cuộc đua nhóm đầu LPBank V.League 2026/27 thêm hấp dẫn",
+   "url": "https://www.vtvgo.vn/watch/56Mz",
+   "source": "vtvgo.vn",
+   "source_name": "VTVgo",
+   "published": "2026-11-28T07:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Tối 24/10, vòng 5 giải VĐQG LPBank V.League đã tiếp tục diễn ra. Đến thời điểm này thì tân binh CLB Đồng Nai đã thật sự cảm nhận được sự khắc nghiệt của V.League.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9uUGE1YnAwbFZRQlBnNy1XU3ZmVVRrY2lDeGxwaXp0bUZjVm1HR2dPS3hic2NVck83MlM2ZWhIUjZpTDhrUkE?oc=5",
    "meta_tried": true
   },
   {
@@ -39041,51 +39074,21 @@
    "meta_tried": true
   },
   {
-   "id": "rel-e1f1186f924d",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Vòng 5 LPBank V.League 1-2026/27: Cuộc đua ngôi đầu thêm nóng",
-   "url": "https://vff.org.vn/vong-5-lpbank-v-league-1-2026-27-cuoc-dua-ngoi-dau-them-nong/",
-   "source": "vff.org.vn",
-   "source_name": "VFF",
-   "published": "2026-10-26T09:05+07:00",
-   "date_precision": "minute",
-   "excerpt": "Liên đoàn Bóng đá Việt Nam",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMHZXMXdtQXdqbThjTmEtZk5YZmVpY05NbXZ0eml2SGFCS1lJbnFJajF1VnVIT05sc1JnOEVDTEpydWJYejUyUnI5NHFYQTl0WEpPTGhjUDI3RGRhU3VIejBPTDc0bEZlSklsUlpJQlJCN18wdHQwTlpXb0FyZGZhT2s1SnJpS2c?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-0e97a4589679",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank V.League 1 đảo chiều trật tự: Bất ngờ từ miền Trung và sự trầy trật của các ông lớn",
-   "url": "https://tienphong.vn/lpbank-vleague-1-dao-chieu-trat-tu-bat-ngo-tu-mien-trung-va-su-tray-trat-cua-cac-ong-lon-post1888562.tpo",
-   "source": "tienphong.vn",
-   "source_name": "Báo Tiền Phong",
-   "published": "2026-10-26T08:55+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank V.League 1 mùa giải năm nay đang mang đến một kịch bản khởi đầu vượt ra ngoài mọi dự đoán của giới mộ điệu, vẽ nên bức tranh đầy tính cạnh tranh và khó lường ngay sau chặng đường 5 vòng đấu đầu tiên.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQmJ5NDVIV0hUd1VuandBOVVjaHE3MGV5bVp3RTNlb0lvNGlYQVlqT3BDbnZDRU1QYW9Idk1qRDBjMFpka0VMcjF0TkRrSDdyS0ZyeHpUX1RPc1lhYkdNMjFkMzZKSld2SW94RmxCWjhkdmxUTU9kM1ZqVy15YVVVSVlKbGJiSXBmV3hZZk9SOHU4QjVNMHRTRzAwNTFjdmkwcG9XMG5TNWlKLTJxblRDZktWbjFOcFEzR05KY3ZlUkpXcHc?oc=5",
-   "meta_tried": true
-  },
-  {
    "id": "rel-ece6b7c6f999",
    "party": "STB",
    "kind": "news",
    "title": "Sacombank phát hành thêm 2 lô trái phiếu, huy động 5.500 tỷ đồng",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdVk4NDRsZHZzV3MySjZFRVV1VWNPc3BITjBpYXVORmlkeGh2WDl2NWN6REMxSjB0N2EtOTM3WUd4M3ZDNmtORWx0QmZsQ19CdUlUejQxSHMwOGpYVVQtSzl6YnpVYmxiS0dWRjd1RzlDeldlMUdrVWx5ZTFVcXRheDd3RTBvR2xNSThmTkJZSC1GS3VNM1FjVUdVZm1MTlJ3b3VxSTNB?oc=5",
+   "url": "https://nhipsongkinhdoanh.vn/sacombank-phat-hanh-them-2-lo-trai-phieu--huy-dong-5-500-ty-dong-35757.htm",
    "source": "nhipsongkinhdoanh.vn",
    "source_name": "Nhịp sống kinh doanh",
    "published": "2026-12-04T17:42+07:00",
    "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
+   "excerpt": "Trong 2 ngày 26 và 27/11, Sacombank đã phát hành thành công 2 lô trái",
+   "excerpt_origin": "meta",
    "via": "google",
-   "decode_failed": 1
+   "decode_failed": 1,
+   "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdVk4NDRsZHZzV3MySjZFRVV1VWNPc3BITjBpYXVORmlkeGh2WDl2NWN6REMxSjB0N2EtOTM3WUd4M3ZDNmtORWx0QmZsQ19CdUlUejQxSHMwOGpYVVQtSzl6YnpVYmxiS0dWRjd1RzlDeldlMUdrVWx5ZTFVcXRheDd3RTBvR2xNSThmTkJZSC1GS3VNM1FjVUdVZm1MTlJ3b3VxSTNB?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-8818ee26a576",
