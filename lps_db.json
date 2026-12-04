@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T12:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T12:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 12:00:19]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-04 12:30:22]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1640,7 +1640,11 @@
    "https://cafef.vn/dai-gia-dung-sau-toa-thap-bitexco-tiep-tuc-rot-von-vao-canada-nham-den-kho-tai-nguyen-hon-46-trieu-tan-188261204100902274.chn": "2026-12-04",
    "https://cafef.vn/cong-ty-do-con-trai-chu-tich-tan-hoang-minh-sang-lap-khong-chi-215-ty-dong-mua-co-phieu-chung-khoan-up-nhu-cong-bo-188261204105747758.chn": "2026-12-04",
    "https://cafef.vn/vincom-thong-bao-khach-hang-california-den-nhan-lai-tai-san-ca-nhan-tai-4-trung-tam-thuong-mai-18826120410101215.chn": "2026-12-04",
-   "http://vietstock.vn/2026/12/kinh-doanh-but-pha-loat-doanh-nghiep-som-vuot-ke-hoach-loi-nhuan-2026-sau-9-thang-737-1518400.htm": "2026-12-04"
+   "http://vietstock.vn/2026/12/kinh-doanh-but-pha-loat-doanh-nghiep-som-vuot-ke-hoach-loi-nhuan-2026-sau-9-thang-737-1518400.htm": "2026-12-04",
+   "https://cafef.vn/tong-giam-doc-nha-may-samsung-kim-khoc-khi-chia-tay-nguoi-lao-dong-tai-viet-nam-188261204122341778.chn": "2026-12-04",
+   "https://vneconomy.vn/suc-mua-qua-yeu-co-phieu-tiep-tuc-dieu-chinh-dien-rong.htm": "2026-12-04",
+   "https://www.tinnhanhchungkhoan.vn/ngan-hang-nha-nuoc-bom-rong-152200-ty-dong-thi-truong-chung-khoan-lieu-co-huong-loi-post402619.html": "2026-12-04",
+   "https://www.tinnhanhchungkhoan.vn/chung-khoan-thang-12-khong-nen-dat-cuoc-vao-hieu-ung-cuoi-nam-post402622.html": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6720,7 +6724,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6739,7 +6743,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6758,7 +6762,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6777,7 +6781,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6796,7 +6800,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6815,7 +6819,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6834,7 +6838,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28589,7 +28593,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33923,7 +33927,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33953,7 +33957,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33984,7 +33988,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34022,7 +34026,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34060,7 +34064,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34098,7 +34102,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34158,7 +34162,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34219,7 +34223,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34295,7 +34299,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34371,7 +34375,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34415,7 +34419,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34453,7 +34457,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T12:00+07:00",
+   "checked": "2026-12-04T12:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -34991,6 +34995,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-fd0486aba334",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank Insurance (LPBI) appoints a female General Director born in 1990.",
+   "url": "https://www.vietnam.vn/en/bao-hiem-lpbank-lpbi-bo-nhiem-nu-tong-giam-doc-sinh-nam-1990",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-04T11:17+07:00",
+   "date_precision": "minute",
+   "excerpt": "The Ministry of Finance has just issued Official Letter No. 19523/BTC-QLBH dated December 2, 2026, approving the change of General Director at LPBank Insurance Joint Stock Company (LPBI), assigning Ms. Dinh Thi Thu Huong to the highest executive position.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOclR2OFJxVFlVUUVQV0g0a0h0T2VvNnNUZzdCZEFZX2pUdUhrU0FyWkJIdmlUTURvX2VNbUdMNW9VeFJsNU1VbExYemxLaExOR0l5ME5aSi1SaXBDRWtQNWhkdTlSLUZjUi1SdWVLNlFwbXhHMUVyMWd3U0tFTmt3Q2NPNk92UDNNa2Z1NUNrZw?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-dcb15cefc74a",
    "party": "LPB",
@@ -37644,6 +37664,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-4792e920857d",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank honored by Visa for 3 consecutive years: A testament to its solid growth in the card market.",
+   "url": "https://www.vietnam.vn/en/lpbank-3-nam-lien-tiep-duoc-visa-vinh-danh-dau-an-tang-truong-vung-chac-tren-thi-truong-the",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-11-11T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Recently, within the framework of the Visa Vietnam Client Forum 2026 held in Hue, Loc Phat Commercial Joint Stock Bank (LPBank) was honored to receive the \"Leadership in Payment Volume & Outstanding Growth\" award from Visa, recognizing its impressive results in developing Visa credit cards.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQczBKdmFVMkZIRTFoZE9Qb0tNSG1FSEVoSzFpaDAzTnZQZDVBV3hTX05IZEVaMnIwY3o4OXAydThaaVNKcTgzNnZlSTVhVXZsZzlteDgyZU5xZUZmRmlVc0NyM2c3cmFXV3gxbFpzckxlTEJNeUJzN054aWR1UUk5V1FlcVFYNWI1UG9IR1E1ck51Ym5sQURrN2hJQkItbFVjYVMxZGxLbmpiN2tmdjRTR1pNek5xcGY5?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-cea305991ee4",
    "party": "LPB",
    "kind": "news",
@@ -38925,38 +38961,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjhTd0duNjBUM04wdFZidjN6VXIwSEpieGd4ZGkwM0E4YmxYQ2pxUXd3R3VVNzBpbXRJOFNnVXZCOUdlUWhuWXVhZzY5a2RVUnhSSG42M0JLa05tZUtiNjBnOU1kRkdud2NRNFI5VjYyQUN1NnFpV1FxTHNSbFNFNjMtMGRmS1dMNE9SZEhzT2g2aFBQVjlIWHAwTUJlRi1jaFFtaklVVUNaTUY2M1FJSVREOA?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-c2cad6353b22",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Tổng Giám đốc LPBank được giới thiệu làm Phó Chủ tịch VFF",
-   "url": "https://doanhnhantrevietnam.vn/tong-giam-doc-lpbank-duoc-gioi-thieu-lam-pho-chu-tich-vff-d29198.html",
-   "source": "doanhnhantrevietnam.vn",
-   "source_name": "Doanh Nhân Trẻ",
-   "published": "2026-10-23T09:30+07:00",
-   "date_precision": "minute",
-   "excerpt": "Việc hai lãnh đạo LPBank được giới thiệu tham gia ban chấp hành VFF khoá X không chỉ khẳng định uy tín, năng lực quản trị của đội ngũ lãnh đạo LPBank mà còn đánh dấu bước tiến mới trong cam kết đồng hành bền vững cùng sự phát triển của bóng đá nước nhà.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzc2TWhEVU9RaThCQ3lvblhZaXVwdUl4RjF6ZGQxUDNDUEllNzJhbS1tTFBxRk5SUnZnSi1iejluUm8tUmd5UVE5cTRHTnhXcE0wdnZ4TnctdThtdlRvX21ncWRKZV91N2lFalNSVjFUYmRtd0prQ3hLNUJmNXJKZEM5d3p5SENTQ0l1OUxDZ043cV9XdUVhbEpuQWoycUwxelE?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-602d2d62304c",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Lễ họp báo - công bố Giải Marathon Quốc tế VTV LPBank 2026",
-   "url": "https://www.vtvgo.vn/watch/50en",
-   "source": "vtvgo.vn",
-   "source_name": "VTVgo",
-   "published": "2026-10-23T07:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sau thành công của các mùa giải trước, Giải Marathon Quốc tế VTV LPBank 2026 chính thức khởi động với chủ đề “Sải bước thăng hoa - Qua miền Di Sản”, mở ra hành trình kết nối thể thao, văn hóa và thiên nhiên giữa lòng Di sản thế giới.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBOeFllZ1FHWFpRTURXZ3hjblljdW41RXhORE1UUzJRdGljVnNJZ3VhWjNYYk9GejJzTU1OMzc4eHAzSnVlYXc?oc=5",
    "meta_tried": true
   },
   {
