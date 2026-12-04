@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T19:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T19:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 37 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,9 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 19:00:20]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'",
-   "[2026-12-04 19:02:11] Google News lỗi (\"Sacom Life\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Sacom%20Life%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-04 19:02:18] Google News lỗi (\"Nhân thọ Sacom\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Nh%C3%A2n%20th%E1%BB%8D%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
+   "[2026-12-04 19:30:20]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1713,7 +1711,8 @@
    "http://vietstock.vn/2026/12/chung-khoan-tuan-3011-04122026-thanh-khoan-am-dam-1636-1520970.htm": "2026-12-04",
    "https://www.tinnhanhchungkhoan.vn/nhung-viec-doanh-nghiep-can-lam-ngay-khi-bo-sung-cac-quy-dinh-bat-buoc-ve-cong-bo-thong-tin-esg-post402639.html": "2026-12-04",
    "https://www.tinnhanhchungkhoan.vn/su-kien-chung-khoan-dang-chu-y-ngay-512-post402634.html": "2026-12-04",
-   "https://www.tinnhanhchungkhoan.vn/thi-truong-tai-chinh-24h-bitcoin-lao-doc-manh-post402627.html": "2026-12-04"
+   "https://www.tinnhanhchungkhoan.vn/thi-truong-tai-chinh-24h-bitcoin-lao-doc-manh-post402627.html": "2026-12-04",
+   "http://vietstock.vn/2026/12/vndirect-muon-lap-cong-ty-con-von-toi-thieu-800-ty-dong-tai-vifc-737-1520882.htm": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6833,7 +6832,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6852,7 +6851,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6871,7 +6870,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6890,7 +6889,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6909,7 +6908,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6928,7 +6927,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6947,7 +6946,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28702,7 +28701,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -34036,7 +34035,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34066,7 +34065,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34097,7 +34096,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34135,7 +34134,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34173,7 +34172,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34211,7 +34210,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34271,7 +34270,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34332,7 +34331,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34408,7 +34407,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34484,7 +34483,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34528,7 +34527,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34566,7 +34565,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T19:00+07:00",
+   "checked": "2026-12-04T19:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35120,6 +35119,38 @@
  ],
  "related": [
   {
+   "id": "rel-be5373295155",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Lấy 6.700 tỷ đồng tiền nhàn rỗi mua cổ phiếu LPBank, tỷ phú Phạm Nhật Vượng gây bất ngờ lớn",
+   "url": "https://doanhnhantrevietnam.vn/lay-6700-ty-dong-tien-nhan-roi-mua-co-phieu-lpbank-ty-phu-pham-nhat-vuong-gay-bat-ngo-lon-d30475.html",
+   "source": "doanhnhantrevietnam.vn",
+   "source_name": "Tạp chí Doanh nhân trẻ",
+   "published": "2026-12-04T19:16+07:00",
+   "date_precision": "minute",
+   "excerpt": "Theo báo cáo của KPMG, khoản đầu tư của tỷ phú Phạm Nhật Vượng vào LPBank đứng thứ 3 trong danh sách 10 thương vụ M&A lớn nhất Việt Nam trong 10 tháng đầu năm 2026.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSGxNR2VadTBwTHg0QTFOcXk1R3d0S2xXUG9JRUpXQkpjQ09rSDVPTERFeVJ2NnlaWVNkWHp5aWdFZDEwZF9oandadlQwWlpmT1ZVZlgzODBxeFBDUGJJLW1xNWt6enROMTc3TzUxU1liZmdZYlhPMjNFSUlTdDJRelFhdjhTNjByVy1WZHJpRFJYckxxUE40X3pnQm1jNnRZRFB1QlZmWktEaWlaUGlMcVZBSFQ5NzNGQ2hwR1NxUDFON2V4SmpKQ1lFY2s?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-6593629ef5a7",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Bảo hiểm LPBank có Tân Tổng Giám đốc sinh năm 1990",
+   "url": "https://vietnamfinance.vn/bao-hiem-lpbank-co-tan-tong-giam-doc-sinh-nam-1990-d154715.html",
+   "source": "vietnamfinance.vn",
+   "source_name": "VietnamFinance",
+   "published": "2026-12-04T19:10+07:00",
+   "date_precision": "minute",
+   "excerpt": "(VNF) - Bà Đinh Thị Thu Hương, sinh năm 1990, chính thức giữ chức Chủ tịch HĐQT kiêm Tổng Giám đốc Bảo hiểm LPBank.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZEZCR0otWXlRSnBzeUFvNFN5TlluR1RNU1ZCSGdxbDhYZks5Wjc4QTEwYUxmY1g2N3ZveWRYMFN1NjducjlZbVRtUGJNLUhqT25OSUZ1ajh4QXpfd1g4aV9VRW5EWG9IVjBqekJOWllzREh2QWxYbnl1MGpBZ2ZuZ3NXUjZHQzRHY0swN0JiU1AzSUE?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-1caa7b4ea51e",
    "party": "LPB",
    "kind": "news",
@@ -35221,6 +35252,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc29iMjhWd2FMYjJaeVVlc2pyZ1pDMFFOVDRMRjNqNEZ2OFR3b0JCRkNmVzl4NFNCNEtRNFRERms0X00xMVNQQ0s1MlRKUDRBaTIxdW04MWR6cHhqY0xNZkhxcmxkRXRSWlZaOXpLcVZWTDFMSmk5OWFoZ1gtMnotWk13RFNSbUwtdzY4Q29NbkhaNHhuSjltcW1lUmxXU1VCU0JIalFCMTBiVVF4MUtueDRSODlUaHNhV1J5RjBpVHhDWndwM3FZMENKREUyWlpsRHY0aA?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-b1970078a6e3",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Trực tiếp bóng đá CATPHCM vs Nam Định 18h00 ngày 4/12 (LPBank V.League 1-2026/27)",
+   "url": "https://bongda24h.vn/truc-tiep/tran-dau/catphcm-vs-nam-dinh-hom-nay-372-466417.html",
+   "source": "bongda24h.vn",
+   "source_name": "Bongda24h",
+   "published": "2026-12-04T14:43+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trực tiếp CATPHCM vs Nam Định giải VĐQG Việt Nam. Tường thuật trực tiếp, tổng hợp kết quả bóng đá, cập nhập video bàn thắng clip trận đấu CATPHCM vs Nam Định",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM2dfMGhmeTdsZmhmYl9LSXV0ZUEwUUpaYjhWeExYc3pWRGxLN2pVVEoxZnN1OVhwekNPbUsyRzFqYUt3elY0YmxqOElrR1RoTGVtQW5MUjFHVWs0Z0d1OWh2MHNOeU1mcnNHU2M2eTRoVVZyOG9QLTJXekcwNDZ4RW82X3FzVmRDUTNv?oc=5",
    "meta_tried": true
   },
   {
@@ -39029,54 +39076,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Oa1RaWkU1UTRtenBMbXUzV3VMVFVLdnJrNDZZdUNnMjlSMTRzV3R6SjgzWVJkYjF5WU80YXh0ZVRUVjI5YWc?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-94fe53558709",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Vòng 5 LPBank VLeague 2026-2027: Chủ nhà để mất điểm ngay ở phút bù giờ",
-   "url": "https://baoninhbinh.org.vn/vong-5-lpbank-vleague-2026-2027-chu-nha-de-mat-diem-ngay-o-phut-bu-gio-261025204417990.html",
-   "source": "baoninhbinh.org.vn",
-   "source_name": "baoninhbinh.org.vn",
-   "published": "2026-10-26T14:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Tối 25/10, tại sân vận động tỉnh đã diễn ra trận đấu giữa Ninh Bình FC- Công an Thành phố Hồ Chí Minh trong khuôn khổ vòng 5 LPBank VLeague 2026-2027.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZm1vbV9jVmFvN3hYYllVQzZTdWJ1R2ZuTUxVUUxqSmRObDFjVjdnMU42aFRHRi1yZ0NmcHNhV0YzY1JvbUtablpRd0RVRkdlSVl6R1VZSkxYRml1UDZGa0dhTVAtVWVvYTJETGpIVTJZNDhDUlVndUs1RE9CY3ZpOTlkejhqMzdaSHc0dUl0ZFJ5UnFxemV5azR6Y0d3MVJrem9wU3dDb0ZEUDRHMVozNU9Ldkl6MTdzVlE?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-fe4d3cf61349",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Vòng 5 LPBank V.League 2026-2027: Chủ nhà Ninh Bình để mất điểm ngay ở phút bù giờ",
-   "url": "https://www.vietnam.vn/vong-5-lpbank-v-league-2026-2027-chu-nha-ninh-binh-de-mat-diem-ngay-o-phut-bu-gio",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-10-26T11:51+07:00",
-   "date_precision": "minute",
-   "excerpt": "Tối 25/10, tại sân vận động Ninh Bình đã diễn ra trận đấu giữa Ninh Bình FC- Công an Thành phố Hồ Chí Minh trong khuôn khổ vòng 5 LPBank V.League 2026-2027.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeUllZGVlQm9xckxudnFjV0FaOGFkemNCVXhObDZsLUFDTUlfQ3lHck5TYmFQdkhVUEFETDVrNlhXa0VtRlBvR0E0UmJFMnd4NWlobzNnWUhLT0FoUldZdmxZZUduR2w5RUotd3NNYWxEejY2TC0wdWpnZi1SMlBrWW5CdzlnZ3NUYWhTZ1llTUhVdlBWZERsOXlKVndmeWVud1V5T3hyTQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-1d4e78b61055",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank V.League 2026-2027 Round 5: Home team Ninh Binh loses points in injury time.",
-   "url": "https://www.vietnam.vn/en/vong-5-lpbank-v-league-2026-2027-chu-nha-ninh-binh-de-mat-diem-ngay-o-phut-bu-gio",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-10-26T11:51+07:00",
-   "date_precision": "minute",
-   "excerpt": "On the evening of October 25th, a match between Ninh Binh FC and Ho Chi Minh City Police FC took place at Ninh Binh Stadium as part of Round 5 of the LPBank V.League 2026-2027.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGtQS3dhdmt6NkNhejR1MVpaR0huUEJHWFdfZHhBUXpiQ2NXNzd5d0FGaHlFTktUNEdNQzVaU29OdHhNRlFwNzBRUXV4c1h0Z1V3dzE2R0JieTUtQ01VeWRhVTliSGN1MVpnLTMzdk0tandZa2JKc0RMQzhFX053MS1hb2swbHJHWXA3TjU4LWdleVhFSUkwUlZTU0RqYlZiTnRfOWxFRUZxTlk?oc=5",
    "meta_tried": true
   },
   {
