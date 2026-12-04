@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T11:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T11:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 11:00:21]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-04 11:30:21]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1635,7 +1635,10 @@
    "https://cafef.vn/sieu-thi-bo-ho-nam-nao-nay-la-khach-san-the-theodore-hanoi-188261203094435676.chn": "2026-12-04",
    "https://cafef.vn/ty-phu-pham-nhat-vuong-dung-tau-luon-lat-90-do-dau-tien-viet-nam-tren-dao-hon-tre-cao-487-m-904-m-duong-ray-lao-94-km-h-la-chiec-thu-4-tren-the-gioi-thuoc-dong-the-he-moi-cua-hang-ha-lan-18826120410332965.chn": "2026-12-04",
    "https://cafef.vn/hai-co-phieu-ngan-hang-tang-30-50-trong-thoi-gian-rat-ngan-188261204102454204.chn": "2026-12-04",
-   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-412-thi-truong-giang-co-sac-do-van-chiem-uu-the-post402623.html": "2026-12-04"
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-412-thi-truong-giang-co-sac-do-van-chiem-uu-the-post402623.html": "2026-12-04",
+   "https://cafef.vn/dai-su-my-den-tham-fpt-he-mo-trien-vong-hop-tac-trong-3-linh-vuc-chien-luoc-188261204111102985.chn": "2026-12-04",
+   "https://cafef.vn/dai-gia-dung-sau-toa-thap-bitexco-tiep-tuc-rot-von-vao-canada-nham-den-kho-tai-nguyen-hon-46-trieu-tan-188261204100902274.chn": "2026-12-04",
+   "https://cafef.vn/cong-ty-do-con-trai-chu-tich-tan-hoang-minh-sang-lap-khong-chi-215-ty-dong-mua-co-phieu-chung-khoan-up-nhu-cong-bo-188261204105747758.chn": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6715,7 +6718,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6734,7 +6737,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6753,7 +6756,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6772,7 +6775,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6791,7 +6794,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6810,7 +6813,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6829,7 +6832,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28584,7 +28587,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33918,7 +33921,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33948,7 +33951,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33979,7 +33982,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34017,7 +34020,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34055,7 +34058,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34093,7 +34096,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34153,7 +34156,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34214,7 +34217,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34290,7 +34293,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34366,7 +34369,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34410,7 +34413,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34448,7 +34451,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T11:00+07:00",
+   "checked": "2026-12-04T11:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -34986,6 +34989,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-dcb15cefc74a",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Bảo hiểm LPBank (LPBI) bổ nhiệm nữ Tổng Giám đốc sinh năm 1990",
+   "url": "https://doanhnhan.baophapluat.vn/bao-hiem-lpbank-lpbi-bo-nhiem-nu-tong-giam-doc-sinh-nam-1990.html",
+   "source": "doanhnhan.baophapluat.vn",
+   "source_name": "Báo Pháp Luật Việt Nam",
+   "published": "2026-12-04T10:40+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bộ Tài chính vừa ban hành Công văn số 19523/BTC-QLBH ngày 2/12/2026 chấp thuận việc thay đổi Tổng Giám đốc tại Tổng công ty cổ phần Bảo hiểm LPBank (LPBI), giao bà Đinh Thị Thu Hương đảm nhiệm cương vị điều hành cao nhất.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUFsdklzdFBDaHo5X3N1eUE2M194bkRiODBiQW9DMDhoSzhIbWxscTV2R2J6eHhUdXRWZE5uN3lIU3JlM1J5MzFaRl90YWlhaXNKcVhOdllGNm9IZzhXWmJ4S2pFYk91WkxPa24xYkY4ckJjdUk4NC1Kcmo5SUpuVi1YVW1Kc0Rudm9yMjJwTjNsRF9GSFpJTlZqNFJWTXc?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-42ee2e416f9b",
    "party": "LPB",
@@ -38936,22 +38955,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBOeFllZ1FHWFpRTURXZ3hjblljdW41RXhORE1UUzJRdGljVnNJZ3VhWjNYYk9GejJzTU1OMzc4eHAzSnVlYXc?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-095c7e68787f",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank Ninh Bình và VTV BĐ Long An tiếp tục mạch thắng",
-   "url": "https://vtvgo.vn/watch/55q7",
-   "source": "vtvgo.vn",
-   "source_name": "VTVgo",
-   "published": "2026-10-23T07:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Chiều tối 15/10, LPBank Ninh Bình và VTV Bình Điền Long An đều đã tiếp tục nối dài mạch thắng, để củng cố vững chắc vị trí của mình trong top 4 đội bóng đứng đầu trên BXH tại giai đoạn 2 nội dung nữ, giải bóng chuyền VĐQG 2026",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1ScThGalZad2EzNWZiQ2pjWjZubGRfVlpab2tBVWE1YzhNUGw2a1dIU0N1N1F3MFRXMDFmcGhId2w?oc=5",
    "meta_tried": true
   },
   {
@@ -42937,6 +42940,38 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWW8zb1RWTVFzVjR0ODFPbGpTU0VwTUotN0V3U2djOHpac3JtLVdNbzJGUzViNW5DTDZMaDV6Wmd6VXhMZFZQdUMybVJyRkhDSHpyNFd2aVRfdTdZU08wYWNnRkNzTFpXcXlmVWh1TWt3aHRfUmdseFhGZl9HVUJUNWdNSGNkUzEwQ2xJNXYteVg1TUVqLW1iQ2VRUXgyVWI4eGZZamVnMU9MR281b25SUGlBZzB2ai1wdG5DRHlLVm91U1Z1aFRhYUNGM2lXNk0ycGc?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-d3998632458b",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SACOMBANK hợp tác SCEX, mở lối vào hệ sinh thái tài sản số",
+   "url": "https://tapchikinhtetaichinh.vn/sacombank-hop-tac-scex-mo-loi-vao-he-sinh-thai-tai-san-so-174489.html",
+   "source": "tapchikinhtetaichinh.vn",
+   "source_name": "Tạp chí Kinh tế - Tài chính Online",
+   "published": "2026-12-04T11:06+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) và Công ty Cổ phần Sàn giao dịch tài sản mã hóa Sacom (SCEX) ký kết thỏa thuận hợp tác toàn diện, đón đầu xu hướng hội tụ giữa tài chính truyền thống và tài sản số tại Việt Nam.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUtyVE9pdmRRVWxfLUlxSTZiTTAteUUyaERjWEplVExweG5zUkNjc19VdTZKNE1MSExHcWkwT1BPN3dfT0ZUNlZKbldjOHlxTERmWDFyTTJ5Y3lPTnZ2bUhFQ045a3dPdEw0LTMtdmltc2Z5WThZUmFOX1NtbDMwXy12ckxzbFRUM3ZqRW9FbF9UMEtaR2lYQm5uelgwckloU0Q4?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-fa9bcdb73196",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SACOMBANK và SCEX hợp tác toàn diện, tiên phong kết nối ngân hàng với hệ sinh thái tài sản số",
+   "url": "https://nguoiquansat.vn/sacombank-va-scex-hop-tac-toan-dien-tien-phong-ket-noi-ngan-hang-voi-he-sinh-thai-tai-san-so-331691.html",
+   "source": "nguoiquansat.vn",
+   "source_name": "Người Quan Sát",
+   "published": "2026-12-04T10:47+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sự hợp tác giữa SACOMBANK và SCEX thể hiện xu hướng chuyển dịch từ mô hình ngân hàng số truyền thống sang hệ sinh thái tài chính mở.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbFFKU0NISDFjMWRybTB3NzkxT0NaRVQzOE5mTjZHeURwZlpyekFBd3hPZ3F6YXZZNnhmZVcwZFFlaHJ1WjEtOU5TQjVHZWh5RUV3Q0dydFoxWUpmaGc2SGlnY1p4NnBmTGt3QWFwemFlcnc3MF8zN3pYUkdXVklIQVZVOXlYMUJOVXZsWHN1UGtGSVE0cWtQbDNQQlRoNWZ6am04U3prNFZMU3psR3Q5bUd1ZHNtVERUZ1hZUk9LTm85QUs1R1A4?oc=5",
    "meta_tried": true
   },
   {
