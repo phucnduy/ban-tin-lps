@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T08:01+07:00",
+  "last_updated": "2026-12-04T08:31+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 08:00:30]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-04 08:30:27]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1611,7 +1611,8 @@
    "https://cafef.vn/viet-nam-co-the-can-huy-dong-1500-ty-usd-trong-5-nam-toi-18826120406591332.chn": "2026-12-04",
    "https://vneconomy.vn/gia-vang-len-cao-nhat-2-tuan-khi-nha-dau-tu-bot-lo-ve-lai-suat.htm": "2026-12-04",
    "https://vneconomy.vn/vn-index-tiep-tuc-suy-yeu-va-thieu-dong-luc-hoi-phuc.htm": "2026-12-04",
-   "https://vneconomy.vn/du-bao-loi-nhuan-quy-42026-cua-nhom-det-may-giam-manh.htm": "2026-12-04"
+   "https://vneconomy.vn/du-bao-loi-nhuan-quy-42026-cua-nhom-det-may-giam-manh.htm": "2026-12-04",
+   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-0412-830-1520444.htm": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6691,7 +6692,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6710,7 +6711,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6729,7 +6730,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6748,7 +6749,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6767,7 +6768,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6786,7 +6787,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6805,7 +6806,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28560,7 +28561,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33894,7 +33895,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33924,7 +33925,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33955,7 +33956,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -33993,7 +33994,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34031,7 +34032,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34069,7 +34070,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34129,7 +34130,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34190,7 +34191,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34266,7 +34267,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34342,7 +34343,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34386,7 +34387,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34424,7 +34425,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T08:00+07:00",
+   "checked": "2026-12-04T08:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -38931,6 +38932,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-0d80035ab6f4",
+   "party": "STB",
+   "kind": "news",
+   "title": "Thanh tra NHNN yêu cầu Sacombank Thanh Hóa chấn chỉnh",
+   "url": "https://suckhoedoisong.vn/thanh-tra-nhnn-yeu-cau-sacombank-thanh-hoa-chan-chinh-169261203234454191.htm",
+   "source": "suckhoedoisong.vn",
+   "source_name": "Báo Sức khỏe & Đời sống",
+   "published": "2026-12-04T07:29+07:00",
+   "date_precision": "minute",
+   "excerpt": "SKĐS - Sacombank Thanh Hóa bị Thanh tra NHNN yêu cầu chấn chỉnh, rút kinh nghiệm và khắc phục các tồn tại theo kết luận thanh tra.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDJkSWdyYlM1TmhTbjA2cGFqc0I4NG5zU1dCWjJjZnVFcjZFeHE5SHRGQUljWndhWjF3ejlSOGxaQTN0RGNhMzJPdWZsVVZPNzVRdDVEaUxzNW13dXBOTzhwbm5mREVocWJIZ25uTldjcEhMT0tXa0tOOEVsMXhTN2syZ29mejlHUEVJWjdrOHkybkRxeEcxZTAxWGt2NXRNYUt1WA?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-48fd2ad94cd0",
    "party": "STB",
    "kind": "news",
@@ -42898,18 +42915,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRG5CZHVERWxObk5jdllNQldHUTlOTnpHVDdJMUhsMTJ6Ykl4WVBvcEg3SjFiMUswaFB6eFNTQUc3dHlXc1Z1RHcxc1VDT3ZzblVVU3V5X1dmVHNHY184N1AySlA1VE80aWdRZlVibmc1NUE5NGVFMTF3UGZvelpDSmV4eXhUdVg3WmNvc0o0ckhmRTBGRGNJbTRXSzFsREZGZ1hsQTJwVVFXQWZiX3JXeDBqd1ZDWk13ZTJKQS1FNDlVaGM?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2510662",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Thông báo thay đổi nhân sự",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2510662",
-   "source": "hsx.vn",
-   "published": "2026-11-02T13:39",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo thay đổi nhân sự như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-45c1cd645c4b",
