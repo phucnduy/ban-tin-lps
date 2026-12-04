@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-05T00:05+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-05T05:06+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-05 00:03:03]   ! 769/770 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-05 05:05:57]   ! 16/16 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-05",
   "rss_body_checked": {
@@ -1624,7 +1624,9 @@
    "https://vneconomy.vn/khoi-thong-dong-von-noi-tang-suc-ben-thi-truong-chung-khoan.htm": "2026-12-04",
    "https://vneconomy.vn/hop-nhat-thi-truong-va-nang-hang-mo-ra-co-hoi-don-dong-von-moi.htm": "2026-12-04",
    "https://cafef.vn/san-van-dong-lon-nhat-hanh-tinh-135000-cho-cua-ty-phu-pham-nhat-vuong-hoan-thanh-hang-muc-quan-trong-188261204212345037.chn": "2026-12-04",
-   "https://cafef.vn/chu-tich-intimex-group-ca-phe-tung-rot-gia-con-3000-dong-kg-nay-giup-nong-dan-mua-o-to-xay-biet-thu-188261204150946573.chn": "2026-12-04"
+   "https://cafef.vn/chu-tich-intimex-group-ca-phe-tung-rot-gia-con-3000-dong-kg-nay-giup-nong-dan-mua-o-to-xay-biet-thu-188261204150946573.chn": "2026-12-04",
+   "https://cafef.vn/digiworld-co-the-lai-nghin-ty-trong-nam-2026-dau-la-dong-luc-tang-truong-cho-nam-toi-188261204194124321.chn": "2026-12-05",
+   "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-5-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261205001939992.chn": "2026-12-05"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6725,6 +6727,20 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnZzRmZXYUsyTTdnSF83M0liZG9ybnJfRkV4c0VHRmFhVHpCc3c0SnAtYVltQnZNZU1Zc0txV1BYVUhFczBXcGFRd2hLMHJKYVhZWUxydFduU2lPT0lFTDdWcU5OZFdxc3dBUk1OcUpncmVKbFp0ZWt4ZWFLSWdFZl9VSGFkMjRZRUtxbGZFM285N1dzbmVHazdQREREN3VXN1JkMFY5bVktQWpWZmVuTnQzYw?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "gn-2dfa645dde2f",
+   "title": "LPBS mở đợt IPO 142 triệu cổ phiếu từ ngày 18/5, có thể niêm yết HoSE trong tháng 7",
+   "url": "https://nguoiquansat.vn/lpbs-mo-dot-ipo-142-trieu-co-phieu-tu-ngay-18-5-co-the-niem-yet-hose-trong-thang-7-291978.html",
+   "source": "nguoiquansat.vn",
+   "source_name": "nguoiquansat.vn",
+   "published": "2026-05-15T14:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBS chuẩn bị IPO gần 142 triệu cổ phiếu với giá 30.000 đồng/cp, dự kiến huy động hơn 4.200 tỷ đồng. Công ty chứng khoán này hiện có hai người con của ông Nguyễn Đức Thụy nằm trong nhóm cổ đông lớn nhất.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc1YtQ3Y2ajBkNUgwNnQ5UFl0T3dILVl4Y1dNNGE3ZFZoZ2dBQUQwRWdBaEYwMXVxTzhDSjJ2Tm52VVZtUmFEdU9WWE9RRFU0LWhaV2hQRTV2Tmk3U0dfNlFjajhOMFQ3R0EwQWNSU0JWQUJILU5pSFZnUWRIWHh6MzNTc2J6UXFINlpPbjdGX2J6N2FPbXhOaE5zTW1ISnVBU28yMy1RSWxDV3p2QVF5SFRrTG9UYWZJUHc?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
@@ -6758,7 +6774,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6777,7 +6793,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6796,7 +6812,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6815,7 +6831,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -33961,7 +33977,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33991,7 +34007,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34022,7 +34038,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34060,7 +34076,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34098,7 +34114,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34136,7 +34152,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34196,7 +34212,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34257,7 +34273,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34333,7 +34349,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34409,7 +34425,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34453,7 +34469,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34491,7 +34507,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-05T00:03+07:00",
+   "checked": "2026-12-05T05:05+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35226,6 +35242,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVTRac05zUm5wQ05TamZsNFp3Mld4blpodVNRLV9IclR5TVlKM3h5RzAwZk5IUEs0Y1VzdVB4OGFaV3ZVLTFyMUpQREVPNFZVQm1BR1dGTnF0UE5Cd05QQXJRbXFyNzFYZXhDelFMdWZxeUtlUGh1Y2hnR2RtMnpyRXJ6a29jaEdUQWl1TkVvYjhfNVBoRG80azNyRVVTY0ppZG5Pa3BWYklad0hDeU05S29vdnBtcHFtTjE0eHVTWlZhX09fVk4zY0xSUmY?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-2399dac8b235",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Lịch thi đấu vòng 10 LPBank V.League 1 2026/27: Ninh Bình đối đầu Công An Hà Nội tại tâm điểm",
+   "url": "https://baohatinh.vn/tv/lich-thi-dau-vong-10-lpbank-v-league-1-2026-27-ninh-binh-doi-dau-cong-an-ha-noi-tai-tam-diem-58262.html",
+   "source": "baohatinh.vn",
+   "source_name": "Báo Hà Tĩnh",
+   "published": "2026-12-04T16:29+07:00",
+   "date_precision": "minute",
+   "excerpt": "Vòng 10 LPBank V.League 1 2026/27 diễn ra từ 04/12 đến 07/12 với 7 trận đấu, nổi bật là Ninh Bình tiếp Công An Hà Nội lúc 18h00 ngày 06/12 trên VTV6 và VTVgo.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT01GU19MRGZXZU83SWE5UTFFNWsyTE0xSnk5a2s0SzR5V2xHQUhMX2lXNDd1amtNYzdvQmdKcFJrWjdaSl8zeVk2d1E4b1JGYVVLM0hDaDlYVHhmVWNjbnNWcm0tb2dHUjVNbGUySklpbFdLNXlCVmtlWmNySjJSZENZbXB1OHQ1RVVTZ3ZKZGRzZzFxY0xJUUhIdExVOGlBQkdPYWZGVG1sajJMOVZQUl9PNGs4WkJhQTRJd2Q2Yjh2WmtCYkE?oc=5",
    "meta_tried": true
   },
   {
@@ -38986,22 +39018,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0ZUc0M4M0s0MFRua3JfTW9XM3QxYUdDS3RDeVl6NmllWDBITk1EOXh3amZ2bWlfZXB6Zlh3Ym54enhTb3JfVDdoVWFkWjRIUUY5M1RhZkc4SlNHdDh6VjZ2UG5FT2NabE5sZHVQbnJrdk44aFZlak9OSzhBcTIxRFd3Nks4alB1RkExbm1iaFc3WXJta2tRZVVqRDB6RVNlM25JWm9B?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-b21e1d467a5c",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Bức tranh dư nợ cho vay khách hàng tại LPBank",
-   "url": "https://nguoiquansat.vn/buc-tranh-du-no-cho-vay-khach-hang-tai-lpbank-324446.html",
-   "source": "nguoiquansat.vn",
-   "source_name": "nguoiquansat.vn",
-   "published": "2026-10-27T13:51+07:00",
-   "date_precision": "minute",
-   "excerpt": "Bức tranh dư nợ cho vay khách hàng quý III/2026 tại LPBank có nhiều diễn biến đáng chú ý.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUU9VSGdJRHlHWlR1U19ST216TjdxX09NMUlkbmU3S19ydE1rSDFyeDJoOXozdlQxdERCOTZRaWJuMlYwQy1obFpRTG1tVWJEN1RuSGNPMnBjZ3g3XzROZTE1MWtwVlJKZm00aXllN2Y4YS05UExhaDNHMkhvVmhBZ3hOUm1OblNr?oc=5",
    "meta_tried": true
   },
   {
