@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T16:07+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T16:31+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,16 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 16:01:33] Google News lỗi (\"cổ phiếu LPS\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22c%E1%BB%95%20phi%E1%BA%BFu%20LPS%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-04 16:02:02] Google News lỗi (\"LPBS\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LPBS%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-04 16:02:29] Google News lỗi (\"Chứng khoán LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ch%E1%BB%A9ng%20kho%C3%A1n%20LPBank%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-04 16:03:15] Google News lỗi (\"LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LPBank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-04 16:03:43] Google News lỗi (\"Ngân hàng Lộc Phát\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ng%C3%A2n%20h%C3%A0ng%20L%E1%BB%99c%20Ph%C3%A1t%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-04 16:05:05] Google News lỗi (\"Sacombank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sacombank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-04 16:05:34] Google News lỗi (\"SCEX\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SCEX%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-04 16:06:07] Google News lỗi (\"tài sản mã hóa Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22t%C3%A0i%20s%E1%BA%A3n%20m%C3%A3%20h%C3%B3a%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-04 16:06:34] Google News lỗi (\"Sacom Life\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sacom%20Life%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-04 16:07:02] Google News lỗi (\"Nhân thọ Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Nh%C3%A2n%20th%E1%BB%8D%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
+   "[2026-12-04 16:30:34]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1695,7 +1686,12 @@
    "https://cafef.vn/ong-trum-hang-khong-cua-viet-nam-bat-ngo-thay-doi-lon-188261204100126799.chn": "2026-12-04",
    "https://cafef.vn/tap-doan-ttc-va-j-power-ky-ket-hop-tac-chien-luoc-mo-ra-co-hoi-phat-trien-moi-188261204151607869.chn": "2026-12-04",
    "https://cafef.vn/seapremium-golf-master-2026-hanh-trinh-4-mua-ket-noi-tinh-hoa-va-ban-linh-viet-188261204154001926.chn": "2026-12-04",
-   "https://vneconomy.vn/chuyen-gia-ssi-luot-song-ngan-han-rui-ro-cao-kien-nhan-ngoi-im-trong-nam-qua-moi-la-thanh-cong-nhat.htm": "2026-12-04"
+   "https://vneconomy.vn/chuyen-gia-ssi-luot-song-ngan-han-rui-ro-cao-kien-nhan-ngoi-im-trong-nam-qua-moi-la-thanh-cong-nhat.htm": "2026-12-04",
+   "http://vietstock.vn/2026/12/bamboo-airways-don-tong-giam-doc-moi-giua-kho-khan-bua-vay-737-1520833.htm": "2026-12-04",
+   "http://vietstock.vn/2026/12/cong-ty-thep-cua-vingroup-ky-thoa-thuan-voi-tap-doan-cong-nghe-luyen-kim-hang-dau-the-gioi-737-1520823.htm": "2026-12-04",
+   "http://vietstock.vn/2026/12/shs-duoc-vinh-danh-tai-deal-awards-2025-2026-phat-trien-nang-luc-ngan-hang-dau-tu-kien-tao-gia-tri-cho-doanh-nghiep-737-1520818.htm": "2026-12-04",
+   "https://www.tinnhanhchungkhoan.vn/cong-cu-ho-tro-thanh-khoan-cua-ngan-hang-nha-nuoc-nhom-co-phieu-nao-huong-loi-post402628.html": "2026-12-04",
+   "https://www.tinnhanhchungkhoan.vn/vn-index-dao-chieu-tang-diem-trong-phien-cuoi-tuan-412-post402632.html": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6742,6 +6738,18 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "news-59541b1a288c",
+   "title": "VN-Index đảo chiều tăng điểm trong phiên cuối tuần 4/12",
+   "url": "https://www.tinnhanhchungkhoan.vn/vn-index-dao-chieu-tang-diem-trong-phien-cuoi-tuan-412-post402632.html",
+   "source": "tinnhanhchungkhoan.vn",
+   "published": "2026-12-04T15:47+07:00",
+   "date_precision": "minute",
+   "excerpt": "Tăng tốt khác không còn nhiều, với LPS, DGW, BWE, IDI, DPG, KDH, HDG khi tăng từ 3% đến gần 6%, đi kèm thanh khoản tương đối tích cực.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
   }
  ],
  "cbtt": [
@@ -6775,7 +6783,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6794,7 +6802,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6813,7 +6821,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6832,7 +6840,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6851,7 +6859,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6870,7 +6878,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6889,7 +6897,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28644,7 +28652,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33978,7 +33986,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34008,7 +34016,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34039,7 +34047,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34077,7 +34085,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34115,7 +34123,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34153,7 +34161,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34213,7 +34221,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34274,7 +34282,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34350,7 +34358,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34426,7 +34434,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34470,7 +34478,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34508,7 +34516,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T16:00+07:00",
+   "checked": "2026-12-04T16:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39030,6 +39038,38 @@
    "meta_tried": true
   },
   {
+   "id": "rel-3f68db8ac64a",
+   "party": "STB",
+   "kind": "news",
+   "title": "Thanh tra NHNN yêu cầu Sacombank chi nhánh Thanh Hóa chấn chỉnh, rút kinh nghiệm",
+   "url": "https://doisongphapluat.com.vn/thanh-tra-nhnn-yeu-cau-sacombank-chi-nhanh-thanh-hoa-chan-chinh-rut-kinh-nghiem-a740102.html",
+   "source": "doisongphapluat.com.vn",
+   "source_name": "Đời sống pháp luật",
+   "published": "2026-12-04T15:05+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bên cạnh những kết quả đã đạt được, hoạt động cấp tín dụng của Sacombank Thanh Hóa còn có một số tồn tại. Do đó, Thanh tra NHNN yêu cầu Sacombank Thanh Hóa chấn chỉnh, rút kinh nghiệm và khắc phục các tồn tại tại và hạn chế đã nêu trong thông báo kết luận thanh tra.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNFNYVm1YTHY2SXNPVDNwUy1nWUk0MVkyemVja2xqQVY1VGgtZjdGeDdRdjJ4S29jSHpwZlNkLTNCNi1vVVY1bzFMTEttME9rczY4YjdON1p3TDg1RkFtb2Y4MTlmZjBhLTJpNkNvRWxuZjFhZE9BVXF0ZWgtZDkzcHk4LWM5bXRGdk5NM0dLUHgzOF9vaEoxUzNpX19KUlRBX2pBdDdoOTdqbW84YmtwekpxTDZEeFhLelFqSlBId1LSAcYBQVVfeXFMTnl1YmpXQVo3ekwwZGR5TFZBbVVpbGZSQ2VEeUJnT18ydng5QjZHVEJ2UnJwU0xBOE1KalJTa1c2SnFzS3djc0wzYjl3LUtpZXBTVTdNTjNPazY5aFBQU094UkI1cWVGNDl0TEpqYXpENFdMeVpjbGRJTmhXUWE4amVCNEJJQVVvcGh0dFZydlMzZmFydmdGaFVMeUhNUUxZaGpWakRrak5keFByRjNjU2NOWjJkREx2NjRzNjljWVQ5VFdzaWl3?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-5e2bf9be1c04",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK - SCEX hợp tác, tiên phong kết nối ngân hàng với hệ sinh thái tài sản số",
+   "url": "https://amp.baodautu.vn/sacombank---scex-hop-tac-tien-phong-ket-noi-ngan-hang-voi-he-sinh-thai-tai-san-so-d753871.html",
+   "source": "amp.baodautu.vn",
+   "source_name": "Baodautu.vn",
+   "published": "2026-12-04T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd1Vib1VrTWhLWXozUEk2ck1FYjJfUkdmWENMTEFpNE1jSFJyeU9FemJPbXc1TWlmU09MU1NHNk5HQk9nei1vT1BPTkJfOVU3bzRSdDktUkJCSlRIZWtRZU5JaTVuaXJHUEtXM203V0dlVWwzLURFMXVhLVgta0d5Z28tTC1udkx0WUZyaVIxeHZ2MGFCeEQ0M0gwaGdSa1BScHZ3TjJObkZ0UWVBTEZnUzRXYXBZV2pyTVE?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-2816311e35c5",
    "party": "STB",
    "kind": "news",
@@ -42980,38 +43020,6 @@
    "excerpt_origin": "",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX25CckxHYWFGZXhESzkzRmt0SEp2UjZhSzROcmZfdjV6dER3c01zWUlNb01ySXA2cWtJNmNuRGhQVHRWdmxwSDNXQUJOWkdwdTUwZ0N6cGF1SkJJRXpnZVRmSzJVSDFEc3p0MjAyY2JNbVZ3bWY5OVZ3cVRHcUhVenZUbGZqREdmdVdud0wzTWRlYVM5Mnc?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-fe2c85724d40",
-   "party": "STB",
-   "kind": "news",
-   "title": "Ông Dương Công Minh trở lại làm người đại diện theo pháp luật của SACOMBANK",
-   "url": "https://nguoiquansat.vn/ong-duong-cong-minh-tro-lai-lam-nguoi-dai-dien-theo-phap-luat-cua-sacombank-325628.html",
-   "source": "nguoiquansat.vn",
-   "source_name": "nguoiquansat.vn",
-   "published": "2026-11-02T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Đây là lần thứ hai trong năm 2026 ông Dương Công Minh đảm nhiệm vai trò người đại diện theo pháp luật của SACOMBANK.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS24tMkFOQkZGM1F0anJTM01zRUwwcE11dE03NHdqMWpaSGxMWTdyUHhyTi0yMWhBM2FkT29rcjBFWlVxVWRheTlEOWhnb0hBdjlRaHRqU1RIS2JRSGM3ZV9QUEJsczZjUzBQTnpVeEFoYzlTUzd3RU9wWTNEdUhsVkJ5dDZFWVo3R2ZUNXBtVGpXWllsU2JCVGhHampvUl9hWEVTajlNTzBWRGZpN2QzeQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-8eb5388414c4",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank thay Tổng giám đốc",
-   "url": "https://vtcnews.vn/sacombank-thay-tong-giam-doc-ar1048711.html",
-   "source": "vtcnews.vn",
-   "source_name": "VTC News",
-   "published": "2026-11-02T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Bà Nguyễn Thị Kiều Anh, Phó Tổng giám đốc Sacombank được bổ nhiệm giữ chức quyền Tổng giám đốc, phụ trách điều hành hoạt động ngân hàng kể từ ngày 2/11.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tOG5KOFoxYUtJRll0Qkw2RHh4QVVGZFlPcWtCTloybEJHZG1EQVV1cmZNU0RJb0pmdGtMaE9hZnR3SmFYU256MmFNNGNqTU9GbVgyYVhZc3BNZnRtSnNpSV9OUDdwYWVCd0wzY0xJYw?oc=5",
    "meta_tried": true
   },
   {
