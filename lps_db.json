@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T17:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T17:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 17:00:24]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-04 17:30:18]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1697,7 +1697,12 @@
    "https://cafef.vn/vietabank-dieu-chinh-ke-hoach-kinh-doanh-uu-tien-giam-lai-suat-va-dong-hanh-cung-khach-hang-18826120415554604.chn": "2026-12-04",
    "http://vietstock.vn/2026/12/bamboo-airways-du-kien-bay-lai-tu-thang-12-dat-muc-tieu-tra-het-no-luong-truoc-tet-nguyen-dan-737-1520837.htm": "2026-12-04",
    "http://vietstock.vn/2026/12/sowatco-tinh-bien-bai-container-suoi-tien-thanh-khu-nha-o-9-ngan-ty-dong-4222-1520629.htm": "2026-12-04",
-   "https://vneconomy.vn/blog-chung-khoan-phai-sinh-hut-tien-ngan-han.htm": "2026-12-04"
+   "https://vneconomy.vn/blog-chung-khoan-phai-sinh-hut-tien-ngan-han.htm": "2026-12-04",
+   "https://cafef.vn/hop-nhat-2-san-giao-dich-hose-va-hnx-se-ra-sao-188261204170313865.chn": "2026-12-04",
+   "https://cafef.vn/nam-a-bank-cung-he-sinh-thai-thuc-day-hop-tac-chien-luoc-viet-nhat-phat-trien-da-linh-vuc-188261204155809606.chn": "2026-12-04",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0412-vn-index-phuc-hoi-trong-phien-chieu-khoi-ngoai-quay-lai-mua-rong-1636-1520725.htm": "2026-12-04",
+   "http://vietstock.vn/2026/12/vietnam-airlines-tiep-tuc-ke-hoach-thoai-hon-30-von-tai-doanh-nghiep-nhua-hang-khong-739-1520868.htm": "2026-12-04",
+   "https://www.tinnhanhchungkhoan.vn/hoi-nghi-doanh-nghiep-niem-yet-2026-phan-bang-co-phieu-mot-trong-4-nhiem-vu-trong-tam-cua-hose-post402636.html": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6789,7 +6794,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6808,7 +6813,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6827,7 +6832,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6846,7 +6851,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6865,7 +6870,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6884,7 +6889,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6903,7 +6908,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28658,7 +28663,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33992,7 +33997,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34022,7 +34027,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34053,7 +34058,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34091,7 +34096,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34129,7 +34134,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34167,7 +34172,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34227,7 +34232,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34288,7 +34293,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34364,7 +34369,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34440,7 +34445,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34484,7 +34489,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34522,7 +34527,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T17:00+07:00",
+   "checked": "2026-12-04T17:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35075,6 +35080,34 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-hose-2519183",
+   "party": "LPB",
+   "kind": "hose",
+   "title": "LPB: Nghị quyết HĐQT về việc thay đổi địa điểm Phòng GD Bình Lục",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2519183",
+   "source": "hsx.vn",
+   "published": "2026-12-04T17:29",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam thông báo Nghị quyết HĐQT về việc thay đổi địa điểm Phòng GD Bình Lục như sau:",
+   "excerpt_origin": "hose"
+  },
+  {
+   "id": "rel-15aa8a26b42f",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank bổ nhiệm ông Ngô Đức Thắng làm Phó Tổng Giám đốc",
+   "url": "https://www.vietnam.vn/lpbank-bo-nhiem-ong-ngo-duc-thang-lam-pho-tong-giam-doc",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-04T17:11+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank công bố quyết định bổ nhiệm ông Ngô Đức Thắng giữ chức vụ Phó Tổng Giám đốc kể từ ngày 04/12/2026. Việc bổ nhiệm góp phần kiện toàn đội ngũ lãnh đạo cấp cao, tăng cường năng lực quản trị, điều hành, đáp ứng yêu cầu phát triển của Ngân hàng trong giai đoạn mới.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQXzZBX0RyMHRBd3VNdXM5eWdKUXFHbnZtLVdudk1SdlRfRVg2VEpsMzJ0c2tCQ2doOThESTNISWxqOVE3dW1HbzlWekp6VzU5VHVoWE5EajlFRTh5b3ZjcU9ubkVXdVlVdDlqdDhHUXBVSHliMUdRXzVYamoyaUZzeDNIQUI?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-b7698f73a900",
    "party": "LPB",
@@ -39012,35 +39045,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-742ba2e61b70",
-   "party": "LPB",
+   "id": "rel-8818ee26a576",
+   "party": "STB",
    "kind": "news",
-   "title": "LPBank Ninh Bình thắng dễ Geleximco Hưng Yên 3-0, chờ trận tranh hạng 5-6 giải nữ quốc gia",
-   "url": "https://webthethao.vn/bai-viet/lpbank-ninh-binh-thang-geleximco-hung-yen-3-0-tran-quyet-dinh-tru-hang-ART-208887",
-   "source": "webthethao.vn",
-   "source_name": "Webthethao",
-   "published": "2026-10-24T14:30+07:00",
+   "title": "Ngày 4/12, gửi dưới 300 triệu đồng kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+   "url": "https://cafef.vn/ngay-4-12-gui-duoi-300-trieu-dong-ky-han-6-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261204165804376.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-04T16:56+07:00",
    "date_precision": "minute",
-   "excerpt": "LPBank Ninh Bình thắng 3-0 trước Geleximco Hưng Yên với cả ba set cùng tỷ số 25-17 tại giải bóng chuyền nữ vô địch quốc gia 2026, để thầy trò HLV Trần Văn Giáp phải bước vào trận quyết định suất trụ hạng.",
+   "excerpt": "Lãi suất tiết kiệm kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB dao động từ 4% đến 6,6%/năm. Với khoản tiền gửi 200 triệu đồng, khách hàng có thể nhận được từ 4 triệu đến 6,6 triệu đồng tiền lãi khi đáo hạn, tùy ngân hàng và hình thức gửi tiết kiệm.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV1VxLVo3SmVTRVFfOUtJeDdkWWxvMnEzWExuQ3cxMmVOLVM1eUtJc0h5dnRJTGM1Uk5SdHJodXRkQ1NqUVBSNTI5QkJMZ2FhcVpKQUZzdGNXTWdDM29JeWctWjNqMGJGQV9ralRFX0ZPOUhzcmRFN3dhMmRhck5oT21GQUZ3VUtuRmsybXppYk5FcUJDQ1FSS01SaFAtazJFYmwzNHJ5T05SMGY4NmhITW5B?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-bba7e32220bf",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank Ninh Bình thắng áp đảo Geleximco Hưng Yên để giành vé tranh hạng 5 giải bóng chuyền VĐQG",
-   "url": "https://thethaovanhoa.vn/lpbank-ninh-binh-thang-ap-dao-geleximco-hung-yen-de-gianh-ve-tranh-hang-5-giai-bong-chuyen-vdqg-2026102414181015.htm",
-   "source": "thethaovanhoa.vn",
-   "source_name": "thethaovanhoa.vn",
-   "published": "2026-10-24T14:28+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank Ninh Bình thể hiện sức mạnh vượt trội khi đánh bại Geleximco Hưng Yên với tỷ số 3-0 tại Giải bóng chuyền nữ vô địch quốc gia 2026. Chiến thắng thuyết phục giúp đội bóng cố đô giành quyền vào trận tranh hạng 5-6",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZGxMLURGUHY5SUVuSnQ5SEVIQUVnMnJkS0gxeE52bEpkLTJRdEhuMktLbVZ4NEpmX2NmQXJJMW5oZU9wVUdDbmQwNzFrT21RRXhfWEJRaU9POVJJOGVUc1A3dHZLMnJhRnlBYlVfekJiS2Jwa1dWUUlTT3ZNSkxGbnRIYlVTOXkyRE9HN3FFRlQzakVwMThsMlRmN3dhRndTTWRuSG5RS1o2U2hldzNHeHBMT01OZnI4NDc4eURTSzFENTBIZ1B5UkFpbU9GRWVOTW41R09ud0g?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQX09WeEhqTVpwMXU2bWlsM0w1S0h4TU9CVFNyTFUzdlMtd2ZxSEtLSno3WGlCMFBWTVl0b2dmS2l0ekFKQl8ydTVydEZCVVhINldvZTcxNUxjNUhpSl9ZOTlSZngxTFZhTUh1Yl83OVpwWUZibjQ2TG5qVUN4VjVvcVdPSm50TEIxTnAxVnJCT2VKSTN1TV91aDA3VkMzSTJFUTd2MHFQQkc4WWp0RTlPZFhlcXU4cUd4ZnppLTJDaERXMm9WVmxVV1gtYVl5VVkxVW52c0FSNEtoMUtQeHlSYk5YYUpOOVZDSUNoY0RIUEJ3em05N1ZiR1JlSzV0a0xB?oc=5",
    "meta_tried": true
   },
   {
@@ -39209,15 +39226,17 @@
    "party": "STB",
    "kind": "news",
    "title": "Vòng 10 SACOMBANK V.League 2-2026/27: Hấp dẫn cả hai đầu bảng xếp hạng!",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQREFJOG00TjdqYTNyVGFYRENfUUstWkRCWGJPenQ4aGtOLWRGUjFSWEhlZ0hGY1h4c052VUlfdWpaY0NmMk9lYU53eHV1bUVrRTFGOWIzN25iWTMtS3IybGR5c090VzlLaDd4a0daM2Y1TlM0X1ozekxSaG0zdWR3aVJvendOSFl3WERINHl5anZSVVkwLVFPZg?oc=5",
+   "url": "https://www.vff.org.vn/vong-10-sacombank-v-league-2-2026-27-hap-dan-ca-hai-dau-bang-xep-hang/",
    "source": "vff.org.vn",
    "source_name": "VFF",
    "published": "2026-12-03T07:47+07:00",
    "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
+   "excerpt": "Liên đoàn Bóng đá Việt Nam",
+   "excerpt_origin": "meta",
    "via": "google",
-   "decode_failed": 1
+   "decode_failed": 1,
+   "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQREFJOG00TjdqYTNyVGFYRENfUUstWkRCWGJPenQ4aGtOLWRGUjFSWEhlZ0hGY1h4c052VUlfdWpaY0NmMk9lYU53eHV1bUVrRTFGOWIzN25iWTMtS3IybGR5c090VzlLaDd4a0daM2Y1TlM0X1ozekxSaG0zdWR3aVJvendOSFl3WERINHl5anZSVVkwLVFPZg?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-2facfbc11796",
@@ -43010,37 +43029,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVdUMWFzZU1MRVlfMmt0MVVVY1RqQlg4TFlDV0pUWEktbzg0aURzZVZCQTRJX3B6S3Vmd1V3WkhqQXJPa2w2aWptRjN5R3M3b3JKMXpBMHprcVE3Y1hPZk0wS24xSm9PV0F2d0JFazZIcDFpdm1YX09ILUZYbHpoenZnWG8weWN6MHNsNGFxemdKanlxMzVNSW5nZVFELVJSRGRHSG94Qm5ad0ZU?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-9bc83bc907dd",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank bổ nhiệm Quyền Tổng Giám đốc mới",
-   "url": "https://24hmoney.vn/news/sacombank-bo-nhiem-quyen-tong-giam-doc-moi-c2a2853218.html",
-   "source": "24hmoney.vn",
-   "source_name": "24HMoney",
-   "published": "2026-11-02T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng TMCP Sài Gòn Tài Lộc (Sacombank - Mã: STB) vừa chính thức công bố quyết định thay đổi nhân sự cấp cao trong Ban điều hành.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSjRSa3pPX0o2QlJyQTYtLTJfNUNxdGF6ZU92cndLa0J1YXlqU0JkRmgzYWNETVFyZVdmTnBETzVqWWFXd3hZclhPalU4d2xWWkMyLW9XYVBQNnVJOVBhVnBfeF9NR2FiMkZ4bHJOUVZrWjU2UHR0X1VtbUVMc0JkUGRackdNOEFFQkJz?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-5e2bf9be1c04",
-   "party": "SCEX",
-   "kind": "news",
-   "title": "SACOMBANK - SCEX hợp tác, tiên phong kết nối ngân hàng với hệ sinh thái tài sản số",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd1Vib1VrTWhLWXozUEk2ck1FYjJfUkdmWENMTEFpNE1jSFJyeU9FemJPbXc1TWlmU09MU1NHNk5HQk9nei1vT1BPTkJfOVU3bzRSdDktUkJCSlRIZWtRZU5JaTVuaXJHUEtXM203V0dlVWwzLURFMXVhLVgta0d5Z28tTC1udkx0WUZyaVIxeHZ2MGFCeEQ0M0gwaGdSa1BScHZ3TjJObkZ0UWVBTEZnUzRXYXBZV2pyTVE?oc=5",
-   "source": "amp.baodautu.vn",
-   "source_name": "Baodautu.vn",
-   "published": "2026-12-04T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
   },
   {
    "id": "rel-d3998632458b",
