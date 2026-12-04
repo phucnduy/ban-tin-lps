@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T10:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T11:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 10:30:22]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-04 11:00:21]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1630,7 +1630,12 @@
    "https://cafef.vn/gia-vang-hom-nay-4-12-tang-tro-lai-muc-cao-nhat-2-tuan-18826120410105371.chn": "2026-12-04",
    "https://cafef.vn/shark-binh-shark-thuy-dinh-lao-ly-phap-luat-nghiem-khac-sao-van-co-nhieu-vu-lua-dao-hang-nghin-ty-dong-18826120408363664.chn": "2026-12-04",
    "https://cafef.vn/hdbank-tiep-tuc-dan-dau-ve-quan-tri-cong-ty-theo-chuan-asean-khang-dinh-uy-tin-tren-thi-truong-von-quoc-te-188261204100500649.chn": "2026-12-04",
-   "http://vietstock.vn/2026/12/nhung-dot-san-von-ty-usd-cuoi-nam-2026-830-1520685.htm": "2026-12-04"
+   "http://vietstock.vn/2026/12/nhung-dot-san-von-ty-usd-cuoi-nam-2026-830-1520685.htm": "2026-12-04",
+   "https://cafef.vn/loat-quy-lon-do-tien-mua-vang-khi-gia-dao-chieu-188261204104228632.chn": "2026-12-04",
+   "https://cafef.vn/sieu-thi-bo-ho-nam-nao-nay-la-khach-san-the-theodore-hanoi-188261203094435676.chn": "2026-12-04",
+   "https://cafef.vn/ty-phu-pham-nhat-vuong-dung-tau-luon-lat-90-do-dau-tien-viet-nam-tren-dao-hon-tre-cao-487-m-904-m-duong-ray-lao-94-km-h-la-chiec-thu-4-tren-the-gioi-thuoc-dong-the-he-moi-cua-hang-ha-lan-18826120410332965.chn": "2026-12-04",
+   "https://cafef.vn/hai-co-phieu-ngan-hang-tang-30-50-trong-thoi-gian-rat-ngan-188261204102454204.chn": "2026-12-04",
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-412-thi-truong-giang-co-sac-do-van-chiem-uu-the-post402623.html": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6710,7 +6715,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6729,7 +6734,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6748,7 +6753,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6767,7 +6772,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6786,7 +6791,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6805,7 +6810,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6824,7 +6829,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28579,7 +28584,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33913,7 +33918,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33943,7 +33948,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33974,7 +33979,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34012,7 +34017,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34050,7 +34055,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34088,7 +34093,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34148,7 +34153,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34209,7 +34214,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34285,7 +34290,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34361,7 +34366,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34405,7 +34410,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34443,7 +34448,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T10:30+07:00",
+   "checked": "2026-12-04T11:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -38950,6 +38955,38 @@
    "meta_tried": true
   },
   {
+   "id": "rel-c3e359fcb20e",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK và SCEX hợp tác toàn diện, tiên phong kết nối ngân hàng với hệ sinh thái tài sản số",
+   "url": "https://doanhnhantrevietnam.vn/sacombank-va-scex-hop-tac-toan-dien-tien-phong-ket-noi-ngan-hang-voi-he-sinh-thai-tai-san-so-d30450.html",
+   "source": "doanhnhantrevietnam.vn",
+   "source_name": "Tạp chí Doanh nhân trẻ",
+   "published": "2026-12-04T10:52+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 04/12/2026, Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) và Công ty Cổ phần Sàn giao dịch tài sản mã hóa Sacom (SCEX) ký kết thỏa thuận hợp tác toàn diện, đón đầu xu hướng hội tụ giữa tài chính truyền thống và tài sản số tại Việt Nam.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN29uR2lPSThFTnl2UTJrNENhNmt6elhONjlqdnVfSlNxdGtPU2xhS0dfeUpxdHl4VXd0Uy13UHpIbkl1U1JNVFExVzl5SkhxVTZwQUhaNGFYOXE3d2Jxc096OEtGQTcyTGZJNkFsSERyU1dlV1kzTjFDRG9sMWN3R2RjdmhPc3RobklaMDF1cXloQWU1UW04TmpqZUMzUWhJaGpFcmlMOEYtbHNZWjNrUzBRZk9uVDJtQVVKTXZzeUtFM3o3M2JHM0c1M0RrMkhP?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-00fb44beae73",
+   "party": "STB",
+   "kind": "news",
+   "title": "Giá bạc ngày 4/12 tại DOJI, Ancarat, Bảo Tín Mạnh Hải, Sacombank: Tiếp đà tăng",
+   "url": "https://markettimes.vn/gia-bac-ngay-4-12-tai-doji-ancarat-bao-tin-manh-hai-sacombank-tiep-da-tang-135187.html",
+   "source": "markettimes.vn",
+   "source_name": "Tạp chí Nhịp sống thị trường",
+   "published": "2026-12-04T09:51+07:00",
+   "date_precision": "minute",
+   "excerpt": "Giá bạc trong nước nối dài nhịp hồi phục.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdm9QOUJ1TGJVSVFzdWtNQkZjYjU3RVRkdGpXWGtBMjVpZ3BQYTAza0ItUF9vYUppV25pbm1OTnBnTzFEUXlJbEdzZHZuaFVLSnN1c0kwMHR6c3hRTy00U2MwQzVXOVZDNUpXbktmNUZLbE5JenEtdWpDVDFJT2pXcHFTVWNRMlhDcktRNGJpSTdEV3VqT3pOWmlNbWUzc244MzM3ZTBvSktsN2JsUkE?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-0d80035ab6f4",
    "party": "STB",
    "kind": "news",
@@ -42900,38 +42937,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWW8zb1RWTVFzVjR0ODFPbGpTU0VwTUotN0V3U2djOHpac3JtLVdNbzJGUzViNW5DTDZMaDV6Wmd6VXhMZFZQdUMybVJyRkhDSHpyNFd2aVRfdTdZU08wYWNnRkNzTFpXcXlmVWh1TWt3aHRfUmdseFhGZl9HVUJUNWdNSGNkUzEwQ2xJNXYteVg1TUVqLW1iQ2VRUXgyVWI4eGZZamVnMU9MR281b25SUGlBZzB2ai1wdG5DRHlLVm91U1Z1aFRhYUNGM2lXNk0ycGc?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-944c84c198d0",
-   "party": "STB",
-   "kind": "news",
-   "title": "7,000 MagSafe wallets and the strategy to integrate Sacombank into the consumer habits of Starbucks customers.",
-   "url": "https://www.vietnam.vn/en/7-000-chiec-vi-magsafe-va-chien-luoc-dua-sacombank-vao-thoi-quen-tieu-dung-cua-khach-hang-starbucks",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-02T14:53+07:00",
-   "date_precision": "minute",
-   "excerpt": "Instead of opting for direct price reductions, Sacombank, along with Starbucks and Visa, is launching a remarkable marketing campaign through 7,000 MagSafe wallets. Behind this small gift lies a strategy of integrating banking payment services into daily consumer habits, where brand value is built from seemingly small transactions.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVGZySHpJU1BNZlN1ckxWYU9lZzBmRWxlcTBOWUFzc1VzRjRPZFRiUHlYeGF3M3Y0RzBqV0dyWjlfUW1SbVZRa3dYX05STTBBdWF4N2xkNE83TjlXWTBuZU9mSVNfZXRCdWN4MnFzMWpxS1cxS0tFNTVPOVdMaVpEWk1NTm5YU0txUWQ0ZGpfV0FFYVN0TDA2TGUxajJHN2w1cmhhS0pnZ2pOb0JLRTVvRmFnSHFJeVNxMG9DZnNDUGpXM2c?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-03978ef9e51a",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sóng lớn tại Sacombank: Ông Dương Công Minh trở lại làm người đại diện theo pháp luật",
-   "url": "https://24hmoney.vn/news/song-lon-tai-sacombank-ong-duong-cong-minh-tro-lai-lam-nguoi-dai-dien-theo-phap-luat-c2a2853255.html",
-   "source": "24hmoney.vn",
-   "source_name": "24HMoney",
-   "published": "2026-11-02T14:36+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ông Dương Công Minh, Chủ tịch HĐQT Sacombank, sẽ chính thức trở thành người đại diện theo pháp luật từ 2/11/2026, lần thứ hai trong năm sau các thay đổi trong cơ cấu lãnh đạo.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRG5CZHVERWxObk5jdllNQldHUTlOTnpHVDdJMUhsMTJ6Ykl4WVBvcEg3SjFiMUswaFB6eFNTQUc3dHlXc1Z1RHcxc1VDT3ZzblVVU3V5X1dmVHNHY184N1AySlA1VE80aWdRZlVibmc1NUE5NGVFMTF3UGZvelpDSmV4eXhUdVg3WmNvc0o0ckhmRTBGRGNJbTRXSzFsREZGZ1hsQTJwVVFXQWZiX3JXeDBqd1ZDWk13ZTJKQS1FNDlVaGM?oc=5",
    "meta_tried": true
   },
   {
