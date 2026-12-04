@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T14:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T14:30+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 1 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 14:00:23]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-04 14:30:20]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1660,7 +1660,8 @@
    "https://cafef.vn/thanh-vien-doc-lap-hdqt-eximbank-bill-chua-niem-tin-cua-nguoi-gui-tien-bat-dau-tu-quan-tri-188261204101327143.chn": "2026-12-04",
    "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-0412-ap-luc-ban-van-hien-huu-585-1520769.htm": "2026-12-04",
    "https://vneconomy.vn/warren-buffett-de-lai-bai-toan-trao-tang-khoi-tai-san-158-ty-usd.htm": "2026-12-04",
-   "https://vneconomy.vn/truoc-them-cuoc-hop-fed-usd-tang-mot-mach-6-phien-len-cao-nhat-21-thang.htm": "2026-12-04"
+   "https://vneconomy.vn/truoc-them-cuoc-hop-fed-usd-tang-mot-mach-6-phien-len-cao-nhat-21-thang.htm": "2026-12-04",
+   "https://cafef.vn/shark-binh-dung-4-cong-ty-ma-nhan-655-ty-dong-co-tuc-tron-thue-hon-327-ty-dong-188261204135406551.chn": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6740,7 +6741,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6759,7 +6760,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6778,7 +6779,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6797,7 +6798,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6816,7 +6817,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6835,7 +6836,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6854,7 +6855,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28609,7 +28610,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33943,7 +33944,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33973,7 +33974,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34004,7 +34005,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34042,7 +34043,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34080,7 +34081,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34118,7 +34119,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34178,7 +34179,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34239,7 +34240,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34315,7 +34316,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34391,7 +34392,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34435,7 +34436,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34473,7 +34474,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T14:00+07:00",
+   "checked": "2026-12-04T14:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35006,6 +35007,21 @@
     {
      "label": "20261201 - LPS - Quyet dinh xu phat hanh chinh thue_signed.pdf",
      "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2518375/20261201%20-%20LPS%20-%20Quyet%20dinh%20xu%20phat%20hanh%20chinh%20thue_signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hose-2518969",
+   "hose_id": 2518969,
+   "title": "Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng",
+   "type": "Tin tổ chức niêm yết",
+   "posted": "2026-12-04T14:24",
+   "summary": "Công ty Cổ phần Chứng khoán LPS công bố Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng như sau:",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2518969",
+   "files": [
+    {
+     "label": "20261203 - LPS - GCN 781 dang ky chao ban TPRCC_signed.pdf",
+     "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2518969/20261203%20-%20LPS%20-%20GCN%20781%20dang%20ky%20chao%20ban%20TPRCC_signed.pdf"
     }
    ]
   }
@@ -38980,6 +38996,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-2816311e35c5",
+   "party": "STB",
+   "kind": "news",
+   "title": "Sacombank hợp tác với SCEX để đưa dịch vụ tài sản mã hóa lên ứng dụng ngân hàng",
+   "url": "https://bbw.vn/sacombank-hop-tac-voi-scex-de-dua-dich-vu-tai-san-ma-hoa-len-ung-dung-ngan-hang-62006.html",
+   "source": "bbw.vn",
+   "source_name": "Bloomberg Businessweek Vietnam",
+   "published": "2026-12-04T14:06+07:00",
+   "date_precision": "minute",
+   "excerpt": "Hai bên nghiên cứu cho phép khách hàng mở tài khoản SCEX từ Sacombank Pay và kết nối tài khoản ngân hàng để nạp tiền.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3RDSFRNc205T1JDdUFiZDdZWklXMEk4UkZ1UExuOVdQRTktZG9WbGhwUGZoSFBtUmFPbGxoemVSSDQzb1RsRTdIWS16aUdBSEdHcjhLX0pYV05nS1FWRGFkT0wyZlJtU0RxY2w0c0JKbUhMRHdEd0tMdmgyc0dHNWI5ZjdGdzFvdURwNmxnUXE4cTZORDY5OWE0Q3N3NnhKMmQ0dWtFR0s?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-436c26ad8ce7",
    "party": "STB",
    "kind": "news",
@@ -42946,22 +42978,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tOG5KOFoxYUtJRll0Qkw2RHh4QVVGZFlPcWtCTloybEJHZG1EQVV1cmZNU0RJb0pmdGtMaE9hZnR3SmFYU256MmFNNGNqTU9GbVgyYVhZc3BNZnRtSnNpSV9OUDdwYWVCd0wzY0xJYw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-177a9ed07e22",
-   "party": "STB",
-   "kind": "news",
-   "title": "Ông Dương Công Minh làm người đại diện theo pháp luật của SACOMBANK",
-   "url": "https://cafef.vn/ong-duong-cong-minh-lam-nguoi-dai-dien-theo-phap-luat-cua-sacombank-18826110213454454.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-02T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "SACOMBANK vừa có loạt thay đổi nhân sự cấp cao, trong đó Chủ tịch HĐQT Dương Công Minh kiêm thêm vai trò người đại diện theo pháp luật, còn ghế điều hành được giao cho một nữ Phó Tổng giám đốc.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYUU0N1kyZXF4LWN6Zzc0bHE5YUtxUXVsbEtjYzRLcWs0RGFkb0p4Z0tKZXAxMk5YNXRuYlJtbnNDTWJFQl9IbGNlbUNTMmZIam43WkgyX3JON3F5Q244UmJsR1AtMUhpLWdmVEE3QXgyT1FzOU5JdFF0RV8xY05tcHo3Ylc4OURMVnlrNnk2Y2lyMVhiOHk4UFZUNXNFT3NNMThWVEtDTWI4UQ?oc=5",
    "meta_tried": true
   },
   {
