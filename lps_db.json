@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T15:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T15:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 15:00:22]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-04 15:30:31]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1664,7 +1664,21 @@
    "https://cafef.vn/shark-binh-dung-4-cong-ty-ma-nhan-655-ty-dong-co-tuc-tron-thue-hon-327-ty-dong-188261204135406551.chn": "2026-12-04",
    "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-4-12-bat-ngo-quay-dau-18826120323500751.chn": "2026-12-04",
    "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0412-lui-ve-duoi-moc-tham-chieu-thi-truong-phan-hoa-ro-net-1636-1520725.htm": "2026-12-04",
-   "https://vneconomy.vn/la-chan-bao-mat-lung-lay-khien-noi-lo-lan-toa-khap-nganh-tien-so.htm": "2026-12-04"
+   "https://vneconomy.vn/la-chan-bao-mat-lung-lay-khien-noi-lo-lan-toa-khap-nganh-tien-so.htm": "2026-12-04",
+   "https://cafef.vn/dieu-tra-vien-giai-dap-ve-dong-tien-lua-dao-ma-shark-thuy-va-dong-pham-da-su-dung-188261204151501882.chn": "2026-12-04",
+   "https://cafef.vn/muon-co-co-che-dac-thu-cong-ty-cua-ty-phu-nguyen-thi-phuong-thao-bao-cao-ve-tuyen-metro-204-ngan-ty-dong-chay-xuyen-21-xa-phuong-188261204142411737.chn": "2026-12-04",
+   "https://cafef.vn/dia-oc-hoang-quan-mien-nhiem-giam-doc-tai-chinh-188261204151824593.chn": "2026-12-04",
+   "https://cafef.vn/tap-doan-bao-viet-chua-dung-het-1950-ty-dong-von-huy-dong-tu-chao-ban-co-phieu-nam-2019-188261204151751343.chn": "2026-12-04",
+   "https://cafef.vn/tiem-luc-doanh-nghiep-tu-nhan-dau-tien-cua-viet-nam-duoc-cap-phep-dau-tu-cap-quang-bien-188261204151714854.chn": "2026-12-04",
+   "https://cafef.vn/gia-vang-tang-manh-sjc-len-1375-trieu-dong-luong-188261204151349102.chn": "2026-12-04",
+   "https://cafef.vn/ca-phien-dieu-tran-cuoi-o-len-jensen-huang-bi-che-gieu-la-gia-vo-ngay-tho-vi-lien-tuc-noi-khong-biet-khong-nho-188261204151055729.chn": "2026-12-04",
+   "https://cafef.vn/chu-tich-intimex-group-tung-lo-phai-vao-trai-giam-vi-kinh-doanh-ca-phe-nay-nong-dan-co-the-mua-o-to-xay-biet-thu-188261204150946573.chn": "2026-12-04",
+   "https://cafef.vn/cuu-nhan-vien-nvidia-toi-da-lam-viec-cung-jensen-huang-suot-21-nam-ong-ay-xung-dang-co-co-hoi-thu-hai-188261204150819443.chn": "2026-12-04",
+   "https://cafef.vn/co-phieu-ho-fpt-bat-ngo-noi-song-chu-nha-thuoc-long-chau-tang-kich-tran-fpt-duoc-ky-vong-tai-sinh-voi-muc-tang-hon-72-188261204151710124.chn": "2026-12-04",
+   "https://cafef.vn/viet-nam-vua-ha-thuy-sieu-tau-phuc-vu-mach-mau-internet-toan-cau-mang-6500-tan-cap-quang-co-co-may-dao-ranh-duoi-day-dai-duong-188261204143914128.chn": "2026-12-04",
+   "http://vietstock.vn/2026/12/tap-doan-bao-viet-con-1950-ty-von-huy-dong-tu-nam-2019-chua-su-dung-het-3113-1520773.htm": "2026-12-04",
+   "https://vneconomy.vn/nha-dau-tu-ca-nhan-van-mo-281000-tai-khoan-chung-khoan-trong-thang-11.htm": "2026-12-04",
+   "https://vneconomy.vn/khoi-ngoai-mua-rong-blue-chips-phuc-hoi-giup-vn-index-dao-chieu-thanh-cong.htm": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6744,7 +6758,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6763,7 +6777,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6782,7 +6796,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6801,7 +6815,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6820,7 +6834,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6839,7 +6853,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6858,7 +6872,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28613,7 +28627,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33947,7 +33961,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33977,7 +33991,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34008,7 +34022,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34046,7 +34060,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34084,7 +34098,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34122,7 +34136,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34182,7 +34196,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34243,7 +34257,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34319,7 +34333,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34395,7 +34409,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34439,7 +34453,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34477,7 +34491,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T15:00+07:00",
+   "checked": "2026-12-04T15:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35030,6 +35044,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-b7698f73a900",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Lịch thi đấu và trực tiếp vòng 10 LPBank V.League 1 - 2026/27: Tâm điểm Ninh Bình đối đầu Công An Hà Nội",
+   "url": "https://vtv.vn/lich-thi-dau-va-truc-tiep-vong-10-lpbank-vleague-1-2026-27-tam-diem-ninh-binh-doi-dau-cong-an-ha-noi-100261204093206625.htm",
+   "source": "vtv.vn",
+   "source_name": "VTV.vn",
+   "published": "2026-12-04T15:21+07:00",
+   "date_precision": "minute",
+   "excerpt": "VTV.vn - Vòng 10 LPBank V.League 1 - 2026/27 diễn ra từ ngày 04/12 đến ngày 07/12 với tâm điểm là cuộc so tài giữa CLB Ninh Bình và CLB Công An Hà Nội.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc29iMjhWd2FMYjJaeVVlc2pyZ1pDMFFOVDRMRjNqNEZ2OFR3b0JCRkNmVzl4NFNCNEtRNFRERms0X00xMVNQQ0s1MlRKUDRBaTIxdW04MWR6cHhqY0xNZkhxcmxkRXRSWlZaOXpLcVZWTDFMSmk5OWFoZ1gtMnotWk13RFNSbUwtdzY4Q29NbkhaNHhuSjltcW1lUmxXU1VCU0JIalFCMTBiVVF4MUtueDRSODlUaHNhV1J5RjBpVHhDWndwM3FZMENKREUyWlpsRHY0aA?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-fd0486aba334",
    "party": "LPB",
@@ -38980,22 +39010,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZGxMLURGUHY5SUVuSnQ5SEVIQUVnMnJkS0gxeE52bEpkLTJRdEhuMktLbVZ4NEpmX2NmQXJJMW5oZU9wVUdDbmQwNzFrT21RRXhfWEJRaU9POVJJOGVUc1A3dHZLMnJhRnlBYlVfekJiS2Jwa1dWUUlTT3ZNSkxGbnRIYlVTOXkyRE9HN3FFRlQzakVwMThsMlRmN3dhRndTTWRuSG5RS1o2U2hldzNHeHBMT01OZnI4NDc4eURTSzFENTBIZ1B5UkFpbU9GRWVOTW41R09ud0g?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-00c5f431ed21",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank phát cảnh báo khẩn",
-   "url": "https://kenh14.vn/lpbank-phat-canh-bao-khan-215261024134958049.chn",
-   "source": "kenh14.vn",
-   "source_name": "Kenh14.vn",
-   "published": "2026-10-24T13:49+07:00",
-   "date_precision": "minute",
-   "excerpt": "Các đối tượng lừa đảo giả mạo thông báo phạt nguội vi phạm giao thông, dụ người dân truy cập đường link và cung cấp thông tin ngân hàng để chiếm đoạt tài sản.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YS1BucmFYY2ZCTXlDOTBrbmtkUlFzRG53YWU3N2RUT25QZ0g5WU9QN2Z4Snk4Z083Y2dLeXhvQUdrVVpxZHJqdVdmMTRTUWo5SkVUV25SMDBqODd1OXpsR1dodHRCaGpHWl85V1hoVG1MLURJ?oc=5",
    "meta_tried": true
   },
   {
