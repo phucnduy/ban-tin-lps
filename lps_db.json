@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-04T13:00+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-04T13:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-04 13:00:19]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-04 13:30:23]   ! 20/20 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-04",
   "rss_body_checked": {
@@ -1646,7 +1646,9 @@
    "https://www.tinnhanhchungkhoan.vn/ngan-hang-nha-nuoc-bom-rong-152200-ty-dong-thi-truong-chung-khoan-lieu-co-huong-loi-post402619.html": "2026-12-04",
    "https://www.tinnhanhchungkhoan.vn/chung-khoan-thang-12-khong-nen-dat-cuoc-vao-hieu-ung-cuoi-nam-post402622.html": "2026-12-04",
    "https://cafef.vn/nong-ngan-hang-nha-nuoc-hoan-doi-thanh-cong-2-ty-usd-bom-gan-50000-ty-dong-ra-thi-truong-trong-ngay-4-12-188261204124857997.chn": "2026-12-04",
-   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0410-ap-luc-ban-khien-da-tang-thu-hep-nhom-cong-nghe-tiep-tuc-but-pha-1636-1520725.htm": "2026-12-04"
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0410-ap-luc-ban-khien-da-tang-thu-hep-nhom-cong-nghe-tiep-tuc-but-pha-1636-1520725.htm": "2026-12-04",
+   "https://cafef.vn/ong-dang-le-nguyen-vu-chia-se-voi-cac-doanh-nhan-dung-tu-coi-minh-yeu-kem-hang-hoa-van-hoa-viet-nam-phai-den-duoc-new-york-london-bac-kinh-tokyo-188261204113828251.chn": "2026-12-04",
+   "https://www.tinnhanhchungkhoan.vn/co-tuc-tien-mat-hap-dan-nha-dau-tu-post402331.html": "2026-12-04"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6726,7 +6728,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6745,7 +6747,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6764,7 +6766,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6783,7 +6785,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -6802,7 +6804,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "477dc3889c010a64",
@@ -6821,7 +6823,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "172e9addc1334fc4",
@@ -6840,7 +6842,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "4517519d1836277f",
@@ -28595,7 +28597,7 @@
    ],
    "section": "ttc",
    "first_seen": "2026-10-25T08:02+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "d9b9157d1b7b1bf0",
     "body": "cc10162ca600e032",
@@ -33929,7 +33931,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -33959,7 +33961,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -33990,7 +33992,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34028,7 +34030,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34066,7 +34068,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34104,7 +34106,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34164,7 +34166,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34225,7 +34227,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34301,7 +34303,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34377,7 +34379,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34421,7 +34423,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34459,7 +34461,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-04T13:00+07:00",
+   "checked": "2026-12-04T13:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35075,6 +35077,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1NMeHVHdG5YbVNSZVB3UUx6ZGdmY1JxM3FYcElmTUhobnpQZ3JoaGpjWHZiUXBTUzBYcTViV0llT1k5QmdDb1cyaWxCcHNyTGtSbXN1Q05tOGI0a1ZuM2V0TmpjaGRJajdqYnVxeXVCdjJCRzVmeXpPcUtISXl0U0M3T0FydWNfQUJCUWI3WnZuNER1SEtNcTJhZ3ZtdlEtVDU2ZWlwNVRZUDQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-cf162587aba4",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Hành trình đưa LPBank trở thành Thương hiệu truyền cảm hứng tại APEA 2026",
+   "url": "https://baoxaydung.vn/hanh-trinh-dua-lpbank-tro-thanh-thuong-hieu-truyen-cam-hung-tai-apea-2026-192261202135320103.htm",
+   "source": "baoxaydung.vn",
+   "source_name": "Báo Xây dựng",
+   "published": "2026-12-03T18:29+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng TMCP Lộc Phát (LPBank) vừa được vinh danh Thương hiệu truyền cảm hứng tại Giải thưởng Doanh nghiệp Châu Á – Thái Bình Dương (APEA) 2026, ghi nhận hành trình tái định vị thương hiệu, đổi mới sản phẩm, nâng cao trải nghiệm khách hàng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdnBOS0kwVEU3cU1HLTNWR3NoYmUweklkX0h2eVhWM3FHOHdLQzVxZzVPLXJZSXlraTNlRVJKSjNncUhYbk1odXRxZHJLZGthVURSLWJ2UmhlcVlLQlNiczhZeTlvZGdueDhzNHFYLVBiU3JlRUY0LWxFc2o5aU9mUHJtU1BVQnNQcm1lLTFGY1Z5YmVnWmh2UUlPTDkyNUdLTC02S2ZlcjFkNFdmM0RFRG1NY28wdTZOeWc?oc=5",
    "meta_tried": true
   },
   {
@@ -38947,22 +38965,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YS1BucmFYY2ZCTXlDOTBrbmtkUlFzRG53YWU3N2RUT25QZ0g5WU9QN2Z4Snk4Z083Y2dLeXhvQUdrVVpxZHJqdVdmMTRTUWo5SkVUV25SMDBqODd1OXpsR1dodHRCaGpHWl85V1hoVG1MLURJ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-4b3b09339189",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Bầu Thụy tranh cử Chủ tịch VFF: Từ LPBank Ninh Bình đến tham vọng mới",
-   "url": "https://doanhnghiepkinhtexanh.vn/bau-thuy-tranh-cu-chu-tich-vff-tu-lpbank-ninh-binh-den-tham-vong-moi-a54952.html",
-   "source": "doanhnghiepkinhtexanh.vn",
-   "source_name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
-   "published": "2026-10-23T10:55+07:00",
-   "date_precision": "minute",
-   "excerpt": "Từng đầu tư vào Sài Gòn Xuân Thành và LPBank Ninh Bình, ông Nguyễn Đức Thụy (bầu Thụy) tranh cử Chủ tịch VFF khóa X, đánh dấu bước chuyển từ ông bầu câu lạc bộ đến tham vọng điều hành bóng đá Việt Nam.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbjhTd0duNjBUM04wdFZidjN6VXIwSEpieGd4ZGkwM0E4YmxYQ2pxUXd3R3VVNzBpbXRJOFNnVXZCOUdlUWhuWXVhZzY5a2RVUnhSSG42M0JLa05tZUtiNjBnOU1kRkdud2NRNFI5VjYyQUN1NnFpV1FxTHNSbFNFNjMtMGRmS1dMNE9SZEhzT2g2aFBQVjlIWHAwTUJlRi1jaFFtaklVVUNaTUY2M1FJSVREOA?oc=5",
    "meta_tried": true
   },
   {
