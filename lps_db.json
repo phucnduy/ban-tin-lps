@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-05T15:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-05T15:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-05 15:00:28]   ! 16/16 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-05 15:30:21]   ! 16/16 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-05",
   "rss_body_checked": {
@@ -1673,7 +1673,8 @@
    "https://www.tinnhanhchungkhoan.vn/dau-tu-vao-nhung-cau-chuyen-tai-sinh-cua-doanh-nghiep-post402267.html": "2026-12-05",
    "https://cafef.vn/lien-tuc-co-bien-dong-dic-corp-lam-an-ra-sao-188261205135437349.chn": "2026-12-05",
    "https://cafef.vn/tan-binh-cua-ty-phu-pham-nhat-vuong-gap-doi-thu-hon-20-nam-kinh-nghiem-lien-tiep-so-gang-gianh-loat-du-an-gan-65000-ty-dong-188261205144105325.chn": "2026-12-05",
-   "https://cafef.vn/ngay-5-12-gui-duoi-300-trieu-dong-ky-han-12-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261205145744723.chn": "2026-12-05"
+   "https://cafef.vn/ngay-5-12-gui-duoi-300-trieu-dong-ky-han-12-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261205145744723.chn": "2026-12-05",
+   "https://cafef.vn/ty-phu-nguyen-thi-phuong-thao-lam-dieu-chua-co-tien-le-suot-43-nam-nay-ky-them-thoa-thuan-1-trieu-usd-hang-trieu-nguoi-huong-loi-188261205145913371.chn": "2026-12-05"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6847,7 +6848,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6866,7 +6867,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6885,7 +6886,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6904,7 +6905,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -34050,7 +34051,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34080,7 +34081,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34111,7 +34112,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34149,7 +34150,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34187,7 +34188,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34225,7 +34226,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34285,7 +34286,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34346,7 +34347,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34422,7 +34423,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34498,7 +34499,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34542,7 +34543,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34580,7 +34581,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-05T15:00+07:00",
+   "checked": "2026-12-05T15:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39094,6 +39095,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-869070b6f556",
+   "party": "STB",
+   "kind": "news",
+   "title": "Ngày 5/12, gửi dưới 300 triệu đồng kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+   "url": "https://cafef.vn/ngay-5-12-gui-duoi-300-trieu-dong-ky-han-12-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261205145744723.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-05T14:56+07:00",
+   "date_precision": "minute",
+   "excerpt": "Lãi suất tiết kiệm kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB dao động từ 4,8% đến 6,8%/năm. Với khoản tiền gửi 200 triệu đồng, khách hàng có thể nhận được từ 9,6 triệu đến 13,6 triệu đồng tiền lãi khi đáo hạn, tùy ngân hàng và hình thức gửi tiết kiệm.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQ0tPaUpfQkxObWFsV2FUOGttbUl6TVRDbDFXNlFjOXRWS3EzZzJMbVJVV3FpblVrWkM3R04xeTdfamFtcFRLbEh6cFY2U2ZPS1dxNkxXeHNvMUNybVpVOFVWQ3A3STdPTzhzLTk1SWhQdWh2SENGeG5qT2ZZNnc1UzVvUVpEZHBpYmZPNTR3MXlFOHozU1NRYkE0ZnlLb3VJemtvNk5yN090dUZ2SUc4aTNUUVgtMEgzZ1JnV1Z3N2M3VTR4UUd0aEN0XzBpRjJEZGU5WE5WY296RlpsLUh5Y0ZFOHFFQVFmUm8td0lfdGZxd0V0LUptTFZDQTBNdERYcUE?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-a5003aec989a",
    "party": "STB",
    "kind": "news",
@@ -43046,22 +43063,6 @@
    "excerpt_origin": "",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdW5mQnRoSXNnUnFpREhoM2NmakpLTVYydENueXhud3F4N0F1UFZpUmtNckFCdl85cXVFQlQ3UjFGcnVwS0w0WmNzQWtaUGhnMmRVODFfdUQ0SEdtT3c5MVROX1ZxN180czNZczdRdi11VFgxcXVuS1c1VkFIVzJ6ZVVTT2k0Yk1abC15LVRqWQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-4fc1b5bdffb1",
-   "party": "STB",
-   "kind": "news",
-   "title": "Nữ thạc sỹ sinh năm 1983 làm quyền Tổng giám đốc Sacombank",
-   "url": "https://vietnamfinance.vn/nu-thac-sy-sinh-nam-1983-lam-quyen-tong-giam-doc-sacombank-d153077.html",
-   "source": "vietnamfinance.vn",
-   "source_name": "VietnamFinance",
-   "published": "2026-11-02T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "(VNF) - Bà Nguyễn Thị Kiều Anh (sinh năm 1983) được bổ nhiệm làm quyền Tổng giám đốc, phụ trách điều hành hoạt động của ngân hàng Sacombank từ ngày 2/11.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9zYUJsaXVacXVhOERseWRMX1FlZGx3NGtLbnFjSlRRMnhRTmJHOHU4QnFVSjFKUm9FM2dsRldfS1AwSnhZdldKeGFUWWQwdWRYS2QtazJkZXpIRVFYV0NhQjNkWTUzazMzVUw3WmlSeGpCczBMaXpaTFZRZC12TXhQZHQycGszWXF1N1ZGeEJDSE53eHBPSGszVmpPZw?oc=5",
    "meta_tried": true
   },
   {
