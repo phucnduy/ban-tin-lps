@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-06T00:05+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-06T05:06+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-06 00:02:59]   ! 769/770 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-06 05:05:34]   ! 13/13 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-06",
   "rss_body_checked": {
@@ -1629,7 +1629,16 @@
    "http://vietstock.vn/2026/12/nhom-ngan-hang-tiep-suc-giup-vn-index-ngung-roi-830-1521125.htm": "2026-12-05",
    "https://cafef.vn/ty-phu-pham-nhat-vuong-tai-tro-gan-40-ty-dong-nguoi-trong-3-nam-bat-tay-bo-khcn-tim-kiem-nhan-tai-viet-nam-tren-khap-the-gioi-188261205165843419.chn": "2026-12-05",
    "https://cafef.vn/lua-vay-tien-cua-ho-hang-de-dao-han-ngan-hang-chiem-doat-75-ty-dong-188261205215720859.chn": "2026-12-05",
-   "https://cafef.vn/ca-map-quy-mo-22000-ty-dong-thua-lo-thang-thu-3-lien-tiep-188261204225226931.chn": "2026-12-06"
+   "https://cafef.vn/ca-map-quy-mo-22000-ty-dong-thua-lo-thang-thu-3-lien-tiep-188261204225226931.chn": "2026-12-06",
+   "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn": "2026-12-06",
+   "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-7-11-12-co-tuc-tien-mat-cao-nhat-30-mot-ong-lon-chi-gan-1500-ty-dong-188261205124948252.chn": "2026-12-06",
+   "https://cafef.vn/8-thang-truoc-vinfast-con-chua-co-ke-hoach-xay-nha-may-nay-bo-truong-philippines-da-sang-viet-nam-sau-khi-he-lo-du-an-500-trieu-usd-18826120522264089.chn": "2026-12-06",
+   "https://cafef.vn/ty-phu-tran-dinh-long-hai-lan-dai-tu-day-chuyen-danieli-tai-dung-quat-lap-them-gia-can-thu-nam-nang-cong-suat-len-39-trieu-tan-nam-nay-thay-he-dan-huong-thuy-luc-sau-16-trieu-tan-thep-ra-lo-188261205220747336.chn": "2026-12-06",
+   "https://cafef.vn/sieu-du-thuyen-dac-biet-dai-119-m-3-ho-boi-va-san-dap-truc-thang-xuat-hien-tren-song-sai-gon-tung-duoc-ty-phu-nga-chi-gan-8000-ty-dong-de-che-tao-188261205180055812.chn": "2026-12-06",
+   "https://cafef.vn/quy-dau-tu-hon-2000-ty-cua-singapore-coi-viet-nam-la-thi-truong-trong-diem-cung-5-cong-ty-cong-nghe-y-te-bat-tay-mot-he-thong-phong-kham-tu-nhan-188261205172035653.chn": "2026-12-06",
+   "https://cafef.vn/cong-nghiep-quoc-phong-viet-nam-pho-dien-nang-luc-che-tao-hien-dai-hai-phao-6-nong-ban-5000-phat-phut-phao-tu-hanh-34-tan-va-to-hop-ten-lua-co-loa-188261205163650775.chn": "2026-12-06",
+   "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-6-12-tai-sjc-pnj-doji-bao-tin-minh-chau-va-phu-quy-188261205235429401.chn": "2026-12-06",
+   "https://cafef.vn/mot-co-phieu-ngan-hang-tang-hon-30-trong-tuan-qua-188261206002933063.chn": "2026-12-06"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6803,7 +6812,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -34006,7 +34015,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34036,7 +34045,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34067,7 +34076,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34105,7 +34114,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34143,7 +34152,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34181,7 +34190,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34241,7 +34250,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34302,7 +34311,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34378,7 +34387,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34454,7 +34463,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34498,7 +34507,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34536,7 +34545,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-06T00:02+07:00",
+   "checked": "2026-12-06T05:05+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39051,6 +39060,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-ac4498083420",
+   "party": "STB",
+   "kind": "news",
+   "title": "Tài khoản VietinBank, Agribank, VPBank, Sacombank, ACB,... có thể tự động trừ 3.000 - 200.000 đồng mỗi tháng trong trường hợp này",
+   "url": "https://cafef.vn/tai-khoan-vietinbank-agribank-vpbank-sacombank-acb-co-the-tu-dong-tru-3000-200000-dong-moi-thang-trong-truong-hop-nay-188261205234932737.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-06T01:05+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngoài tài khoản thanh toán thông thường, nhiều ngân hàng có tài khoản chung, gói combo, tài khoản cao cấp hay tài khoản dành cho người kinh doanh với mức phí riêng. Tùy loại tài khoản và số dư, khoản phí này có thể từ vài nghìn đến 200.000 đồng mỗi tháng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVmF6QnRzczNZMVpTcUNrclBJTUNUYTUtUkhNeUdSNmdKTkcyb3IyX2VxZlo0VlVFbl9zMzZZaDdaUTRjOTFOczlYVnBHUEQ5WGR2d2RiLUV2UWdGVGpUcUkxY0U4TnJrY1h3TERPQkJOOEdSdlhmdzZGMHdHVnpJMGF2MmNLRG4tUUlqT1ZjYUxwRDZjVlQzbXNYek1hU0pjY1NVWmV3UEM1UXg4SzZiSnNfcm5zSUZiTldZZTJVcHowV09xclNrZlNFQ0hkYTAwLUtFRExZQW1VRzg0WEdCVjQ3aDBfZUtrNGNhcU1B?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-ce18da6ddc18",
    "party": "STB",
    "kind": "news",
@@ -43020,18 +43045,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWTZmQTNqc2xmSFdYU1B1LUJESTNRaWgxZmFVWE1iZG5ybk81dXQyakFYSWRaMERqYmVaTEFLTjl2elhrNHpaSzFVV0lLNkUxSTJHOTdNeUFmMnZVTkhReE5NcXhrWjhDWTRLQW9JR0ZKc0ZaYWVPQkFGd05sMXhONTA0d1Y1cVNSSGRPWVM4YWlJY0o5ZnFNNHliRTFiUndUODl3WHBESkVzdlJORWVDbnJTejBjcGJQdzFB?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2510662",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Thông báo thay đổi nhân sự",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2510662",
-   "source": "hsx.vn",
-   "published": "2026-11-02T13:39",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo thay đổi nhân sự như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-867e26c0f15e",
