@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-05T10:31+07:00",
+  "last_updated": "2026-12-05T11:01+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-05 10:30:19]   ! 16/16 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-05 11:00:20]   ! 16/16 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-05",
   "rss_body_checked": {
@@ -1654,7 +1654,11 @@
    "http://vietstock.vn/2026/12/khoi-ngoai-ban-rong-ky-luc-hon-133-ngan-ty-dong-sau-11-thang-830-1520788.htm": "2026-12-05",
    "http://vietstock.vn/2026/12/tasco-lap-cong-ty-phan-mem-von-750-ty-dong-737-1520981.htm": "2026-12-05",
    "https://cafef.vn/hon-30000-nguoi-dang-thi-cong-dai-du-an-9000ha-cua-vingroup-san-van-dong-trong-dong-dat-70-ket-cau-mai-188261205095734032.chn": "2026-12-05",
-   "https://vneconomy.vn/chung-khoan-my-giam-diem-manh-vi-co-phieu-ai-bi-ban-thao-gia-dau-tiep-tuc-di-xuong.htm": "2026-12-05"
+   "https://vneconomy.vn/chung-khoan-my-giam-diem-manh-vi-co-phieu-ai-bi-ban-thao-gia-dau-tiep-tuc-di-xuong.htm": "2026-12-05",
+   "https://cafef.vn/gap-thieu-tuong-nguyen-huu-ngoc-ong-trinh-van-quyet-muon-dua-flc-tham-gia-cac-du-an-cao-toc-san-bay-cung-doanh-nghiep-thuoc-bo-quoc-phong-188261205103403883.chn": "2026-12-05",
+   "https://cafef.vn/lpbank-thong-bao-thay-doi-nhan-su-188261205105427103.chn": "2026-12-05",
+   "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-5-12-tang-vot-25-trieu-luong-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261205001939992.chn": "2026-12-05",
+   "http://vietstock.vn/2026/12/pho-tong-giam-doc-vietcredit-muon-nang-so-huu-len-236-truoc-them-phat-hanh-83-trieu-cp-thuong-739-1521080.htm": "2026-12-05"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6828,7 +6832,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6847,7 +6851,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6866,7 +6870,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6885,7 +6889,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -34031,7 +34035,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34061,7 +34065,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34092,7 +34096,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34130,7 +34134,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34168,7 +34172,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34206,7 +34210,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34266,7 +34270,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34327,7 +34331,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34403,7 +34407,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34479,7 +34483,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34523,7 +34527,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34561,7 +34565,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-05T10:30+07:00",
+   "checked": "2026-12-05T11:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35114,6 +35118,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-913d1bab6b3c",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank thông báo thay đổi nhân sự",
+   "url": "https://cafef.vn/lpbank-thong-bao-thay-doi-nhan-su-188261205105427103.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-05T10:55+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ông Ngô Đức Thắng đảm nhận chức vụ Phó Tổng Giám đốc LPBank từ ngày 4/12/2026.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rOURzTHNjeWpyRGo2WWdDUWJVYV9qZFNJVWgtd3p4Q1gta252WDFlQkJWcUt2R2piZU0zMEdGZE05TWdlUzJ3M1l0Y0UxM3A0ekFiQzV6b2ltMGhwQlNnRWN4cURYX0lubDcxRnpGOGk5ZVAyS1dCZ1hValdSQQ?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-49cae008ff40",
    "party": "LPB",
@@ -39059,22 +39079,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-cd7284d82548",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank hướng tín dụng vào ngành xây dựng, dư nợ tăng 127% sau 9 tháng",
-   "url": "https://nguoiquansat.vn/lpbank-huong-tin-dung-vao-nganh-xay-dung-du-no-tang-127-sau-9-thang-324446.html",
-   "source": "nguoiquansat.vn",
-   "source_name": "nguoiquansat.vn",
-   "published": "2026-10-27T13:51+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sau 9 tháng, dư nợ ngành xây dựng tại LPBank tăng thêm hơn 55.000 tỷ đồng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0ZUc0M4M0s0MFRua3JfTW9XM3QxYUdDS3RDeVl6NmllWDBITk1EOXh3amZ2bWlfZXB6Zlh3Ym54enhTb3JfVDdoVWFkWjRIUUY5M1RhZkc4SlNHdDh6VjZ2UG5FT2NabE5sZHVQbnJrdk44aFZlak9OSzhBcTIxRFd3Nks4alB1RkExbm1iaFc3WXJta2tRZVVqRDB6RVNlM25JWm9B?oc=5",
-   "meta_tried": true
-  },
-  {
    "id": "rel-a5003aec989a",
    "party": "STB",
    "kind": "news",
@@ -39315,6 +39319,22 @@
    "via": "google",
    "decode_failed": 1,
    "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQREFJOG00TjdqYTNyVGFYRENfUUstWkRCWGJPenQ4aGtOLWRGUjFSWEhlZ0hGY1h4c052VUlfdWpaY0NmMk9lYU53eHV1bUVrRTFGOWIzN25iWTMtS3IybGR5c090VzlLaDd4a0daM2Y1TlM0X1ozekxSaG0zdWR3aVJvendOSFl3WERINHl5anZSVVkwLVFPZg?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-edeb3e7b27ef",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK dành 10.000 tỷ đồng cho khách hàng cá nhân vay mua nhà",
+   "url": "https://www.vietnam.vn/es/sacombank-danh-10-000-ty-dong-cho-khach-hang-ca-nhan-vay-mua-nha",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-02T18:32+07:00",
+   "date_precision": "minute",
+   "excerpt": "SACOMBANK lanza un paquete de préstamos de 10 billones de VND para la compra, construcción y renovación de viviendas, con tasas de interés a partir del 10,35% anual, fijas por hasta 3 años, y con apoyo para la refinanciación del préstamo.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFE4SlZCYXFJdzVCZkNHLXlQZDNIY0lOZXlJNy1kZEtDWmVUUkNrU2xtSGFMcEhzRXBuQWZtQ2pJbGVjeUtUNTM1Tm96bnFmNnZmeXJvQS1LQmlVTVNyOGl5TFA4SThubWM5UDFPQ1J5THUwLVBjejBFNjd1QXJDODVxZVYzZEdRMF9xSmoyUnpFclBR?oc=5",
    "meta_tried": true
   },
   {
