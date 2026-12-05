@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-05T11:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-05T11:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-05 11:00:20]   ! 16/16 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-05 11:30:20]   ! 16/16 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-05",
   "rss_body_checked": {
@@ -1658,7 +1658,12 @@
    "https://cafef.vn/gap-thieu-tuong-nguyen-huu-ngoc-ong-trinh-van-quyet-muon-dua-flc-tham-gia-cac-du-an-cao-toc-san-bay-cung-doanh-nghiep-thuoc-bo-quoc-phong-188261205103403883.chn": "2026-12-05",
    "https://cafef.vn/lpbank-thong-bao-thay-doi-nhan-su-188261205105427103.chn": "2026-12-05",
    "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-5-12-tang-vot-25-trieu-luong-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261205001939992.chn": "2026-12-05",
-   "http://vietstock.vn/2026/12/pho-tong-giam-doc-vietcredit-muon-nang-so-huu-len-236-truoc-them-phat-hanh-83-trieu-cp-thuong-739-1521080.htm": "2026-12-05"
+   "http://vietstock.vn/2026/12/pho-tong-giam-doc-vietcredit-muon-nang-so-huu-len-236-truoc-them-phat-hanh-83-trieu-cp-thuong-739-1521080.htm": "2026-12-05",
+   "https://cafef.vn/ong-nguyen-tu-quang-viet-nam-can-all-in-cho-ai-188261205105210421.chn": "2026-12-05",
+   "https://cafef.vn/buon-cua-thi-truong-crypto-hon-1-ty-usd-thao-chay-khoi-cac-quy-etf-bitcoin-boc-hoi-65-tu-dinh-188261205110840177.chn": "2026-12-05",
+   "https://cafef.vn/truc-khong-gian-quoc-lo-1a-cua-vingroup-18-mui-thi-cong-cho-mat-bang-co-xa-ban-giao-0-188261205105254778.chn": "2026-12-05",
+   "https://cafef.vn/hdbank-duoc-vinh-danh-o-ca-ba-hang-muc-chinh-tai-vlca-2026-188261205112309928.chn": "2026-12-05",
+   "http://vietstock.vn/2026/12/doc-bctc-mau-moi-ky-2-loi-nhuan-khu-cong-nghiep-nhay-mua-737-1521095.htm": "2026-12-05"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6832,7 +6837,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6851,7 +6856,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6870,7 +6875,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6889,7 +6894,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -34035,7 +34040,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34065,7 +34070,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34096,7 +34101,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34134,7 +34139,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34172,7 +34177,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34210,7 +34215,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34270,7 +34275,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34331,7 +34336,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34407,7 +34412,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34483,7 +34488,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34527,7 +34532,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34565,7 +34570,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-05T11:00+07:00",
+   "checked": "2026-12-05T11:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -43047,22 +43052,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9zYUJsaXVacXVhOERseWRMX1FlZGx3NGtLbnFjSlRRMnhRTmJHOHU4QnFVSjFKUm9FM2dsRldfS1AwSnhZdldKeGFUWWQwdWRYS2QtazJkZXpIRVFYV0NhQjNkWTUzazMzVUw3WmlSeGpCczBMaXpaTFZRZC12TXhQZHQycGszWXF1N1ZGeEJDSE53eHBPSGszVmpPZw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-cbb53fa8a699",
-   "party": "STB",
-   "kind": "news",
-   "title": "Ông Loic Faussier thôi làm Tổng giám đốc, SACOMBANK có quyền Tổng giám đốc mới",
-   "url": "https://tuoitre.vn/ong-loic-faussier-thoi-lam-tong-giam-doc-sacombank-co-quyen-tong-giam-doc-moi-100261102114328474.htm",
-   "source": "tuoitre.vn",
-   "source_name": "Tuổi Trẻ",
-   "published": "2026-11-02T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "SACOMBANK vừa bổ nhiệm bà Nguyễn Thị Kiều Anh - Phó tổng giám đốc - làm quyền Tổng giám đốc phụ trách điều hành hoạt động của ngân hàng kể từ hôm nay, 2-11.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakxuT0RGRmpqUTBoak45ejhXLVNHam1jUnhsbjIwU2pBem9BWUNMYWtleFdmWHNMVkhXVUtBQ1l5UXZIbzl0aDZUX2FXa2dfMjRCUDVNZFl2V1UycFRpZ3Y4NVg3dVBBd3NQQU05MG1rSnpqLXo4eWFydXRqbHUweGdkbGZVTVFBdzVSR1JMaVNxNFE4SEhIMDZ3VkFRZEs5VktBb0VKQmlsWEtWMGlvSURINGcwV3BZQWxV?oc=5",
    "meta_tried": true
   },
   {
