@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-05T16:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-05T17:00+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-05 16:30:18]   ! 16/16 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-05 17:00:20]   ! 16/16 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-05",
   "rss_body_checked": {
@@ -6852,7 +6852,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -6871,7 +6871,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "38835e6a83f12522",
     "body": "795901901d5b080f",
@@ -6890,7 +6890,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "2681276beaf05822",
     "body": "43034993dde2e5a8",
@@ -6909,7 +6909,7 @@
    "files": [],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "620ee479330d869f",
     "body": "426bd077fbcbd79a",
@@ -34055,7 +34055,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34085,7 +34085,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34116,7 +34116,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34154,7 +34154,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34192,7 +34192,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34230,7 +34230,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34290,7 +34290,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34351,7 +34351,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34427,7 +34427,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34503,7 +34503,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34547,7 +34547,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34585,7 +34585,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-05T16:30+07:00",
+   "checked": "2026-12-05T17:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39100,6 +39100,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-ce18da6ddc18",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK khuấy động mùa lễ hội, gửi lộc gần 12 tỷ đồng cho khách hàng",
+   "url": "https://thoibaonganhang.vn/sacombank-khuay-dong-mua-le-hoi-gui-loc-gan-12-ty-dong-cho-khach-hang-191716.html",
+   "source": "thoibaonganhang.vn",
+   "source_name": "Thời Báo Ngân Hàng",
+   "published": "2026-12-05T16:39+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trong nhịp sống số hiện nay, tài khoản ngân hàng không chỉ phục vụ nhu cầu nhận tiền, chuyển khoản hay thanh toán mà còn mở ra nhiều tiện ích giúp khách hàng quản lý và gia tăng giá trị dòng tiền. Với định hướng đó, SACOMBANK triển khai chiến dịch Tiện Lợ",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZVViZFNGbnhwajVXWXVpZi1CUDF6QTRwMHhHVG9Bb29hdG9SaTFoOTZFM2g0T21jOGt5MkZTSWpkY1YwQ1V4dFpVZS0zTHp0YmZsX0M5ZmhaZGQ0NjlCT0swYjJiSWpzbFI2TVh0TFBiMXpJbXN1YlZFUVV3WURCXzhQUUVBb19FOXRlU1g0UG1QdmpVekNvek1NNWNnQWZGSUl4NnhJd0dEQUQy?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-869070b6f556",
    "party": "STB",
    "kind": "news",
@@ -43052,22 +43068,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWTZmQTNqc2xmSFdYU1B1LUJESTNRaWgxZmFVWE1iZG5ybk81dXQyakFYSWRaMERqYmVaTEFLTjl2elhrNHpaSzFVV0lLNkUxSTJHOTdNeUFmMnZVTkhReE5NcXhrWjhDWTRLQW9JR0ZKc0ZaYWVPQkFGd05sMXhONTA0d1Y1cVNSSGRPWVM4YWlJY0o5ZnFNNHliRTFiUndUODl3WHBESkVzdlJORWVDbnJTejBjcGJQdzFB?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-dcefeb1d66b4",
-   "party": "STB",
-   "kind": "news",
-   "title": "Quyền Tổng Giám đốc SACOMBANK vừa được bổ nhiệm là ai?",
-   "url": "https://danviet.vn/quyen-tong-giam-doc-sacombank-vua-duoc-bo-nhiem-la-ai-d1471820.html",
-   "source": "danviet.vn",
-   "source_name": "Báo Dân Việt",
-   "published": "2026-11-02T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdW5mQnRoSXNnUnFpREhoM2NmakpLTVYydENueXhud3F4N0F1UFZpUmtNckFCdl85cXVFQlQ3UjFGcnVwS0w0WmNzQWtaUGhnMmRVODFfdUQ0SEdtT3c5MVROX1ZxN180czNZczdRdi11VFgxcXVuS1c1VkFIVzJ6ZVVTT2k0Yk1abC15LVRqWQ?oc=5",
    "meta_tried": true
   },
   {
