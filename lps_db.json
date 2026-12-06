@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-06T14:00+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-06T14:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-06 14:00:18]   ! 13/13 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-06 14:30:19]   ! 13/13 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-06",
   "rss_body_checked": {
@@ -1664,7 +1664,8 @@
    "https://cafef.vn/dig-mien-nhiem-mot-pho-tong-giam-doc-va-chu-tich-uy-ban-kiem-toan-188261206121428979.chn": "2026-12-06",
    "https://cafef.vn/10-nam-truoc-nong-dan-phai-do-bo-sua-nay-sieu-nha-may-800-trieu-lit-lon-nhat-dong-nam-a-cua-vinamilk-lai-thieu-nguyen-lieu-188261206124805933.chn": "2026-12-06",
    "https://cafef.vn/ngay-6-12-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261206115109194.chn": "2026-12-06",
-   "https://www.tinnhanhchungkhoan.vn/luat-choi-moi-thich-ung-moi-post402268.html": "2026-12-06"
+   "https://www.tinnhanhchungkhoan.vn/luat-choi-moi-thich-ung-moi-post402268.html": "2026-12-06",
+   "https://cafef.vn/nguoi-mua-vang-co-lai-188261206141555108.chn": "2026-12-06"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6852,7 +6853,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -34055,7 +34056,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34085,7 +34086,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34116,7 +34117,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34154,7 +34155,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34192,7 +34193,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34230,7 +34231,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34290,7 +34291,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34351,7 +34352,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34427,7 +34428,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34503,7 +34504,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34547,7 +34548,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34585,7 +34586,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-06T14:00+07:00",
+   "checked": "2026-12-06T14:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39100,6 +39101,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-2dbfb807be0b",
+   "party": "STB",
+   "kind": "news",
+   "title": "Ngày 6/12, gửi dưới 100 triệu đồng kỳ hạn 9 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+   "url": "https://cafef.vn/ngay-6-12-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261206115109194.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-06T12:49+07:00",
+   "date_precision": "minute",
+   "excerpt": "Lãi suất tiết kiệm kỳ hạn 9 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB dao động từ 4,1% đến 6,6%/năm. Với khoản tiền gửi 90 triệu đồng, khách hàng có thể nhận được từ gần 2,77 triệu đến gần 4,46 triệu đồng tiền lãi khi đáo hạn.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSmxHYUJXenZ0Z05lUHlFZkFKVlVvNEZNd2hfcDRlVF9RdnJzYVNxeWFQYlEyWHozOXBFUHdydnpHbzFpUUVkSndYMjM5eG1CU0NwT0hYZWdqYU5DRHFLOVRMZElVUktJYmRvM092Uk9FSldUSXdNdl9oMEc1Vjh3ZHp2V1NsUjNCaGtPQW5fazFtbHlJSzA1TVBwUEZ3cF85RkdsMjlMMi02TV8zOVFPcW9JcmlEb2EwdlVyenN4Wk1zYzdNX1VGMF8xLWs0ZEtKMlJMVzBiYlBfZzc0TEYxQUkwTnc2bXk3UUMtWmN2VXdaQWswQXNRTDEtNGhaYUsx?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-8d9fcd363214",
    "party": "STB",
    "kind": "news",
@@ -43068,22 +43085,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjNNNUJlU04tU2M4emd4MHZnOF9PU3NHZjNqQzl0YXBMUUtUcXhiRzBGcDQ1bUhpM01idVh1UEU2QUFkWWVFdTh6VlJhb0FBdVdqMUxQSnJGY0I4Uy1zb0tuOXBCa2FWMGR4UUZITFJBdll5Sk5oWEs2WDJPb1dabk9vU2doZw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-959c2c03cb54",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank có quyền tổng giám đốc mới",
-   "url": "https://vietnamnet.vn/sacombank-co-quyen-tong-giam-doc-moi-2570633.html",
-   "source": "vietnamnet.vn",
-   "source_name": "Báo VietNamNet",
-   "published": "2026-11-02T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng TMCP Sài Gòn Tài Lộc (Sacombank) vừa công bố quyết định bổ nhiệm bà Nguyễn Thị Kiều Anh, Phó Tổng giám đốc, giữ chức Quyền Tổng giám đốc, phụ trách điều hành hoạt động ngân hàng kể từ ngày 2/11.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zd29aR2ktLXFCRnFfS3VTNGNYUUJlRmF0cHpTeEhpMDM4RHBvcjdVT1M0QmNuOUVXT0JHdTZhMUJJRUJTd1hFbVRiR3NlUVZmbE9Ib0gzaFBDY25HUHRWaDcwTGpEYVFxNVlzaDZpeUVEcTd0Z0pKN094aw?oc=5",
    "meta_tried": true
   },
   {
