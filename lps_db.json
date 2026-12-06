@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-06T20:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-06T21:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-06 20:30:17]   ! 13/13 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-06 21:00:22]   ! 13/13 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-06",
   "rss_body_checked": {
@@ -1684,7 +1684,9 @@
    "https://cafef.vn/ong-nguyen-trong-thin-nhan-chuc-pho-giam-doc-pho-thin-ha-noi-ong-doan-hai-trung-van-la-giam-doc-188261206184936052.chn": "2026-12-06",
    "https://cafef.vn/vn-index-giang-co-truoc-nguong-1700-diem-chuyen-gia-canh-bao-gi-188261206183133385.chn": "2026-12-06",
    "https://cafef.vn/ty-phu-elon-musk-danh-dau-thang-do-khap-the-gioi-vay-ma-den-thi-truong-viet-nam-hon-3-thang-da-chao-thua-188261206182952842.chn": "2026-12-06",
-   "https://cafef.vn/nhung-dau-an-tai-mua-giai-thu-hai-cua-vpbank-private-legacy-cup-188261206182341643.chn": "2026-12-06"
+   "https://cafef.vn/nhung-dau-an-tai-mua-giai-thu-hai-cua-vpbank-private-legacy-cup-188261206182341643.chn": "2026-12-06",
+   "https://cafef.vn/goc-nhin-chuyen-gia-vn-index-kho-vuot-1700-diem-chua-nen-voi-vang-bat-day-188261206193135445.chn": "2026-12-06",
+   "https://cafef.vn/samsung-viet-nam-mo-rong-tuyen-dung-nhan-luc-phuc-vu-phat-trien-cac-du-an-moi-188261206203201764.chn": "2026-12-06"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6886,7 +6888,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -34089,7 +34091,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34119,7 +34121,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34150,7 +34152,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34188,7 +34190,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34226,7 +34228,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34264,7 +34266,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34324,7 +34326,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34385,7 +34387,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34461,7 +34463,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34537,7 +34539,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34581,7 +34583,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34619,7 +34621,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-06T20:30+07:00",
+   "checked": "2026-12-06T21:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39134,6 +39136,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-ec78e6e617a6",
+   "party": "STB",
+   "kind": "news",
+   "title": "Lãi suất ngân hàng 12/8 tại Agribank, Vietcombank, BIDV, VietinBank, MB, Sacombank, HDBank,...",
+   "url": "https://cafef.vn/lai-suat-ngan-hang-12-8-tai-agribank-vietcombank-bidv-vietinbank-mb-sacombank-hdbank-188260812195920661.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-06T19:06+07:00",
+   "date_precision": "minute",
+   "excerpt": "Mặt bằng lãi suất huy động ngày 12/8 xuất hiện biến động đáng chú ý khi VCBNeo nâng lãi suất lên 7,8%/năm ở kỳ hạn 12 tháng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTFucU9wRmIteW93MHIxSnAzOVltd0V3ZjZ4NUV0R0dvLUsxWGdYLWFhR3lCYUlSTGRWcHc0LTZBMVI3MERzdU9KQmZmREUyY2JsdnF1NXVjZ3BCaXZzZ2h4ZWE4a3NPdUI5eFZiUHNESTRGUDF2SDB4RW9scWllTnluM2ZMZVV6N1gtRlJXdnRPRUtDbzREOFc1d09ia09KTE44UlRHMTE3b2FOd19EcWY3T0Z3Si11YkJGTjQ3Vlgtdw?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-26a1e0f2f4eb",
    "party": "STB",
    "kind": "news",
@@ -43101,22 +43119,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUEdOOXZJU1ZLTkhwZGdjS2hoVzg2U01BUmRHNUpER0RqcXNlUkZaaUMxaTRDN0lIRTkzc0x2dlJYc2l6U09GY1FOeFlMaC11NEJSb0l0dWJlMjVIMkxmT3pjRDV1M2hCQzE4YXJrcDVjZ3dWN0lyakJXV3NGOTNCVFVTbmFfeUQyVkNzQzBIa2ZTMWsxcWUwdEwtcl8?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-75768a787545",
-   "party": "STB",
-   "kind": "news",
-   "title": "Bảng xếp hạng sau vòng 6 SACOMBANK V.League 2-2026/27",
-   "url": "https://www.vff.org.vn/bang-xep-hang-sau-vong-6-sacombank-v-league-2-2026-27/",
-   "source": "vff.org.vn",
-   "source_name": "VFF",
-   "published": "2026-11-02T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcDVoZHBpcHVudDVobHdPSlNJaUxJRnJ6SUJVdXVEd3YtMlRXOVF4bFBQNHpGbXQtRklaSU8wLXVwYUFIZ0t0dG9mRVJJUEdycVlQa0VMYk5nM25SS0wxeHgwNnFWRkUxQlhseWRpT0JTTWVEZXFVZ1h6QXJfLVZnOVhNTQ?oc=5",
    "meta_tried": true
   },
   {
