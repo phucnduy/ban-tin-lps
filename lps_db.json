@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-06T13:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-06T13:36+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 31 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,16 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-06 13:00:22]   ! 13/13 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-06 13:31:33] Google News lỗi (\"cổ phiếu LPS\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22c%E1%BB%95%20phi%E1%BA%BFu%20LPS%22&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-06 13:32:04] Google News lỗi (\"LPBS\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LPBS%22&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-06 13:32:28] Google News lỗi (\"Chứng khoán LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ch%E1%BB%A9ng%20kho%C3%A1n%20LPBank%22&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-06 13:33:10] Google News lỗi (\"LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LPBank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-06 13:33:39] Google News lỗi (\"Ngân hàng Lộc Phát\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ng%C3%A2n%20h%C3%A0ng%20L%E1%BB%99c%20Ph%C3%A1t%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-06 13:34:10] Google News lỗi (\"Sacombank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sacombank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-06 13:34:40] Google News lỗi (\"SCEX\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SCEX%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-06 13:35:06] Google News lỗi (\"tài sản mã hóa Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22t%C3%A0i%20s%E1%BA%A3n%20m%C3%A3%20h%C3%B3a%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-06 13:35:34] Google News lỗi (\"Sacom Life\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sacom%20Life%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
+   "[2026-12-06 13:36:09] Google News lỗi (\"Nhân thọ Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Nh%C3%A2n%20th%E1%BB%8D%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
   ],
   "last_full_verify": "2026-12-06",
   "rss_body_checked": {
@@ -1663,7 +1672,8 @@
    "https://cafef.vn/ha-noi-chinh-thuc-co-trung-tam-doi-moi-sang-tao-muc-tieu-uom-tao-200-startup-goi-von-tren-500-ty-dong-188261206104719419.chn": "2026-12-06",
    "https://cafef.vn/dig-mien-nhiem-mot-pho-tong-giam-doc-va-chu-tich-uy-ban-kiem-toan-188261206121428979.chn": "2026-12-06",
    "https://cafef.vn/10-nam-truoc-nong-dan-phai-do-bo-sua-nay-sieu-nha-may-800-trieu-lit-lon-nhat-dong-nam-a-cua-vinamilk-lai-thieu-nguyen-lieu-188261206124805933.chn": "2026-12-06",
-   "https://cafef.vn/ngay-6-12-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261206115109194.chn": "2026-12-06"
+   "https://cafef.vn/ngay-6-12-gui-duoi-100-trieu-dong-ky-han-9-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261206115109194.chn": "2026-12-06",
+   "https://www.tinnhanhchungkhoan.vn/luat-choi-moi-thich-ung-moi-post402268.html": "2026-12-06"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6851,7 +6861,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -34054,7 +34064,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34084,7 +34094,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34115,7 +34125,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34153,7 +34163,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34191,7 +34201,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34229,7 +34239,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34289,7 +34299,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34350,7 +34360,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34426,7 +34436,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34502,7 +34512,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34546,7 +34556,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34584,7 +34594,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-06T13:00+07:00",
+   "checked": "2026-12-06T13:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
