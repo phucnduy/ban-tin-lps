@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T00:05+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T05:06+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 00:02:54]   ! 769/770 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 05:05:34]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1632,7 +1632,16 @@
    "https://www.tinnhanhchungkhoan.vn/pho-wall-doi-dien-nhung-rui-ro-moi-tu-cuoc-dua-ai-va-dien-toan-luong-tu-post402670.html": "2026-12-06",
    "https://cafef.vn/cuoc-dua-gia-nhap-trung-tam-tai-chinh-quoc-te-vndirect-goi-ten-3-ngan-hang-co-vi-the-huong-loi-nhat-188261206165231647.chn": "2026-12-07",
    "https://cafef.vn/vietcombank-chot-thuong-vu-gan-18000-ty-dong-sau-hon-5-nam-cho-doi-vi-sao-gia-ban-co-phan-thap-hon-ky-vong-188261206234518342.chn": "2026-12-07",
-   "http://vietstock.vn/2026/12/vcr-hsl-dcl-giam-san-nhieu-phien-lien-tiep-830-1521182.htm": "2026-12-07"
+   "http://vietstock.vn/2026/12/vcr-hsl-dcl-giam-san-nhieu-phien-lien-tiep-830-1521182.htm": "2026-12-07",
+   "https://cafef.vn/soi-google-maps-pyn-elite-fund-phat-hien-dieu-thu-vi-ve-bach-hoa-xanh-188261205084212907.chn": "2026-12-07",
+   "https://cafef.vn/loat-co-phieu-bat-dong-san-boc-hoi-hang-chuc-tu-dau-nam-maybank-chi-ra-3-dai-dien-ky-vong-phuc-hoi-trong-nam-2027-188261203171400355.chn": "2026-12-07",
+   "https://cafef.vn/mot-nguoi-viet-vua-roi-danh-sach-ty-phu-usd-188261206215247609.chn": "2026-12-07",
+   "https://cafef.vn/mua-giay-thuong-dinh-gia-216000-dong-cp-nay-muon-mua-them-gia-10000-dong-bai-toan-nghin-ty-cua-vinaconex-voi-du-an-gan-10000-ty-dong-tren-dat-vang-ha-noi-188261206225710134.chn": "2026-12-07",
+   "https://cafef.vn/ty-phu-tran-ba-duong-dat-may-dap-6300-tan-o-chu-lai-ban-dap-dai-13-m-de-ep-da-doc-khung-gam-xe-tai-nha-may-50-trieu-usd-lam-hon-800000-bo-linh-kien-moi-nam-188261206223200323.chn": "2026-12-07",
+   "https://cafef.vn/sau-46-thang-ong-nguyen-trong-thin-va-truyen-nhan-sn-2001-xay-ra-tranh-chap-gia-pho-thin-da-len-120000-dong-bat-188261206220650707.chn": "2026-12-07",
+   "https://cafef.vn/viet-nam-tha-hon-16000-khoi-be-tong-nang-toi-21-tan-xuong-bien-cong-trinh-dac-biet-cao-30-m-da-thanh-hinh-188261206213917674.chn": "2026-12-07",
+   "https://cafef.vn/3785-chiec-vinfast-bien-mat-va-cu-tang-gan-gap-ba-o-nuoc-ngoai-18826120622144343.chn": "2026-12-07",
+   "https://cafef.vn/viet-nam-sap-trinh-lang-may-bay-dac-biet-chay-bang-xang-a95-bay-cao-7000-m-lien-tuc-7-gio-188261206211708075.chn": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6800,6 +6809,20 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQm92WFlST2ZBZnNicVlMSHBvaHpDakZ5ZVV4dUxOaVdtNk1OWkZXMUJacEQ3V2lDMThpLV9KRmhLZDRSRjVwS2E2Nnh1eXZZUWlMT0hBYnFoMXhWeFZXdWFhdjdPdmxEWW9FRGFFZl9leHZ3OVhnSjMzdHpkTkZ0TFRUdndzbmFpSngtckNSYno4Rk9VRnFmSWRlNnl1QTkt?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "gn-0544d6a00a47",
+   "title": "Chứng khoán LPS (LPS) chào bán 1.800 tỷ đồng trái phiếu ra công chúng với lãi suất kỳ đầu 10,5%/năm",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-lps-lps-chao-ban-1-800-ty-dong-trai-phieu-ra-cong-chung-voi-lai-suat-ky-dau-10-5-nam.html",
+   "source": "doanhnhan.baophapluat.vn",
+   "source_name": "Báo Pháp Luật Việt Nam",
+   "published": "2026-12-07T01:21+07:00",
+   "date_precision": "minute",
+   "excerpt": "Công ty cổ phần Chứng khoán LPS (mã chứng khoán: LPS) vừa thông báo triển khai đợt 1 chào bán 18 triệu trái phiếu mã LPSC12601 ra công chúng để huy động tối đa 1.800 tỷ đồng với lãi suất cố định kỳ đầu 10,5%/năm. Thời gian đăng ký và nhận tiền mua trái phiếu kéo dài từ ngày 7/12/2026 đến ngày 11/1/2027.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWmZ3TlVhZEVhdUhELVN6bEs2UHItcktaUmRqWUtHZmRLVHZmOUVObDBLMjdVYlJHX3JMQzM4Ti00b2xZUXA1Umg4UzJNWEZzUUp1dVpDTzlRTVhFYVAxUzVZVUpKVEc3aWFKSEdxSjVpMlNMUXVvNEpoQmQ5NU9KekwxWUt4OWdWM0tlUXQzZ3dxV1YzMDlUYXhySjAwZWUtejRvSnpsb0Z2QzFIRTRrYkNGVHJuS3RucEUxeHg4bHVXaWQzX0FqbFpNZEszR0U?oc=5",
    "meta_tried": true
   }
  ],
@@ -34037,7 +34060,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T00:02+07:00",
+   "checked": "2026-12-07T05:05+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34067,7 +34090,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T00:02+07:00",
+   "checked": "2026-12-07T05:05+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34098,7 +34121,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T00:02+07:00",
+   "checked": "2026-12-07T05:05+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34136,7 +34159,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T00:02+07:00",
+   "checked": "2026-12-07T05:05+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34174,7 +34197,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T00:02+07:00",
+   "checked": "2026-12-07T05:05+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34212,7 +34235,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T00:02+07:00",
+   "checked": "2026-12-07T05:05+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34272,7 +34295,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T00:02+07:00",
+   "checked": "2026-12-07T05:05+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34333,7 +34356,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T00:02+07:00",
+   "checked": "2026-12-07T05:05+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34409,7 +34432,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T00:02+07:00",
+   "checked": "2026-12-07T05:05+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34485,7 +34508,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T00:02+07:00",
+   "checked": "2026-12-07T05:05+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34529,7 +34552,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T00:02+07:00",
+   "checked": "2026-12-07T05:05+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34567,7 +34590,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T00:02+07:00",
+   "checked": "2026-12-07T05:05+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -43049,22 +43072,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZWduZnowTGRKUzhSQWdmcnBDRWRfMGNhMHNEX21Nc0xjU3VoVTZSbmV2N2xkZW44eHpxU1lYTHJaY19ReVlVTnJDQUEtVFVrUlRaVzlQQWkzNjIxSmZkRkJlbXlzeVJxMXhnQVNCVHdKNVNhdGFfRzlwT1A5eUhfN3Z5S0VVelltNm93b3dKWGxmWVJPMElNdQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-7555364d2e6f",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK appoints Ms. Nguyen Thi Kieu Anh as Acting General Director.",
-   "url": "https://www.vietnam.vn/en/sacombank-bo-nhiem-ba-nguyen-thi-kieu-anh-giu-chuc-quyen-tong-giam-doc",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-02T15:05+07:00",
-   "date_precision": "minute",
-   "excerpt": "SACOMBANK has appointed Deputy General Director Nguyen Thi Kieu Anh as Acting General Director effective November 2, 2026, replacing Loic Faussier, who has moved to a senior advisor role.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUEdOOXZJU1ZLTkhwZGdjS2hoVzg2U01BUmRHNUpER0RqcXNlUkZaaUMxaTRDN0lIRTkzc0x2dlJYc2l6U09GY1FOeFlMaC11NEJSb0l0dWJlMjVIMkxmT3pjRDV1M2hCQzE4YXJrcDVjZ3dWN0lyakJXV3NGOTNCVFVTbmFfeUQyVkNzQzBIa2ZTMWsxcWUwdEwtcl8?oc=5",
    "meta_tried": true
   },
   {
