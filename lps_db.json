@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-06T19:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-06T19:31+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-06 19:00:18]   ! 13/13 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-06 19:30:18]   ! 13/13 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-06",
   "rss_body_checked": {
@@ -1681,7 +1681,10 @@
    "https://www.tinnhanhchungkhoan.vn/co-phieu-can-quan-tam-ngay-712-post402669.html": "2026-12-06",
    "http://vietstock.vn/2026/12/vietstock-weekly-07-11122026-cho-tin-hieu-tu-dong-tien-1636-1521098.htm": "2026-12-06",
    "https://cafef.vn/gs-thang-giai-3-trieu-usd-tai-vn-giai-ma-thu-dong-day-quy-hon-kim-cuong-khong-nuoc-nao-don-thuong-doc-ma-188261206182819276.chn": "2026-12-06",
-   "https://cafef.vn/ong-nguyen-trong-thin-nhan-chuc-pho-giam-doc-pho-thin-ha-noi-ong-doan-hai-trung-van-la-giam-doc-188261206184936052.chn": "2026-12-06"
+   "https://cafef.vn/ong-nguyen-trong-thin-nhan-chuc-pho-giam-doc-pho-thin-ha-noi-ong-doan-hai-trung-van-la-giam-doc-188261206184936052.chn": "2026-12-06",
+   "https://cafef.vn/vn-index-giang-co-truoc-nguong-1700-diem-chuyen-gia-canh-bao-gi-188261206183133385.chn": "2026-12-06",
+   "https://cafef.vn/ty-phu-elon-musk-danh-dau-thang-do-khap-the-gioi-vay-ma-den-thi-truong-viet-nam-hon-3-thang-da-chao-thua-188261206182952842.chn": "2026-12-06",
+   "https://cafef.vn/nhung-dau-an-tai-mua-giai-thu-hai-cua-vpbank-private-legacy-cup-188261206182341643.chn": "2026-12-06"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6836,6 +6839,20 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWjFNaHQwdU44dm1scmotcHJoQUlNXzFzSmVrcnQwc21GX0lIY1l2OFVnTHY0RmlqdzBaRzNwalNVNnA4U1ZFVVd2WExZX0o2Ny1UcUFuX3NDME12RU1uWWh6QW1QZF84YkgwSmdPcTFfS2VKcHBWX05iYWZIX1pXeXhyS1ZUOWxibnJkUlZYcl8tNXFXeVpubjNlWi1raDQ?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "gn-a77daed6f6da",
+   "title": "Chứng khoán LPS chào bán 1.800 tỷ đồng trái phiếu",
+   "url": "https://antt.nguoiduatin.vn/chung-khoan-lps-chao-ban-1800-ty-dong-trai-phieu-205261206132153495.htm",
+   "source": "antt.nguoiduatin.vn",
+   "source_name": "An ninh Tiền tệ",
+   "published": "2026-12-06T19:02+07:00",
+   "date_precision": "minute",
+   "excerpt": "Chứng khoán LPS chào bán trái phiếu mã LPSC12601 ra công chúng nhằm huy động tối đa 1.800 tỷ đồng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQm92WFlST2ZBZnNicVlMSHBvaHpDakZ5ZVV4dUxOaVdtNk1OWkZXMUJacEQ3V2lDMThpLV9KRmhLZDRSRjVwS2E2Nnh1eXZZUWlMT0hBYnFoMXhWeFZXdWFhdjdPdmxEWW9FRGFFZl9leHZ3OVhnSjMzdHpkTkZ0TFRUdndzbmFpSngtckNSYno4Rk9VRnFmSWRlNnl1QTkt?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
@@ -6869,7 +6886,7 @@
    ],
    "fetched": "2026-10-24T15:27+07:00",
    "section": "cbtt",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "ae3aa6708387a884",
     "body": "67e1f6020a847546",
@@ -34072,7 +34089,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34102,7 +34119,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34133,7 +34150,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34171,7 +34188,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34209,7 +34226,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34247,7 +34264,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34307,7 +34324,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34368,7 +34385,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34444,7 +34461,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34520,7 +34537,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34564,7 +34581,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34602,7 +34619,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-06T19:00+07:00",
+   "checked": "2026-12-06T19:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39117,6 +39134,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-26a1e0f2f4eb",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK khuấy động mùa lễ hội, gửi lộc gần 12 tỷ VND cho khách hàng",
+   "url": "https://thanhnienviet.vn/sacombank-khuay-dong-mua-le-hoi-gui-loc-gan-12-ty-vnd-cho-khach-hang-20926120618372436.htm",
+   "source": "thanhnienviet.vn",
+   "source_name": "thanhnienviet.vn",
+   "published": "2026-12-06T19:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trong nhịp sống số hiện nay, tài khoản ngân hàng không chỉ phục vụ nhu cầu nhận tiền, chuyển khoản hay thanh toán mà còn mở ra nhiều tiện ích giúp khách hàng quản lý và gia tăng giá trị dòng tiền.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjVLRXRBSUJWTUp0MHEya0RJbVVrdnphbzlmdWZhcDhLejlVd0tKUjktMWNJYTJnQ29ocWljcDMwMmhmSkpSSXRyZTBMQWh4aG5QWXoyaWNBQTVCZVdIamJZNnhVRFhmOEk1RkJnSW5xRUVkZnh4YkhwV3luYy15aDVDMGZmMzA2MUdsY190UnV1ckhYVlAySDYtV3RtdjRJZWlNRHJsNlRtS1BRTE9HaGZsckFzQQ?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-2dbfb807be0b",
    "party": "STB",
    "kind": "news",
@@ -43085,18 +43118,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcDVoZHBpcHVudDVobHdPSlNJaUxJRnJ6SUJVdXVEd3YtMlRXOVF4bFBQNHpGbXQtRklaSU8wLXVwYUFIZ0t0dG9mRVJJUEdycVlQa0VMYk5nM25SS0wxeHgwNnFWRkUxQlhseWRpT0JTTWVEZXFVZ1h6QXJfLVZnOVhNTQ?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2510662",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Thông báo thay đổi nhân sự",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2510662",
-   "source": "hsx.vn",
-   "published": "2026-11-02T13:39",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo thay đổi nhân sự như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-867e26c0f15e",
