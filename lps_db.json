@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T08:01+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T08:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 08:00:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 08:30:19]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1656,7 +1656,13 @@
    "https://www.tinnhanhchungkhoan.vn/kospi-lao-doc-sau-khi-tang-116-cam-bay-don-bay-post402704.html": "2026-12-07",
    "https://cafef.vn/sau-khoan-vay-hop-von-500-trieu-usd-va-hai-lan-nang-hang-tin-nhiem-acb-khang-dinh-vi-the-trong-top-doanh-nghiep-dan-dau-ve-quan-tri-18826120707564153.chn": "2026-12-07",
    "https://cafef.vn/vi-sao-vietcombank-chot-gia-ban-von-thap-hon-nhieu-ky-vong-cua-thi-truong-188261206234518342.chn": "2026-12-07",
-   "https://vneconomy.vn/cuoc-hop-fed-thu-thach-da-phuc-hoi-cua-gia-vang-trong-tuan-nay.htm": "2026-12-07"
+   "https://vneconomy.vn/cuoc-hop-fed-thu-thach-da-phuc-hoi-cua-gia-vang-trong-tuan-nay.htm": "2026-12-07",
+   "https://cafef.vn/vib-day-manh-tai-tro-nhap-khau-duoc-ngan-hang-ao-vinh-danh-188261207080514432.chn": "2026-12-07",
+   "https://cafef.vn/sacombank-khuay-dong-mua-le-hoi-gui-loc-gan-12-ty-vnd-cho-khach-hang-188261206215858213.chn": "2026-12-07",
+   "https://vneconomy.vn/giam-mot-nua-sau-mot-thang-gia-bitcoin-xuat-hien-dau-hieu-ky-thuat-lao-doc-sau-hon.htm": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/co-phieu-my-keo-dai-thoi-gian-giao-dich-thi-truong-chau-a-chiu-tac-dong-ra-sao-post402687.html": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/anh-toan-canh-hoi-nghi-doanh-nghiep-niem-yet-2026-va-le-vinh-danh-42-doanh-nghiep-xuat-sac-post402694.html": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/nganh-dau-khi-2027-chuyen-dong-theo-chu-ky-dau-tu-ha-tang-mbs-uu-tien-lua-3-co-phieu-post402724.html": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -34089,7 +34095,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T08:00+07:00",
+   "checked": "2026-12-07T08:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34119,7 +34125,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T08:00+07:00",
+   "checked": "2026-12-07T08:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34150,7 +34156,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T08:00+07:00",
+   "checked": "2026-12-07T08:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34188,7 +34194,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T08:00+07:00",
+   "checked": "2026-12-07T08:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34226,7 +34232,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T08:00+07:00",
+   "checked": "2026-12-07T08:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34264,7 +34270,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T08:00+07:00",
+   "checked": "2026-12-07T08:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34324,7 +34330,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T08:00+07:00",
+   "checked": "2026-12-07T08:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34385,7 +34391,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T08:00+07:00",
+   "checked": "2026-12-07T08:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34461,7 +34467,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T08:00+07:00",
+   "checked": "2026-12-07T08:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34537,7 +34543,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T08:00+07:00",
+   "checked": "2026-12-07T08:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34581,7 +34587,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T08:00+07:00",
+   "checked": "2026-12-07T08:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34619,7 +34625,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T08:00+07:00",
+   "checked": "2026-12-07T08:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35172,6 +35178,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-b0895e435c83",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Ông Ngô Đức Thắng làm Phó Tổng Giám đốc LPBank",
+   "url": "https://vietnambiz.vn/ong-ngo-duc-thang-lam-pho-tong-giam-doc-lpbank-202612773529224.htm",
+   "source": "vietnambiz.vn",
+   "source_name": "VietnamBiz",
+   "published": "2026-12-07T08:03+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ông Ngô Đức Thắng, Thành viên Ban điều hành LPBank, vừa được bổ nhiệm giữ chức Phó Tổng Giám đốc ngân hàng, từ ngày 4/12/2026, thời hạn bổ nhiệm 12 tháng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzhHRzc3b0lpRThpUXBHYms5T2RtbmNDM2k3aTNOYktYbWxxTEQxN2N3azNTRkpwbzk3TmlVOGxLSDktSnEtMGY1azB6TDI0ZGFTbEpJYndDU093dGFwMl9Qa01sUmMyT0FESEVPcHVXa2NQZk5wRC1nZE43c3l3UEZWX2oxV0twSEdfVWdDLURHQQ?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-fecf729ca4ea",
    "party": "LPB",
@@ -39115,22 +39137,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUTVPM2N5QTctZWktLUhmU0lTUUZSRTR2cjJ6Ykx6ZmdlSjdUQlBaemJPcm1SY2k5OTNkSHhPeWR5aXAzRExDcDlMZ0VZeEs1eFIxR3JjNUhNaENkU3hDZUN2ZnhJRTA4NlM4Q0gxdDg5RnF5aVdtN2N2UTFKek9SZFp1MTROSERHSi1HclRIYnlXZFNHSHY3ejRzN3AtYy1KVzg3U3BjMG5wQkl3RTBFVDdLaUpqVUFUNFg5MWZxSmhZODZDR1FjV3ctcFl3dFN6?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-9dc318db5fd4",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Những khoảnh khắc ấn tượng trong chiến thắng của LPBank Ninh Bình trước Đà Nẵng",
-   "url": "https://webthethao.vn/bai-viet/nhung-khoanh-khac-an-tuong-trong-chien-thang-cua-lpbank-ninh-binh-truoc-da-nang-ART-209033",
-   "source": "webthethao.vn",
-   "source_name": "Webthethao",
-   "published": "2026-10-28T16:06+07:00",
-   "date_precision": "minute",
-   "excerpt": "Arabi Boy tỏa sáng, LPBank Ninh Bình đánh bại Đà Nẵng 3-0 ở giai đoạn 2 Giải bóng chuyền VĐQG – Cúp Phân bón Cà Mau 2026.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZHIxaEZEUFo3SGJCSFNvUTd0RExuZWRyc1ZTOEZtUnBfckJZMndPMDAxdmR1azR5VEFGSTB5RDRUQ3BYcGctNGlhb1ZJWUxmU1NmdzdZR0dGdjZBVGZ4R0FRX01fWjlINkRLYXFRNDdtbUxVTFl0OFlIQ0ZrczkzSnk2NHVuY29rbWRpdkMyVUhyQXQxTWhKTEZCVjVIN3VPbjlkVUxjR3h5enhOcWxWaVJsbzUzZERPWkl4T1hR?oc=5",
    "meta_tried": true
   },
   {
