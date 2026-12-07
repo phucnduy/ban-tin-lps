@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T19:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T19:31+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 19:00:21]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 19:30:22]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1766,7 +1766,14 @@
    "https://cafef.vn/moi-sai-lam-lon-nhat-trong-20-nam-dau-tu-cua-toi-deu-vi-pham-nguyen-tac-cua-warren-buffett-188261207153927248.chn": "2026-12-07",
    "https://cafef.vn/dien-bien-gia-vang-len-dinh-xuong-day-188261207185542232.chn": "2026-12-07",
    "https://cafef.vn/duoc-nang-hang-vi-sao-chung-khoan-khong-nhu-ky-vong-188261207172754486.chn": "2026-12-07",
-   "http://vietstock.vn/2026/12/vietstock-daily-08122026-am-dam-keo-dai-1636-1521465.htm": "2026-12-07"
+   "http://vietstock.vn/2026/12/vietstock-daily-08122026-am-dam-keo-dai-1636-1521465.htm": "2026-12-07",
+   "https://cafef.vn/he-lo-danh-sach-160-co-phieu-du-tieu-chi-vao-prime-board-sau-khi-hop-nhat-hose-va-hnx-188261207171312841.chn": "2026-12-07",
+   "https://cafef.vn/lam-phat-ha-nhiet-dieu-hanh-chinh-tien-te-van-con-nhieu-bien-so-188261207190136128.chn": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/chung-khoan-phai-sinh-soi-dong-tro-lai-giao-dich-hop-dong-tuong-lai-vn30-tang-921-post402785.html": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/nhan-dinh-thi-truong-phien-giao-dich-ngay-812-co-cau-danh-muc-post402781.html": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/su-kien-chung-khoan-dang-chu-y-ngay-812-post402782.html": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/goc-nhin-ky-thuat-phien-giao-dich-chung-khoan-ngay-812-vung-1640-1650-diem-tiep-tuc-dong-vai-tro-ho-tro-post402780.html": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/thi-truong-tai-chinh-24h-dinh-gia-co-phieu-da-giam-dang-ke-post402760.html": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -7099,6 +7106,18 @@
    "published": "2026-12-07T18:18+07:00",
    "date_precision": "minute",
    "excerpt": "Bà Nguyễn Hoàng Anh, Giám đốc Chi nhánh Công ty Chứng khoán LPBS … Tại Podcast Tài chính cá nhân chủ đề “Đem tiền đầu tư, kỳ vọng lãi bao nhiêu là phù hợp?” trên VnExpress, bà Nguyễn Hoàng Anh, Giám đốc Chi nhánh Công ty Chứng khoán LPBS nhấn mạnh trước khi đặt kỳ vọng mức lợi nhuận 5%, 10%, 15% hay 20% cần có tư duy đúng về hai yếu tố: khẩu vị, khả năng chịu đựng rủi ro và tính thực dụng, hiệu quả trong đầu tư.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-b85c92b30c6d",
+   "title": "Sự kiện chứng khoán đáng chú ý ngày 8/12",
+   "url": "https://www.tinnhanhchungkhoan.vn/su-kien-chung-khoan-dang-chu-y-ngay-812-post402782.html",
+   "source": "tinnhanhchungkhoan.vn",
+   "published": "2026-12-07T18:33+07:00",
+   "date_precision": "minute",
+   "excerpt": "* LPS: CTCP Chứng khoán LPS (LPS – HOSE) thông qua việc phát hành chào bán 18 triệu trái phiếu ra công chúng đợt 1 năm 2026 với giá chào bán bằng mệnh giá là 100.000 đồng/trái phiếu, tương ứng tổng giá trị 1.800 tỷ đồng, kỳ hạn 02 năm. Thời gian nhận đăng ký mua trái phiếu từ 07/12 đến 11/1/2027.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -34338,7 +34357,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T19:00+07:00",
+   "checked": "2026-12-07T19:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34368,7 +34387,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T19:00+07:00",
+   "checked": "2026-12-07T19:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34399,7 +34418,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T19:00+07:00",
+   "checked": "2026-12-07T19:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34437,7 +34456,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T19:00+07:00",
+   "checked": "2026-12-07T19:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34475,7 +34494,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T19:00+07:00",
+   "checked": "2026-12-07T19:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34513,7 +34532,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T19:00+07:00",
+   "checked": "2026-12-07T19:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34573,7 +34592,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T19:00+07:00",
+   "checked": "2026-12-07T19:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34634,7 +34653,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T19:00+07:00",
+   "checked": "2026-12-07T19:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34710,7 +34729,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T19:00+07:00",
+   "checked": "2026-12-07T19:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34786,7 +34805,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T19:00+07:00",
+   "checked": "2026-12-07T19:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34830,7 +34849,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T19:00+07:00",
+   "checked": "2026-12-07T19:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34868,7 +34887,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T19:00+07:00",
+   "checked": "2026-12-07T19:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
