@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T18:30+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T19:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 18:30:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 19:00:21]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1762,7 +1762,11 @@
    "https://cafef.vn/cung-thu-nhap-30-40-trieu-dong-thang-nguoi-ky-vong-lai-30-nguoi-chi-nen-nham-10-chuyen-gia-ly-giai-18826120716365392.chn": "2026-12-07",
    "https://cafef.vn/chu-tich-fpt-truong-gia-binh-dung-nham-lan-ban-ca-phe-ban-pho-thi-khong-the-goi-la-khoi-nghiep-188261207161358769.chn": "2026-12-07",
    "http://vietstock.vn/2026/12/dhdcd-bat-thuong-cii-tong-giam-doc-tiet-lo-sap-tham-gia-dau-thau-dau-gia-loat-du-an-737-1521450.htm": "2026-12-07",
-   "http://vietstock.vn/2026/12/vrc-sap-lay-y-kien-co-dong-dieu-chinh-tong-muc-dau-tu-du-an-cat-ba-amatina-4222-1521449.htm": "2026-12-07"
+   "http://vietstock.vn/2026/12/vrc-sap-lay-y-kien-co-dong-dieu-chinh-tong-muc-dau-tu-du-an-cat-ba-amatina-4222-1521449.htm": "2026-12-07",
+   "https://cafef.vn/moi-sai-lam-lon-nhat-trong-20-nam-dau-tu-cua-toi-deu-vi-pham-nguyen-tac-cua-warren-buffett-188261207153927248.chn": "2026-12-07",
+   "https://cafef.vn/dien-bien-gia-vang-len-dinh-xuong-day-188261207185542232.chn": "2026-12-07",
+   "https://cafef.vn/duoc-nang-hang-vi-sao-chung-khoan-khong-nhu-ky-vong-188261207172754486.chn": "2026-12-07",
+   "http://vietstock.vn/2026/12/vietstock-daily-08122026-am-dam-keo-dai-1636-1521465.htm": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -34334,7 +34338,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T18:30+07:00",
+   "checked": "2026-12-07T19:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34364,7 +34368,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T18:30+07:00",
+   "checked": "2026-12-07T19:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34395,7 +34399,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T18:30+07:00",
+   "checked": "2026-12-07T19:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34433,7 +34437,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T18:30+07:00",
+   "checked": "2026-12-07T19:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34471,7 +34475,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T18:30+07:00",
+   "checked": "2026-12-07T19:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34509,7 +34513,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T18:30+07:00",
+   "checked": "2026-12-07T19:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34569,7 +34573,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T18:30+07:00",
+   "checked": "2026-12-07T19:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34630,7 +34634,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T18:30+07:00",
+   "checked": "2026-12-07T19:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34706,7 +34710,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T18:30+07:00",
+   "checked": "2026-12-07T19:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34782,7 +34786,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T18:30+07:00",
+   "checked": "2026-12-07T19:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34826,7 +34830,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T18:30+07:00",
+   "checked": "2026-12-07T19:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34864,7 +34868,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T18:30+07:00",
+   "checked": "2026-12-07T19:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35432,6 +35436,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-d1d107aeb3d9",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Phường Phù Liễn phối hợp với hợp Ngân hàng LPBank trao quà tri ân của Tập đoàn Vingroup tới các ...",
+   "url": "https://dangcongsan.vn/haiphong/tin-tuc-hoat-dong/phuong-phu-lien-phoi-hop-voi-hop-ngan-hang-lpbank-trao-qua-tri-an-cua-tap-doan-vingroup-toi-cac-thuong-binh-hang-1-4.html",
+   "source": "dangcongsan.vn",
+   "source_name": "dangcongsan.vn",
+   "published": "2026-12-07T15:54+07:00",
+   "date_precision": "minute",
+   "excerpt": "(Haiphong.gov.vn) - Sáng 7/12, UBND phường Phù Liễn phối hợp với Ngân hàng LPBank tổ chức chương trình trao quà tri ân của Tập đoàn Vingroup tới các thương binh hạng 1/4 đang sinh sống trên địa bàn phường.Dự chương trình có đồng chí Trần Quang Hưng, Phó Chủ tịch Thường trực UBND phường Phù Liễn; đại diện Ngân hàng LPBank - Phòng giao dịch Kiến An cùng các thương binh được nhận quà.Lãnh đạo phường và đại diện Ngân hàng LPBank - Phòng giao dịch Kiến An trao quà sổ tiết kiệm cho các thương binh.Phường Phù Liễn có 11 thương binh hạng 1/4 được nhận hỗ trợ từ Quỹ Thiện Tâm - Tập đoàn Vingroup. Trong đó, 3 trường hợp được hỗ trợ căn hộ chung cư, 8 trường hợp được hỗ trợ bằng tiền.Tại chương trình, Ban Tổ chức đã trao sổ tiết kiệm của Quỹ Thiện Tâm cho 4 thương binh, gồm: ông Phạm Văn Tố, ông Nguyễn Tiến Thao (Tổ dân phố Hoàng Quốc Việt); ông Đinh Văn Đồng (Tổ dân phố Khúc Trì) và ông Trần Văn Thể (Tổ dân phố Đẩu Phượng). Mỗi sổ tiết kiệm trị giá 800 triệu đồng. Đối với 4 trường hợp có sức khỏe yếu, Ban Tổ chức sẽ đến trao quà tại nhà.Hoạt động ý nghĩa này tiếp tục lan tỏa truyền thống “Uống nước nhớ nguồn”, thể hiện sự quan tâm, trách nhiệm của cộng đồng trong công tác đền ơn đáp nghĩa, chăm lo đời sống người có công với cách mạng.Giám đốc Ngân hàng Thương mại cổ phần Lộc Phát - Phòng giao dịch Kiến An Trần Thanh Tuấn phát biểu tại chương trình.Cũng tại chương trình, ông Trần Thanh Tuấn, Giám đốc Ngân hàng Thương mại cổ phần Lộc Phát - Phòng giao dịch Kiến An, đại diện Quỹ Thiện Tâm - Tập đoàn Vingroup chia sẻ, chương trình trao tặng sổ tiết kiệm là hoạt động giàu ý nghĩa nhân văn, thể hiện tình cảm và sự tri ân của Tập đoàn Vingroup đối với những người đã có nhiều cống hiến cho đất nước. Qua đó, chương trình mong muốn gửi gắm sự quan tâm, động viên đến các thương binh, đồng thời góp phần lan tỏa tinh thần trách nhiệm với cộng đồng, phát huy truyền thống tốt đẹp của dân tộc trong công tác chăm lo, tri ân người có công với cách mạng.Phó Chủ tịch Thường trực UBND phường Trần Quang Hưng phát biểu tại chương trình.Phát biểu tại chương trình, Phó Chủ tịch Thường trực UBND phường Trần Quang Hưng trân trọng cảm ơn sự quan tâm, đồng hành của Quỹ Thiện Tâm - Tập đoàn Vingroup trong công tác chăm lo người có công với cách mạng. Đây là nguồn động viên thiết thực, góp phần chia sẻ khó khăn, cải thiện đời sống và mang thêm niềm vui đến các thương binh nặng trên địa bàn.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNX0Nwc0hTdUY2My0xRU95SmRzNURRdl9IUDg2YXpBT0x2R1d2S1J4STlaekhYV1JPZVdPamNEdURVenRGd0Z3Y3hSdnhzTEZneTNkTlhYMzNTWDltdjR2a0YxZllqVndqZnhGcEl0X0x0QVV6V3ZXSnpKQVctanBkLV9VbmR6S2pWam5jY0pxVmI5ZWo0MWVXNlo1T0E3M3l6V2s5d1l6RC10aFR2V0JpOWoxOVlIS2NLd1VIaU1aaU90N2FxYVZFTjVjVG1QeTR5YTZWSUdJTGlxZnN4d2F1R21wbFV2TGY1TEpzQmFTSndxdDdPNm1KU0JiR1k0OENM?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-a139a273e13a",
    "party": "LPB",
@@ -39375,22 +39395,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qVHJINjM4bjlpNWxrS2xDeXdQSWUtamR2NEJfQlBKR2dDTGhKSTZBbk1tbnphbEkza2NIQXY5R3M?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-4aaf54a2cada",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Link xem trực tiếp bóng chuyền Thể Công Tân Cảng vs LPBank Ninh Bình",
-   "url": "https://laodong.vn/ldt/an-choi/link-xem-truc-tiep-bong-chuyen-the-cong-tan-cang-vs-lpbank-ninh-binh-1791151.ldo",
-   "source": "laodong.vn",
-   "source_name": "Laodong.vn",
-   "published": "2026-10-29T10:52+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTVp1MWl2US1WcWNzT0ljcFMwS3c5Z0JTSXp4VzJ4RVkwWVBqWFhXU1MyUTRPb1pGOWFRVExITnFyUTFzalZ5ZDZPSTBQODBKUDJQSThOai1FTHdYZE8wVlZLRDJOdmdWbWtUSXVGUDBicnVRd282MzVMXzNCcUF3b3NocnROODdZNFBGdmE4bUVOV0ozUm51UHZoeWNVRWMzRDN0NGtaV2dNcm4zYW1WVQ?oc=5",
    "meta_tried": true
   },
   {
@@ -43362,18 +43366,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYklBZmZEV0lhUWpjRlVCN2xoMzR0aG4yMlI5NDhSWTdoVzFZN2NfekZpbkJjWjh2cHVXYUFZNXdjcjZacUI4ZnZyb09qTlMtX2loTVhtNlRMQVdfc2M3TndQQmRJZ1l0RDF0TXNCWS1vRTBxbW5wODZWTVZ5akZpOE9IeVAwSUtJWUVRd3pvS1dVVWllQk0yZW00dHNIcXNaOWxqalE2S1l5NXIydGdwT1NR?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2510662",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Thông báo thay đổi nhân sự",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2510662",
-   "source": "hsx.vn",
-   "published": "2026-11-02T13:39",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo thay đổi nhân sự như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-846909f69ecb",
