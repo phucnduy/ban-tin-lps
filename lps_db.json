@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T15:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T16:01+07:00",
+  "last_result": "0 văn bản mới, 2 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 15:30:22]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 16:00:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1735,7 +1735,13 @@
    "https://cafef.vn/sun-phuquoc-airways-mo-dot-tuyen-dung-moi-luong-tu-25-trieu-dong-thang-phuc-loi-tang-can-ho-sau-7-nam-cong-hien-188261207144151328.chn": "2026-12-07",
    "https://cafef.vn/pho-thin-gia-120000--bat-chua-la-gi-mot-chuoi-cua-hang-ban-to-pho-gia-274000-dong-da-co-20-cua-hang-188261207144451495.chn": "2026-12-07",
    "https://cafef.vn/pvchem-pvc-sap-chao-ban-788-trieu-co-phieu-gia-10000-dong-cp-du-kien-thu-ve-788-ty-dong-188261207145832963.chn": "2026-12-07",
-   "https://cafef.vn/lai-suat-tiet-kiem-kho-giam-sau-188261207135746825.chn": "2026-12-07"
+   "https://cafef.vn/lai-suat-tiet-kiem-kho-giam-sau-188261207135746825.chn": "2026-12-07",
+   "https://cafef.vn/khoi-ngoai-chi-tram-ty-dong-mua-rong-phien-dau-tuan-manh-tay-gom-mot-co-phieu-quoc-dan-188261207153218402.chn": "2026-12-07",
+   "https://cafef.vn/ceo-mot-tap-doan-cong-nghe-ve-lam-pho-tong-giam-doc-ngan-hang-188261207153827871.chn": "2026-12-07",
+   "https://cafef.vn/doan-hai-trung-la-ai-cuu-hoc-sinh-amsterdam-sinh-nam-2001-20-tuoi-da-lam-giam-doc-pho-thin-ha-noi-bi-ong-doan-trong-thin-phu-nhan-la-truyen-nhan-18826120715381125.chn": "2026-12-07",
+   "http://vietstock.vn/2026/12/mot-ca-nhan-vua-gom-115-von-dcf-trong-2-ngay-739-1521330.htm": "2026-12-07",
+   "http://vietstock.vn/2026/12/loat-thuong-vu-mua-ban-co-phieu-dang-chu-y-cua-lanh-dao-tuan-dau-thang-12-739-1521325.htm": "2026-12-07",
+   "https://vneconomy.vn/thanh-khoan-van-mat-hut.htm": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6998,6 +7004,29 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM05OLTRQTG5jc1JPdjIwQURsWFZyUlljSHFfVjFrUlhQYTVjYzF4YjlhNlFUXzRBS1ZKOU90N0NTYXRkRG4wbXFqb3FXaEdvMmN5cWlPRE1OdUdJR2tqM0tRV3pXaDBwU2I3YURldDVCeFM2MUl4eVZqNWtNSWJ5UWJKdXhfdnJvY2JFYUhHNXpkX1Y1bjJBQ1dNSjVNb0g3eGdZYU8yYmVKeXc?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "news-b5661f5a0289",
+   "title": "Ngoài DIG, thêm hai cổ phiếu nguy cơ bị VanEck ETF loại khỏi danh mục",
+   "url": "https://vneconomy.vn/ngoai-dig-them-hai-co-phieu-nguy-co-bi-vaneck-etf-loai-khoi-danh-muc.htm",
+   "source": "vneconomy.vn",
+   "published": "2026-12-07T15:48+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trong khi FTSE giữ nguyên thành phần rổ FTSE Vietnam Index, bộ chỉ số FTSE Vietnam All-Share FOL-adjusted Index bổ sung LPS và loại ba cổ phiếu HT1, MBB, TCB. Ở chiều khác, dự báo VanEck Vietnam ETF sẽ không thêm cổ phiếu mới nhưng có thể loại DIG, HSG và FTS khỏi danh mục...",
+   "excerpt_origin": "rss",
+   "via": "rss"
+  },
+  {
+   "id": "news-53683afda4a8",
+   "title": "Thanh khoản vẫn “mất hút”",
+   "url": "https://vneconomy.vn/thanh-khoan-van-mat-hut.htm",
+   "source": "vneconomy.vn",
+   "published": "2026-12-07T15:32+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trong khi FTSE giữ nguyên thành phần rổ FTSE Vietnam Index, bộ chỉ số FTSE Vietnam All-Share FOL-adjusted Index bổ sung LPS và loại ba cổ phiếu HT1, MBB, TCB. Ở chiều khác, dự báo VanEck Vietnam ETF sẽ không thêm cổ phiếu mới nhưng có thể loại DIG, HSG và FTS khỏi danh mục...",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
   }
  ],
  "cbtt": [
@@ -34234,7 +34263,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T15:30+07:00",
+   "checked": "2026-12-07T16:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34264,7 +34293,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T15:30+07:00",
+   "checked": "2026-12-07T16:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34295,7 +34324,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T15:30+07:00",
+   "checked": "2026-12-07T16:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34333,7 +34362,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T15:30+07:00",
+   "checked": "2026-12-07T16:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34371,7 +34400,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T15:30+07:00",
+   "checked": "2026-12-07T16:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34409,7 +34438,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T15:30+07:00",
+   "checked": "2026-12-07T16:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34469,7 +34498,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T15:30+07:00",
+   "checked": "2026-12-07T16:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34530,7 +34559,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T15:30+07:00",
+   "checked": "2026-12-07T16:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34606,7 +34635,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T15:30+07:00",
+   "checked": "2026-12-07T16:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34682,7 +34711,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T15:30+07:00",
+   "checked": "2026-12-07T16:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34726,7 +34755,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T15:30+07:00",
+   "checked": "2026-12-07T16:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34764,7 +34793,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T15:30+07:00",
+   "checked": "2026-12-07T16:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39276,6 +39305,22 @@
    "excerpt_origin": "",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTVp1MWl2US1WcWNzT0ljcFMwS3c5Z0JTSXp4VzJ4RVkwWVBqWFhXU1MyUTRPb1pGOWFRVExITnFyUTFzalZ5ZDZPSTBQODBKUDJQSThOai1FTHdYZE8wVlZLRDJOdmdWbWtUSXVGUDBicnVRd282MzVMXzNCcUF3b3NocnROODdZNFBGdmE4bUVOV0ozUm51UHZoeWNVRWMzRDN0NGtaV2dNcm4zYW1WVQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-87eec6c3b0ff",
+   "party": "STB",
+   "kind": "news",
+   "title": "Gửi tiết kiệm Sacombank tháng 12/2026, lãi suất cao nhất 7,3%/năm",
+   "url": "https://thuonggiaonline.vn/gui-tiet-kiem-sacombank-thang-122026-lai-suat-cao-nhat-73nam-post574881.html",
+   "source": "thuonggiaonline.vn",
+   "source_name": "Thương gia",
+   "published": "2026-12-07T11:32+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trong tháng 12/2026, Sacombank tiếp tục giữ nguyên biểu lãi suất huy động tại quầy và trực tuyến, với mức cao nhất 7,3%/năm dành cho tiền gửi online từ 500 triệu đồng trở lên…",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMUZwVG4zSFVTVlhoS251NHJZZk1fanVFdDYyaUJ4VUE2QUtLU1FJaEI3R1ZodkhrdExkcFo0UEx6NnZrQkg4d212UUFRSEZOeVRNX1I3U3czQ1VSazVWSm9DR2o0eEdla1JNWm9FQk55ZWM1X1lTXzllTnNwbWlfeVZicnVRbWg4NHI1X1otVzdaNmxtSFoyTGFUa1hNVnZ0RVc2Qy1R0gGkAUFVX3lxTE9lODVtTXQxeWdvWFV2MFJReEJ1NHN3bFJhLWxHbzJHZS0zdTNvWmt2Qll5WTdTMGVtV3R3V2stVWxUeWpxaHBPaEdNX3BlMFNMSG5EME1FWDBxaEFxQ25jeTZxd0VQd0hCUTExcV9vYngzR3h5UTYwVFE1dURtZC1Tdkc2UUM2S0lzaG15VmtLVEtRbXc3WjR3RVZ2UGdQNXpVU1Yz?oc=5",
    "meta_tried": true
   },
   {
