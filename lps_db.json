@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T11:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T12:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 11:30:19]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 12:00:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1689,7 +1689,20 @@
    "https://cafef.vn/gia-vang-trong-nuoc-di-ngang-188261207101656603.chn": "2026-12-07",
    "https://cafef.vn/ong-do-thanh-nhan-vua-lam-chu-tich-chua-day-6-thang-cong-ty-da-bi-cuong-che-dat-tru-so-chinh-188261207110319042.chn": "2026-12-07",
    "https://cafef.vn/sun-group-don-gan-53000-ty-dong-lam-4-du-an-quanh-1-phuong-188261207110926025.chn": "2026-12-07",
-   "https://cafef.vn/thien-long-tang-truong-doanh-thu-hai-con-so-trong-boi-canh-thay-doi-quan-tri-188261206212151403.chn": "2026-12-07"
+   "https://cafef.vn/thien-long-tang-truong-doanh-thu-hai-con-so-trong-boi-canh-thay-doi-quan-tri-188261206212151403.chn": "2026-12-07",
+   "https://cafef.vn/gia-vang-bac-7-12-bat-ngo-cap-nhat-phu-quy-bao-tin-manh-hai-sjc-btmc-188261207110014331.chn": "2026-12-07",
+   "https://cafef.vn/bac-phu-quy-sacombank-sbj-duy-tri-da-tang-doji-nguoc-chieu-giam-nhe-188261207101958664.chn": "2026-12-07",
+   "https://cafef.vn/cong-ty-lien-quan-cua-chu-tich-do-duy-thai-da-chuyen-nhuong-12-trieu-co-phieu-pom-188261207102052186.chn": "2026-12-07",
+   "https://cafef.vn/fpt-len-tieng-ve-tinh-hinh-nhan-su-188261207113108617.chn": "2026-12-07",
+   "https://cafef.vn/nha-kinh-te-truong-cua-chung-khoan-acb-von-ngoai-tren-san-da-hut-hon-30-ty-usd-sau-4-nam-188261207115332011.chn": "2026-12-07",
+   "https://cafef.vn/vietinbank-dau-gia-loat-lo-dat-tai-tp-hcm-cua-mot-cong-ty-bat-dong-san-18826120711512087.chn": "2026-12-07",
+   "https://cafef.vn/bidv-sap-thanh-ly-535-mon-trang-suc-vang-da-quy-doji-cua-mot-khach-hang-de-xu-ly-no-xau-188261207113107479.chn": "2026-12-07",
+   "https://cafef.vn/vpbank-tri-an-khach-hang-voi-dem-nhac-dac-quyen-cung-duc-tri-188261207105358481.chn": "2026-12-07",
+   "https://cafef.vn/vi-sao-vietcombank-chot-gia-ban-co-phan-thap-hon-nhieu-ky-vong-cua-thi-truong-188261206234518342.chn": "2026-12-07",
+   "http://vietstock.vn/2026/12/ngan-hang-viet-hut-von-ngoai-co-hoi-va-nhung-dieu-dang-tiec-757-1521191.htm": "2026-12-07",
+   "http://vietstock.vn/2026/12/dhdcd-thien-long-doi-tac-nhat-ban-chao-mua-cong-khai-voi-gia-tren-75-ngan-dongcp-cao-hon-thi-truong-40-737-1521261.htm": "2026-12-07",
+   "http://vietstock.vn/2026/12/cuu-tong-giam-doc-pvl-khoi-kien-cong-ty-va-day-la-ket-luan-cua-toa-an-737-1521236.htm": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-sang-712-thi-truong-quay-dau-giam-co-phieu-klb-chua-het-nong-post402742.html": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -34122,7 +34135,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T11:30+07:00",
+   "checked": "2026-12-07T12:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34152,7 +34165,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T11:30+07:00",
+   "checked": "2026-12-07T12:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34183,7 +34196,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T11:30+07:00",
+   "checked": "2026-12-07T12:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34221,7 +34234,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T11:30+07:00",
+   "checked": "2026-12-07T12:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34259,7 +34272,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T11:30+07:00",
+   "checked": "2026-12-07T12:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34297,7 +34310,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T11:30+07:00",
+   "checked": "2026-12-07T12:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34357,7 +34370,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T11:30+07:00",
+   "checked": "2026-12-07T12:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34418,7 +34431,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T11:30+07:00",
+   "checked": "2026-12-07T12:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34494,7 +34507,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T11:30+07:00",
+   "checked": "2026-12-07T12:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34570,7 +34583,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T11:30+07:00",
+   "checked": "2026-12-07T12:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34614,7 +34627,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T11:30+07:00",
+   "checked": "2026-12-07T12:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34652,7 +34665,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T11:30+07:00",
+   "checked": "2026-12-07T12:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35205,6 +35218,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-a139a273e13a",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank nhận Giải thưởng Chuyển đổi số Việt Nam 2026 với giải pháp tổng đài AI Lumi",
+   "url": "https://baoxaydung.vn/lpbank-nhan-giai-thuong-chuyen-doi-so-viet-nam-2026-voi-giai-phap-tong-dai-ai-lumi-192261207004922885.htm",
+   "source": "baoxaydung.vn",
+   "source_name": "Báo Xây dựng",
+   "published": "2026-12-07T11:05+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng TMCP Lộc Phát Việt Nam (LPBank) được vinh danh tại Giải thưởng Chuyển đổi số Việt Nam lần thứ 9 - Vietnam Digital Awards 2026, hạng mục chuyển đổi số xuất sắc với giải pháp Lumi – AI Customer Experience Platform (Lumi).",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVNadmJBRm1HZ2ZWczRjLTl4aEc3TExuenVNTGxXUzQyck5rZUlmemgteWdFa1dJZHRVRGd5N1RWZ0JLM1JFVXc3NUdwQ1NmYXNQNjczb2ZybnotclpPSl9NSlR4cWRvQWp5ODFnUzJfeGd0N19idnRJcTFsazQ0am51bmtaOHVwSnFUaFc4SDQzOFE3cmQ5clM1d3NlaUNISi1sa1lyUE9KSUwzRV9mWTF4WTRtTFUxcW1YSkZha2F6U2pMemc?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-02ea8bdee05d",
    "party": "LPB",
@@ -39148,22 +39177,6 @@
    "excerpt_origin": "",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTVp1MWl2US1WcWNzT0ljcFMwS3c5Z0JTSXp4VzJ4RVkwWVBqWFhXU1MyUTRPb1pGOWFRVExITnFyUTFzalZ5ZDZPSTBQODBKUDJQSThOai1FTHdYZE8wVlZLRDJOdmdWbWtUSXVGUDBicnVRd282MzVMXzNCcUF3b3NocnROODdZNFBGdmE4bUVOV0ozUm51UHZoeWNVRWMzRDN0NGtaV2dNcm4zYW1WVQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-09f2400bd100",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Lien pour regarder en direct le match de volley-ball Thể Công Tân Cảng contre LPBank Ninh Bình",
-   "url": "https://fr.laodong.vn/ldt/an-choi/link-xem-truc-tiep-bong-chuyen-the-cong-tan-cang-vs-lpbank-ninh-binh-1791151.ldo",
-   "source": "fr.laodong.vn",
-   "source_name": "Laodong.vn",
-   "published": "2026-10-29T10:52+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWRvc09xSkNVcDR2UTBfOTgtbHJ3czkzZTZMZ2ZXS0xwV3pJM1N1TkVHWjIxY0x0SW5OSFNlOV9OMGd1WDZRb0Z3WTBuVDhIaWY3aUp5ckdLam9uNnJydFNqdGY5NlFwdGNpV0dUemwwMGZoYUN5bDVFcHc4RXdaT0tFd095V0ZlY0t5TjVINnpNbFZqOXpRd1NQVlh0MmpsdkZORjZ5TVZ0bWhPaWMwQXlPWjg?oc=5",
    "meta_tried": true
   },
   {
