@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T17:02+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T17:31+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 1 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 17:00:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 17:30:19]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1750,7 +1750,10 @@
    "https://cafef.vn/cuu-sep-spotify-tung-duoc-netflix-dua-len-phim-vua-rot-von-vao-mot-startup-ai-viet-188261207160705172.chn": "2026-12-07",
    "http://vietstock.vn/2026/12/lizen-chuan-bi-gop-von-dau-tu-cao-toc-tphcm-moc-bai-737-1521378.htm": "2026-12-07",
    "https://www.tinnhanhchungkhoan.vn/bluechip-hoi-phuc-chi-so-vn-index-bao-toan-moc-1650-diem-post402784.html": "2026-12-07",
-   "https://www.tinnhanhchungkhoan.vn/mirae-asset-chung-khoan-nam-2027-truoc-suc-ep-lai-suat-va-lo-trinh-giai-ngan-cua-khoi-ngoai-sau-nang-hang-post402767.html": "2026-12-07"
+   "https://www.tinnhanhchungkhoan.vn/mirae-asset-chung-khoan-nam-2027-truoc-suc-ep-lai-suat-va-lo-trinh-giai-ngan-cua-khoi-ngoai-sau-nang-hang-post402767.html": "2026-12-07",
+   "https://cafef.vn/gan-98000-ty-dong-vua-duoc-tung-ra-thi-truong-cong-ty-chung-khoan-noi-gi-188261207105323553.chn": "2026-12-07",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0712-khoi-ngoai-tiep-tuc-mua-rong-thi-truong-tiep-tuc-phan-hoa-manh-1636-1521247.htm": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/khoi-ngoai-tiep-tuc-rot-rong-gan-100-ty-dong-trong-phien-712-post402786.html": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -7045,6 +7048,18 @@
    "published": "2026-12-07T16:30+07:00",
    "date_precision": "minute",
    "excerpt": "Ở nhóm cổ phiếu chứng khoán, điểm sáng là TVS và LPS. Kết phiên, TVS tăng kịch trần với thanh khoản đạt hơn nửa triệu đơn vị và dư mua trần 0,4 triệu đơn vị; LPS tăng 4,9% lên mức giá 16.000 đồng/CP với thanh khoản đạt 1,4 triệu đơn vị; trong khi APG giảm sâu nhất ngành khi để mất 1,9%.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-17dd9f546309",
+   "title": "Nhịp đập Thị trường 07/12: Khối ngoại tiếp tục mua ròng, thị trường tiếp tục phân hóa mạnh",
+   "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0712-khoi-ngoai-tiep-tuc-mua-rong-thi-truong-tiep-tuc-phan-hoa-manh-1636-1521247.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-07T16:42+07:00",
+   "date_precision": "minute",
+   "excerpt": "Hệ thống ghi nhận lực kéo VN-Index từ STB (+0.60 điểm), CRV (+0.27 điểm, +6.87%), VNM (+0.26 điểm, +1.10%) và LPS (+0.18 điểm, +3.93%); chiều đạp gồm VHM (-2.96 điểm), VIC (-1.59 điểm), MCH (-1.15 điểm) và TCB (-0.55 điểm). Trên VN30 , STB (+2.09 điểm), VNM (+0.90 điểm), FPT (+0.39 điểm, +0.32%) và SAB (+0.06 điểm) đối trọng MCH (-1.95 điểm), VHM (-1.15 điểm), VIC (-0.95 điểm) và VPB (-0.82 điểm).",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -34284,7 +34299,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T17:00+07:00",
+   "checked": "2026-12-07T17:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34314,7 +34329,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T17:00+07:00",
+   "checked": "2026-12-07T17:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34345,7 +34360,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T17:00+07:00",
+   "checked": "2026-12-07T17:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34383,7 +34398,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T17:00+07:00",
+   "checked": "2026-12-07T17:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34421,7 +34436,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T17:00+07:00",
+   "checked": "2026-12-07T17:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34459,7 +34474,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T17:00+07:00",
+   "checked": "2026-12-07T17:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34519,7 +34534,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T17:00+07:00",
+   "checked": "2026-12-07T17:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34580,7 +34595,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T17:00+07:00",
+   "checked": "2026-12-07T17:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34656,7 +34671,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T17:00+07:00",
+   "checked": "2026-12-07T17:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34732,7 +34747,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T17:00+07:00",
+   "checked": "2026-12-07T17:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34776,7 +34791,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T17:00+07:00",
+   "checked": "2026-12-07T17:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34814,7 +34829,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T17:00+07:00",
+   "checked": "2026-12-07T17:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35362,6 +35377,21 @@
     {
      "label": "20261203 - LPS - GCN 781 dang ky chao ban TPRCC_signed.pdf",
      "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2518969/20261203%20-%20LPS%20-%20GCN%20781%20dang%20ky%20chao%20ban%20TPRCC_signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hose-2519452",
+   "hose_id": 2519452,
+   "title": "Thông báo chào bán trái phiếu ra công chúng năm 2026 (đợt 1)",
+   "type": "Tin tổ chức niêm yết",
+   "posted": "2026-12-07T17:09",
+   "summary": "Công ty Cổ phần Chứng khoán LPS thông báo chào bán trái phiếu ra công chúng năm 2026 (đợt 1) như sau:",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2519452",
+   "files": [
+    {
+     "label": "20261204 - LPS - Thong bao chao ban trai phieu ra cong chung_signed.pdf",
+     "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2519452/20261204%20-%20LPS%20-%20Thong%20bao%20chao%20ban%20trai%20phieu%20ra%20cong%20chung_signed.pdf"
     }
    ]
   }
@@ -40596,21 +40626,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNTI1R25jSGozdkpIRmZnelJpb2xhOUt0SGNYWWVIbGhyOG1qeThRZXRzRG92OG1oZFhMbDJwd2lWZXlwanE4bHFadFVXSkNWYVBwVUk0djliUDU1dS1aN292OVQ0LWlfYkJ0a2xMcmlEQUJ6WTcyWU1nS1hibXdKVmc1Y0JYbUpVZllxRVBtT0IxU1M2UjI5OVhtTkM2Y1hDZTlRWWc0dkhQNHpYMVJpeGdwVWNBZEVnaFZDUzE4VG81eEtoRHRwRE5HaXk4RTd5cmY0UmVOUUVtdmJFMmtHaE9jSXFxWW92TXNuTDlwMC1GdFZLVVltWkM5dU9SXy1zRThn?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-d3be2f5418c3",
-   "party": "STB",
-   "kind": "news",
-   "title": "Cổ phiếu Vietcombank không còn được định giá cao nhất ngành ngân hàng, 8 mã bank đang giao dịch dưới giá trị sổ sách, LPBank và Sacombank bỏ xa phần còn lại",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNHJyLXRxVUx1Y0UtaEJWNTBHXzQwaUtfdV9uaFRMRWdiRVFLTWRCVHFveGFiQ3ZBT1ZyRkFnSmNLWENJcTZCenhKRG41cmJaQ0twdmNMMkk3a3lUd2g2VEF2azlDYkJmaWl2LVl6bHU1T2xxbG0zdUVlNzN6c0hNOWppbEpQUFVwR1RUM09UbU1PbDFSWkxwREVBa21Da2gyYlhpSDI2bjJsNXQ3OXN5OVFHZ1g1V20xUkw3U1ByelRQYWU2RU1yWHd0TVJ4MUwwVEFBWTdVWkZra3VOazVaRV96bnNyYVA0cERYaEZTRGk0d0xUSUtWS2hRQUJDTHFqSGNDbkVQZXN3LTNJNDhUOHg3LXZnZXNOTFJJck03dw?oc=5",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-22T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
   },
   {
    "id": "rel-89ed0dc7e185",
