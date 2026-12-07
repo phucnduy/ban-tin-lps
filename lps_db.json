@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-08T00:10+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 30 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-08T05:11+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,16 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-08 00:05:34] Google News lỗi (\"cổ phiếu LPS\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22c%E1%BB%95%20phi%E1%BA%BFu%20LPS%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-08 00:06:03] Google News lỗi (\"LPBS\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LPBS%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-08 00:06:32] Google News lỗi (\"Chứng khoán LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ch%E1%BB%A9ng%20kho%C3%A1n%20LPBank%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-08 00:07:09] Google News lỗi (\"LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LPBank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-08 00:07:44] Google News lỗi (\"Ngân hàng Lộc Phát\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ng%C3%A2n%20h%C3%A0ng%20L%E1%BB%99c%20Ph%C3%A1t%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-08 00:08:05] Google News lỗi (\"Sacombank\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Sacombank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-08 00:08:28] Google News lỗi (\"SCEX\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SCEX%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-08 00:08:59] Google News lỗi (\"tài sản mã hóa Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22t%C3%A0i%20s%E1%BA%A3n%20m%C3%A3%20h%C3%B3a%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-08 00:09:31] Google News lỗi (\"Sacom Life\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sacom%20Life%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-08 00:10:00] Google News lỗi (\"Nhân thọ Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Nh%C3%A2n%20th%E1%BB%8D%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
+   "[2026-12-08 05:10:26]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-08",
   "rss_body_checked": {
@@ -1672,7 +1663,14 @@
    "https://cafef.vn/chung-khoan-kafi-bo-nhiem-cung-luc-2-pho-tong-giam-doc-chuan-bi-huy-dong-them-1875-ty-dong-188261207210557891.chn": "2026-12-07",
    "https://cafef.vn/xuat-hien-tin-hieu-dao-chieu-chuyen-gia-goi-ten-5-nhom-co-phieu-duoc-ky-vong-dan-song-188261207141012295.chn": "2026-12-08",
    "https://cafef.vn/48-tieng-nua-chung-khoan-viet-nam-don-mot-thong-tin-cuc-quan-trong-18826120712353749.chn": "2026-12-08",
-   "https://cafef.vn/ma-doc-gia-mao-ung-dung-ngan-hang-nham-den-nguoi-co-nhieu-tien-trong-tai-khoan-188261207185333297.chn": "2026-12-08"
+   "https://cafef.vn/ma-doc-gia-mao-ung-dung-ngan-hang-nham-den-nguoi-co-nhieu-tien-trong-tai-khoan-188261207185333297.chn": "2026-12-08",
+   "https://cafef.vn/von-hoa-vinhomes-mat-trong-vai-thang-bang-4-ngan-hang-cong-lai-188261207234841991.chn": "2026-12-08",
+   "https://cafef.vn/vndirect-he-lo-co-hoi-dua-dong-tien-hang-tram-ty-usd-tro-lai-viet-nam-188261207160902075.chn": "2026-12-08",
+   "https://cafef.vn/may-bay-nga-khong-lo-195-tan-xuat-hien-tai-viet-nam-co-the-cho-50-tan-hang-voi-tam-bay-4000-km-188261206215811974.chn": "2026-12-08",
+   "https://cafef.vn/tu-giac-mo-hang-hang-khong-rieng-cua-ong-tran-trong-kien-den-he-sinh-thai-san-bay-cua-gia-dinh-ty-phu-ho-hung-anh-188261207232605334.chn": "2026-12-08",
+   "https://cafef.vn/rap-phim-cgv-kiem-tien-tu-nguoi-viet-khung-co-nao-doanh-thu-hon-4100-ty-lai-gan-gap-doi-que-nha-han-quoc-188261207215016567.chn": "2026-12-08",
+   "https://cafef.vn/gan-5-nam-sau-cuoc-chia-tay-dinh-dam-cua-hai-ba-chu-banh-mi-huynh-hoa-gia-banh-mi-da-len-100000-dong-o-188261207170314478.chn": "2026-12-08",
+   "https://cafef.vn/dien-bien-dang-chu-y-ve-loi-nhuan-ngan-hang-18826120722243632.chn": "2026-12-08"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -34256,7 +34254,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T00:03+07:00",
+   "checked": "2026-12-08T05:10+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34286,7 +34284,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T00:03+07:00",
+   "checked": "2026-12-08T05:10+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34317,7 +34315,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-08T00:03+07:00",
+   "checked": "2026-12-08T05:10+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34355,7 +34353,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-08T00:03+07:00",
+   "checked": "2026-12-08T05:10+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34393,7 +34391,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-08T00:03+07:00",
+   "checked": "2026-12-08T05:10+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34431,7 +34429,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T00:03+07:00",
+   "checked": "2026-12-08T05:10+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34491,7 +34489,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T00:03+07:00",
+   "checked": "2026-12-08T05:10+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34552,7 +34550,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T00:03+07:00",
+   "checked": "2026-12-08T05:10+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34628,7 +34626,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T00:03+07:00",
+   "checked": "2026-12-08T05:10+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34704,7 +34702,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T00:03+07:00",
+   "checked": "2026-12-08T05:10+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34748,7 +34746,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T00:03+07:00",
+   "checked": "2026-12-08T05:10+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34786,7 +34784,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-08T00:03+07:00",
+   "checked": "2026-12-08T05:10+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -43284,18 +43282,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1BabjJSWkNkM3RPRGFaek5vbXhEdzlhaDd1aFA0RkVKazNoaDBCWUtGS3I5RF9wcjhJWjBnLTUxeFNRSC1lWFBsNDR5WUlydnl6ZUxtZVlJWXpZdU9UZW1TdzhpZldJSi02d3E3TG9tQkU0LXVqRDZpWGliTU5nSUFJZTlzd3pHeVhlZDgwcmR4Y0JsYWt5dS1Bdnl2MVpBYV9CaWhlOU9ubFpsZFlCMm9R?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2510662",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Thông báo thay đổi nhân sự",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2510662",
-   "source": "hsx.vn",
-   "published": "2026-11-02T13:39",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo thay đổi nhân sự như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-846909f69ecb",
