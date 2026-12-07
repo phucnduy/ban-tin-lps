@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T10:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T10:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 10:00:22]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 10:30:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1668,7 +1668,15 @@
    "https://cafef.vn/tien-si-goc-ha-tinh-roi-phong-lab-thue-dat-trong-rau-huu-co-nuoi-trang-trai-35ha-bang-mot-group-5000-thanh-vien-trung-thanh-188261207091421442.chn": "2026-12-07",
    "https://cafef.vn/5-gio-xuyen-dem-than-den-tu-luy-thanh-cong-dich-chuyen-cong-parabol-40-tan-cua-dai-hoc-bach-khoa-ha-noi-20-m-188261207090719587.chn": "2026-12-07",
    "https://cafef.vn/he-lo-to-hop-trung-tam-du-lieu-ai-gan-74000-ty-dong-cach-san-bay-long-thanh-5-km-188261207084656188.chn": "2026-12-07",
-   "https://vneconomy.vn/chung-khoan-my-bat-dau-che-do-giao-dich-ca-ngay-chau-a-co-the-chiu-tac-dong-the-nao.htm": "2026-12-07"
+   "https://vneconomy.vn/chung-khoan-my-bat-dau-che-do-giao-dich-ca-ngay-chau-a-co-the-chiu-tac-dong-the-nao.htm": "2026-12-07",
+   "https://cafef.vn/gia-vang-hom-nay-7-12-di-ngang-o-muc-dinh-tuan-188261207095739585.chn": "2026-12-07",
+   "https://cafef.vn/giao-5-ga-duong-sat-vao-von-nha-nuoc-tai-doanh-nghiep-buoc-di-dung-de-danh-thuc-nguon-luc-tai-san-cong-tai-vnr-188261207102044869.chn": "2026-12-07",
+   "https://cafef.vn/ong-lon-malaysia-sap-tung-4-du-an-tai-viet-nam-188261207093022084.chn": "2026-12-07",
+   "https://cafef.vn/ty-gia-usd-tai-cac-ngan-hang-dong-loat-giam-co-noi-ha-260-dong-usd-188261207094623281.chn": "2026-12-07",
+   "https://cafef.vn/lai-suat-lien-ngan-hang-ha-nhiet-188261207094520382.chn": "2026-12-07",
+   "http://vietstock.vn/2026/12/thuy-dien-song-ba-ha-chot-tam-ung-co-tuc-hon-124-ty-ngay-dip-dau-nam-moi-738-1521197.htm": "2026-12-07",
+   "http://vietstock.vn/2026/12/qp-holdings-tinh-hop-tacphat-trien-du-an-can-ho-3-ngan-ty-o-phuong-binh-duong-4222-1521134.htm": "2026-12-07",
+   "https://vneconomy.vn/day-la-thoi-diem-cho-dong-tien-thong-minh-di-truoc-mot-buoc-de-giai-ngan-don-song.htm": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -34101,7 +34109,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T10:00+07:00",
+   "checked": "2026-12-07T10:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34131,7 +34139,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T10:00+07:00",
+   "checked": "2026-12-07T10:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34162,7 +34170,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T10:00+07:00",
+   "checked": "2026-12-07T10:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34200,7 +34208,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T10:00+07:00",
+   "checked": "2026-12-07T10:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34238,7 +34246,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T10:00+07:00",
+   "checked": "2026-12-07T10:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34276,7 +34284,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T10:00+07:00",
+   "checked": "2026-12-07T10:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34336,7 +34344,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T10:00+07:00",
+   "checked": "2026-12-07T10:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34397,7 +34405,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T10:00+07:00",
+   "checked": "2026-12-07T10:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34473,7 +34481,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T10:00+07:00",
+   "checked": "2026-12-07T10:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34549,7 +34557,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T10:00+07:00",
+   "checked": "2026-12-07T10:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34593,7 +34601,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T10:00+07:00",
+   "checked": "2026-12-07T10:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34631,7 +34639,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T10:00+07:00",
+   "checked": "2026-12-07T10:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35184,6 +35192,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-02ea8bdee05d",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank tiếp tục thay đổi nhân sự thượng tầng, bổ nhiệm Phó Tổng Giám đốc mới",
+   "url": "https://vietnambusinessinsider.vn/lpbank-tiep-tuc-thay-doi-nhan-su-thuong-tang-bo-nhiem-pho-tong-giam-doc-moi-a57249.html",
+   "source": "vietnambusinessinsider.vn",
+   "source_name": "Cộng đồng Kinh doanh Việt Nam",
+   "published": "2026-12-07T10:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng TMCP Lộc Phát Việt Nam (LPBank) vừa công bố thông tin bổ nhiệm ông Ngô Đức Thắng, hiện là Thành viên Ban điều hành, đảm nhận vị trí Phó Tổng Giám đốc ngân hàng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOekhGYU1zSTctLWRqZmM5YTFwcnlsZ3QwajN3M3kxOEVYNVBRclhQODZNVF9FRGR6RGtBd2tRU0NlTTNhWDhXaFhjNDdLajVjWjJzLUo4cDc2d2lsdDVqRXNaZU5WT0RrcGh4b0lsTFFVNUxrd3dLS3FrYzh3akhvUXZiNEZBeHRtc1ZRSmd5YkF2ZUpNV0I2dmZiTlZsYnhjSDh6dUpUOTNiXy1ILTkzT1Y3ZVNIYjZCOWpraGZB?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-e73a5ca9b62f",
    "party": "LPB",
@@ -37722,6 +37746,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-c0408fba924c",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank의 자본금 중 10% 이상이 불과 보름 만에 '소유주가 바뀌었다'.",
+   "url": "https://www.vietnam.vn/ko/hon-10-von-lpbank-doi-chu-chi-sau-nua-thang",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-11-14T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "11월 초부터 협상 거래를 통해 3억 6백만 주 이상의 LPB 주식이 거래되었으며, 총 거래액은 10조 2,850억 VND를 넘어섰습니다.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SSHFIM3oxX1h2OFdwU1J3eVd5alZDSTF2a3g2NUxIYnhHdXJwd01sa2ZaVms1S0ZGUjBDTHgtb2tvRFRrUnBnR3BKMEJvZktoYUFSZHBUQlozb2EtYWN4ekFxSC1YV3VjTGJKZkhMRWFwOGJYRmJXbA?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-b1ab3ccf46e2",
    "party": "LPB",
    "kind": "news",
@@ -39114,19 +39154,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-bb994aa7ed7d",
-   "party": "LPB",
+   "id": "rel-5a8efe5689d6",
+   "party": "STB",
    "kind": "news",
-   "title": "Link to watch live volleyball match The Cong Tan Cang vs LPBank Ninh Binh",
-   "url": "https://news.laodong.vn/ldt/an-choi/link-xem-truc-tiep-bong-chuyen-the-cong-tan-cang-vs-lpbank-ninh-binh-1791151.ldo",
-   "source": "news.laodong.vn",
-   "source_name": "Laodong.vn",
-   "published": "2026-10-29T10:52+07:00",
+   "title": "Bạc Phú Quý, Sacombank-SBJ duy trì đà tăng, DOJI ngược chiều giảm nhẹ",
+   "url": "https://nhipsongkinhdoanh.vn/bac-phu-quy--sacombank-sbj-duy-tri-da-tang--doji-nguoc-chieu-giam-nhe-35818.htm",
+   "source": "nhipsongkinhdoanh.vn",
+   "source_name": "Nhịp sống kinh doanh",
+   "published": "2026-12-07T10:20+07:00",
    "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
+   "excerpt": "Thị trường bạc trong nước sáng ngày 7/12 ghi nhận diễn biến phân hóa.",
+   "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW1icEpGNDR2Ty01bGQxUUpKS0MwamJwbFctQnpleGtPaGZBLTI5ajdrYU9aXzhnTlRVNG8xUHdzb2V2U2RFVFVYTzFHME53SHpCcXVLNzBHWm9fd0ctRzhMUDlhWGV0QXYzb0t5eWVTbE1acVNNeHNNZVVlaUhMSS1NYkhadUpPUEJVbHltSG4xR0htWElFTGxqd2tBVEtVN2psYVpybFg0Z3B4cDVpRWY2MlJrRTg?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNalZELUdoM3M5RTc2TzBBV01oWXdzR1pxWTJxUGc0MFJtc3h3cEV2UlZzZWJLQ3FKMXFUSXRrXzlMbk5kZVg4UDR5Q19ua05XNE4wcTdmeGtwbU1leFV6bnpJbVNSZnlaNVJvbVVtQUw1RTBSRFhoSG05dzRrOTg5UkxiLTBOdE96NTFYXzBfOWR1Z19xZWxlWmFTR3Z2NUdJSE9OOURZamFmVjJO?oc=5",
    "meta_tried": true
   },
   {
@@ -43097,22 +43137,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbzg3NWdzQVNOWFExaHRSQnlSSzlWZ1AzSkk3TlkzazNWUHpIWUhOSkRQV3d0aERhaXNQcGJieTFhSkdwVkktYUtsUDlTU0U4ZmZTTDlpMjhvR05FbWo3bVBfZkNPVXBnYUx2VUZVRzdOYmdGQ1B0RW5EWlV5X0NfMkFaWQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-4570021a8454",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK bổ nhiệm bà Nguyễn Thị Kiều Anh làm Quyền Tổng giám đốc",
-   "url": "https://vneconomy.vn/sacombank-bo-nhiem-ba-nguyen-thi-kieu-anh-lam-quyen-tong-giam-doc.htm",
-   "source": "vneconomy.vn",
-   "source_name": "VnEconomy",
-   "published": "2026-11-02T15:19+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) vừa công bố quyết định bổ nhiệm bà Nguyễn Thị Kiều Anh, có hơn 20 năm kinh nghiệm trong lĩnh vực tài chính – ngân hàng, làm Quyền Tổng giám đốc từ 2/11…",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGxmclhLamFaVUV5U09xelNEZmJYOGV5dkNQSFBsUkphbmVMcE9WekZNTDRBYWRwa3ZnaENDQ0xwRVV0WnptdHlIeE9NaXVmRTNMV1I0Z2NkdmZEMHRfUk5xcTQydjlIUVJLYTNYX3FLa3hIV1FoTjR2NjRCTVJ2ZV9qOW50X0hwVFFaOXdJd18xOE5E?oc=5",
    "meta_tried": true
   },
   {
