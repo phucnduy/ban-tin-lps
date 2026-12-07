@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T10:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T11:00+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 10:30:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 11:00:18]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1676,7 +1676,16 @@
    "https://cafef.vn/lai-suat-lien-ngan-hang-ha-nhiet-188261207094520382.chn": "2026-12-07",
    "http://vietstock.vn/2026/12/thuy-dien-song-ba-ha-chot-tam-ung-co-tuc-hon-124-ty-ngay-dip-dau-nam-moi-738-1521197.htm": "2026-12-07",
    "http://vietstock.vn/2026/12/qp-holdings-tinh-hop-tacphat-trien-du-an-can-ho-3-ngan-ty-o-phuong-binh-duong-4222-1521134.htm": "2026-12-07",
-   "https://vneconomy.vn/day-la-thoi-diem-cho-dong-tien-thong-minh-di-truoc-mot-buoc-de-giai-ngan-don-song.htm": "2026-12-07"
+   "https://vneconomy.vn/day-la-thoi-diem-cho-dong-tien-thong-minh-di-truoc-mot-buoc-de-giai-ngan-don-song.htm": "2026-12-07",
+   "https://cafef.vn/giao-su-giau-nhat-viet-nam-mat-hon-2500-ty-dong-sau-mot-nam-188261207104755118.chn": "2026-12-07",
+   "https://cafef.vn/tin-cuc-vui-voi-thi-truong-chung-khoan-thang-cuoi-nam-18826120710372005.chn": "2026-12-07",
+   "https://cafef.vn/lich-chot-quyen-tra-co-tuc-trong-tuan-tu-ngay-7-12-11-12-ty-le-cao-nhat-30-188261207102256796.chn": "2026-12-07",
+   "https://cafef.vn/gia-vang-trong-nuoc-di-ngang-sjc-ban-ra-138-trieu-dong-luong-18826120710184952.chn": "2026-12-07",
+   "https://cafef.vn/lan-dau-tien-xuat-hien-tau-ngam-viet-nam-tu-che-tao-dai-gan-13m-tuong-duong-xe-khach-45-cho-nang-ngang-2-con-voi-chau-phi-duc-truong-thanh-188261207103725777.chn": "2026-12-07",
+   "https://cafef.vn/3-co-phieu-ngan-hang-tang-kich-tran-mot-ma-tang-10-sang-7-12-188261207103454406.chn": "2026-12-07",
+   "http://vietstock.vn/2026/12/tuan-07-11122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1521100.htm": "2026-12-07",
+   "https://vneconomy.vn/uoc-tinh-vaneck-vietnam-etf-sap-loai-mot-co-phieu-bat-dong-san-khoi-danh-muc.htm": "2026-12-07",
+   "https://vneconomy.vn/oecd-nang-du-bao-tang-truong-kinh-te-toan-cau-nam-2026-len-32.htm": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -34109,7 +34118,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T10:30+07:00",
+   "checked": "2026-12-07T11:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34139,7 +34148,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T10:30+07:00",
+   "checked": "2026-12-07T11:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34170,7 +34179,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T10:30+07:00",
+   "checked": "2026-12-07T11:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34208,7 +34217,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T10:30+07:00",
+   "checked": "2026-12-07T11:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34246,7 +34255,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T10:30+07:00",
+   "checked": "2026-12-07T11:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34284,7 +34293,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T10:30+07:00",
+   "checked": "2026-12-07T11:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34344,7 +34353,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T10:30+07:00",
+   "checked": "2026-12-07T11:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34405,7 +34414,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T10:30+07:00",
+   "checked": "2026-12-07T11:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34481,7 +34490,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T10:30+07:00",
+   "checked": "2026-12-07T11:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34557,7 +34566,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T10:30+07:00",
+   "checked": "2026-12-07T11:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34601,7 +34610,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T10:30+07:00",
+   "checked": "2026-12-07T11:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34639,7 +34648,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T10:30+07:00",
+   "checked": "2026-12-07T11:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
