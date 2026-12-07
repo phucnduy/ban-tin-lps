@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T07:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T08:01+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 07:30:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 08:00:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1653,7 +1653,10 @@
    "https://www.tinnhanhchungkhoan.vn/nhip-hoi-ky-thuat-cua-vn-index-doi-dien-phep-thu-dong-tien-post402697.html": "2026-12-07",
    "https://www.tinnhanhchungkhoan.vn/giang-co-quanh-day-cu-cho-doi-tin-hieu-ro-net-hon-post402693.html": "2026-12-07",
    "https://www.tinnhanhchungkhoan.vn/vn-index-no-luc-hoi-phuc-dong-tien-van-dung-ngoai-post402696.html": "2026-12-07",
-   "https://www.tinnhanhchungkhoan.vn/kospi-lao-doc-sau-khi-tang-116-cam-bay-don-bay-post402704.html": "2026-12-07"
+   "https://www.tinnhanhchungkhoan.vn/kospi-lao-doc-sau-khi-tang-116-cam-bay-don-bay-post402704.html": "2026-12-07",
+   "https://cafef.vn/sau-khoan-vay-hop-von-500-trieu-usd-va-hai-lan-nang-hang-tin-nhiem-acb-khang-dinh-vi-the-trong-top-doanh-nghiep-dan-dau-ve-quan-tri-18826120707564153.chn": "2026-12-07",
+   "https://cafef.vn/vi-sao-vietcombank-chot-gia-ban-von-thap-hon-nhieu-ky-vong-cua-thi-truong-188261206234518342.chn": "2026-12-07",
+   "https://vneconomy.vn/cuoc-hop-fed-thu-thach-da-phuc-hoi-cua-gia-vang-trong-tuan-nay.htm": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6835,6 +6838,20 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWmZ3TlVhZEVhdUhELVN6bEs2UHItcktaUmRqWUtHZmRLVHZmOUVObDBLMjdVYlJHX3JMQzM4Ti00b2xZUXA1Umg4UzJNWEZzUUp1dVpDTzlRTVhFYVAxUzVZVUpKVEc3aWFKSEdxSjVpMlNMUXVvNEpoQmQ5NU9KekwxWUt4OWdWM0tlUXQzZ3dxV1YzMDlUYXhySjAwZWUtejRvSnpsb0Z2QzFIRTRrYkNGVHJuS3RucEUxeHg4bHVXaWQzX0FqbFpNZEszR0U?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "gn-6ee0529363e4",
+   "title": "Chứng khoán LPS muốn huy động 3.800 tỷ đồng qua trái phiếu",
+   "url": "https://nhipsongkinhdoanh.vn/chung-khoan-lps-muon-huy-dong-3-800-ty-dong-qua-trai-phieu-35813.htm",
+   "source": "nhipsongkinhdoanh.vn",
+   "source_name": "Nhịp sống kinh doanh",
+   "published": "2026-12-07T07:10+07:00",
+   "date_precision": "minute",
+   "excerpt": "Chứng khoán LPS kế hoạch huy động vốn qua hai đợt chào bán trái phiếu ra công chúng. LPS dự kiến dành 3.000 tỷ đồng cho hoạt động tự doanh và 800 tỷ đồng cho giao dịch ký quỹ, ứng trước tiền bán chứng khoán.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkxXWlpDck9XbjJIZWVlV2ZfZXd1c0pnZ09uenBKRXBtVDdPTUhQaXlsNnNiUEUzQndrWmo4YzRhcGdRVDZoXzNSeTh0VzlYUEY5NTRJWFVTNmhpLWplZW8tOUl3T2F0OEpqV18tSTVTa0VPVVR2REJMRHliQnlKOXl6bXFPSUJDaEtfaU91UVIwWVlQTGIweGNwMVhQUQ?oc=5",
    "meta_tried": true
   }
  ],
@@ -34072,7 +34089,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T07:30+07:00",
+   "checked": "2026-12-07T08:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34102,7 +34119,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T07:30+07:00",
+   "checked": "2026-12-07T08:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34133,7 +34150,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T07:30+07:00",
+   "checked": "2026-12-07T08:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34171,7 +34188,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T07:30+07:00",
+   "checked": "2026-12-07T08:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34209,7 +34226,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T07:30+07:00",
+   "checked": "2026-12-07T08:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34247,7 +34264,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T07:30+07:00",
+   "checked": "2026-12-07T08:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34307,7 +34324,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T07:30+07:00",
+   "checked": "2026-12-07T08:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34368,7 +34385,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T07:30+07:00",
+   "checked": "2026-12-07T08:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34444,7 +34461,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T07:30+07:00",
+   "checked": "2026-12-07T08:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34520,7 +34537,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T07:30+07:00",
+   "checked": "2026-12-07T08:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34564,7 +34581,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T07:30+07:00",
+   "checked": "2026-12-07T08:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34602,7 +34619,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T07:30+07:00",
+   "checked": "2026-12-07T08:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -36291,6 +36308,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR0tvQTkwRktrNjlWOXV0SnV5VFhqeXBWT0k3NndpZm81WlpYV29zcTdyVnJ6V0pRZUlwQ2ZyVGtEcmlncTJkMjIxWXlxbzdKeFhPMjNFUVVsd090b1BMN1RhMjRxTHpmNk9rdkJOS0tVLUdMNnlxYkxra0UwakxTWC1QSmhlSTBEb3Z2VnFNNXp1T2NWMUxJNlN2OURVa21KLXRHMzVrdkFRZjg0WHJ1WXNnd19UWmlGTzd0cjlHN1VXSFJNUGxn?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-eada19409d2d",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank (LPB) announced the seizure of a 707 m2 plot of land belonging to Mai Linh Group in Da Nang City, and the taxi company reduced its workforce by nearly 98%.",
+   "url": "https://www.vietnam.vn/en/lpbank-lpb-thong-bao-thu-giu-khu-dat-707-m2-cua-tap-doan-mai-linh-tai-tp-da-nang-nhan-su-hang-taxi-thu-hep-gan-98",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-11-25T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Loc Phat Vietnam Commercial Joint Stock Bank (LPBank, stock code: LPB, HoSE) has just announced a plan to seize a 707 m2 plot of land registered under the name of Mai Linh Hoi An Co., Ltd. on December 11, 2026, to settle debts. The process of recovering the collateral comes as Mai Linh Group Joint Stock Company has cut nearly 98% of its workforce in six months and changed its legal representative.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZk1vQW1kVzh0U3YySXR4LU9ybEdzRHR6eDJQMnYwQUhXQUp4Q3hmNzlpRDBNOE1zVlJ3TXBESFJEWnN0QlJaUVlqbURubzRiM3NIcG11ZDBNcjU5U3pKdnlURW1nVVk2SEZMRzJQdnNTanVLNU9ZWmFwa2VUY3U2b0dGdWRmVEpNeHBLX2VMYnpqM0tiSUNSY0ZrcnU3OEt3ZWt3NTRxUm50ZTJWZTRSVUplOGp4TzVSR0taVjZYY3RIbUpFVlJyaklhZFg0RzBwUXgzM01R?oc=5",
    "meta_tried": true
   },
   {
@@ -39098,22 +39131,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZHIxaEZEUFo3SGJCSFNvUTd0RExuZWRyc1ZTOEZtUnBfckJZMndPMDAxdmR1azR5VEFGSTB5RDRUQ3BYcGctNGlhb1ZJWUxmU1NmdzdZR0dGdjZBVGZ4R0FRX01fWjlINkRLYXFRNDdtbUxVTFl0OFlIQ0ZrczkzSnk2NHVuY29rbWRpdkMyVUhyQXQxTWhKTEZCVjVIN3VPbjlkVUxjR3h5enhOcWxWaVJsbzUzZERPWkl4T1hR?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-a95ee0a38b40",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Chưa cần Batsuuri Battur, LPBank Ninh Bình vẫn thắng dễ Đà Nẵng",
-   "url": "https://webthethao.vn/bai-viet/chua-can-batsuuri-battur-lpbank-ninh-binh-van-thang-de-da-nang-ART-209032",
-   "source": "webthethao.vn",
-   "source_name": "Webthethao",
-   "published": "2026-10-28T16:01+07:00",
-   "date_precision": "minute",
-   "excerpt": "Không cần sử dụng nhiều đến ngoại binh người Mông Cổ Batsuuri Battur, LPBank Ninh Bình vẫn dễ dàng đánh bại Đà Nẵng 3-0 nhờ màn trình diễn nổi bật của Arabi",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1Y3QkxyczR1ZlEzeTlXNFhMaXJSY1BCTm90RVRteGlpWXVYNHBlRnROWV9zamZSbGp2RmVzaVNMWDY5V2FRT3ZfejlLT2NtM0dWSHN0a0Z6N2JmUng0UlhyektjRGhmZTVtcS0xcURqZmdLaWhQaDEyTTBxa0RUdFE4VTR5SncwZEVMV1FxYndMNFREOUdxcjRWZWZsTDJER1FOVGJWbw?oc=5",
    "meta_tried": true
   },
   {
