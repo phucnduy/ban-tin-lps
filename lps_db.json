@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T09:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T10:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 09:30:19]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 10:00:22]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1666,7 +1666,9 @@
    "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-0712-830-1521184.htm": "2026-12-07",
    "https://cafef.vn/tap-nap-thi-cong-sieu-du-an-lotte-eco-smart-city-thu-thiem-188261207082411278.chn": "2026-12-07",
    "https://cafef.vn/tien-si-goc-ha-tinh-roi-phong-lab-thue-dat-trong-rau-huu-co-nuoi-trang-trai-35ha-bang-mot-group-5000-thanh-vien-trung-thanh-188261207091421442.chn": "2026-12-07",
-   "https://cafef.vn/5-gio-xuyen-dem-than-den-tu-luy-thanh-cong-dich-chuyen-cong-parabol-40-tan-cua-dai-hoc-bach-khoa-ha-noi-20-m-188261207090719587.chn": "2026-12-07"
+   "https://cafef.vn/5-gio-xuyen-dem-than-den-tu-luy-thanh-cong-dich-chuyen-cong-parabol-40-tan-cua-dai-hoc-bach-khoa-ha-noi-20-m-188261207090719587.chn": "2026-12-07",
+   "https://cafef.vn/he-lo-to-hop-trung-tam-du-lieu-ai-gan-74000-ty-dong-cach-san-bay-long-thanh-5-km-188261207084656188.chn": "2026-12-07",
+   "https://vneconomy.vn/chung-khoan-my-bat-dau-che-do-giao-dich-ca-ngay-chau-a-co-the-chiu-tac-dong-the-nao.htm": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -34099,7 +34101,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T09:30+07:00",
+   "checked": "2026-12-07T10:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34129,7 +34131,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T09:30+07:00",
+   "checked": "2026-12-07T10:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34160,7 +34162,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T09:30+07:00",
+   "checked": "2026-12-07T10:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34198,7 +34200,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T09:30+07:00",
+   "checked": "2026-12-07T10:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34236,7 +34238,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T09:30+07:00",
+   "checked": "2026-12-07T10:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34274,7 +34276,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T09:30+07:00",
+   "checked": "2026-12-07T10:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34334,7 +34336,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T09:30+07:00",
+   "checked": "2026-12-07T10:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34395,7 +34397,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T09:30+07:00",
+   "checked": "2026-12-07T10:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34471,7 +34473,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T09:30+07:00",
+   "checked": "2026-12-07T10:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34547,7 +34549,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T09:30+07:00",
+   "checked": "2026-12-07T10:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34591,7 +34593,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T09:30+07:00",
+   "checked": "2026-12-07T10:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34629,7 +34631,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T09:30+07:00",
+   "checked": "2026-12-07T10:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35183,6 +35185,22 @@
  ],
  "related": [
   {
+   "id": "rel-e73a5ca9b62f",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank ghi dấu ấn mới tại hai bảng xếp hạng uy tín năm 2026",
+   "url": "https://vietnamnet.vn/lpbank-ghi-dau-an-moi-tai-hai-bang-xep-hang-uy-tin-nam-2026-2582646.html",
+   "source": "vietnamnet.vn",
+   "source_name": "Báo VietNamNet",
+   "published": "2026-12-07T09:30+07:00",
+   "date_precision": "minute",
+   "excerpt": "Năm 2026, LPBank đứng thứ 3 trong bảng xếp hạng 50 Công ty Đại chúng uy tín và hiệu quả, đồng thời xếp thứ 6 trong Top 10 Ngân hàng TMCP Việt Nam uy tín.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2UzYnpDYS1RdG0zVmRBZG9uYUxNUldTaVRWMk5vTV9mR1NvN21Xek81Ql9zSU9fcS1EbXdKMlFnSEJZRTQ3OG9rTTRDYTZYMWkxS3Q2OENDYU9wb3NjYS1wdHUxVGxXeDU3clFUdEFvWkRZb1RIUnp4anB5VFpoNzQ2NkdfMlRXU1pVZHhFaExabDFNcThKbnVR?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-60088a8e0806",
    "party": "LPB",
    "kind": "news",
@@ -35493,6 +35511,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc29iMjhWd2FMYjJaeVVlc2pyZ1pDMFFOVDRMRjNqNEZ2OFR3b0JCRkNmVzl4NFNCNEtRNFRERms0X00xMVNQQ0s1MlRKUDRBaTIxdW04MWR6cHhqY0xNZkhxcmxkRXRSWlZaOXpLcVZWTDFMSmk5OWFoZ1gtMnotWk13RFNSbUwtdzY4Q29NbkhaNHhuSjltcW1lUmxXU1VCU0JIalFCMTBiVVF4MUtueDRSODlUaHNhV1J5RjBpVHhDWndwM3FZMENKREUyWlpsRHY0aA?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-a55fd633d14e",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Cổ phiếu LPB - Ngân hàng Lộc Phát (HOSE)",
+   "url": "https://24hmoney.vn/stock/lpb",
+   "source": "24hmoney.vn",
+   "source_name": "24HMoney",
+   "published": "2026-12-04T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPB: Ngân hàng TMCP Lộc Phát Việt Nam. Giá cổ phiếu hôm nay 07/12/2026: 33,400 đồng. Tra cứu dữ liệu giao dịch, chỉ số tài chính, lịch sử giá, tin tức và sự kiện liên quan, hồ sơ doanh nghiệp.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9Tc3Y2cldja0JFMVBJQlMwamlJU0wwazBoWkhjQUk1eGRHYWgzRHNFZzJlVFhpNVE5bUFIZ1VIWFkyWEk?oc=5",
    "meta_tried": true
   },
   {
@@ -37208,22 +37242,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0ZuazVpLXczMlBPR0dRck9hY25LYXc0TWZDQ0pNTS1aQk96OGpSc211QnBwOGlnMTh4ZDRQZXJwdzMyOVUyWG1VTXdxSWNSaWRNT3o5cERpdkZ5bld2bGZkRXkwbDVmMVZYZlV1SzNISWVBQWRiVk5EQWJ6NHJNenE0TjBkWEJjRDEwblRqRlY2bi1hWkVya2cxX3lyRHZFR3c?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-a55fd633d14e",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPB: Giá cổ phiếu Ngân hàng Lộc Phát hôm nay",
-   "url": "https://24hmoney.vn/stock/lpb",
-   "source": "24hmoney.vn",
-   "source_name": "24HMoney",
-   "published": "2026-11-20T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPB: Ngân hàng TMCP Lộc Phát Việt Nam. Giá cổ phiếu hôm nay 20/11/2026: 34,250 đồng. Tra cứu dữ liệu giao dịch, chỉ số tài chính, lịch sử giá, tin tức và sự kiện liên quan, hồ sơ doanh nghiệp.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9Tc3Y2cldja0JFMVBJQlMwamlJU0wwazBoWkhjQUk1eGRHYWgzRHNFZzJlVFhpNVE5bUFIZ1VIWFkyWEk?oc=5",
    "meta_tried": true
   },
   {
@@ -39112,35 +39130,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-56182bbf480c",
-   "party": "LPB",
+   "id": "rel-6e469fbc99e8",
+   "party": "STB",
    "kind": "news",
-   "title": "Nhận định trước Vòng 3 LPBank V.League 1-2026/27: CLB Hà Nội và cơ hội giành 3 điểm",
-   "url": "https://vtvgo.vn/watch/55Ju",
-   "source": "vtvgo.vn",
-   "source_name": "VTVgo",
-   "published": "2026-10-29T07:00+07:00",
+   "title": "Giá bạc sáng ngày 7/12 tại Phú Quý, Sacombank, DOJI, Bảo Tín Mạnh Hải giữ trên mức 43 triệu đồng/kg",
+   "url": "https://markettimes.vn/gia-bac-sang-ngay-7-12-tai-phu-quy-sacombank-doji-bao-tin-manh-hai-giu-tren-muc-43-trieu-dong-kg-135262.html",
+   "source": "markettimes.vn",
+   "source_name": "Tạp chí Nhịp sống thị trường",
+   "published": "2026-12-07T08:39+07:00",
    "date_precision": "minute",
-   "excerpt": "Sau vài tuần tạm nghỉ nhường chỗ cho các đội tuyển quốc gia, cuối tuần này, LPBank V.league sẽ sôi động trở lại với những trận đấu vòng 3. CLB Công An Hà Nội đang dẫn đầu sau chiến thắng trước CLB Đồng Nai trong trận đấu sớm nhất vòng 3, và giờ là thời điểm mà các đội bóng khác chuẩn bị cho những cuộc so tài phía trước.",
+   "excerpt": "Giá bạc trong nước đi ngang đầu tuần, chờ tín hiệu mới từ FED.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9BV3o2VFBhMWswenpscDhVWlBQOWRLWS0wdlhBNVE1czJfN2l3RVBhTmJaSzNUTU11OTJfalE4OGw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-007a1075eca6",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank lãi 9 tháng vượt 10.000 tỷ đồng, thu nhập nhân viên tăng 25%",
-   "url": "https://vietnambiz.vn/lpbank-lai-9-thang-vuot-10000-ty-dong-thu-nhap-nhan-vien-tang-25-2026102814573394.htm",
-   "source": "vietnambiz.vn",
-   "source_name": "VietnamBiz",
-   "published": "2026-10-28T16:30+07:00",
-   "date_precision": "minute",
-   "excerpt": "Lũy kế 9 tháng đầu năm 2026, LPBank ghi nhận lợi nhuận trước thuế đạt 10.421 tỷ đồng, tăng 8,4% so với cùng kỳ năm trước. Thu nhập bình quân nhân viên trong 9 tháng tăng 25% so với cùng kỳ, đạt 34,3 triệu đồng/tháng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNakNuZnNzZVk4czlnUXJnQkVxT09DWDljeFp0WFlLU3VKcE1UZDI1Q3BYUzFsWGxxY01hd21FVnMxTTltclNVTnY1SFhYOVFjaDBBQ0VmNjVqSmJzRWViU0x2UWN3WHZhcWpORnEwTDUzdDEwal9OUkt1UXFxcmYzd0VTdDlxRUhrSGlDamNSMWxMY0dfaVZvZTRwY2piVUZDZkFaVXFDcmpmRFk?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa2VkNDVjc2hxSTY5VDh0ZlYwd3AyQklDYUlLRFhKZThTb2FZLTY0X2JweVhUeXRsdXBoYm5ZaHItSnotNE1QQlNVOElELVRvdzVzUlR0UGNadjNsWlJZMWVUYTJmeVFQbDBKcVEwMFN1QUYwazVZUVVYOTctNDRFTWg1UTR5aGM1TFZZZXVzR2FDOEZjbkVVNmNWQmZveFRSdDU5eFVabzFRYnpiSWJvbEp0X2p0Qnd3Y1JXRVpVXy0wd0tiTW1ibUxKaw?oc=5",
    "meta_tried": true
   },
   {
@@ -43112,18 +43114,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGxmclhLamFaVUV5U09xelNEZmJYOGV5dkNQSFBsUkphbmVMcE9WekZNTDRBYWRwa3ZnaENDQ0xwRVV0WnptdHlIeE9NaXVmRTNMV1I0Z2NkdmZEMHRfUk5xcTQydjlIUVJLYTNYX3FLa3hIV1FoTjR2NjRCTVJ2ZV9qOW50X0hwVFFaOXdJd18xOE5E?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2510662",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Thông báo thay đổi nhân sự",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2510662",
-   "source": "hsx.vn",
-   "published": "2026-11-02T13:39",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo thay đổi nhân sự như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-846909f69ecb",
