@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T16:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T17:02+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 16:30:19]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 17:00:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1742,7 +1742,15 @@
    "http://vietstock.vn/2026/12/mot-ca-nhan-vua-gom-115-von-dcf-trong-2-ngay-739-1521330.htm": "2026-12-07",
    "http://vietstock.vn/2026/12/loat-thuong-vu-mua-ban-co-phieu-dang-chu-y-cua-lanh-dao-tuan-dau-thang-12-739-1521325.htm": "2026-12-07",
    "https://vneconomy.vn/thanh-khoan-van-mat-hut.htm": "2026-12-07",
-   "https://cafef.vn/chuyen-gia-quoc-te-noi-gi-ve-hanh-trinh-trung-hoa-carbon-cua-11-san-pham-th-true-milk-188261207152351504.chn": "2026-12-07"
+   "https://cafef.vn/chuyen-gia-quoc-te-noi-gi-ve-hanh-trinh-trung-hoa-carbon-cua-11-san-pham-th-true-milk-188261207152351504.chn": "2026-12-07",
+   "https://cafef.vn/1-nguoi-roi-danh-sach-viet-nam-con-7-ty-phu-usd-188261207165618774.chn": "2026-12-07",
+   "https://cafef.vn/traphaco-chot-ngay-tra-co-tuc-tien-mat-ty-le-118-188261207165411222.chn": "2026-12-07",
+   "https://cafef.vn/thuy-dien-song-ba-ha-kien-toan-nhan-su-chot-quyen-tam-ung-co-tuc-10-188261207165325906.chn": "2026-12-07",
+   "https://cafef.vn/cong-ty-thep-viet-bi-chuyen-quyen-so-huu-12-trieu-co-phieu-188261207165142687.chn": "2026-12-07",
+   "https://cafef.vn/cuu-sep-spotify-tung-duoc-netflix-dua-len-phim-vua-rot-von-vao-mot-startup-ai-viet-188261207160705172.chn": "2026-12-07",
+   "http://vietstock.vn/2026/12/lizen-chuan-bi-gop-von-dau-tu-cao-toc-tphcm-moc-bai-737-1521378.htm": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/bluechip-hoi-phuc-chi-so-vn-index-bao-toan-moc-1650-diem-post402784.html": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/mirae-asset-chung-khoan-nam-2027-truoc-suc-ep-lai-suat-va-lo-trinh-giai-ngan-cua-khoi-ngoai-sau-nang-hang-post402767.html": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -7025,6 +7033,18 @@
    "published": "2026-12-07T15:32+07:00",
    "date_precision": "minute",
    "excerpt": "Trong khi FTSE giữ nguyên thành phần rổ FTSE Vietnam Index, bộ chỉ số FTSE Vietnam All-Share FOL-adjusted Index bổ sung LPS và loại ba cổ phiếu HT1, MBB, TCB. Ở chiều khác, dự báo VanEck Vietnam ETF sẽ không thêm cổ phiếu mới nhưng có thể loại DIG, HSG và FTS khỏi danh mục...",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-9b664aadbf2c",
+   "title": "Bluechip hồi phục, chỉ số VN-Index bảo toàn mốc 1.650 điểm",
+   "url": "https://www.tinnhanhchungkhoan.vn/bluechip-hoi-phuc-chi-so-vn-index-bao-toan-moc-1650-diem-post402784.html",
+   "source": "tinnhanhchungkhoan.vn",
+   "published": "2026-12-07T16:30+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ở nhóm cổ phiếu chứng khoán, điểm sáng là TVS và LPS. Kết phiên, TVS tăng kịch trần với thanh khoản đạt hơn nửa triệu đơn vị và dư mua trần 0,4 triệu đơn vị; LPS tăng 4,9% lên mức giá 16.000 đồng/CP với thanh khoản đạt 1,4 triệu đơn vị; trong khi APG giảm sâu nhất ngành khi để mất 1,9%.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -34264,7 +34284,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T16:30+07:00",
+   "checked": "2026-12-07T17:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34294,7 +34314,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T16:30+07:00",
+   "checked": "2026-12-07T17:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34325,7 +34345,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T16:30+07:00",
+   "checked": "2026-12-07T17:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34363,7 +34383,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T16:30+07:00",
+   "checked": "2026-12-07T17:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34401,7 +34421,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T16:30+07:00",
+   "checked": "2026-12-07T17:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34439,7 +34459,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T16:30+07:00",
+   "checked": "2026-12-07T17:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34499,7 +34519,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T16:30+07:00",
+   "checked": "2026-12-07T17:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34560,7 +34580,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T16:30+07:00",
+   "checked": "2026-12-07T17:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34636,7 +34656,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T16:30+07:00",
+   "checked": "2026-12-07T17:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34712,7 +34732,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T16:30+07:00",
+   "checked": "2026-12-07T17:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34756,7 +34776,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T16:30+07:00",
+   "checked": "2026-12-07T17:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34794,7 +34814,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T16:30+07:00",
+   "checked": "2026-12-07T17:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40578,6 +40598,21 @@
    "meta_tried": true
   },
   {
+   "id": "rel-d3be2f5418c3",
+   "party": "STB",
+   "kind": "news",
+   "title": "Cổ phiếu Vietcombank không còn được định giá cao nhất ngành ngân hàng, 8 mã bank đang giao dịch dưới giá trị sổ sách, LPBank và Sacombank bỏ xa phần còn lại",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNHJyLXRxVUx1Y0UtaEJWNTBHXzQwaUtfdV9uaFRMRWdiRVFLTWRCVHFveGFiQ3ZBT1ZyRkFnSmNLWENJcTZCenhKRG41cmJaQ0twdmNMMkk3a3lUd2g2VEF2azlDYkJmaWl2LVl6bHU1T2xxbG0zdUVlNzN6c0hNOWppbEpQUFVwR1RUM09UbU1PbDFSWkxwREVBa21Da2gyYlhpSDI2bjJsNXQ3OXN5OVFHZ1g1V20xUkw3U1ByelRQYWU2RU1yWHd0TVJ4MUwwVEFBWTdVWkZra3VOazVaRV96bnNyYVA0cERYaEZTRGk0d0xUSUtWS2hRQUJDTHFqSGNDbkVQZXN3LTNJNDhUOHg3LXZnZXNOTFJJck03dw?oc=5",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-11-22T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
+  },
+  {
    "id": "rel-89ed0dc7e185",
    "party": "STB",
    "kind": "news",
@@ -43276,22 +43311,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYklBZmZEV0lhUWpjRlVCN2xoMzR0aG4yMlI5NDhSWTdoVzFZN2NfekZpbkJjWjh2cHVXYUFZNXdjcjZacUI4ZnZyb09qTlMtX2loTVhtNlRMQVdfc2M3TndQQmRJZ1l0RDF0TXNCWS1vRTBxbW5wODZWTVZ5akZpOE9IeVAwSUtJWUVRd3pvS1dVVWllQk0yZW00dHNIcXNaOWxqalE2S1l5NXIydGdwT1NR?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-9912bbd0dbf7",
-   "party": "STB",
-   "kind": "news",
-   "title": "Ms. Nguyen Thi Kieu Anh has been appointed Acting General Director of SACOMBANK.",
-   "url": "https://www.vietnam.vn/en/ba-nguyen-thi-kieu-anh-lam-quyen-tong-giam-doc-sacombank",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-02T15:33+07:00",
-   "date_precision": "minute",
-   "excerpt": "ANTD.VN - Ms. Nguyen Thi Kieu Anh, Deputy General Director, will assume the position of Acting General Director in charge of managing SACOMBANK's operations from November 2nd, 2026.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcUtLWEZQblMyY3BqMkFweE5ucUpObHJzR3JVS3hYOXdKWXhZYmI5YkUzM19DX2Z1bmhoN0hvZVk1ZTNUODN4VjR1cklrdUJLdkRNNjRHd29hN3FEbWJMTGUwcDFSa3dSdzhuTlp6c2xKQmZnTm1oOUhKUDdlVmE4MzRlZEIxOExua1E?oc=5",
    "meta_tried": true
   },
   {
