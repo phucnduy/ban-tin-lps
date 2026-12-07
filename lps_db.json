@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T17:31+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 1 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T18:00+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 17:30:19]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 18:00:18]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1753,7 +1753,12 @@
    "https://www.tinnhanhchungkhoan.vn/mirae-asset-chung-khoan-nam-2027-truoc-suc-ep-lai-suat-va-lo-trinh-giai-ngan-cua-khoi-ngoai-sau-nang-hang-post402767.html": "2026-12-07",
    "https://cafef.vn/gan-98000-ty-dong-vua-duoc-tung-ra-thi-truong-cong-ty-chung-khoan-noi-gi-188261207105323553.chn": "2026-12-07",
    "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0712-khoi-ngoai-tiep-tuc-mua-rong-thi-truong-tiep-tuc-phan-hoa-manh-1636-1521247.htm": "2026-12-07",
-   "https://www.tinnhanhchungkhoan.vn/khoi-ngoai-tiep-tuc-rot-rong-gan-100-ty-dong-trong-phien-712-post402786.html": "2026-12-07"
+   "https://www.tinnhanhchungkhoan.vn/khoi-ngoai-tiep-tuc-rot-rong-gan-100-ty-dong-trong-phien-712-post402786.html": "2026-12-07",
+   "https://cafef.vn/can-tang-von-chu-them-12000-ty-dong-de-dau-thau-du-an-cii-nhan-cai-lac-dau-tu-co-dong-nha-nuoc-188261207173819434.chn": "2026-12-07",
+   "https://cafef.vn/y-va-viet-nam-xay-dung-nhung-cau-noi-moi-cho-hop-tac-cong-nghiep-188261207172415125.chn": "2026-12-07",
+   "https://cafef.vn/ban-giao-mat-bang-du-an-nang-cap-mo-rong-nmld-dung-quat-cho-nha-thau-epc-188261207172025141.chn": "2026-12-07",
+   "https://cafef.vn/dang-sau-chien-dich-ra-mat-mg-urban-tai-viet-nam-cua-mg-viet-nam-18826120717201047.chn": "2026-12-07",
+   "https://www.tinnhanhchungkhoan.vn/co-phieu-can-quan-tam-ngay-812-post402787.html": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -7063,6 +7068,20 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "gn-3edc48382f26",
+   "title": "Chứng khoán LPS phát hành trái phiếu không tài sản bảo đảm, lãi suất 10,5%",
+   "url": "https://moneyf.vn/chung-khoan-lps-phat-hanh-trai-phieu-khong-tai-san-lkqlnjeu",
+   "source": "moneyf.vn",
+   "source_name": "MoneyF",
+   "published": "2026-12-07T14:53+07:00",
+   "date_precision": "minute",
+   "excerpt": "CTCP Chứng khoán LPS triển khai đợt đầu chào bán 18 triệu trái phiếu ra công chúng, dự kiến thu về 1.800 tỷ đồng. Lô trái phiếu có kỳ hạn 2 năm, lãi suất cố định trong kỳ đầu tiên và thả nổi ở các kỳ tiếp theo.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQjhJb3RVYVNSdTZwSlpValFScDZRYzFvZ2xHVER1ZkZvallqN3JYSEF2OE9hSVpkUGlncDRjdzJXeVpZMlVmMkMtcXZFRUVlLWY1Wnh1Q1dVbUcxbWVqUVlTMTVBQll0U1h4ZWlyQURONUVoQ1AwR1pWemFsNFBwMXpMQQ?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
@@ -34299,7 +34318,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T17:30+07:00",
+   "checked": "2026-12-07T18:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34329,7 +34348,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T17:30+07:00",
+   "checked": "2026-12-07T18:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34360,7 +34379,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T17:30+07:00",
+   "checked": "2026-12-07T18:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34398,7 +34417,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T17:30+07:00",
+   "checked": "2026-12-07T18:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34436,7 +34455,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T17:30+07:00",
+   "checked": "2026-12-07T18:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34474,7 +34493,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T17:30+07:00",
+   "checked": "2026-12-07T18:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34534,7 +34553,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T17:30+07:00",
+   "checked": "2026-12-07T18:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34595,7 +34614,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T17:30+07:00",
+   "checked": "2026-12-07T18:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34671,7 +34690,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T17:30+07:00",
+   "checked": "2026-12-07T18:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34747,7 +34766,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T17:30+07:00",
+   "checked": "2026-12-07T18:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34791,7 +34810,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T17:30+07:00",
+   "checked": "2026-12-07T18:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34829,7 +34848,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T17:30+07:00",
+   "checked": "2026-12-07T18:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
