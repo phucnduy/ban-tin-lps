@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T18:00+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T18:30+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 32 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 18:00:18]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 18:30:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1758,7 +1758,11 @@
    "https://cafef.vn/y-va-viet-nam-xay-dung-nhung-cau-noi-moi-cho-hop-tac-cong-nghiep-188261207172415125.chn": "2026-12-07",
    "https://cafef.vn/ban-giao-mat-bang-du-an-nang-cap-mo-rong-nmld-dung-quat-cho-nha-thau-epc-188261207172025141.chn": "2026-12-07",
    "https://cafef.vn/dang-sau-chien-dich-ra-mat-mg-urban-tai-viet-nam-cua-mg-viet-nam-18826120717201047.chn": "2026-12-07",
-   "https://www.tinnhanhchungkhoan.vn/co-phieu-can-quan-tam-ngay-812-post402787.html": "2026-12-07"
+   "https://www.tinnhanhchungkhoan.vn/co-phieu-can-quan-tam-ngay-812-post402787.html": "2026-12-07",
+   "https://cafef.vn/cung-thu-nhap-30-40-trieu-dong-thang-nguoi-ky-vong-lai-30-nguoi-chi-nen-nham-10-chuyen-gia-ly-giai-18826120716365392.chn": "2026-12-07",
+   "https://cafef.vn/chu-tich-fpt-truong-gia-binh-dung-nham-lan-ban-ca-phe-ban-pho-thi-khong-the-goi-la-khoi-nghiep-188261207161358769.chn": "2026-12-07",
+   "http://vietstock.vn/2026/12/dhdcd-bat-thuong-cii-tong-giam-doc-tiet-lo-sap-tham-gia-dau-thau-dau-gia-loat-du-an-737-1521450.htm": "2026-12-07",
+   "http://vietstock.vn/2026/12/vrc-sap-lay-y-kien-co-dong-dieu-chinh-tong-muc-dau-tu-du-an-cat-ba-amatina-4222-1521449.htm": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -7082,6 +7086,18 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQjhJb3RVYVNSdTZwSlpValFScDZRYzFvZ2xHVER1ZkZvallqN3JYSEF2OE9hSVpkUGlncDRjdzJXeVpZMlVmMkMtcXZFRUVlLWY1Wnh1Q1dVbUcxbWVqUVlTMTVBQll0U1h4ZWlyQURONUVoQ1AwR1pWemFsNFBwMXpMQQ?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "news-94dde1700114",
+   "title": "Cùng thu nhập 30-40 triệu đồng/tháng, người kỳ vọng lãi 30%, người chỉ nên nhắm 10%: Chuyên gia lý giải",
+   "url": "https://cafef.vn/cung-thu-nhap-30-40-trieu-dong-thang-nguoi-ky-vong-lai-30-nguoi-chi-nen-nham-10-chuyen-gia-ly-giai-18826120716365392.chn",
+   "source": "cafef.vn",
+   "published": "2026-12-07T18:18+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bà Nguyễn Hoàng Anh, Giám đốc Chi nhánh Công ty Chứng khoán LPBS … Tại Podcast Tài chính cá nhân chủ đề “Đem tiền đầu tư, kỳ vọng lãi bao nhiêu là phù hợp?” trên VnExpress, bà Nguyễn Hoàng Anh, Giám đốc Chi nhánh Công ty Chứng khoán LPBS nhấn mạnh trước khi đặt kỳ vọng mức lợi nhuận 5%, 10%, 15% hay 20% cần có tư duy đúng về hai yếu tố: khẩu vị, khả năng chịu đựng rủi ro và tính thực dụng, hiệu quả trong đầu tư.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
   }
  ],
  "cbtt": [
@@ -34318,7 +34334,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T18:00+07:00",
+   "checked": "2026-12-07T18:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34348,7 +34364,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T18:00+07:00",
+   "checked": "2026-12-07T18:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34379,7 +34395,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T18:00+07:00",
+   "checked": "2026-12-07T18:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34417,7 +34433,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T18:00+07:00",
+   "checked": "2026-12-07T18:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34455,7 +34471,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T18:00+07:00",
+   "checked": "2026-12-07T18:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34493,7 +34509,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T18:00+07:00",
+   "checked": "2026-12-07T18:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34553,7 +34569,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T18:00+07:00",
+   "checked": "2026-12-07T18:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34614,7 +34630,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T18:00+07:00",
+   "checked": "2026-12-07T18:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34690,7 +34706,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T18:00+07:00",
+   "checked": "2026-12-07T18:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34766,7 +34782,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T18:00+07:00",
+   "checked": "2026-12-07T18:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34810,7 +34826,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T18:00+07:00",
+   "checked": "2026-12-07T18:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34848,7 +34864,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T18:00+07:00",
+   "checked": "2026-12-07T18:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -43346,6 +43362,18 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYklBZmZEV0lhUWpjRlVCN2xoMzR0aG4yMlI5NDhSWTdoVzFZN2NfekZpbkJjWjh2cHVXYUFZNXdjcjZacUI4ZnZyb09qTlMtX2loTVhtNlRMQVdfc2M3TndQQmRJZ1l0RDF0TXNCWS1vRTBxbW5wODZWTVZ5akZpOE9IeVAwSUtJWUVRd3pvS1dVVWllQk0yZW00dHNIcXNaOWxqalE2S1l5NXIydGdwT1NR?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-hose-2510662",
+   "party": "STB",
+   "kind": "hose",
+   "title": "STB: Thông báo thay đổi nhân sự",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2510662",
+   "source": "hsx.vn",
+   "published": "2026-11-02T13:39",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo thay đổi nhân sự như sau:",
+   "excerpt_origin": "hose"
   },
   {
    "id": "rel-846909f69ecb",
