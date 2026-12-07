@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T08:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T09:03+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 08:30:19]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 09:00:26]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1662,7 +1662,8 @@
    "https://vneconomy.vn/giam-mot-nua-sau-mot-thang-gia-bitcoin-xuat-hien-dau-hieu-ky-thuat-lao-doc-sau-hon.htm": "2026-12-07",
    "https://www.tinnhanhchungkhoan.vn/co-phieu-my-keo-dai-thoi-gian-giao-dich-thi-truong-chau-a-chiu-tac-dong-ra-sao-post402687.html": "2026-12-07",
    "https://www.tinnhanhchungkhoan.vn/anh-toan-canh-hoi-nghi-doanh-nghiep-niem-yet-2026-va-le-vinh-danh-42-doanh-nghiep-xuat-sac-post402694.html": "2026-12-07",
-   "https://www.tinnhanhchungkhoan.vn/nganh-dau-khi-2027-chuyen-dong-theo-chu-ky-dau-tu-ha-tang-mbs-uu-tien-lua-3-co-phieu-post402724.html": "2026-12-07"
+   "https://www.tinnhanhchungkhoan.vn/nganh-dau-khi-2027-chuyen-dong-theo-chu-ky-dau-tu-ha-tang-mbs-uu-tien-lua-3-co-phieu-post402724.html": "2026-12-07",
+   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-0712-830-1521184.htm": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -34095,7 +34096,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T08:30+07:00",
+   "checked": "2026-12-07T09:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34125,7 +34126,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T08:30+07:00",
+   "checked": "2026-12-07T09:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34156,7 +34157,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T08:30+07:00",
+   "checked": "2026-12-07T09:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34194,7 +34195,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T08:30+07:00",
+   "checked": "2026-12-07T09:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34232,7 +34233,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T08:30+07:00",
+   "checked": "2026-12-07T09:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34270,7 +34271,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T08:30+07:00",
+   "checked": "2026-12-07T09:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34330,7 +34331,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T08:30+07:00",
+   "checked": "2026-12-07T09:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34391,7 +34392,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T08:30+07:00",
+   "checked": "2026-12-07T09:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34467,7 +34468,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T08:30+07:00",
+   "checked": "2026-12-07T09:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34543,7 +34544,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T08:30+07:00",
+   "checked": "2026-12-07T09:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34587,7 +34588,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T08:30+07:00",
+   "checked": "2026-12-07T09:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34625,7 +34626,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T08:30+07:00",
+   "checked": "2026-12-07T09:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35178,6 +35179,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-60088a8e0806",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Vòng 10 LPBank V.League 1-2026/27: CLB Thành phố Đồng Nai vượt khó!",
+   "url": "https://vff.org.vn/vong-10-lpbank-v-league-1-2026-27-clb-thanh-pho-dong-nai-vuot-kho/",
+   "source": "vff.org.vn",
+   "source_name": "VFF",
+   "published": "2026-12-07T08:30+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYlRjS0d2VVZ5OFdMbDVhNWZ6WnZIUms0aVZTanNBMEE2QnNVN2lHWVBKSm9RNFNUUVZOblNzOXJyTlJ2S2czWjhrTFlsR0x2UVRZV01YYjJsbmZkSUJGZFRfem9jTG5FVWtzRFYyR0R1cHBjZFJfcVMxa2tZaVhNZ21CcDRxajRYVS1tTUtB?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-b0895e435c83",
    "party": "LPB",
@@ -39124,19 +39141,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-1e8380dce35c",
-   "party": "LPB",
+   "id": "rel-950cc3e6586c",
+   "party": "STB",
    "kind": "news",
-   "title": "Thắng dễ Đà Nẵng, LPBank Ninh Bình tiếp tục cuộc đua top 4 tại giải bóng chuyền VĐQG 2026",
-   "url": "https://thethaovanhoa.vn/thang-de-da-nang-lpbank-ninh-binh-tiep-tuc-cuoc-dua-top-4-tai-giai-bong-chuyen-vdqg-2026-20261028161627423.htm",
-   "source": "thethaovanhoa.vn",
-   "source_name": "thethaovanhoa.vn",
-   "published": "2026-10-28T16:17+07:00",
+   "title": "Vòng 11 Sacombank V.League 2-2026/27: Bắt đầu cuộc đua “song mã” trên đỉnh bảng!",
+   "url": "https://vff.org.vn/vong-11-sacombank-v-league-2-2026-27-bat-dau-cuoc-dua-song-ma-tren-dinh-bang/",
+   "source": "vff.org.vn",
+   "source_name": "VFF",
+   "published": "2026-12-07T08:28+07:00",
    "date_precision": "minute",
-   "excerpt": "LPBank Ninh Bình tiếp tục thể hiện phong độ ổn định tại giai đoạn 2 Giải bóng chuyền vô địch quốc gia 2026 nội dung nam khi giành chiến thắng thuyết phục 3-0 trước Đà Nẵng.",
-   "excerpt_origin": "meta",
+   "excerpt": "",
+   "excerpt_origin": "",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUTVPM2N5QTctZWktLUhmU0lTUUZSRTR2cjJ6Ykx6ZmdlSjdUQlBaemJPcm1SY2k5OTNkSHhPeWR5aXAzRExDcDlMZ0VZeEs1eFIxR3JjNUhNaENkU3hDZUN2ZnhJRTA4NlM4Q0gxdDg5RnF5aVdtN2N2UTFKek9SZFp1MTROSERHSi1HclRIYnlXZFNHSHY3ejRzN3AtYy1KVzg3U3BjMG5wQkl3RTBFVDdLaUpqVUFUNFg5MWZxSmhZODZDR1FjV3ctcFl3dFN6?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdmlYcGJMc3hnWHB1Q19ieFh0QlpxU0dxQVZPUV9HY2RnTHRvcEpienJBak83VWNLVUNEV2F0Q19UQThHaDQ3Zk9SNlo3U21rS2hhQlR3OWkzdTNiRzBVZ3JhZk5XandUZjVRdGdubHFFWUQwZy02dWdqOUpPNTZ5Vjd2dXoyRmJiRllYeFFxVFpwUjFmdEtiS0dTSzQ?oc=5",
    "meta_tried": true
   },
   {
@@ -43091,22 +43108,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGxmclhLamFaVUV5U09xelNEZmJYOGV5dkNQSFBsUkphbmVMcE9WekZNTDRBYWRwa3ZnaENDQ0xwRVV0WnptdHlIeE9NaXVmRTNMV1I0Z2NkdmZEMHRfUk5xcTQydjlIUVJLYTNYX3FLa3hIV1FoTjR2NjRCTVJ2ZV9qOW50X0hwVFFaOXdJd18xOE5E?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-77706b2f1ffe",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK bổ nhiệm bà Nguyễn Thị Kiều Anh giữ chức quyền Tổng Giám đốc",
-   "url": "https://www.vietnam.vn/sacombank-bo-nhiem-ba-nguyen-thi-kieu-anh-giu-chuc-quyen-tong-giam-doc",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-02T15:16+07:00",
-   "date_precision": "minute",
-   "excerpt": "SACOMBANK bổ nhiệm Phó Tổng giám đốc Nguyễn Thị Kiều Anh làm quyền Tổng giám đốc từ ngày 2/11/2026 thay ông Loic Faussier chuyển sang vai trò cố vấn cấp cao.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZWduZnowTGRKUzhSQWdmcnBDRWRfMGNhMHNEX21Nc0xjU3VoVTZSbmV2N2xkZW44eHpxU1lYTHJaY19ReVlVTnJDQUEtVFVrUlRaVzlQQWkzNjIxSmZkRkJlbXlzeVJxMXhnQVNCVHdKNVNhdGFfRzlwT1A5eUhfN3Z5S0VVelltNm93b3dKWGxmWVJPMElNdQ?oc=5",
    "meta_tried": true
   },
   {
