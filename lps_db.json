@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-07T12:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-07T12:30+07:00",
+  "last_result": "0 văn bản mới, 2 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-07 12:00:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-07 12:30:18]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-07",
   "rss_body_checked": {
@@ -1702,7 +1702,9 @@
    "http://vietstock.vn/2026/12/ngan-hang-viet-hut-von-ngoai-co-hoi-va-nhung-dieu-dang-tiec-757-1521191.htm": "2026-12-07",
    "http://vietstock.vn/2026/12/dhdcd-thien-long-doi-tac-nhat-ban-chao-mua-cong-khai-voi-gia-tren-75-ngan-dongcp-cao-hon-thi-truong-40-737-1521261.htm": "2026-12-07",
    "http://vietstock.vn/2026/12/cuu-tong-giam-doc-pvl-khoi-kien-cong-ty-va-day-la-ket-luan-cua-toa-an-737-1521236.htm": "2026-12-07",
-   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-sang-712-thi-truong-quay-dau-giam-co-phieu-klb-chua-het-nong-post402742.html": "2026-12-07"
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-sang-712-thi-truong-quay-dau-giam-co-phieu-klb-chua-het-nong-post402742.html": "2026-12-07",
+   "https://cafef.vn/dien-may-xanh-vuot-ke-hoach-doanh-thu-nam-2026-188261207110738964.chn": "2026-12-07",
+   "http://vietstock.vn/2026/12/gan-2815-ngan-tai-khoan-chung-khoan-duoc-mo-moi-trong-thang-11-830-1521263.htm": "2026-12-07"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -6898,6 +6900,34 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkxXWlpDck9XbjJIZWVlV2ZfZXd1c0pnZ09uenBKRXBtVDdPTUhQaXlsNnNiUEUzQndrWmo4YzRhcGdRVDZoXzNSeTh0VzlYUEY5NTRJWFVTNmhpLWplZW8tOUl3T2F0OEpqV18tSTVTa0VPVVR2REJMRHliQnlKOXl6bXFPSUJDaEtfaU91UVIwWVlQTGIweGNwMVhQUQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "gn-035ec7b66290",
+   "title": "Chứng khoán LPS huy động 1.800 tỷ đồng trái phiếu, lãi suất 10,5%/năm",
+   "url": "https://vietnambiz.vn/chung-khoan-lps-huy-dong-1800-ty-dong-trai-phieu-lai-suat-105nam-2026127114340663.htm",
+   "source": "vietnambiz.vn",
+   "source_name": "VietnamBiz",
+   "published": "2026-12-07T12:05+07:00",
+   "date_precision": "minute",
+   "excerpt": "Chứng khoán LPS triển khai đợt 1 chào bán 18 triệu trái phiếu ra công chúng, dự kiến huy động 1.800 tỷ đồng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3pDVVpQTGJsN2oxUW1Cb3pZYTBxNU1QQXhIcHhTVG5rMDJCVG9ZaTBhbDZQM2kzTUVQMm1PQ3dUd0dpMjE2U0FyNzBHS3lZVWRreUF5VWxoRnRMbDdHS0RsdjVxTk1EWVVEY3dDU1M5SzFXVnhQWWp6ZzhnQUc5SVRNczhTSzREem9CckRXLVlpU0pycGNmWFhZb0FtanlsSHpnNXJNd1VVQW8?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "gn-d8fa7e8316a7",
+   "title": "LPS muốn huy động 3.800 tỷ đồng trái phiếu giữa lúc dòng tiền kinh doanh âm hơn 9.400 tỷ đồng",
+   "url": "https://nhaquanly.vn/lps-muon-huy-dong-3800-ty-dong-trai-phieu-giua-luc-dong-tien-kinh-doanh-am-hon-9400-ty-dong-a20133.html",
+   "source": "nhaquanly.vn",
+   "source_name": "Nhaquanly",
+   "published": "2026-12-07T11:57+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau 9 tháng đầu năm 2026, Chứng khoán LPS ghi nhận dòng tiền thuần từ hoạt động kinh doanh âm hơn 9.400 tỷ đồng, trong khi dư nợ vay ngắn hạn tăng gần 50% so với đầu năm. Trong bối cảnh chi phí lãi vay tiến sát 1.000 tỷ đồng, doanh nghiệp được cấp phép chào bán 38 triệu trái phiếu ra công chúng, dự kiến huy động 3.800 tỷ đồng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaUFLVUFSQTFfaUt1aFZRV3N2b1hZb0hfYkdzZmFPXzdzWDJLblIzdDZaZGI5ZXl1NmVMU2xRVWlvWmt2UFVmWm9YQnJhbnlmbUJ3ZzJxeXFnRWYydTlZMF82R005VGp6VkxMT2Z5LXBnOXNzOVh6QV9tTjViSzFEX3QwYkloSkhvSW5FSmRSZ2VKbW1TRk90OE5DU21MSVN4TVhWaWxhN09NVlY4RktXUDN0bktHV3Y1X1RYanVab1A2QQ?oc=5",
    "meta_tried": true
   }
  ],
@@ -34135,7 +34165,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T12:00+07:00",
+   "checked": "2026-12-07T12:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34165,7 +34195,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-07T12:00+07:00",
+   "checked": "2026-12-07T12:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34196,7 +34226,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-07T12:00+07:00",
+   "checked": "2026-12-07T12:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34234,7 +34264,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-07T12:00+07:00",
+   "checked": "2026-12-07T12:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34272,7 +34302,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-07T12:00+07:00",
+   "checked": "2026-12-07T12:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34310,7 +34340,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T12:00+07:00",
+   "checked": "2026-12-07T12:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34370,7 +34400,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-07T12:00+07:00",
+   "checked": "2026-12-07T12:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34431,7 +34461,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T12:00+07:00",
+   "checked": "2026-12-07T12:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34507,7 +34537,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-07T12:00+07:00",
+   "checked": "2026-12-07T12:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34583,7 +34613,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T12:00+07:00",
+   "checked": "2026-12-07T12:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34627,7 +34657,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-07T12:00+07:00",
+   "checked": "2026-12-07T12:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34665,7 +34695,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-07T12:00+07:00",
+   "checked": "2026-12-07T12:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -43147,22 +43177,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcUtLWEZQblMyY3BqMkFweE5ucUpObHJzR3JVS3hYOXdKWXhZYmI5YkUzM19DX2Z1bmhoN0hvZVk1ZTNUODN4VjR1cklrdUJLdkRNNjRHd29hN3FEbWJMTGUwcDFSa3dSdzhuTlp6c2xKQmZnTm1oOUhKUDdlVmE4MzRlZEIxOExua1E?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-826db6e62168",
-   "party": "STB",
-   "kind": "news",
-   "title": "Chân dung bà Nguyễn Thị Kiều Anh - Quyền Tổng giám đốc của SACOMBANK",
-   "url": "https://phunumoi.net.vn/nguoi-phu-nu-quyen-luc-moi-cua-sacombank-d383663.html",
-   "source": "phunumoi.net.vn",
-   "source_name": "Phụ nữ Mới",
-   "published": "2026-11-02T15:25+07:00",
-   "date_precision": "minute",
-   "excerpt": "Bà Nguyễn Thị Kiều Anh là Thạc sỹ Quản trị kinh doanh và có hơn 20 năm kinh nghiệm trong lĩnh vực tài chính - ngân hàng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbzg3NWdzQVNOWFExaHRSQnlSSzlWZ1AzSkk3TlkzazNWUHpIWUhOSkRQV3d0aERhaXNQcGJieTFhSkdwVkktYUtsUDlTU0U4ZmZTTDlpMjhvR05FbWo3bVBfZkNPVXBnYUx2VUZVRzdOYmdGQ1B0RW5EWlV5X0NfMkFaWQ?oc=5",
    "meta_tried": true
   },
   {
