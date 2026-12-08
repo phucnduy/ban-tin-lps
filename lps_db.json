@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-08T07:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-08T08:01+07:00",
+  "last_result": "0 văn bản mới, 2 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-08 07:30:19]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-08 08:00:18]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-08",
   "rss_body_checked": {
@@ -1680,7 +1680,15 @@
    "https://www.tinnhanhchungkhoan.vn/doanh-nghiep-voi-cuoc-dua-xay-dung-niem-tin-post402706.html": "2026-12-08",
    "https://www.tinnhanhchungkhoan.vn/danh-sach-cac-doanh-nghiep-dat-giai-cuoc-binh-chon-doanh-nghiep-niem-yet-2026-post402708.html": "2026-12-08",
    "https://cafef.vn/viet-nam-khoan-thanh-cong-gieng-dau-khi-co-than-dai-7799-m-xuyen-gan-3-km-da-mong-granit-von-45-50-trieu-usd-vuot-ky-luc-cu-khoang-500-m-188261208004547289.chn": "2026-12-08",
-   "https://www.tinnhanhchungkhoan.vn/bis-danh-gia-dot-ban-thao-co-phieu-ai-la-dien-bien-tich-cuc-post402788.html": "2026-12-08"
+   "https://www.tinnhanhchungkhoan.vn/bis-danh-gia-dot-ban-thao-co-phieu-ai-la-dien-bien-tich-cuc-post402788.html": "2026-12-08",
+   "https://cafef.vn/co-phieu-cua-vua-but-bi-thien-long-bat-ngo-co-bien-188261207221204143.chn": "2026-12-08",
+   "https://cafef.vn/tps-tro-thanh-co-dong-lon-cua-nafoods-188261208073917595.chn": "2026-12-08",
+   "https://cafef.vn/mot-ong-lon-von-hoa-hon-110000-ty-dong-co-the-vang-mat-trong-danh-sach-co-phieu-prime-board-188261207173735994.chn": "2026-12-08",
+   "https://cafef.vn/sua-doi-bo-sung-quy-dinh-thanh-toan-khong-dung-tien-mat-188261208074556423.chn": "2026-12-08",
+   "https://cafef.vn/du-lich-dau-nam-2027-bi-quyet-san-gia-ve-tot-va-toi-uu-ngan-sach-voi-acb-one-188261207161136297.chn": "2026-12-08",
+   "https://vneconomy.vn/gia-vang-va-usd-cung-suy-yeu-truoc-them-cuoc-hop-fed.htm": "2026-12-08",
+   "https://vneconomy.vn/vn-index-giam-nhe-cho-tin-hieu-phuc-hoi-tu-1680-diem.htm": "2026-12-08",
+   "https://vneconomy.vn/khoi-ngoai-tiep-tuc-gom-rong-phien-thu-hai-lien-tiep.htm": "2026-12-08"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -7042,6 +7050,30 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tUEM4TGFYWUpWaE50bVRTcGJuMnlIbmN5RXo5amRpRWh0SFRCZS1hUVc3M3ZWRHRDMno5VlRRdGlkaXZZYnlVNTFVaG9nM0VUYWZGVnpMUEpqS3RsbktOa3E3SHZRdkpkV05ONw?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "news-06e6e0ed4c5b",
+   "title": "VN-Index giảm nhẹ, chờ tín hiệu phục hồi từ 1680 điểm",
+   "url": "https://vneconomy.vn/vn-index-giam-nhe-cho-tin-hieu-phuc-hoi-tu-1680-diem.htm",
+   "source": "vneconomy.vn",
+   "published": "2026-12-08T07:32+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trong khi FTSE giữ nguyên thành phần rổ FTSE Vietnam Index, bộ chỉ số FTSE Vietnam All-Share FOL-adjusted Index bổ sung LPS và loại ba cổ phiếu HT1, MBB, TCB. Ở chiều khác, dự báo VanEck Vietnam ETF sẽ không thêm cổ phiếu mới nhưng có thể loại DIG, HSG và FTS khỏi danh mục...",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-d4d821ac2a4e",
+   "title": "Khối ngoại tiếp tục gom ròng phiên thứ hai liên tiếp",
+   "url": "https://vneconomy.vn/khoi-ngoai-tiep-tuc-gom-rong-phien-thu-hai-lien-tiep.htm",
+   "source": "vneconomy.vn",
+   "published": "2026-12-08T07:32+07:00",
+   "date_precision": "minute",
+   "excerpt": "Các mã STB, GVR, VNM, VPL, BVH, LPS, FPT và HPG cũng góp phần hạn chế đà giảm. Ngược lại, VHM gây áp lực lớn nhất khi lấy đi 3,56 điểm, tiếp đến là BID với 0,88 điểm và TCB với 0,66 điểm. … Trong khi FTSE giữ nguyên thành phần rổ FTSE Vietnam Index, bộ chỉ số FTSE Vietnam All-Share FOL-adjusted Index bổ sung LPS và loại ba cổ phiếu HT1, MBB, TCB. Ở chiều khác, dự báo VanEck Vietnam ETF sẽ không thêm cổ phiếu mới nhưng có thể loại DIG, HSG và FTS khỏi danh mục...",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
   }
  ],
  "cbtt": [
@@ -34278,7 +34310,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T07:30+07:00",
+   "checked": "2026-12-08T08:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34308,7 +34340,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T07:30+07:00",
+   "checked": "2026-12-08T08:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34339,7 +34371,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-08T07:30+07:00",
+   "checked": "2026-12-08T08:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34377,7 +34409,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-08T07:30+07:00",
+   "checked": "2026-12-08T08:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34415,7 +34447,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-08T07:30+07:00",
+   "checked": "2026-12-08T08:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34453,7 +34485,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T07:30+07:00",
+   "checked": "2026-12-08T08:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34513,7 +34545,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T07:30+07:00",
+   "checked": "2026-12-08T08:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34574,7 +34606,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T07:30+07:00",
+   "checked": "2026-12-08T08:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34650,7 +34682,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T07:30+07:00",
+   "checked": "2026-12-08T08:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34726,7 +34758,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T07:30+07:00",
+   "checked": "2026-12-08T08:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34770,7 +34802,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T07:30+07:00",
+   "checked": "2026-12-08T08:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34808,7 +34840,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-08T07:30+07:00",
+   "checked": "2026-12-08T08:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
