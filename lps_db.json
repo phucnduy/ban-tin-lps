@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-08T22:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-08T23:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-08 22:30:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-08 23:00:23]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-08",
   "rss_body_checked": {
@@ -34502,7 +34502,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T22:30+07:00",
+   "checked": "2026-12-08T23:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34532,7 +34532,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T22:30+07:00",
+   "checked": "2026-12-08T23:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34563,7 +34563,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-08T22:30+07:00",
+   "checked": "2026-12-08T23:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34601,7 +34601,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-08T22:30+07:00",
+   "checked": "2026-12-08T23:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34639,7 +34639,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-08T22:30+07:00",
+   "checked": "2026-12-08T23:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34677,7 +34677,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T22:30+07:00",
+   "checked": "2026-12-08T23:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34737,7 +34737,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T22:30+07:00",
+   "checked": "2026-12-08T23:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34798,7 +34798,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T22:30+07:00",
+   "checked": "2026-12-08T23:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34874,7 +34874,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T22:30+07:00",
+   "checked": "2026-12-08T23:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34950,7 +34950,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T22:30+07:00",
+   "checked": "2026-12-08T23:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34994,7 +34994,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T22:30+07:00",
+   "checked": "2026-12-08T23:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -35032,7 +35032,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-08T22:30+07:00",
+   "checked": "2026-12-08T23:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -38545,6 +38545,22 @@
    "excerpt_origin": "hose"
   },
   {
+   "id": "rel-d4bc30c5a0ac",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank V.League 1 adjusts match schedule, clubs receive good news.",
+   "url": "https://www.vietnam.vn/en/lpbank-v-league-1-dieu-chinh-lich-thi-dau-cac-clb-don-tin-vui",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-11-12T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "TPO - On November 12, 2026, the Vietnam Professional Football Joint Stock Company (VPF) officially sent a letter to the teams in LPBank V.League 1 and SACOMBANK V.League 2 to solicit opinions on the proposed adjustments to the 2026/27 season schedule.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON2I0SVFZOURaQnVKbkc5XzUxTmVtZmNBVE54bkdWREk4cmF0UGNvSXo5OHNhQ3A3RDZneTREM0VqVElQdTJPd0tkcUhabkp5emRXZGJZd3NJZ1kwVEk5Ml95NjlqZWh4U1pnbTBqamRoaDQ0ZkFrLVMtcVd5TzRwTmlpZzhxX1BnYTJtdFNmdHE?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-53644528154b",
    "party": "LPB",
    "kind": "news",
@@ -39558,22 +39574,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUJVM254eWJid3N4ajN1MkgxQU5DVFpSaklZcFBhLW9RbzY2TGQ5ZUYwVlVyNTZTWWd2Y0tKLXhnbU03NGZ6SGxVUjhYM1NkZFFPX0tzSEE0WjR0ZG1BdkMxSmR3NFp1QXZhNTNNajVVR1RTV0t2bGZBWU5EQWZhVVZuSnB1aWdBVWFnNG5QMi0yVy1kUlB3Q1VrZmw4RFZrQnNnZ2pZemRVYkhsYTVRQVBUVnd1T3RQYlE?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-9a23208ff633",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Trực tiếp SLNA vs CAHN, 18h00 ngày 31/10: Vòng 6 LPBank V.League 2026/27",
-   "url": "https://bongdaplus.vn/v-league/truc-tiep-slna-vs-cahn-18h00-ngay-31-10-vong-6-lpbank-v-league-2026-27-5277022610.html",
-   "source": "bongdaplus.vn",
-   "source_name": "Tạp chí Bóng đá",
-   "published": "2026-10-31T14:43+07:00",
-   "date_precision": "minute",
-   "excerpt": "Bongdaplus trực tiếp SLNA vs CAHN tại vòng 6 LPBank V.League 2026/27, diễn ra lúc 18h00 ngày 31/10. Cập nhật liên tục đội hình, diễn biến, tỷ số và những tình huống đáng chú ý của trận đấu.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGhrdURSSWZSU0lsSzBRaVB6UWJJVnhmVktQeEFFaXlmM1Q3Yi1SR1ZQN1dKMFJMdTJHT2tSWHFOOVNBeWh6cFduQXlMaC1uVnJHMml6R205RHlhMHdzcS1xazAtUHNhX0kwMkNjM1Q0YkRpTUdRc3BPOXhVTkZqMUVfUnJQSnQtUWlNcUk2SExSOE83cFpSMGduS1U4ZkphVkhEZm05ck9FQzBDWEFJMFBBbjY4OUNB?oc=5",
    "meta_tried": true
   },
   {
@@ -40892,6 +40892,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNTI1R25jSGozdkpIRmZnelJpb2xhOUt0SGNYWWVIbGhyOG1qeThRZXRzRG92OG1oZFhMbDJwd2lWZXlwanE4bHFadFVXSkNWYVBwVUk0djliUDU1dS1aN292OVQ0LWlfYkJ0a2xMcmlEQUJ6WTcyWU1nS1hibXdKVmc1Y0JYbUpVZllxRVBtT0IxU1M2UjI5OVhtTkM2Y1hDZTlRWWc0dkhQNHpYMVJpeGdwVWNBZEVnaFZDUzE4VG81eEtoRHRwRE5HaXk4RTd5cmY0UmVOUUVtdmJFMmtHaE9jSXFxWW92TXNuTDlwMC1GdFZLVVltWkM5dU9SXy1zRThn?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-d3be2f5418c3",
+   "party": "STB",
+   "kind": "news",
+   "title": "Cổ phiếu Vietcombank không còn được định giá cao nhất ngành ngân hàng, 8 mã bank đang giao dịch dưới giá trị sổ sách, LPBank và Sacombank bỏ xa phần còn lại",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNHJyLXRxVUx1Y0UtaEJWNTBHXzQwaUtfdV9uaFRMRWdiRVFLTWRCVHFveGFiQ3ZBT1ZyRkFnSmNLWENJcTZCenhKRG41cmJaQ0twdmNMMkk3a3lUd2g2VEF2azlDYkJmaWl2LVl6bHU1T2xxbG0zdUVlNzN6c0hNOWppbEpQUFVwR1RUM09UbU1PbDFSWkxwREVBa21Da2gyYlhpSDI2bjJsNXQ3OXN5OVFHZ1g1V20xUkw3U1ByelRQYWU2RU1yWHd0TVJ4MUwwVEFBWTdVWkZra3VOazVaRV96bnNyYVA0cERYaEZTRGk0d0xUSUtWS2hRQUJDTHFqSGNDbkVQZXN3LTNJNDhUOHg3LXZnZXNOTFJJck03dw?oc=5",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-11-22T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-89ed0dc7e185",
