@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-09T00:05+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-09T05:06+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 37 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-09 00:03:04]   ! 769/770 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-09 05:05:54]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-09",
   "rss_body_checked": {
@@ -1739,7 +1739,17 @@
    "https://cafef.vn/20-ngay-3-lan-doi-chinh-sach-voi-kim-cuong-cua-pnj-khong-con-phuong-an-mua-lai-188261208215920437.chn": "2026-12-08",
    "https://vneconomy.vn/vn-index-mat-moc-1650-diem-cac-cong-ty-chung-khoan-co-nhan-dinh-gi.htm": "2026-12-08",
    "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-tang-boc-hon-70-chi-sau-10-phien-giao-dich-188261208221602815.chn": "2026-12-09",
-   "https://cafef.vn/nha-dau-tu-chan-giao-dich-chung-khoan-den-muc-nao-188261208221514573.chn": "2026-12-09"
+   "https://cafef.vn/nha-dau-tu-chan-giao-dich-chung-khoan-den-muc-nao-188261208221514573.chn": "2026-12-09",
+   "https://cafef.vn/niem-vui-lien-tiep-den-voi-chu-tich-fpt-truong-gia-binh-188261208235256991.chn": "2026-12-09",
+   "https://cafef.vn/doi-tac-ngoai-muon-mua-voi-gia-soc-mot-co-phieu-hose-pha-dinh-lich-su-188261208222205167.chn": "2026-12-09",
+   "https://cafef.vn/chuyen-gi-dang-xay-ra-voi-pnj-18826120822205033.chn": "2026-12-09",
+   "https://cafef.vn/ssi-research-luu-y-quan-trong-ve-dien-bien-thi-truong-chung-khoan-thang-cuoi-nam-188261208221606893.chn": "2026-12-09",
+   "https://cafef.vn/vietnam-airlines-can-tung-miligam-cua-mot-to-giay-len-may-bay-188261208233907248.chn": "2026-12-09",
+   "https://cafef.vn/may-bay-xa-xi-800-ty-dong-cua-masterise-vua-dap-xuong-viet-nam-toc-do-hon-900-km-h-chi-co-10-ghe-vip-188261208233722924.chn": "2026-12-09",
+   "https://cafef.vn/xe-sang-rolls-royce-ghost-v12-tang-ap-kep-66-lit-mau-doc-la-cua-dai-gia-xang-dau-da-ha-gia-muon-mua-phai-chap-nhan-dieu-kien-dac-biet-188261208233541353.chn": "2026-12-09",
+   "https://cafef.vn/viet-nam-sap-xay-cong-trinh-hon-30000-ty-dong-sat-bien-voi-hai-bon-chua-khong-lo-400000-m-loat-nha-thau-hang-dau-han-quoc-trung-quoc-cung-canh-tranh-188261208211304388.chn": "2026-12-09",
+   "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-9-12-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-va-phu-quy-188261209035114724.chn": "2026-12-09",
+   "https://cafef.vn/vietcombank-da-chi-gan-700-ty-dong-mua-co-phan-mot-ngan-hang-lon-188261208223057134.chn": "2026-12-09"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -34437,7 +34447,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T00:03+07:00",
+   "checked": "2026-12-09T05:05+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34467,7 +34477,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T00:03+07:00",
+   "checked": "2026-12-09T05:05+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34498,7 +34508,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-09T00:03+07:00",
+   "checked": "2026-12-09T05:05+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34536,7 +34546,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-09T00:03+07:00",
+   "checked": "2026-12-09T05:05+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34574,7 +34584,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-09T00:03+07:00",
+   "checked": "2026-12-09T05:05+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34612,7 +34622,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T00:03+07:00",
+   "checked": "2026-12-09T05:05+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34672,7 +34682,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T00:03+07:00",
+   "checked": "2026-12-09T05:05+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34733,7 +34743,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T00:03+07:00",
+   "checked": "2026-12-09T05:05+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34809,7 +34819,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T00:03+07:00",
+   "checked": "2026-12-09T05:05+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34885,7 +34895,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T00:03+07:00",
+   "checked": "2026-12-09T05:05+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34929,7 +34939,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T00:03+07:00",
+   "checked": "2026-12-09T05:05+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34967,7 +34977,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-09T00:03+07:00",
+   "checked": "2026-12-09T05:05+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35643,6 +35653,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-cf4d6ea109e9",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Az LPBank „kettős győzelmet” aratott a HR Asia 2026 kiállításon:",
+   "url": "https://www.vietnam.vn/hu/lpbank-lap-cu-dup-tai-hr-asia-2026",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-07T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "A Loc Phat Commercial Joint Stock Bank of Vietnam (LPBank) két rangos kategóriában is elismerésben részesült a HR Asia Awards 2026 díjátadón: „Ázsia legjobb munkahelye 2026” és „Vezető technológiai vállalat 2026”.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iV2hfQ1oyeVkzemxUVnRsSUtMb1JVQlI0dHYwVGg2YVlQd0VLbmtCTkNWd2tSV212bUltaVZ6bzFRTHhFeFhYT2tOVGZkejJVdjNUUS1uaWQ4VHEzcEdzQ2p4Q2ltNVgyRHRNLQ?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-6aa8ca15b01b",
    "party": "LPB",
    "kind": "news",
@@ -35752,6 +35778,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzhHRzc3b0lpRThpUXBHYms5T2RtbmNDM2k3aTNOYktYbWxxTEQxN2N3azNTRkpwbzk3TmlVOGxLSDktSnEtMGY1azB6TDI0ZGFTbEpJYndDU093dGFwMl9Qa01sUmMyT0FESEVPcHVXa2NQZk5wRC1nZE43c3l3UEZWX2oxV0twSEdfVWdDLURHQQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-b772cb5fe53b",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Sau 14 năm gắn bó, ông Ngô Đức Thắng được bổ nhiệm làm Phó Tổng Giám đốc LPBank",
+   "url": "https://nguoiquansat.vn/sau-14-nam-gan-bo-ong-ngo-duc-thang-duoc-bo-nhiem-lam-pho-tong-giam-doc-lpbank-332031.html",
+   "source": "nguoiquansat.vn",
+   "source_name": "Người Quan Sát",
+   "published": "2026-12-06T20:01+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank công bố quyết định bổ nhiệm ông Ngô Đức Thắng giữ chức vụ Phó Tổng Giám đốc kể từ ngày 4/12/2026.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmdQM1ZsWl9DaXBDWFpVR1ExVU1nWXFZU2tEQVpiU1ZhR3VEU29QWWxuRXA1QUhFdVpWLTk2OWItWFpnRXZ4c2hJYVFuODk5S0xRbm84c1JWampVNVBReVhNRkFLUHRUQnBNVGN5RWlscWNmVDZFUkQ0NWFaLTBhM21Ca2tsVkNQMlhHSkNoZW9EOXczRW1uZnp6clg2UnE1RnBraFRva3pfNXRuLUplOFRyRzQ?oc=5",
    "meta_tried": true
   },
   {
@@ -39480,38 +39522,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-808b6b069eb0",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Kết quả bóng chuyền: LPBank Ninh Bình thắng 3-0 CLB TP.HCM",
-   "url": "https://thethaovanhoa.vn/ket-qua-bong-chuyen-lpbank-ninh-binh-thang-3-0-clb-tphcm-20261031190709881.htm",
-   "source": "thethaovanhoa.vn",
-   "source_name": "thethaovanhoa.vn",
-   "published": "2026-10-31T19:08+07:00",
-   "date_precision": "minute",
-   "excerpt": "CLB LPBank Ninh Bình giành chiến thắng 3-0 trước TP.HCM ở vòng 2 Giải bóng chuyền vô địch quốc gia 2026, qua đó tạm vượt qua Hà Nội để vươn lên vị trí thứ 4 trên bảng xếp hạng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWlVndmlQRGN6QXBaVEpoSFhPSmdvYXdGaktMcGx3STJtZVNTdmlPTUdXSEFZakpWNVNpTEJMZzJQRjhHSDRjOEU1SHc1Y1NDRFh3V3paQllZaTZFR0E4MVF0UzlCc0d6amFhWmdRVlFOOE9SLVBTTVdKSzV1ODF6RzVKcUxYN1JvWTEzRE5fSlBfcnktS0JuX2FmNVIyMTFMcDdQMWlB?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-ded7ef5d3479",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Ảnh: LPBank Ninh Bình thắng TP.HCM 3-0, vượt Hà Nội để chiếm vị trí thứ 4 giải bóng chuyền nam VĐQG",
-   "url": "https://webthethao.vn/bai-viet/lpbank-ninh-binh-danh-bai-tphcm-chiem-top-4-giai-doan-2-bong-chuyen-nam-vdqg-ART-209163",
-   "source": "webthethao.vn",
-   "source_name": "Webthethao",
-   "published": "2026-10-31T18:54+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank Ninh Bình thắng TP.HCM 3-0 với các set 25-23, 25-22, 25-21, có 18 điểm và vượt Hà Nội (16 điểm) để lên thứ 4 giai đoạn 2 giải bóng chuyền nam VĐQG 2026. Cùng xem lại những khoảnh khắc đẹp.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUJVM254eWJid3N4ajN1MkgxQU5DVFpSaklZcFBhLW9RbzY2TGQ5ZUYwVlVyNTZTWWd2Y0tKLXhnbU03NGZ6SGxVUjhYM1NkZFFPX0tzSEE0WjR0ZG1BdkMxSmR3NFp1QXZhNTNNajVVR1RTV0t2bGZBWU5EQWZhVVZuSnB1aWdBVWFnNG5QMi0yVy1kUlB3Q1VrZmw4RFZrQnNnZ2pZemRVYkhsYTVRQVBUVnd1T3RQYlE?oc=5",
-   "meta_tried": true
-  },
-  {
    "id": "rel-1a9e42febb5b",
    "party": "STB",
    "kind": "news",
@@ -39525,6 +39535,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQLUQ3bXlGSmZhNTB2YTFvQzA2X29iTzhXMWhkdWNmYTlyRmFBSVZWWVBaMUlFVXdSR1UtNGxUaTZWaDRZVjAzV3ZvR1lvNTF3QzRHUE1oMkd2LXRqNXF1ald0emdtdEUwaF81V2t0b3VLYVN6MVdyZ1FoRm9KMUlUVElMd0x2WjNpcGZyd3NoWHFPcFgtZm9QdmdCcEk5R0x3SDNJdllQUWdZTXBweWhJamhuVk10alBwazFIVWxEOWtvTDNMd1ZNWWVESG5PTGU2OUJxZHpwYmxjUHdVVVNNWEVPOHVhT2Q1bFJPLVhTWGlnOGtaTVBGamlHZmlDenBV?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-1842d2b5832f",
+   "party": "STB",
+   "kind": "news",
+   "title": "Ngày 7/12, gửi dưới 200 triệu đồng kỳ hạn 12 tháng tại Sacombank, SHB, HDBank, MB, VPBank, Techcombank và ACB nhận được bao nhiêu tiền lãi?",
+   "url": "https://cafef.vn/ngay-7-12-gui-duoi-200-trieu-dong-ky-han-12-thang-tai-sacombank-shb-hdbank-mb-vpbank-techcombank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261207115439843.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-07T12:52+07:00",
+   "date_precision": "minute",
+   "excerpt": "Lãi suất tiết kiệm kỳ hạn 12 tháng tại Sacombank, SHB, HDBank, MB, VPBank, Techcombank và ACB dao động từ 4,8% đến 6,8%/năm. Với khoản tiền gửi 100 triệu đồng, khách hàng có thể nhận được từ 4,8 triệu đến 6,8 triệu đồng tiền lãi khi đáo hạn, tùy ngân hàng và hình thức gửi tiết kiệm.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSlRybVBQUm8tQlcyOVFvcFc0b2MwellnYTlBZE1TSjJJMUxFWWNnRnp2YmFYOGgzODBzOVhZUGpFMm4xQUs3ZjIzQVZJaUtTc2J6YlJacXhVTTFvTWJRM0ZzQmhJTFpoM3RnSEVpNnlnaUR2WGdLTUdvMnZabzhhWXJHem5oLWU3MzlUVTgyVEZySVFha2JZTEpqQ3EwY19GOGJDcUVXa3JWNWk4Nk9Ud1M0dXpPYy1EeUllXzR3MFozeWpSTUl6NmduWmIteVRGaXlPZURHMUdRdGlQZ24wUFRGWGlLT2t2YVEtZHFzUjhuUlJqY0lRZF9mVjhXYlhWVUE?oc=5",
    "meta_tried": true
   },
   {
@@ -43463,22 +43489,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeE52eVNGcDVWV2h1RHQzNXVwdDM4LXkxUGtBaEx6TXZfcDBfUElQM05SQlVZZXBOalVLTVhfd1RwazMzVXBJN1lhLUVxUDhNWF9uc0lQS0NnaGlid2ZUajNlRXhRLUdiQzI5ckZUam9NZWlJUHBHX010Qm1hNUV4TjNYMWp6SVE4ckZVZ0dlcDdyN1hyUGpCSlV3NC1tT0NIMjVidjdyeTdWYmM?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-acdb4e127e6c",
-   "party": "STB",
-   "kind": "news",
-   "title": "Chân dung Quyền Tổng Giám đốc 8X Sacombank: Từ chuyên viên tín dụng đến vị trí điều hành ngân hàng triệu tỷ",
-   "url": "https://cafebiz.vn/chan-dung-quyen-tong-giam-doc-sinh-nam-1983-cua-sacombank-tu-chuyen-vien-tin-dung-den-vi-tri-dieu-hanh-ngan-hang-trieu-ty-dong-17626110216225994.chn",
-   "source": "cafebiz.vn",
-   "source_name": "CafeBiz",
-   "published": "2026-11-02T16:35+07:00",
-   "date_precision": "minute",
-   "excerpt": "Gia nhập Sacombank cuối năm 2025, bà Nguyễn Thị Kiều Anh được giao quyền điều hành ngân hàng chưa đầy 11 tháng sau đó.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPU0hjQzdhNnh0MEtTZW5TdjFhaTRHdVU0MXFraGxWc19HVHRXNlFMTTdoTVVtbURzbjZmWlFyRGZBdjNWZjQtYnNNU0Zxb0ZWR0ZfV1FvZEw0MjBub09SV29ULXpGWDhfcWZKOHgzRWp0UWRtZ191eEtIRHpLcklDUlhZNlFRVmZzSHpBU1lNSnE3U2F0MmQzel9HUUtEZ0N1RjU1MFZWSC1fbjloR0gtWU1kRlNkaW5mYmhXT0YwYTRoVVBqYjVTdnJENVFNLXh4SV9oc21QcDlPNTh3UFVhZm1EWXhkdVdDTWxDVlVralZoLVk0UFRyUFFYdw?oc=5",
    "meta_tried": true
   },
   {
