@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-08T15:00+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-08T15:31+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-08 15:00:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-08 15:30:23]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-08",
   "rss_body_checked": {
@@ -1749,7 +1749,15 @@
    "https://cafef.vn/dai-gia-xuan-truong-dua-2000-tan-da-granite-do-len-dinh-nui-that-tinh-200-nghe-nhan-an-do-ghep-tung-khoi-khong-dung-xi-mang-mat-hon-1-nam-moi-hoan-thanh-188261208140745993.chn": "2026-12-08",
    "https://vneconomy.vn/trung-quoc-phat-tin-hieu-noi-long-chinh-sach-tai-khoa-va-tien-te-trong-nam-2027.htm": "2026-12-08",
    "https://cafef.vn/masan-high-tech-materials-msr-chot-ngay-chi-khoang-3039-ty-dong-tam-ung-co-tuc-bang-tien-voi-ty-le-275-188261208143432537.chn": "2026-12-08",
-   "https://vneconomy.vn/vcbs-chuyen-dia-diem-chi-nhanh-da-nang-nang-cao-chat-luong-dich-vu.htm": "2026-12-08"
+   "https://vneconomy.vn/vcbs-chuyen-dia-diem-chi-nhanh-da-nang-nang-cao-chat-luong-dich-vu.htm": "2026-12-08",
+   "https://cafef.vn/chi-05-dan-so-viet-nam-dau-tu-qua-quy-giam-doc-bidv-de-xuat-giai-phap-dang-chu-y-188261208151729001.chn": "2026-12-08",
+   "https://cafef.vn/hai-ong-lon-bat-dong-san-udic-va-handico-sap-ve-mot-nha-dang-nam-giu-nhung-du-an-nao-188261208142118883.chn": "2026-12-08",
+   "https://cafef.vn/chuyen-gia-quy-dau-tu-han-quoc-hien-ke-khoi-thong-nguon-tien-tiet-kiem-hon-11-trieu-ty-dong-cua-nguoi-viet-188261208151745691.chn": "2026-12-08",
+   "https://cafef.vn/ai-la-nan-nhan-cua-nhan-vien-ngan-hang-le-van-nhu-y-sn-1997-khan-truong-lien-he-cong-an-188261208111417253.chn": "2026-12-08",
+   "https://cafef.vn/cac-chuyen-gia-canh-bao-gi-voi-hang-trieu-nguoi-viet-dang-su-dung-ai-188261208144749516.chn": "2026-12-08",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0812-luc-ban-tiep-tuc-ap-dao-1636-1521709.htm": "2026-12-08",
+   "https://vneconomy.vn/da-tang-se-chon-loc-trong-nam-2027-thay-vi-lan-toa-tren-dien-rong.htm": "2026-12-08",
+   "https://vneconomy.vn/ap-luc-ban-de-gia-giam-sau-hon-vn-index-mat-moc-1650.htm": "2026-12-08"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -7168,6 +7176,18 @@
    "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0812-luc-ban-ap-dao-o-cac-nganh-lon-1636-1521709.htm",
    "source": "vietstock.vn",
    "published": "2026-12-08T12:17+07:00",
+   "date_precision": "minute",
+   "excerpt": "Dù vậy, ở nhóm này vẫn có các đại diện tăng điểm tích cực như MSB , NVB , BVH , LPS , FTS . KLB thậm chí tăng trần trong thời gian đầu của phiên sáng.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-8355ef1ef355",
+   "title": "Nhịp đập Thị trường 08/12: Lực bán tiếp tục áp đảo",
+   "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0812-luc-ban-tiep-tuc-ap-dao-1636-1521709.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-08T14:47+07:00",
    "date_precision": "minute",
    "excerpt": "Dù vậy, ở nhóm này vẫn có các đại diện tăng điểm tích cực như MSB , NVB , BVH , LPS , FTS . KLB thậm chí tăng trần trong thời gian đầu của phiên sáng.",
    "excerpt_origin": "body",
@@ -34409,7 +34429,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T15:00+07:00",
+   "checked": "2026-12-08T15:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34439,7 +34459,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T15:00+07:00",
+   "checked": "2026-12-08T15:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34470,7 +34490,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-08T15:00+07:00",
+   "checked": "2026-12-08T15:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34508,7 +34528,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-08T15:00+07:00",
+   "checked": "2026-12-08T15:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34546,7 +34566,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-08T15:00+07:00",
+   "checked": "2026-12-08T15:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34584,7 +34604,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T15:00+07:00",
+   "checked": "2026-12-08T15:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34644,7 +34664,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T15:00+07:00",
+   "checked": "2026-12-08T15:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34705,7 +34725,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T15:00+07:00",
+   "checked": "2026-12-08T15:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34781,7 +34801,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T15:00+07:00",
+   "checked": "2026-12-08T15:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34857,7 +34877,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T15:00+07:00",
+   "checked": "2026-12-08T15:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34901,7 +34921,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T15:00+07:00",
+   "checked": "2026-12-08T15:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34939,7 +34959,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-08T15:00+07:00",
+   "checked": "2026-12-08T15:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
