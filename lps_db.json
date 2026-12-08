@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-08T10:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-08T11:01+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-08 10:30:17]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-08 11:00:22]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-08",
   "rss_body_checked": {
@@ -1718,7 +1718,17 @@
    "https://cafef.vn/ha-noi-xuat-hien-loat-sieu-thap-vingroup-brg-nham-cong-trinh-108-tang-trump-tower-cao-86-tang-188261208100544606.chn": "2026-12-08",
    "https://cafef.vn/pho-thin-13-lo-duc-ong-nguyen-trong-thin-duoc-cap-2-bao-ho-nhan-hieu-tai-my-nhung-o-viet-nam-thi-chua-188261208094924211.chn": "2026-12-08",
    "https://cafef.vn/bao-tin-manh-hai-va-hanh-trinh-34-nam-gin-giu-nhung-gia-tri-tran-quy-cua-cac-gia-dinh-viet-188261208095246524.chn": "2026-12-08",
-   "https://www.tinnhanhchungkhoan.vn/gioi-dau-tu-van-dang-gia-tang-luc-ban-post402582.html": "2026-12-08"
+   "https://www.tinnhanhchungkhoan.vn/gioi-dau-tu-van-dang-gia-tang-luc-ban-post402582.html": "2026-12-08",
+   "https://cafef.vn/niem-vui-cua-fpt-188261208104528096.chn": "2026-12-08",
+   "https://cafef.vn/chu-dau-tu-sieu-san-bay-16-ty-usd-chuan-bi-hop-bat-thuong-188261208104310631.chn": "2026-12-08",
+   "https://cafef.vn/chi-it-ngay-nua-quy-ngoai-hon-400-trieu-usd-co-the-ban-sach-3-co-phieu-viet-nam-18826120716393334.chn": "2026-12-08",
+   "https://cafef.vn/gia-vang-bac-8-12-tai-phu-quy-btmh-btmc-va-sjc-dong-loat-thay-doi-cap-nhat-ngay-188261208101758074.chn": "2026-12-08",
+   "https://cafef.vn/central-cua-ong-tran-quang-tuan-la-nha-thau-chinh-xay-dung-du-an-9000-ty-dong-tai-dai-loan-trung-quoc-sau-sieu-thap-cao-369-m-188261208104457517.chn": "2026-12-08",
+   "https://cafef.vn/chua-day-mot-nam-doi-bay-boeing-cua-ty-phu-nguyen-thi-phuong-thao-tai-thai-lan-da-lon-den-muc-nao-188261208105215959.chn": "2026-12-08",
+   "https://cafef.vn/ngay-mai-ngan-hang-lon-nhat-viet-nam-chot-quyen-tra-co-tuc-188261208103104645.chn": "2026-12-08",
+   "http://vietstock.vn/2026/12/ngay-08122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1521461.htm": "2026-12-08",
+   "http://vietstock.vn/2026/12/bon-lanh-dao-muon-nam-hon-60-von-nhua-viet-thanh-739-1521621.htm": "2026-12-08",
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-812-klb-tiep-tuc-bay-cao-post402809.html": "2026-12-08"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -7118,6 +7128,18 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZEVVaHBLdGdIaUNmU0F4Mi1wY09MWTdQX3NtOEVKdERPSmVvVmdnNzVpSWx6ZmFnZmFSN1ZmYUQ3eVg5VDNUb0xoXzl5MXNVM1RTTTUtdURaVlZDZ2FkNGx6N0p4N0Fucy1CV2ZrbnJLTWgwRldWOFc2eDlMME05SEFTeUszeHVZeEVTdQ?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "news-f9ba5f998c99",
+   "title": "Chỉ ít ngày nữa, quỹ ngoại hơn 400 triệu USD có thể bán sạch 3 cổ phiếu Việt Nam",
+   "url": "https://cafef.vn/chi-it-ngay-nua-quy-ngoai-hon-400-trieu-usd-co-the-ban-sach-3-co-phieu-viet-nam-18826120716393334.chn",
+   "source": "cafef.vn",
+   "published": "2026-12-08T10:39+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trong đó, FTSE Vietnam Index không ghi nhận thay đổi về thành phần, còn FTSE Vietnam All-Share FOL-adjusted Index bổ sung cổ phiếu LPS và loại ba mã HT1, MBB, TCB.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
   }
  ],
  "cbtt": [
@@ -34354,7 +34376,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T10:30+07:00",
+   "checked": "2026-12-08T11:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34384,7 +34406,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T10:30+07:00",
+   "checked": "2026-12-08T11:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34415,7 +34437,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-08T10:30+07:00",
+   "checked": "2026-12-08T11:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34453,7 +34475,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-08T10:30+07:00",
+   "checked": "2026-12-08T11:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34491,7 +34513,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-08T10:30+07:00",
+   "checked": "2026-12-08T11:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34529,7 +34551,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T10:30+07:00",
+   "checked": "2026-12-08T11:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34589,7 +34611,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T10:30+07:00",
+   "checked": "2026-12-08T11:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34650,7 +34672,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T10:30+07:00",
+   "checked": "2026-12-08T11:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34726,7 +34748,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T10:30+07:00",
+   "checked": "2026-12-08T11:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34802,7 +34824,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T10:30+07:00",
+   "checked": "2026-12-08T11:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34846,7 +34868,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T10:30+07:00",
+   "checked": "2026-12-08T11:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34884,7 +34906,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-08T10:30+07:00",
+   "checked": "2026-12-08T11:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -43414,6 +43436,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1ZPYXh6bTBsQWtiSU5GbjJCbVFacTBVM1dyajBsVUlBT21wSjZINDF0X1RLYW55UWhLMGYySGJnQWNxaURGYTBLb2F6V19YaklrS1gweDBjZVBGdGZwT3hMc1RnYll6a0tBMHY2c2U5R2J6ZzRjRklhRHJEOGszd3Jsc053UzZEMEJ2QnVQQUJsTXhKZmg3UA?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-2816311e35c5",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sacombank hợp tác với SCEX để đưa dịch vụ tài sản mã hóa lên ứng dụng ngân hàng",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3RDSFRNc205T1JDdUFiZDdZWklXMEk4UkZ1UExuOVdQRTktZG9WbGhwUGZoSFBtUmFPbGxoemVSSDQzb1RsRTdIWS16aUdBSEdHcjhLX0pYV05nS1FWRGFkT0wyZlJtU0RxY2w0c0JKbUhMRHdEd0tMdmgyc0dHNWI5ZjdGdzFvdURwNmxnUXE4cTZORDY5OWE0Q3N3NnhKMmQ0dWtFR0s?oc=5",
+   "source": "bbw.vn",
+   "source_name": "Bloomberg Businessweek Vietnam",
+   "published": "2026-12-04T14:06+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-d3998632458b",
