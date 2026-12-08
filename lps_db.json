@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-08T09:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-08T09:31+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-08 09:00:17]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-08 09:30:22]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-08",
   "rss_body_checked": {
@@ -1704,7 +1704,10 @@
    "https://vneconomy.vn/thang-112026-gia-co-phieu-va-thanh-khoan-tren-upcom-deu-giam.htm": "2026-12-08",
    "https://vneconomy.vn/du-bao-tang-truong-loi-nhuan-truoc-thue-2027-cua-nhom-ngan-hang-dat-205.htm": "2026-12-08",
    "https://vneconomy.vn/thi-truong-chung-khoan-phai-sinh-thang-11-soi-dong-thi-truong-carbon-khong-ghi-nhan-giao-dich.htm": "2026-12-08",
-   "https://vneconomy.vn/tu-doanh-hoat-dong-manh-tren-hnx-trong-thang-11.htm": "2026-12-08"
+   "https://vneconomy.vn/tu-doanh-hoat-dong-manh-tren-hnx-trong-thang-11.htm": "2026-12-08",
+   "https://cafef.vn/thau-tom-17-nha-may-tai-5-quoc-gia-ong-lon-de-heus-dung-tren-cp-va-greenfeed-trong-bang-xep-hang-moi-18826120809010958.chn": "2026-12-08",
+   "https://cafef.vn/bo-cong-an-ra-soat-lap-danh-sach-cac-ca-nhan-to-chuc-kinh-doanh-khoa-hoc-lam-giau-188261208090020181.chn": "2026-12-08",
+   "https://vneconomy.vn/dam-phan-sap-nhap-tesla-va-spacex-that-bai-do-bat-dong-ve-dinh-gia-cong-ty.htm": "2026-12-08"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -7090,6 +7093,20 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "gn-13ff00b6a4ac",
+   "title": "LPBS: Báo cáo tài chính riêng lẻ Q1 2026",
+   "url": "https://vietstock.vn/2026/04/lpbs-bao-cao-tai-chinh-rieng-le-q1-2026-737-1429256.htm",
+   "source": "vietstock.vn",
+   "source_name": "Vietstock",
+   "published": "2026-04-17T14:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBS: Báo cáo tài chính riêng lẻ Q1 2026",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZEVVaHBLdGdIaUNmU0F4Mi1wY09MWTdQX3NtOEVKdERPSmVvVmdnNzVpSWx6ZmFnZmFSN1ZmYUQ3eVg5VDNUb0xoXzl5MXNVM1RTTTUtdURaVlZDZ2FkNGx6N0p4N0Fucy1CV2ZrbnJLTWgwRldWOFc2eDlMME05SEFTeUszeHVZeEVTdQ?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
@@ -34326,7 +34343,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T09:00+07:00",
+   "checked": "2026-12-08T09:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34356,7 +34373,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T09:00+07:00",
+   "checked": "2026-12-08T09:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34387,7 +34404,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-08T09:00+07:00",
+   "checked": "2026-12-08T09:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34425,7 +34442,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-08T09:00+07:00",
+   "checked": "2026-12-08T09:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34463,7 +34480,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-08T09:00+07:00",
+   "checked": "2026-12-08T09:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34501,7 +34518,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T09:00+07:00",
+   "checked": "2026-12-08T09:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34561,7 +34578,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T09:00+07:00",
+   "checked": "2026-12-08T09:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34622,7 +34639,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T09:00+07:00",
+   "checked": "2026-12-08T09:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34698,7 +34715,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T09:00+07:00",
+   "checked": "2026-12-08T09:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34774,7 +34791,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T09:00+07:00",
+   "checked": "2026-12-08T09:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34818,7 +34835,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T09:00+07:00",
+   "checked": "2026-12-08T09:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34856,7 +34873,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-08T09:00+07:00",
+   "checked": "2026-12-08T09:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35470,6 +35487,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNX0Nwc0hTdUY2My0xRU95SmRzNURRdl9IUDg2YXpBT0x2R1d2S1J4STlaekhYV1JPZVdPamNEdURVenRGd0Z3Y3hSdnhzTEZneTNkTlhYMzNTWDltdjR2a0YxZllqVndqZnhGcEl0X0x0QVV6V3ZXSnpKQVctanBkLV9VbmR6S2pWam5jY0pxVmI5ZWo0MWVXNlo1T0E3M3l6V2s5d1l6RC10aFR2V0JpOWoxOVlIS2NLd1VIaU1aaU90N2FxYVZFTjVjVG1QeTR5YTZWSUdJTGlxZnN4d2F1R21wbFV2TGY1TEpzQmFTSndxdDdPNm1KU0JiR1k0OENM?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-6aa8ca15b01b",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Ngân hàng LPBank tiếp tục hạ lãi suất tiền gửi, cao nhất 6,7%/năm",
+   "url": "https://thuonggiaonline.vn/ngan-hang-lpbank-tiep-tuc-ha-lai-suat-tien-gui-cao-nhat-67nam-post574887.amp",
+   "source": "thuonggiaonline.vn",
+   "source_name": "Thương gia",
+   "published": "2026-12-07T13:58+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank tiếp tục điều chỉnh giảm lãi suất huy động, tập trung ở các kỳ hạn 7-11 tháng và 15-16 tháng, trong khi những kỳ hạn còn lại cơ bản giữ ổn định…",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmkzYVBZV2NEVEVKUXNnM21ZX3dzTGtQVzZjREgxUFI4VDFTQXlnVDNZQkhweTBJOUNOY29sX1lZS0hncEprUE5iYnRfLXFlTFRnZkhLVkZQcXNrUlMyTy1xSVZ3cy1IMkV5Z01wREtjOUJwN29JMnQ3QjI4UHlMN1JQQy0xZXE1S3pjZW95QzJVOElfRjFXT3lMaGEtbmVUTTI2RUdB0gGmAUFVX3lxTE42aTNhUFlXY0RURUpRc2czbVlfd3NMa1BXNmNESDFQUjhUMVNBeWdUM1lCSHB5MEk5Q05jb2xfWVlLSGdwSmtQTmJidF8tcWVMVGdmSEtWRlBxc2tSUzJPLXFJVndzLUgyRXlnTXBES2M5QnA3b0kydDdCMjhQeUw3UlBDLTFlcTVLemNlb3lDMlU4SV9GMVdPeUxoYS1uZVRNMjZFR0E?oc=5",
    "meta_tried": true
   },
   {
@@ -39367,22 +39400,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamJwZHpFMkRrWUE2dVpUVmoydVhLZU8zSXB2THZldGcyTE8xZmdqMWZraWx0Q0hZZF9DOGtxOS1hSHR3cXo5OGJiUTFNd2pvRkxGZUlNRDFUdXlnMG54RGo0aGVqLXhwYW5jRjNkSHJBYV9DaEtua3dHNDVWb3ZRUGNpR0lvaHMwNmtDNFJoVS1sZ1pUZ0hlZ215UFRhZkk?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-4d7eb7164b5c",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Lịch thi đấu LPBank V.League 1-2026/27 mới nhất: 'Nóng' cuộc chiến ngôi đầu",
-   "url": "https://tienphong.vn/lich-thi-dau-lpbank-vleague-1-202627-moi-nhat-nong-cuoc-chien-ngoi-dau-post1889913.tpo",
-   "source": "tienphong.vn",
-   "source_name": "Báo Tiền Phong",
-   "published": "2026-10-30T12:18+07:00",
-   "date_precision": "minute",
-   "excerpt": "Trận đại chiến giữa Sông Lam Nghệ An và Công an Hà Nội là tâm điểm của vòng 6 LPBank V.League 1-2026/27.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQWQ3WlZGNXR4dkhFT1ZOTFBZWndKNWsweWFtUTJRUVBBVUx3Y3QzNEplMUF2U0VEY1ZWelRLWGFZWjdLOE1yNHB4ZmYzc2JMVVBjRTZETjNTU1c2WGVaakhPYVNlZmNaMDgtVElQYlQwNFFXX1lDaURjSWdrWGw5MmtBVF9fWVhVMFBSUzdOQlhsZVRZRHNUYmp5OXFYcDZZc2V3aGxrRFhXd1E?oc=5",
    "meta_tried": true
   },
   {
