@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-08T17:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-08T17:31+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-08 17:00:23]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-08 17:30:27]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-08",
   "rss_body_checked": {
@@ -1774,7 +1774,9 @@
    "https://www.tinnhanhchungkhoan.vn/nha-dau-tu-nuoc-ngoai-tro-lai-ban-rong-manh-trong-phien-812-tam-diem-la-mch-post402848.html": "2026-12-08",
    "https://www.tinnhanhchungkhoan.vn/giao-dich-23-gio-cua-pho-wall-thu-hut-nha-dau-tu-chau-a-post402824.html": "2026-12-08",
    "https://www.tinnhanhchungkhoan.vn/ssi-research-dinh-gia-thap-mo-du-dia-hoi-phuc-cho-chung-khoan-nam-2027-post402835.html": "2026-12-08",
-   "https://www.tinnhanhchungkhoan.vn/tps-ty-gia-tro-thanh-bien-so-chi-phoi-thi-truong-chung-khoan-cuoi-nam-post402837.html": "2026-12-08"
+   "https://www.tinnhanhchungkhoan.vn/tps-ty-gia-tro-thanh-bien-so-chi-phoi-thi-truong-chung-khoan-cuoi-nam-post402837.html": "2026-12-08",
+   "https://cafef.vn/nam-a-bank-co-bien-dong-nhan-su-cap-cao-188261208151838086.chn": "2026-12-08",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0812-vn-index-ve-gan-muc-1640-1636-1521709.htm": "2026-12-08"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -7207,6 +7209,18 @@
    "published": "2026-12-08T14:47+07:00",
    "date_precision": "minute",
    "excerpt": "Dù vậy, ở nhóm này vẫn có các đại diện tăng điểm tích cực như MSB , NVB , BVH , LPS , FTS . KLB thậm chí tăng trần trong thời gian đầu của phiên sáng.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-618a9337d259",
+   "title": "Nhịp đập Thị trường 08/12: VN-Index về gần mức 1,640",
+   "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0812-vn-index-ve-gan-muc-1640-1636-1521709.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-08T16:52+07:00",
+   "date_precision": "minute",
+   "excerpt": "Dù vậy, ở nhóm này vẫn có các đại diện tăng điểm tích cực như MSB, NVB, BVH, LPS, FTS. KLB thậm chí tăng trần trong thời gian đầu của phiên sáng.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -34446,7 +34460,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T17:00+07:00",
+   "checked": "2026-12-08T17:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34476,7 +34490,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T17:00+07:00",
+   "checked": "2026-12-08T17:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34507,7 +34521,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-08T17:00+07:00",
+   "checked": "2026-12-08T17:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34545,7 +34559,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-08T17:00+07:00",
+   "checked": "2026-12-08T17:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34583,7 +34597,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-08T17:00+07:00",
+   "checked": "2026-12-08T17:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34621,7 +34635,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T17:00+07:00",
+   "checked": "2026-12-08T17:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34681,7 +34695,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T17:00+07:00",
+   "checked": "2026-12-08T17:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34742,7 +34756,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T17:00+07:00",
+   "checked": "2026-12-08T17:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34818,7 +34832,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T17:00+07:00",
+   "checked": "2026-12-08T17:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34894,7 +34908,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T17:00+07:00",
+   "checked": "2026-12-08T17:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34938,7 +34952,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T17:00+07:00",
+   "checked": "2026-12-08T17:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34976,7 +34990,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-08T17:00+07:00",
+   "checked": "2026-12-08T17:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -35545,6 +35559,18 @@
  ],
  "related": [
   {
+   "id": "rel-hose-2519795",
+   "party": "LPB",
+   "kind": "hose",
+   "title": "LPB: Nhận được công văn của Ngân hàng Nhà nước về chấp thuận thay đổi địa điểm đặt trụ sở các PGD",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2519795",
+   "source": "hsx.vn",
+   "published": "2026-12-08T17:29",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam thông báo nhận được công văn của Ngân hàng Nhà nước về chấp thuận thay đổi địa điểm đặt trụ sở các PGD như sau:",
+   "excerpt_origin": "hose"
+  },
+  {
    "id": "rel-b0205bf51a58",
    "party": "LPB",
    "kind": "news",
@@ -35686,6 +35712,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM2UzYnpDYS1RdG0zVmRBZG9uYUxNUldTaVRWMk5vTV9mR1NvN21Xek81Ql9zSU9fcS1EbXdKMlFnSEJZRTQ3OG9rTTRDYTZYMWkxS3Q2OENDYU9wb3NjYS1wdHUxVGxXeDU3clFUdEFvWkRZb1RIUnp4anB5VFpoNzQ2NkdfMlRXU1pVZHhFaExabDFNcThKbnVR?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-e747cdaa1078",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Chân dung tân Phó Tổng Giám đốc LPBank Ngô Đức Thắng",
+   "url": "https://doanhnghiepkinhtexanh.vn/chan-dung-tan-pho-tong-giam-doc-lpbank-ngo-duc-thang-a57045.html",
+   "source": "doanhnghiepkinhtexanh.vn",
+   "source_name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+   "published": "2026-12-07T09:14+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank vừa bổ nhiệm ông Ngô Đức Thắng giữ chức Phó Tổng Giám đốc kể từ ngày 4/12/2026, góp phần kiện toàn đội ngũ điều hành và tăng cường năng lực quản trị trong giai đoạn phát triển mới.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWjRPNk9KZVMtRmJhM3RrSlQxRXJhRlVyNXY1cl9CbDZTaWQtY0ZfYjdyZk1EdGFiazdicnU0R1FWczRrRW4xZmgzWFo5dGJFb3RNQW1IZDBqYTRKMUJDWFJKYllILVlET2NrTl9LWko4NzkxNHZMelcteXhCbUVlU0tBRUJ5eEFWRGN6OGx5bE8waEplOW1pMU8zRWNuZw?oc=5",
    "meta_tried": true
   },
   {
@@ -39476,34 +39518,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGhrdURSSWZSU0lsSzBRaVB6UWJJVnhmVktQeEFFaXlmM1Q3Yi1SR1ZQN1dKMFJMdTJHT2tSWHFOOVNBeWh6cFduQXlMaC1uVnJHMml6R205RHlhMHdzcS1xazAtUHNhX0kwMkNjM1Q0YkRpTUdRc3BPOXhVTkZqMUVfUnJQSnQtUWlNcUk2SExSOE83cFpSMGduS1U4ZkphVkhEZm05ck9FQzBDWEFJMFBBbjY4OUNB?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-70b6182cc79f",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Trực tiếp bóng đá SLNA vs CAHN 18h00 ngày 31/10 (LPBank V.League 1-2026/27)",
-   "url": "https://bongda24h.vn/truc-tiep/tran-dau/slna-vs-cahn-vleague-hom-nay-372-463635.html",
-   "source": "bongda24h.vn",
-   "source_name": "Bongda24h",
-   "published": "2026-10-31T14:41+07:00",
-   "date_precision": "minute",
-   "excerpt": "Trực tiếp SLNA vs CAHN hôm nay. Tường thuật trực tiếp giải VĐQG Việt Nam, tổng hợp kết quả bóng đá, cập nhập video bàn thắng clip trận đấu SLNA vs CAHN Hà Nội",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSWRTcnVlSDlpUllWcWpURmhONG9hb2l4dFoyeWczemNvblQ0WjRLbWlaY3VJZ05YYi16QnlwWFJfUkJYclFaSHY5VGhSTk9kUi1mdTFSeDA1ZmFWOWdVUzlJQXp2Z01FTDVOSnhmVk5ZeklWSVJTcE1RWDh2UTl4bnZ3N2F1NVppZzUwbw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2510277",
-   "party": "LPB",
-   "kind": "hose",
-   "title": "LPB: Nhận được công văn của NHNN về chấp thuận thay đổi địa điểm đặt trụ sở PGD An Minh (Chi nhánh Kiên Giang) và PGD Đắk Song (Chi nhánh Đắk Nông)",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2510277",
-   "source": "hsx.vn",
-   "published": "2026-10-30T18:19",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam thông báo nhận được công văn của NHNN về chấp thuận thay đổi địa điểm đặt trụ sở PGD An Minh (Chi nhánh Kiên Giang) và PGD Đắk Song (Chi nhánh Đắk Nông) như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-1a9e42febb5b",
