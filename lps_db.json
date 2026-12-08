@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-08T12:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 33 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-08T12:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-08 12:00:22]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-08 12:30:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-08",
   "rss_body_checked": {
@@ -1735,7 +1735,10 @@
    "https://cafef.vn/mb-thanh-lap-van-phong-dai-dien-tai-singapore-18826120811185349.chn": "2026-12-08",
    "https://cafef.vn/ngan-hang-chuyen-giao-bat-buoc-bao-lai-hon-1000-ty-cao-hon-5-nha-bang-tren-san-chung-khoan-tang-truong-manh-nhat-30-ngan-hang-188261208111341348.chn": "2026-12-08",
    "http://vietstock.vn/2026/12/hoc-vien-hang-khong-victoria-vietjet-va-f-air-mo-rong-hop-tac-chien-luoc-dao-tao-phi-cong-giai-doan-moi-737-1521714.htm": "2026-12-08",
-   "http://vietstock.vn/2026/12/phat-dat-thoai-sach-von-tai-dong-nai-riverside-chua-day-1-nam-sau-khi-thanh-lap-4222-1521695.htm": "2026-12-08"
+   "http://vietstock.vn/2026/12/phat-dat-thoai-sach-von-tai-dong-nai-riverside-chua-day-1-nam-sau-khi-thanh-lap-4222-1521695.htm": "2026-12-08",
+   "https://cafef.vn/ai-agent-co-the-tac-dong-toi-160-ty-usd-doanh-thu-ngan-hang-va-thanh-toan-188261208111255224.chn": "2026-12-08",
+   "https://cafef.vn/sau-vietcombank-mb-bidv-va-shb-nhung-ngan-hang-nao-co-ke-hoach-phat-hanh-rieng-le-188261208110745225.chn": "2026-12-08",
+   "https://vneconomy.vn/khoi-ngoai-ban-rong-thoa-thuan-hon-1900-ty-voi-mch-fpt-nguoc-song.htm": "2026-12-08"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -34383,7 +34386,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T12:00+07:00",
+   "checked": "2026-12-08T12:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34413,7 +34416,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-08T12:00+07:00",
+   "checked": "2026-12-08T12:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34444,7 +34447,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-08T12:00+07:00",
+   "checked": "2026-12-08T12:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34482,7 +34485,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-08T12:00+07:00",
+   "checked": "2026-12-08T12:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34520,7 +34523,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-08T12:00+07:00",
+   "checked": "2026-12-08T12:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34558,7 +34561,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T12:00+07:00",
+   "checked": "2026-12-08T12:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34618,7 +34621,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-08T12:00+07:00",
+   "checked": "2026-12-08T12:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34679,7 +34682,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T12:00+07:00",
+   "checked": "2026-12-08T12:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34755,7 +34758,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-08T12:00+07:00",
+   "checked": "2026-12-08T12:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34831,7 +34834,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T12:00+07:00",
+   "checked": "2026-12-08T12:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34875,7 +34878,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-08T12:00+07:00",
+   "checked": "2026-12-08T12:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34913,7 +34916,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-08T12:00+07:00",
+   "checked": "2026-12-08T12:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39443,6 +39446,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-1a9e42febb5b",
+   "party": "STB",
+   "kind": "news",
+   "title": "Ngày 8/12, gửi dưới 300 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+   "url": "https://cafef.vn/ngay-8-12-gui-duoi-300-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261207223049063.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-08T06:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Lãi suất tiết kiệm kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB dao động từ 3,6% đến 4,65%/năm. Với khoản tiền gửi 200 triệu đồng, khách hàng có thể nhận được từ 1,8 triệu đến 2,325 triệu đồng tiền lãi khi đáo hạn.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQLUQ3bXlGSmZhNTB2YTFvQzA2X29iTzhXMWhkdWNmYTlyRmFBSVZWWVBaMUlFVXdSR1UtNGxUaTZWaDRZVjAzV3ZvR1lvNTF3QzRHUE1oMkd2LXRqNXF1ald0emdtdEUwaF81V2t0b3VLYVN6MVdyZ1FoRm9KMUlUVElMd0x2WjNpcGZyd3NoWHFPcFgtZm9QdmdCcEk5R0x3SDNJdllQUWdZTXBweWhJamhuVk10alBwazFIVWxEOWtvTDNMd1ZNWWVESG5PTGU2OUJxZHpwYmxjUHdVVVNNWEVPOHVhT2Q1bFJPLVhTWGlnOGtaTVBGamlHZmlDenBV?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-87eec6c3b0ff",
    "party": "STB",
    "kind": "news",
@@ -39504,6 +39523,22 @@
    "excerpt_origin": "",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdmlYcGJMc3hnWHB1Q19ieFh0QlpxU0dxQVZPUV9HY2RnTHRvcEpienJBak83VWNLVUNEV2F0Q19UQThHaDQ3Zk9SNlo3U21rS2hhQlR3OWkzdTNiRzBVZ3JhZk5XandUZjVRdGdubHFFWUQwZy02dWdqOUpPNTZ5Vjd2dXoyRmJiRllYeFFxVFpwUjFmdEtiS0dTSzQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-68f0f79d2991",
+   "party": "STB",
+   "kind": "news",
+   "title": "Lãi suất tiết kiệm ngày 12/6 tại Agribank, Vietcombank, BIDV, VietinBank, MB, Sacombank, HDBank,...",
+   "url": "https://cafef.vn/lai-suat-tiet-kiem-ngay-12-6-tai-agribank-vietcombank-bidv-vietinbank-mb-sacombank-hdbank-188260612211906681.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-06T21:16+07:00",
+   "date_precision": "minute",
+   "excerpt": "Khảo sát lãi suất huy động trực tuyến ngày 12/6 cho thấy nhiều ngân hàng tiếp tục duy trì mức lãi suất từ 6,9-7%/năm ở các kỳ hạn dài. Trong khi nhóm Big4 giữ nguyên mức cao nhất 6,8%/năm, MBV, VCBNeo, PGBank và VIB đang nằm trong nhóm dẫn đầu thị trường về lãi suất tiết kiệm.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRXdtUGg0SHpqOHBybXo1dmF3SVV6cGNRQW5sLW1KT0dOR1FIcTlmZEFkM3JCeUFhRmQwdHdoRVNvZmxHTk5WbFFRQ3g0U0d6aGNzMF9FZGVaUjIzdDc2eU5VUEF2REI1UWlQcF9lMHl0VFZCeDdpUXRlSlZhRTV0M2dleDBQZmszaDViRms3T0d5ZUExTzNld1JsQ0R4TllzbVBIX1Zsa05zazBqLWNfVlp1ZGdqd0kwaUZVa1FwU3E3S1pBRHM5dA?oc=5",
    "meta_tried": true
   },
   {
@@ -43378,38 +43413,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPU0hjQzdhNnh0MEtTZW5TdjFhaTRHdVU0MXFraGxWc19HVHRXNlFMTTdoTVVtbURzbjZmWlFyRGZBdjNWZjQtYnNNU0Zxb0ZWR0ZfV1FvZEw0MjBub09SV29ULXpGWDhfcWZKOHgzRWp0UWRtZ191eEtIRHpLcklDUlhZNlFRVmZzSHpBU1lNSnE3U2F0MmQzel9HUUtEZ0N1RjU1MFZWSC1fbjloR0gtWU1kRlNkaW5mYmhXT0YwYTRoVVBqYjVTdnJENVFNLXh4SV9oc21QcDlPNTh3UFVhZm1EWXhkdVdDTWxDVlVralZoLVk0UFRyUFFYdw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-fa112ddbbd4a",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank có Tổng giám đốc mới",
-   "url": "https://znews.vn/sacombank-co-tong-giam-doc-moi-post1693723.html",
-   "source": "znews.vn",
-   "source_name": "Znews",
-   "published": "2026-11-02T16:13+07:00",
-   "date_precision": "minute",
-   "excerpt": "HĐQT Sacombank bổ nhiệm bà Nguyễn Thị Kiều Anh, Phó tổng giám đốc ngân hàng giữ chức Quyền Tổng giám đốc, phụ trách điều hành hoạt động của nhà băng kể từ ngày 2/11.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41LVpXczZubDYxN25aWHhwSTdXLUFqM3NhaENzNUxNc3U0TV9KWVI3OHVRVXVJOU9maVZKTEloZFdPcmNqb1Zkdld5NFlTR2hDcnhrT2Y5bW9SZG5JMVItR3NXZm5ocWEzdmNJV1hSbG42UQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-f749bfcf9627",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank continues to change its CEO, with Ms. Nguyen Thi Kieu Anh being appointed to take over the management.",
-   "url": "https://www.vietnam.vn/en/sacombank-tiep-tuc-thay-tong-giam-doc-ba-nguyen-thi-kieu-anh-duoc-giao-quyen-dieu-hanh",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-02T15:48+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sacombank appointed Ms. Nguyen Thi Kieu Anh as Acting General Director effective November 2nd, amidst continuous changes in the bank's senior management.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1BabjJSWkNkM3RPRGFaek5vbXhEdzlhaDd1aFA0RkVKazNoaDBCWUtGS3I5RF9wcjhJWjBnLTUxeFNRSC1lWFBsNDR5WUlydnl6ZUxtZVlJWXpZdU9UZW1TdzhpZldJSi02d3E3TG9tQkU0LXVqRDZpWGliTU5nSUFJZTlzd3pHeVhlZDgwcmR4Y0JsYWt5dS1Bdnl2MVpBYV9CaWhlOU9ubFpsZFlCMm9R?oc=5",
    "meta_tried": true
   },
   {
