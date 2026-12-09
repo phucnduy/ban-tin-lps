@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-09T14:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-09T15:01+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1828,7 +1828,13 @@
    "https://cafef.vn/tap-doan-trung-quoc-ky-hop-dong-nhan-thau-tai-du-an-duong-sat-hon-11-ty-usd-ket-noi-vung-tay-bac-viet-nam-voi-hai-phong-188261209135646946.chn": "2026-12-09",
    "https://cafef.vn/chan-dung-ngan-hang-co-co-phieu-tang-vot-85-chi-trong-2-tuan-dong-cua-loat-phong-giao-dich-muon-chuyen-hoi-so-ve-dong-nai-188261209142408006.chn": "2026-12-09",
    "https://cafef.vn/nhu-cau-von-cuoi-nam-gia-tang-thanh-khoan-ngan-hang-chiu-suc-ep-188261209141449924.chn": "2026-12-09",
-   "https://www.tinnhanhchungkhoan.vn/diem-moi-cua-vlca-2027-doanh-nghiep-can-biet-truoc-khi-lam-bao-cao-thuong-nien-bao-cao-phat-trien-ben-vung-nam-nay-post402880.html": "2026-12-09"
+   "https://www.tinnhanhchungkhoan.vn/diem-moi-cua-vlca-2027-doanh-nghiep-can-biet-truoc-khi-lam-bao-cao-thuong-nien-bao-cao-phat-trien-ben-vung-nam-nay-post402880.html": "2026-12-09",
+   "https://cafef.vn/mot-doanh-nghiep-duoc-sap-li-xi-co-dong-2000-dong-co-phieu-truoc-tet-duy-tri-chia-tien-suot-hon-mot-thap-ky-188261209144522463.chn": "2026-12-09",
+   "https://cafef.vn/mot-doanh-nghiep-viet-dang-nam-gan-40-cong-suat-trung-tam-du-lieu-ca-nuoc-vua-cong-bo-buoc-tien-moi-188261209143615682.chn": "2026-12-09",
+   "https://cafef.vn/vi-sao-ong-vua-dau-an-kido-di-lam-show-truyen-hinh-co-tran-thanh-188261209143449284.chn": "2026-12-09",
+   "https://cafef.vn/thu-tuong-viet-nam-da-hoan-tat-dam-phan-hiep-dinh-thuong-mai-doi-ung-voi-hoa-ky-18826120914390059.chn": "2026-12-09",
+   "https://cafef.vn/hanh-trinh-50-nam-dalatmilk-manh-ghep-di-san-trong-nganh-sua-viet-tu-mon-qua-lich-su-188261209141629436.chn": "2026-12-09",
+   "https://cafef.vn/lai-suat-ty-gia-cuoi-nam-qua-goc-nhin-cua-cac-ngan-hang-188261209145859465.chn": "2026-12-09"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -11847,6 +11853,20 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa1poUUdHLXlua2ZRdFRiVTItRXRCVE5MaW1fVDFseHB4SmNVR1FDMVYzVEVydV9jUWN3dVZ0WTBEdGhUQmVSWkVIWDU3MUV1SHFHSzhkbTFYUmo5R2pxMXNiNVpaQnBOTnlRUHlsR3FDVmF5by1EbFBPUGpsSGhUSVhOUlE0UEVUYUFnUUtzT241OEtyNkJtd3ZVdjFXNmdPTi1VYzFlNm1uTEY2eHpEeVRIUTRQNHRrdUgzUnhBWUlHWUR4UkJwbmE5VHR0ZWUx?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "gn-91f2aee99436",
+   "title": "Chứng khoán LPS muốn huy động tối đa 1.800 tỷ đồng từ trái phiếu",
+   "url": "https://markettimes.vn/chung-khoan-lps-muon-huy-dong-toi-da-1-800-ty-dong-tu-trai-phieu-135284.html",
+   "source": "markettimes.vn",
+   "source_name": "Tạp chí Nhịp sống thị trường",
+   "published": "2026-12-07T15:39+07:00",
+   "date_precision": "minute",
+   "excerpt": "Chứng khoán LPS chào bán trái phiếu mã LPSC12601 ra công chúng nhằm huy động tối đa 1.800 tỷ đồng",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0t0T05mcXVKMklidWFRVUJxS2ZfUWdtdUJhdXJlYzE3dlRWNWxRdEgwSHRocUxWVVVLNDUza1F3Q09vZENYUXloUFlDbEtZdkZHMlpTMFFwdVFwbDFtZGplQi1ZMlRSWFROMGx2UDd5dGQ5MnJLT2Y4MHB0SkYzc2pFTWNqZktTNmJrRU9XeWFnVGNGc1AxemZfaVZfNzRO?oc=5",
    "meta_tried": true
   }
  ],
@@ -39084,7 +39104,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39100,7 +39120,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 9
+   "miss404": 10
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39122,7 +39142,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39138,7 +39158,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 9
+   "miss404": 10
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39161,7 +39181,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39183,7 +39203,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 9
+   "miss404": 10
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39206,7 +39226,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39228,7 +39248,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 9
+   "miss404": 10
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39251,7 +39271,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39273,7 +39293,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 9
+   "miss404": 10
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39296,7 +39316,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39318,7 +39338,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 9
+   "miss404": 10
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39363,7 +39383,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39397,7 +39417,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 9
+   "miss404": 10
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39431,7 +39451,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39491,7 +39511,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 9
+   "miss404": 10
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39514,7 +39534,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39563,7 +39583,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 9
+   "miss404": 10
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39597,7 +39617,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39625,7 +39645,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 9
+   "miss404": 10
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39648,7 +39668,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39670,7 +39690,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 9
+   "miss404": 10
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -39693,7 +39713,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39715,7 +39735,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 9
+   "miss404": 10
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -39738,7 +39758,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -39756,7 +39776,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40125,7 +40145,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40169,7 +40189,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40206,7 +40226,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40235,7 +40255,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T14:30+07:00",
+   "checked": "2026-12-09T15:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -44788,6 +44808,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-9e8bd81776fc",
+   "party": "STB",
+   "kind": "news",
+   "title": "Giá bạc ngày 8/12 tại Ancarat, Bảo Tín Mạnh hải, DOJI, Sacombank giữ mức cao nhất gần 1 tháng qua",
+   "url": "https://cafef.vn/gia-bac-ngay-8-12-tai-ancarat-bao-tin-manh-hai-doji-sacombank-giu-muc-cao-nhat-gan-1-thang-qua-188261208142633152.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-08T09:32+07:00",
+   "date_precision": "minute",
+   "excerpt": "Giá bạc trong nước tiếp tục neo ở mức hơn 43 triệu đồng/kg.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRk1NckNLcGd2TUE4TG81OUw0ZWI3OHlQNThrOHFzd3JpdXJDVUh4YlNfMERyYzk0VWhxV2VfcEV6elJFdElYRV94VEp0VzBZbnE2a3dKdmpEY1dnTC1VVkNCMWplWUNOZUJhT1I4dkhpQTVTaVJkWXRQRWphUVZxMm5HdjI2YnhhOHNCaXNUcWFkalQwWDJ1b3Z6ODQ3bW1PSDZyV3NlUHE5NEJaMlh6dldmMUtHSnN4X0lzek1mUjl1R25iLXFuOGE1VjVaS1k?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-1a9e42febb5b",
    "party": "STB",
    "kind": "news",
@@ -48723,22 +48759,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEtZb29kQmN2RTVqOXBzdS1va2d1WFBQNTZnMmw4dVBkN1Z2S1AyX2dmWjVNeGJSNUs1WEEzNEd6NXVqeDJDWkpZaWoyTHY5ajdCVThjblRIeXp2cnZnYllVcTZrcmtGTWxvaU5DWnBJOE1RYy16OTRJb0RrUzZ1aTNsdm9OU3pIVk9VS2w5dw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-45c4b0e80ff3",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK-SBL announces the use of a new name for the Company and its subsidiaries.",
-   "url": "https://www.vietnam.vn/en/sacombank-sbl-thong-bao-su-dung-ten-moi-cua-cong-ty-va-cac-chi-nhanh-truc-thuoc",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-02T16:39+07:00",
-   "date_precision": "minute",
-   "excerpt": "SACOMBANK-SBL announces the use of a new name for Saigon Thuong Tin Bank Leasing Company Limited (the Company) and its affiliated branches.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTE9zNmhLb0ktZlc1eWhkbXNxM2lKdUJGYmMzTEZybDczVVphc3VoMzJMNnlrRVZvVmpjTjhsQ2h6SDF4MEZxQWJwMEZBLVJ2djk5am9HZGJ6LW9vLTFDUE1wYVhtZVZZSXc2aTVocFBFTG5PZkNMbWsxM3BxRTBtdi1vWWd0M0l2VkNOSF9IT0Uxbk4xZ2RfVW9hUHJKRlBBUGNKUnNFenk?oc=5",
    "meta_tried": true
   },
   {
