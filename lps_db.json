@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-09T09:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-09T09:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-09 09:00:18]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-09 09:30:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-09",
   "rss_body_checked": {
@@ -1768,7 +1768,13 @@
    "https://vneconomy.vn/chung-khoan-my-di-len-nho-co-phieu-cong-nghe-hoi-phuc-gia-dau-tang-1.htm": "2026-12-09",
    "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-0912-830-1522056.htm": "2026-12-09",
    "http://vietstock.vn/2026/12/doc-bctc-mau-moi-ky-3-khoan-dau-tu-hoa-ra-la-cho-vay-737-1521885.htm": "2026-12-09",
-   "https://vneconomy.vn/chuyen-toan-bo-co-phieu-niem-yet-tren-hnx-sang-san-hose-tac-dong-len-thi-truong-the-nao.htm": "2026-12-09"
+   "https://vneconomy.vn/chuyen-toan-bo-co-phieu-niem-yet-tren-hnx-sang-san-hose-tac-dong-len-thi-truong-the-nao.htm": "2026-12-09",
+   "https://cafef.vn/gia-vang-9999-sjc-hom-nay-9-12-2026-bao-nhieu-1-chi-18826120909071579.chn": "2026-12-09",
+   "https://cafef.vn/tong-giam-doc-chung-khoan-apg-dang-ky-mua-hon-600000-co-phieu-188261209090545833.chn": "2026-12-09",
+   "https://cafef.vn/gia-vang-hom-nay-9-12-giam-ngay-thu-3-trong-tuan-188261209090315412.chn": "2026-12-09",
+   "https://cafef.vn/tetra-pak-ga-khong-lo-nganh-thiet-bi-va-bao-bi-thuc-pham-doanh-thu-370000-ty-dong-tim-co-hoi-tang-truong-tu-loai-trai-cay-ty-do-cua-viet-nam-188261209092124882.chn": "2026-12-09",
+   "https://cafef.vn/tung-mua-nhuong-quyen-pho-thin-lo-duc-gia-149-ty-hon-3-nam-sau-lum-xum-dau-to-do-de-ong-thin-tu-phat-trien-thuong-hieu-rieng-188261208153801387.chn": "2026-12-09",
+   "https://cafef.vn/lai-suat-huy-dong-ha-nhiet-chuyen-gia-goi-y-kenh-phan-bo-dong-tien-hap-dan-cho-nam-2027-188261209091629229.chn": "2026-12-09"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -34466,7 +34472,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T09:00+07:00",
+   "checked": "2026-12-09T09:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34496,7 +34502,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T09:00+07:00",
+   "checked": "2026-12-09T09:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34527,7 +34533,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-09T09:00+07:00",
+   "checked": "2026-12-09T09:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34565,7 +34571,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-09T09:00+07:00",
+   "checked": "2026-12-09T09:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34603,7 +34609,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-09T09:00+07:00",
+   "checked": "2026-12-09T09:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34641,7 +34647,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T09:00+07:00",
+   "checked": "2026-12-09T09:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34701,7 +34707,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T09:00+07:00",
+   "checked": "2026-12-09T09:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34762,7 +34768,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T09:00+07:00",
+   "checked": "2026-12-09T09:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34838,7 +34844,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T09:00+07:00",
+   "checked": "2026-12-09T09:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34914,7 +34920,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T09:00+07:00",
+   "checked": "2026-12-09T09:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34958,7 +34964,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T09:00+07:00",
+   "checked": "2026-12-09T09:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -34996,7 +35002,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-09T09:00+07:00",
+   "checked": "2026-12-09T09:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39541,6 +39547,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-0bb466dbc423",
+   "party": "STB",
+   "kind": "news",
+   "title": "Nhẫn bạc Sacombank-SBJ hút khách mua nhờ giá dễ tiếp cận",
+   "url": "https://vnexpress.net/nhan-bac-sacombank-sbj-hut-khach-mua-nho-gia-de-tiep-can-5153997.html",
+   "source": "vnexpress.net",
+   "source_name": "VnExpress",
+   "published": "2026-12-09T09:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Dòng nhẫn bạc ép vỉ trọng lượng 0,5 và một chỉ của Sacombank-SBJ ghi nhận sức mua ổn định sau một tháng ra mắt, nhờ phù hợp với nhu cầu tích lũy từng khoản nhỏ.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSnVDUzEzRENKOUJuLUhkMGdXeWhsc1Y0alk2SFNwdUs3cGhVekphN1dqX193emNVZkE5aWhoaEw2RlgyMFhnb2UzeUh3ODdfaDFSVHJnYmd4cWVqN2JuUHlkNWt3eVFla2xsb0NIQkpKVlNMVzVaaHUyOTRQVnBDODJ4Z1RDNXVnWHZ1SmJnMFA0UjNtZWc?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-1a9e42febb5b",
    "party": "STB",
    "kind": "news",
@@ -43492,22 +43514,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTE9zNmhLb0ktZlc1eWhkbXNxM2lKdUJGYmMzTEZybDczVVphc3VoMzJMNnlrRVZvVmpjTjhsQ2h6SDF4MEZxQWJwMEZBLVJ2djk5am9HZGJ6LW9vLTFDUE1wYVhtZVZZSXc2aTVocFBFTG5PZkNMbWsxM3BxRTBtdi1vWWd0M0l2VkNOSF9IT0Uxbk4xZ2RfVW9hUHJKRlBBUGNKUnNFenk?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-2fb612b78b35",
-   "party": "STB",
-   "kind": "news",
-   "title": "Chân dung nữ doanh nhân 8x ngồi ghế quyền Tổng Giám đốc Sacombank",
-   "url": "https://doanhnghiephoinhap.vn/chan-dung-nu-doanh-nhan-8x-ngoi-ghe-quyen-tong-giam-doc-sacombank-153246.html",
-   "source": "doanhnghiephoinhap.vn",
-   "source_name": "Tạp chí Doanh nghiệp và Hội nhập",
-   "published": "2026-11-02T16:36+07:00",
-   "date_precision": "minute",
-   "excerpt": "Đây là lần thứ ba trong năm Sacombank thay người giữ quyền Tổng Giám đốc ngân hàng. Người vừa được bổ nhiệm là bà Nguyễn Thị Kiều Anh - người có nhiều năm làm việc tại LPBank trước đó.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeE52eVNGcDVWV2h1RHQzNXVwdDM4LXkxUGtBaEx6TXZfcDBfUElQM05SQlVZZXBOalVLTVhfd1RwazMzVXBJN1lhLUVxUDhNWF9uc0lQS0NnaGlid2ZUajNlRXhRLUdiQzI5ckZUam9NZWlJUHBHX010Qm1hNUV4TjNYMWp6SVE4ckZVZ0dlcDdyN1hyUGpCSlV3NC1tT0NIMjVidjdyeTdWYmM?oc=5",
    "meta_tried": true
   },
   {
