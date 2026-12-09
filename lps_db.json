@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-09T09:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-09T10:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,7 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-09 09:30:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
+   "[2026-12-09 10:00:20]   ! 12/12 trang chi tiết cùng trả 404/rỗng → coi là website lỗi tạm thời, không ghi 'gỡ khỏi web'"
   ],
   "last_full_verify": "2026-12-09",
   "rss_body_checked": {
@@ -1774,7 +1774,13 @@
    "https://cafef.vn/gia-vang-hom-nay-9-12-giam-ngay-thu-3-trong-tuan-188261209090315412.chn": "2026-12-09",
    "https://cafef.vn/tetra-pak-ga-khong-lo-nganh-thiet-bi-va-bao-bi-thuc-pham-doanh-thu-370000-ty-dong-tim-co-hoi-tang-truong-tu-loai-trai-cay-ty-do-cua-viet-nam-188261209092124882.chn": "2026-12-09",
    "https://cafef.vn/tung-mua-nhuong-quyen-pho-thin-lo-duc-gia-149-ty-hon-3-nam-sau-lum-xum-dau-to-do-de-ong-thin-tu-phat-trien-thuong-hieu-rieng-188261208153801387.chn": "2026-12-09",
-   "https://cafef.vn/lai-suat-huy-dong-ha-nhiet-chuyen-gia-goi-y-kenh-phan-bo-dong-tien-hap-dan-cho-nam-2027-188261209091629229.chn": "2026-12-09"
+   "https://cafef.vn/lai-suat-huy-dong-ha-nhiet-chuyen-gia-goi-y-kenh-phan-bo-dong-tien-hap-dan-cho-nam-2027-188261209091629229.chn": "2026-12-09",
+   "https://cafef.vn/ong-tran-ba-duong-he-lo-quy-mo-5-du-an-nong-nghiep-hon-12900-ty-dong-o-gia-lai-188261209094741859.chn": "2026-12-09",
+   "https://cafef.vn/mot-lo-co-phieu-tri-gia-1900-ty-dong-duoc-sang-tay-cuoi-phien-giam-san-co-gi-dot-bien-trong-phien-giao-dich-gan-22000-ty-dong-8-12-188261209094717104.chn": "2026-12-09",
+   "http://vietstock.vn/2026/12/doanh-nghiep-tren-san-ganh-115-ngan-ty-dong-chi-phi-di-vay-737-1521696.htm": "2026-12-09",
+   "http://vietstock.vn/2026/12/co-dong-lon-spv-thoai-het-von-739-1521895.htm": "2026-12-09",
+   "https://vneconomy.vn/no-toan-cau-lap-ky-luc-moi-hon-10-nghin-ty-usd-no-chinh-phu-dao-han-nam-2027.htm": "2026-12-09",
+   "https://www.tinnhanhchungkhoan.vn/fpt-hoi-phuc-10-nha-dau-tu-nhin-thay-gi-o-cau-chuyen-ai-post402850.html": "2026-12-09"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -34472,7 +34478,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T09:30+07:00",
+   "checked": "2026-12-09T10:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -34502,7 +34508,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T09:30+07:00",
+   "checked": "2026-12-09T10:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -34533,7 +34539,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-09T09:30+07:00",
+   "checked": "2026-12-09T10:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -34571,7 +34577,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-09T09:30+07:00",
+   "checked": "2026-12-09T10:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -34609,7 +34615,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-09T09:30+07:00",
+   "checked": "2026-12-09T10:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -34647,7 +34653,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T09:30+07:00",
+   "checked": "2026-12-09T10:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -34707,7 +34713,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T09:30+07:00",
+   "checked": "2026-12-09T10:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -34768,7 +34774,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T09:30+07:00",
+   "checked": "2026-12-09T10:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -34844,7 +34850,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T09:30+07:00",
+   "checked": "2026-12-09T10:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -34920,7 +34926,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T09:30+07:00",
+   "checked": "2026-12-09T10:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -34964,7 +34970,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T09:30+07:00",
+   "checked": "2026-12-09T10:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -35002,7 +35008,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-09T09:30+07:00",
+   "checked": "2026-12-09T10:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
