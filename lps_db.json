@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-10T00:07+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 31 thay đổi văn bản",
+  "last_updated": "2026-12-10T05:08+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 1 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1756,7 +1756,9 @@
    "https://cafef.vn/vn-index-bat-tang-tu-day-ssi-goi-ten-11-co-phieu-co-co-hoi-don-song-hoi-188261209230944592.chn": "2026-12-10",
    "https://cafef.vn/viet-nam-co-bon-chua-khi-sieu-lanh-180000-m-dat-tren-1552-coc-dong-sau-50m-dung-30000-m-be-tong-va-3500-tan-thep-188261209225723397.chn": "2026-12-10",
    "https://cafef.vn/viet-nam-vuot-thai-lan-chiem-nua-thi-truong-trung-quoc-dn-bot-san-lon-nhat-nuoc-ta-lien-tuc-rot-von-sang-lao-cong-ty-con-tang-14-lan-doanh-thu-188261209230817967.chn": "2026-12-10",
-   "https://cafef.vn/doanh-nghiep-viet-rot-60-trieu-usd-xay-tram-pin-khong-lo-tai-thu-do-lanh-nhat-the-gioi-188261209225604858.chn": "2026-12-10"
+   "https://cafef.vn/doanh-nghiep-viet-rot-60-trieu-usd-xay-tram-pin-khong-lo-tai-thu-do-lanh-nhat-the-gioi-188261209225604858.chn": "2026-12-10",
+   "https://cafef.vn/khong-chi-highlands-coffee-hai-thuong-hieu-ca-phe-dinh-dam-khac-xuat-hien-trong-danh-sach-ipo-tiem-nang-188261209223419029.chn": "2026-12-10",
+   "https://cafef.vn/ceo-acbs-du-bao-ma-tang-toc-trong-nam-2027-he-lo-nhom-doanh-nghiep-viet-nam-dang-lot-tam-ngam-cua-cac-nha-dau-tu-quoc-te-188261209223259773.chn": "2026-12-10"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39292,7 +39294,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39308,7 +39310,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 28
+   "miss404": 29
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39330,7 +39332,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39346,7 +39348,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 28
+   "miss404": 29
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39369,7 +39371,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39391,7 +39393,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 28
+   "miss404": 29
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39414,7 +39416,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39436,7 +39438,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 28
+   "miss404": 29
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39459,7 +39461,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39481,7 +39483,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 28
+   "miss404": 29
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39504,7 +39506,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39526,7 +39528,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 28
+   "miss404": 29
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39571,7 +39573,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39605,7 +39607,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 28
+   "miss404": 29
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39639,7 +39641,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39699,7 +39701,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 28
+   "miss404": 29
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39722,7 +39724,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39771,7 +39773,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 28
+   "miss404": 29
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39805,7 +39807,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39833,7 +39835,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 28
+   "miss404": 29
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39856,7 +39858,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39878,7 +39880,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 28
+   "miss404": 29
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -39901,7 +39903,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39923,7 +39925,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 28
+   "miss404": 29
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -39935,25 +39937,48 @@
     {
      "label": "Chi tiết/Details: Tại đây/Here",
      "url": "https://www.lpbs.com.vn/upload/files/20261207%20-%20LPS%20-%20GCN%20du%20dieu%20kien%20cung%20cap%20dich%20vu%20bu%20tru%2C%20thanh%20toan%20CKPS_signed.pdf",
+     "sha256": "d2043a28ce01eb3b5f7940f6134566560609022d7d8dfc2a44e61bb9830d7fab",
+     "size": 1829213,
      "etag": "W/\"1be95d-66215879c4ed9\"",
      "lm": "Tue, 08 Dec 2026 01:47:49 GMT",
-     "size": 1829213,
-     "sha256": "d2043a28ce01eb3b5f7940f6134566560609022d7d8dfc2a44e61bb9830d7fab",
-     "hashed_at": "2026-12-09T10:34+07:00",
-     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/d2043a28ce01_20261207_-_LPS_-_GCN_du_dieu_kien_cung_cap_dich_vu_bu_tru_thanh_toan_CKPS_signed.pdf"
+     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/d2043a28ce01_20261207_-_LPS_-_GCN_du_dieu_kien_cung_cap_dich_vu_bu_tru_thanh_toan_CKPS_signed.pdf",
+     "hashed_at": "2026-12-09T10:34+07:00"
     }
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
     "files": "19c8dbd7c245c9d6",
-    "date": ""
+    "date": "2026-12-09"
    },
-   "status": "active"
+   "status": "active",
+   "versions": [
+    {
+     "at": "2026-12-10T05:07+07:00",
+     "title": "LPS công bố Giấy chứng nhận đủ điều kiện cung cấp dịch vụ bù trừ, thanh toán giao dịch chứng khoán phái sinh số 785/GCN-UBCK",
+     "date": "2026-12-09",
+     "body": "Ngày 07/12/2026, Công ty Cổ phần Chứng khoán LPS nhận được Giấy chứng nhận đủ điều kiện cung cấp dịch vụ bù trừ, thanh toán giao dịch chứng khoán phái sinh số 785/GCN-UBCK do Ủy ban Chứng khoán Nhà nước cấp, với tư cách thành viên bù trừ trực tiếp.\n\nOn December 7, 2026, LPS Securities Joint Stock Company received Certificate of Eligibility for Provision of Clearing and Settlement Services for Derivatives Securities Transactions No. 785/GCN-UBCK issued by the State Securities Commission of Vietnam, in its capacity as a direct clearing member.\n\nChi tiết/Details: Tại đây/Here",
+     "files": [
+      {
+       "label": "Chi tiết/Details: Tại đây/Here",
+       "url": "https://www.lpbs.com.vn/upload/files/20261207%20-%20LPS%20-%20GCN%20du%20dieu%20kien%20cung%20cap%20dich%20vu%20bu%20tru%2C%20thanh%20toan%20CKPS_signed.pdf",
+       "sha256": "d2043a28ce01eb3b5f7940f6134566560609022d7d8dfc2a44e61bb9830d7fab"
+      }
+     ]
+    }
+   ],
+   "changes": [
+    {
+     "at": "2026-12-10T05:07+07:00",
+     "kind": "doi_ngay",
+     "label": "Ngày đăng thay đổi",
+     "detail": "Trước:  → nay: 2026-12-09"
+    }
+   ]
   },
   {
    "id": "cbtt-d16e37f08846",
@@ -39964,7 +39989,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40333,7 +40358,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40377,7 +40402,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40414,7 +40439,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40443,7 +40468,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T00:04+07:00",
+   "checked": "2026-12-10T05:07+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -41032,6 +41057,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRlhJaTJKMjhqdlNadGxaZGU3R19tR3kyS1VveTByZVhoNTcyQ01CRUZweXBERGQwTDl1MzBDa09Ba2FoSUNvWENhVkNrQjRrVURqS0VULTRybmZ4bXJVTzNIYV9laFVqOWZzbjlScG1wbWRwMmpKNEVMQXE0a1BaOU1VUXpUN2R6RnFjVXBaaVZhOGVEaXdSY1VsSGhIaXp6Vk9v?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-ccc10aa2563f",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank (LPB) phát hành 150 tỷ đồng trái phiếu kỳ hạn 6 năm, dự kiến mua lại 173,1 tỷ đồng trái phiếu năm 2021",
+   "url": "https://doanhnhan.baophapluat.vn/lpbank-lpb-phat-hanh-150-ty-dong-trai-phieu-ky-han-6-nam-du-kien-mua-lai-173-1-ty-dong-trai-phieu-nam-2021.html",
+   "source": "doanhnhan.baophapluat.vn",
+   "source_name": "Báo Pháp Luật Việt Nam",
+   "published": "2026-12-09T17:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng TMCP Lộc Phát Việt Nam (LPBank, mã chứng khoán: LPB, sàn HoSE) vừa công bố phát hành thành công lô trái phiếu trị giá 150 tỷ đồng có kỳ hạn 6 năm vào ngày 26/11/2026. Ở chiều ngược lại, ngân hàng đã phê duyệt phương án mua lại toàn bộ lô trái phiếu vốn cấp 2 phát hành ra công chúng năm 2021 trị giá 173,1 tỷ đồng vào cuối tháng 12/2026.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMUNIeWJJcGRjc2pKSnY3bVVNSDAxM3RacEpMdEhzSVhMSlY2YU04RE1XaUxXVGRCZHY5ZkVEVXh2NUhvb0tiWUhocWNJX3otbGkzMVFnNmUzZWc4MVFDb05sQzF4dHhCcVRpMmNCRDFNNGtCU1dWa1dzU3hRdkt4VGpOaHQxRThKY3FCWEo1YUgzWEJXOUlpRzJkQnFfd1B3UnJGbWJuZG9tMkJCMVdnRUVobmc0ckx6ZWMwMmpkVWcya2VWX2NDeWFPWlJwRV9mLVlKVVVyZnJYN0k1?oc=5",
    "meta_tried": true
   },
   {
@@ -44961,22 +45002,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdXliOUxqNlc4YUhveThEV1BpNzloQWhlSVE3Z2NSc2hKTl9rSE10M2RhZjBfRE9Ua2RhR201NEY1cmN1a3I2eW9XSUpOVzFkQ3pXU3NwRlNud25TRGdQS3Rvc2lOOGpzbE90bDlnS1hLcklHRll4bzdKeDM4c25pZDBrTWZVbG16RG9FQ0tmc1ZDRUtrNGllbWhMZllhZlZidGc2aWtvYXFqa0t5SkxKWG8xY3dvWXpMcDdWZzctRGt3S0kxZmx4SV8tWXg5ZEdCc3FHM0FDZnVNS1RSUi1hSVhjbnJDbEpHTURoS1dRMW9vZXota2JlVkM2ckdNN3pyZGdGWVc2RS1Gdw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-11cd02a61b70",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Điều thú vị về SHB Đà Nẵng, đội bóng ‘Robin Hood’ của LPBank V.League 1",
-   "url": "https://tienphong.vn/dieu-thu-vi-ve-shb-da-nang-doi-bong-robin-hood-cua-lpbank-vleague-1-post1890737.tpo",
-   "source": "tienphong.vn",
-   "source_name": "Báo Tiền Phong",
-   "published": "2026-11-02T13:38+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sau 6 vòng đấu đầu tiên tại LPBank V.League 1, SHB Đà Nẵng đang tạo nên một trong những nghịch lý thú vị và khó lường nhất của giải đấu. Họ thắng 3 và thua 3, nhưng kỳ lạ là Đà Nẵng hạ gục cả 3 ứng cử viên nặng ký cho chức vô địch, trong khi lại trắng tay toàn diện trước những đối thủ vừa tầm.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLU5JOVR2c0pjVkZYcGF2V2tna2JaX0trNGRORWtCcXVvcjljbldmNUFLMDlPd3c0dVNwQm1lR1lZTGRLU2JSLTFoX1ZzcGp0RnVKczd6Y0NHWm5XUXV3QUh5dzBMM2N1anNnaDZhcmJSRzFXX3JyaERsd0h2X3lQVUk2NDRIODRybzFhaVlzRXVVV1E4WTFsTVA3RHN6ZkJHMFdUYW41WQ?oc=5",
    "meta_tried": true
   },
   {
