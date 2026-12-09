@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-09T15:01+07:00",
+  "last_updated": "2026-12-09T15:31+07:00",
   "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -1834,7 +1834,13 @@
    "https://cafef.vn/vi-sao-ong-vua-dau-an-kido-di-lam-show-truyen-hinh-co-tran-thanh-188261209143449284.chn": "2026-12-09",
    "https://cafef.vn/thu-tuong-viet-nam-da-hoan-tat-dam-phan-hiep-dinh-thuong-mai-doi-ung-voi-hoa-ky-18826120914390059.chn": "2026-12-09",
    "https://cafef.vn/hanh-trinh-50-nam-dalatmilk-manh-ghep-di-san-trong-nganh-sua-viet-tu-mon-qua-lich-su-188261209141629436.chn": "2026-12-09",
-   "https://cafef.vn/lai-suat-ty-gia-cuoi-nam-qua-goc-nhin-cua-cac-ngan-hang-188261209145859465.chn": "2026-12-09"
+   "https://cafef.vn/lai-suat-ty-gia-cuoi-nam-qua-goc-nhin-cua-cac-ngan-hang-188261209145859465.chn": "2026-12-09",
+   "https://cafef.vn/tan-giam-doc-dieu-hanh-boeing-tai-4-nuoc-dong-nam-a-la-nguoi-viet-nam-188261209152636507.chn": "2026-12-09",
+   "https://cafef.vn/hdbank-chuyen-tru-so-ve-mot-trong-nhung-toa-nha-cao-nhat-viet-nam-da-tra-truoc-hon-3500-ty-dong-tien-thue-ty-phu-nguyen-thi-phuong-thao-ky-vong-tro-thanh-diem-hen-cua-gioi-tai-chinh-toan-cau-188261209150330083.chn": "2026-12-09",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0912-rung-lac-quanh-nguong-1640-diem-1636-1522128.htm": "2026-12-09",
+   "http://vietstock.vn/2026/12/acv-kien-bamboo-airways-doi-khoan-cong-no-gan-3000-ty-dong-737-1522201.htm": "2026-12-09",
+   "https://vneconomy.vn/don-tin-tot-thi-truong-dao-chieu-tang-ao-at.htm": "2026-12-09",
+   "https://www.tinnhanhchungkhoan.vn/danh-sach-131-co-phieu-du-kien-vao-bang-prime-cua-hose-post402890.html": "2026-12-09"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -11868,6 +11874,18 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0t0T05mcXVKMklidWFRVUJxS2ZfUWdtdUJhdXJlYzE3dlRWNWxRdEgwSHRocUxWVVVLNDUza1F3Q09vZENYUXloUFlDbEtZdkZHMlpTMFFwdVFwbDFtZGplQi1ZMlRSWFROMGx2UDd5dGQ5MnJLT2Y4MHB0SkYzc2pFTWNqZktTNmJrRU9XeWFnVGNGc1AxemZfaVZfNzRO?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "news-681adac24d10",
+   "title": "Danh sách 131 cổ phiếu dự kiến vào bảng Prime của HOSE",
+   "url": "https://www.tinnhanhchungkhoan.vn/danh-sach-131-co-phieu-du-kien-vao-bang-prime-cua-hose-post402890.html",
+   "source": "tinnhanhchungkhoan.vn",
+   "published": "2026-12-09T15:04+07:00",
+   "date_precision": "minute",
+   "excerpt": "Các 16 mã chứng khoán như AGR, CTS, DSE, FTS, HCM, LPS, ORS, SSI, TCX, TVS, VCI, VCK, VDS, VIX, VND, VPX. Một số mã bất động sản như AGG, CRE, CRV, DXG, DXS, HDC, HQC, KBC, KDH, KHG, NLG, NVL, NTL, PDR, SCR, TAL, VHM, VPI...",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
   }
  ],
  "cbtt": [
@@ -39104,7 +39122,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39120,7 +39138,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 10
+   "miss404": 11
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39142,7 +39160,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39158,7 +39176,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 10
+   "miss404": 11
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39181,7 +39199,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39203,7 +39221,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 10
+   "miss404": 11
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39226,7 +39244,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39248,7 +39266,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 10
+   "miss404": 11
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39271,7 +39289,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39293,7 +39311,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 10
+   "miss404": 11
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39316,7 +39334,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39338,7 +39356,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 10
+   "miss404": 11
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39383,7 +39401,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39417,7 +39435,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 10
+   "miss404": 11
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39451,7 +39469,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39511,7 +39529,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 10
+   "miss404": 11
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39534,7 +39552,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39583,7 +39601,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 10
+   "miss404": 11
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39617,7 +39635,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39645,7 +39663,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 10
+   "miss404": 11
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39668,7 +39686,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39690,7 +39708,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 10
+   "miss404": 11
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -39713,7 +39731,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39735,7 +39753,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 10
+   "miss404": 11
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -39758,7 +39776,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -39776,7 +39794,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40145,7 +40163,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40189,7 +40207,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40226,7 +40244,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40255,7 +40273,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T15:00+07:00",
+   "checked": "2026-12-09T15:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40830,6 +40848,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-82ad6acba20a",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank ghi dấu ấn phát triển bền vững với cú đúp giải thưởng ESG",
+   "url": "https://vietnamnet.vn/lpbank-ghi-dau-an-phat-trien-ben-vung-voi-cu-dup-giai-thuong-esg-2583460.html",
+   "source": "vietnamnet.vn",
+   "source_name": "Báo VietNamNet",
+   "published": "2026-12-09T14:30+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank hai năm liên tiếp được vinh danh tại hạng mục Green Leadership của Giải thưởng Doanh nghiệp Trách nhiệm Châu Á (AREA), đồng thời góp mặt trong Top 10 Ngân hàng ESG Việt Nam Xanh 2026.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZG96cGdpSDEwTFJYTFZ3Z0gzaG1pMkJxTVU2R2RDWFkzaWhZbGhBZ2U2cUFhVkFwdnpUQkpDOVVObG1tYVp3NXVXbVpFeXFMaWhIb0RzV1BUc0lTangzdXFmczNtZHhGeWJoOTk0RmJRR29XNkoxc1F3Y1ZWbDg1Q01hLWhqcUF4OXRCbThld3h5T3VuSmtKaDhkRzlxLVk4?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-d5ae7b1c7ef0",
    "party": "LPB",
@@ -44773,22 +44807,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcV81c3EzYmJiSkFUbGhKY0ZmXzVxNGNQLXAyTUZOT2JhZ2JVcG5PVzhxOGRiVU16SU1mcFM1R01jZTZrOG5IWEpueEd0Vi1kdVRFWllNWlZHWUxtUi1zZlVuOXZNenN3RFJGN3dBX19NbUtmYllmMFpfYWNHUTJyb2F2Nnl1RFpyaEhLQ3NmWFlVOHF0SnctNkpTRFA?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-05f544d69171",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Vòng 6 LPBank V.League 1-2026/27: Ngôi đầu đổi chủ!",
-   "url": "https://vff.org.vn/vong-6-lpbank-v-league-1-2026-27-ngoi-dau-doi-chu/",
-   "source": "vff.org.vn",
-   "source_name": "VFF",
-   "published": "2026-11-02T08:46+07:00",
-   "date_precision": "minute",
-   "excerpt": "Liên đoàn Bóng đá Việt Nam",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nVk14TEc4TUx5RWlEY0I2Y0JpMXBsLUpVUUNJQkxLaW1najN0dTZYQjhsUFFDRFA3NlR6QVVoUUJYZC00V2Q4Y3E1R3Rwb21Rdmw1V2kwbmk4WmtHbUtjSHRNR2VmM2ZiclJjUkJhbmFwWi1kU1h6aw?oc=5",
    "meta_tried": true
   },
   {
