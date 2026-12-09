@@ -62,7 +62,7 @@ IR_SECTIONS = [
     ("dieule", "Điều lệ và quy chế", LPBS + "/dieu-le-va-quy-che-cong-ty-cat12", LPBS + "/news/12/{n}/dieu-le-va-quy-che-cong-ty.html"),
 ]
 LPS_NEWS_FIRST = LPBS + "/tin-tuc-lps-news24"
-LPS_NEWS_PAGE = LPBS + "/news/24/{n}/tin-tuc-lps.html"
+LPS_NEWS_PAGE = LPBS + "/solution/24/{n}/tin-tuc-lps.html"
 LOGO_URL = LPBS + "/images/logo.png"
 
 RSS_FEEDS = [
@@ -210,26 +210,45 @@ def clean_text(s):
 
 
 def parse_lpbs_list(html):
+    """Giao diện lpbs.com.vn (từ cuối 11/2026): mỗi trang gồm khối "Tin mới nhất" (1 tin nổi bật không có ngày +
+    4 tin có ngày; khối này lặp lại ở mọi trang) và danh sách các mục còn lại (.lps-other-item, có ngày)."""
     soup = BeautifulSoup(html, "html.parser")
-    items = []
-    for art in soup.select(".row article.pbmit-blog-style-3"):
-        a = art.select_one("h3 a[href]")
-        meta = art.select_one(".pbmit-meta-line")
-        if not a:
-            continue
-        items.append({
-            "title": re.sub(r"\s+", " ", a.get_text()).strip(),
-            "url": urljoin(LPBS, a["href"]),
-            "date": vn_date(meta.get_text() if meta else ""),
-        })
+    items, seen = [], set()
+
+    def add(a, date, title=None):
+        href = (a.get("href") or "").strip()
+        if not href or href.startswith(("#", "javascript")):
+            return
+        url = urljoin(LPBS, href.split("#")[0])
+        if url in seen:
+            return
+        seen.add(url)
+        t = title if title is not None else a.get_text()
+        items.append({"title": re.sub(r"\s+", " ", t).strip(), "url": url, "date": vn_date(date or "")})
+
+    for box in soup.select(".lps-finance-featured"):          # tin nổi bật: không hiển thị ngày
+        a = box.select_one("h3 a[href]")
+        if a:
+            add(a, "")
+    for it in soup.select(".lps-finance-list-item"):
+        a = it.select_one("h3 a[href]")
+        d = it.select_one(".lps-finance-date")
+        if a:
+            add(a, d.get_text() if d else "")
+    for it in soup.select("a.lps-other-item[href]"):
+        h3 = it.select_one("h3")
+        d = it.select_one(".lps-other-date")
+        add(it, d.get_text() if d else "", h3.get_text() if h3 else None)
     return items
 
 
 def parse_lpbs_detail(html):
     soup = BeautifulSoup(html, "html.parser")
-    box = soup.select_one(".content-j")
+    box = soup.select_one(".content-lps .ab-anim-up") or soup.select_one(".content-j")
     if not box:
         return "", []
+    for t in box.select("h3.content-title"):                  # tiêu đề đã có ở danh sách
+        t.extract()
     files = []
     for a in box.select("a[href]"):
         href = a["href"].strip()
@@ -269,6 +288,10 @@ def crawl_lpbs_section(first_url, page_tpl, known_urls, full, label):
     return found, all_items, complete
 
 
+def _key_td(title, date):
+    return (re.sub(r"\W+", " ", nfc(title or "").lower()).strip(), date or "")
+
+
 def update_lpbs(db, full):
     """Đọc 4 mục văn bản trên lpbs.com.vn. Trả về (số văn bản mới, số tin LPS mới, {url: (mục, tiêu đề, ngày)} nếu đọc trọn vẹn)."""
     known = {x["url"] for x in db["cbtt"]}
@@ -280,16 +303,44 @@ def update_lpbs(db, full):
             db["meta"][f"section_done_{key}"] = True
         listing_ok = listing_ok and complete
         for it in all_items:
-            listing.setdefault(it["url"], (key, it["title"], it["date"]))
+            old = listing.get(it["url"])
+            if old is None or (not old[2] and it["date"]):      # tin nổi bật không có ngày; lấy ngày ở lần xuất hiện sau
+                listing[it["url"]] = (key, it["title"], it["date"])
+        # Website đánh lại mã bài (-postNNN): cùng văn bản có thể đổi đường dẫn. Khi đã đọc trọn danh sách, văn bản mới trùng
+        # tiêu đề + ngày với đúng một bản ghi cũ mà đường dẫn cũ không còn trong danh sách thì chuyển đường dẫn, không tạo bản trùng.
+        if sec_full and complete:
+            site_urls = {i["url"] for i in all_items}
+            by_key = {}
+            for x in db["cbtt"]:
+                if x.get("section", "cbtt") == key and x["url"] not in site_urls:
+                    by_key.setdefault(_key_td(x["title"], x.get("date")), []).append(x)
+            cnt = {}
+            for i in all_items:
+                cnt[_key_td(i["title"], i["date"])] = cnt.get(_key_td(i["title"], i["date"]), 0) + 1
+            rest = []
+            for it in new_items:
+                k = _key_td(it["title"], it["date"])
+                if it["date"] and len(by_key.get(k, [])) == 1 and cnt.get(k) == 1:
+                    x = by_key[k][0]
+                    log(f"  Đổi đường dẫn: …{x['url'][-30:]} → …{it['url'][-30:]}")
+                    x["url"] = it["url"]
+                    x.pop("miss404", None)
+                    known.add(it["url"])
+                else:
+                    rest.append(it)
+            new_items = rest
         for it in new_items:
             try:
                 body, files = parse_lpbs_detail(get(it["url"]).text)
             except Exception as e:
                 log(f"  Không đọc được chi tiết {it['url']}: {e}")
                 body, files = "", []
-            db["cbtt"].append({"id": make_id("cbtt", it["url"]), "title": it["title"], "url": it["url"],
-                               "date": it["date"], "body": body, "files": files, "section": key,
-                               "first_seen": dt.datetime.now(VN_TZ).isoformat(timespec="minutes")})
+            rec = {"id": make_id("cbtt", it["url"]), "title": it["title"], "url": it["url"],
+                   "date": it["date"], "body": body, "files": files, "section": key,
+                   "first_seen": dt.datetime.now(VN_TZ).isoformat(timespec="minutes")}
+            if not rec["date"]:      # tin nổi bật trên trang đầu không hiển thị ngày: tạm lấy ngày thấy lần đầu, kiểm tra sau sẽ sửa
+                rec["date"], rec["date_guess"] = dt.datetime.now(VN_TZ).date().isoformat(), True
+            db["cbtt"].append(rec)
             known.add(it["url"])
             total_new += 1
             if total_new % 50 == 0:
@@ -312,7 +363,7 @@ def update_lpbs(db, full):
         except Exception:
             body, files = "", []
         db["news"].append({"id": make_id("lps", it["url"]), "title": it["title"], "url": it["url"],
-                           "source": "lpbs.com.vn", "published": it["date"], "date_precision": "day",
+                           "source": "lpbs.com.vn", "published": it["date"] or dt.datetime.now(VN_TZ).date().isoformat(), "date_precision": "day",
                            "excerpt": first_paragraph(body), "excerpt_origin": "lpbs",
                            "body": body, "files": files, "via": "lpbs"})
     return total_new, len(new_news), (listing if (full and listing_ok) else None)

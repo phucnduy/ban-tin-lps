@@ -10,6 +10,7 @@ Các chức năng kiểm soát cho Bản tin LPS (không dùng AI):
 import concurrent.futures as cf
 import datetime as dt
 import hashlib
+import html as html_mod
 import json
 import os
 import re
@@ -141,7 +142,14 @@ class Verifier:
         self._lock = threading.Lock()
 
     # ---------------- tải trang chi tiết
-    def fetch_detail(self, url):
+    @staticmethod
+    def _norm_title(s):
+        s = unicodedata.normalize("NFC", html_mod.unescape(s or "")).lower()
+        return re.sub(r"\W+", " ", s).strip()
+
+    def fetch_detail(self, url, expect_title=None):
+        """expect_title: website lpbs.com.vn chỉ nhận diện bài theo mã "-postNNN" cuối đường dẫn và bỏ qua phần chữ phía trước;
+        khi bài cũ bị gỡ, mã đó có thể được dùng lại cho bài khác. Nếu tiêu đề trên trang khác tiêu đề đã lưu thì trả "moved"."""
         for attempt in range(3):
             try:
                 r = self.s.get(url, timeout=self.timeout)
@@ -153,6 +161,11 @@ class Verifier:
                 body, files = self.parse_detail(r.text)
                 if not body and not files:
                     return "empty", None, None
+                m = re.search(r'class="content-title">\s*(.*?)\s*</h3>', r.text, re.S)
+                if expect_title and m:
+                    a, b = self._norm_title(m.group(1))[:50], self._norm_title(expect_title)[:50]
+                    if a and b and a != b:
+                        return "moved", None, None
                 return "ok", body, files
             except requests.RequestException:
                 time.sleep(2 * (attempt + 1))
@@ -249,11 +262,11 @@ def verify_documents(db, session, parse_detail, log, listing=None, full_day=Fals
 
     # (a) trang chi tiết
     def work(rec):
-        return rec, v.fetch_detail(rec["url"])
+        return rec, v.fetch_detail(rec["url"], rec.get("title"))
     with cf.ThreadPoolExecutor(DETAIL_WORKERS) as ex:
         results = list(ex.map(work, targets))
     # Chống báo động giả: nếu trong cùng một lượt có rất nhiều trang cùng trả 404/rỗng thì coi là website lỗi tạm thời.
-    n_miss = sum(1 for _, (st, _b, _f) in results if st in ("404", "empty"))
+    n_miss = sum(1 for _, (st, _b, _f) in results if st in ("404", "empty"))   # "moved" không tính: đó là bài đã bị thay bằng bài khác
     n_ok = sum(1 for _, (st, _b, _f) in results if st != "error")
     site_glitch = n_miss >= MASS_MISS_MIN and n_miss >= MASS_MISS_RATIO * max(n_ok, 1)
     if site_glitch:
@@ -268,14 +281,14 @@ def verify_documents(db, session, parse_detail, log, listing=None, full_day=Fals
             sec, ltitle, ldate = listing[rec["url"]]
         else:
             ltitle, ldate = rec["title"], rec.get("date", "")
-        if status in ("404", "empty"):
-            if site_glitch:
+        if status in ("404", "empty", "moved"):
+            if site_glitch and status != "moved":
                 continue
             # chỉ ghi "gỡ khỏi web" khi lỗi lặp lại ở MISS_CONFIRM lượt kiểm tra liên tiếp
             rec["miss404"] = rec.get("miss404", 0) + 1
             if rec.get("status") != "removed" and rec["miss404"] >= MISS_CONFIRM:
                 rec["status"] = "removed"
-                _add_change(rec, "go_khoi_web", "Trang chi tiết trả lỗi 404" if status == "404" else "Trang chi tiết không còn nội dung")
+                _add_change(rec, "go_khoi_web", {"404": "Trang chi tiết trả lỗi 404", "moved": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"}.get(status, "Trang chi tiết không còn nội dung"))
                 stats["changed"] += 1
             continue
         rec.pop("miss404", None)
@@ -285,6 +298,11 @@ def verify_documents(db, session, parse_detail, log, listing=None, full_day=Fals
             stats["changed"] += 1
         new_fp = fingerprint(ltitle, body, files, ldate)
         old_fp = rec.get("fp")
+        if rec.get("date_guess") and ldate and listing is not None and rec["url"] in listing:
+            rec["date"] = ldate           # ngày tạm (tin nổi bật không có ngày) được thay bằng ngày thật, không coi là thay đổi
+            rec.pop("date_guess", None)
+            if old_fp:
+                old_fp["date"] = ldate
         if old_fp:
             kinds = []
             if new_fp["title"] != old_fp["title"]:
