@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-09T11:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-09T12:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1794,7 +1794,15 @@
    "https://cafef.vn/nha-sang-lap-infosys-canh-bao-ngung-tuyen-sinh-vien-moi-ra-truong-vi-ai-la-tu-sat-doanh-nghiep-188261209100506494.chn": "2026-12-09",
    "https://www.tinnhanhchungkhoan.vn/thi-truong-trai-phieu-doanh-nghiep-khoi-sac-ap-luc-dao-han-van-hien-huu-post402876.html": "2026-12-09",
    "https://www.tinnhanhchungkhoan.vn/phien-giao-dich-sang-912-sac-do-ap-dao-nhom-vingroup-do-thi-truong-post402882.html": "2026-12-09",
-   "https://cafef.vn/so-tiet-kiem-the-tin-dung-giai-phap-ho-kinh-doanh-cac-ngan-hang-dang-sang-tao-san-pham-theo-doi-song-khach-hang-nhu-the-nao-188261209111451543.chn": "2026-12-09"
+   "https://cafef.vn/so-tiet-kiem-the-tin-dung-giai-phap-ho-kinh-doanh-cac-ngan-hang-dang-sang-tao-san-pham-theo-doi-song-khach-hang-nhu-the-nao-188261209111451543.chn": "2026-12-09",
+   "https://cafef.vn/vnsteel-muon-chi-339-ty-dong-de-tam-ung-co-tuc-2026-188261209105926772.chn": "2026-12-09",
+   "https://cafef.vn/xu-phat-chung-khoan-acb-188261209105741155.chn": "2026-12-09",
+   "https://cafef.vn/co-dong-mot-doanh-nghiep-lon-sap-nhan-hon-1000-ty-dong-tien-co-tuc-188261209113738892.chn": "2026-12-09",
+   "https://cafef.vn/sai-pham-trong-chao-ban-chung-quyen-acbs-phai-thu-hoi-chung-khoan-hoan-tien-cho-nha-dau-tu-188261209113443826.chn": "2026-12-09",
+   "https://cafef.vn/sieu-co-phieu-dinh-dam-mot-thoi-bat-ngo-tang-tran-chuyen-gi-dang-dien-ra-188261209113350738.chn": "2026-12-09",
+   "https://cafef.vn/samsung-panasonic-cung-loat-ong-lon-do-hang-ty-usd-vao-dong-nam-a-viet-nam-tro-thanh-mat-xich-trong-cuoc-dua-ai-188261209113245012.chn": "2026-12-09",
+   "https://cafef.vn/vi-sao-doanh-nghiep-viet-nen-tinh-chuyen-ban-hang-tu-uae-thay-vi-chi-xuat-khau-sang-uae-188261209100906184.chn": "2026-12-09",
+   "https://cafef.vn/khoi-dong-tet-lon-cung-vpbank-kho-loc-tien-ty-ron-rang-don-xuan-188261209111939509.chn": "2026-12-09"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39050,7 +39058,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39066,7 +39074,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 3
+   "miss404": 4
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39088,7 +39096,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39104,7 +39112,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 3
+   "miss404": 4
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39127,7 +39135,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39149,7 +39157,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 3
+   "miss404": 4
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39172,7 +39180,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39194,7 +39202,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 3
+   "miss404": 4
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39217,7 +39225,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39239,7 +39247,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 3
+   "miss404": 4
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39262,7 +39270,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39284,7 +39292,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 3
+   "miss404": 4
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39329,7 +39337,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39363,7 +39371,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 3
+   "miss404": 4
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39397,7 +39405,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39457,7 +39465,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 3
+   "miss404": 4
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39480,7 +39488,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39529,7 +39537,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 3
+   "miss404": 4
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39563,7 +39571,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39591,7 +39599,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 3
+   "miss404": 4
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39614,7 +39622,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39636,7 +39644,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 3
+   "miss404": 4
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -39659,7 +39667,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39681,7 +39689,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 3
+   "miss404": 4
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -39704,7 +39712,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -39722,7 +39730,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40091,7 +40099,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40135,7 +40143,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40172,7 +40180,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40201,7 +40209,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T11:30+07:00",
+   "checked": "2026-12-09T12:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40776,6 +40784,38 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-7abe475ba055",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank Muong La Branch Office Opens",
+   "url": "https://www.vietnam.vn/en/khai-truong-tru-so-phong-giao-dich-lpbank-muong-la",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-09T11:59+07:00",
+   "date_precision": "minute",
+   "excerpt": "On December 9th, at Sub-district 1, Muong La commune, Loc Phat Vietnam Commercial Joint Stock Bank (LPBank) Son La Branch held the opening ceremony for its Muong La Transaction Office.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU25iTmpxcHJBcFllQjFEd1l4cVBKSTVfVXhaOGcwRWFKam1KV3VtaVQ1VFhpaXlKZVdBRXVRQXllcjlBSXF4bTZleGhHNDd6UUdLVEp2OUo4YTJ0SDNlYXM3WEFoR3I2NEg2YWFoZmRhd2xveXBwbGVWaktiYkozaG9R?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-ee60bc5a8670",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Khai trương trụ sở Phòng giao dịch LPBank Mường La",
+   "url": "https://baosonla.vn/xa-hoi/khai-truong-tru-so-phong-giao-dich-lpbank-muong-la-NGK3vTzdR.html",
+   "source": "baosonla.vn",
+   "source_name": "Báo Sơn La",
+   "published": "2026-12-09T11:58+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 9/12, tại Tiểu khu 1, xã Mường La, Ngân hàng Thương mại cổ phần Lộc Phát Việt Nam (LPBank) Chi nhánh Sơn La tổ chức Lễ khai trương trụ sở Phòng giao dịch Mường La.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUUlyd2UwZ1d1QUFmVTZ2em1UOW5PdWxGdlByclV4dlZyQ29BbzZBMmxNcDJaWXI5ZVRQTHZ3SE16Vmx4QnBFbldmdnRsWmtNYzhpd3ZEb0oxdUd4NmN6Qk5KTUdiUm0yUmdveHpCdlBlZVg4cVlORDJ2OEhPNHdwSlktM0hhQ1BmZ09NNF9jV2xGUThwLWRB?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-eed8e99b2a10",
    "party": "LPB",
@@ -44703,38 +44743,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa19KUWFNWUViVy1Ud19NeDdXZ2doZ0l1Z2xXMG03emRVWWhHS2JIVjdmc2ctWEQzU29kVFVDV3lGVjdYOEVNRFNuc3JuX2JlRHVsX0dSZGkxVER5REk0YXliVURmTHB5QnRyT2tNWUE5Ty1oQ09KU2NlTFpycFgta2pnWEVTM0xUWGpxeHFBdlVaQVE?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-11e5abd31ff1",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBANK V.LEAGUE 1 ROUND SIX 2026/2027: Nam Dinh Steel Green takes the top spot.",
-   "url": "https://www.vietnam.vn/en/vong-sau-giai-bong-da-lpbank-v-league-1-2026-2027-thep-xanh-nam-dinh-len-ngoi-dau-bang",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-01T14:14+07:00",
-   "date_precision": "minute",
-   "excerpt": "The latest, official, and accurate news.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYUJOeVZyM1NSQW8weW9KaWRqVkdtNnRzQVJkV2lSNUNjLVA0RVEwRGxvMEQtdExETDZxYmNQZEpsR1VjMVNPVmVLS0sxamljX2FFWFRtU1Y4cEhnX2JidXRRanJMbzRXSTN4SE9LRVF3Q0c1ZG1sZmVBMkZ4SkNsTWxCRGlncEMzRDJsLU1jSXczZFBoVThXQ19WUUNHWlpEV285VG1xRUxoZHVGUkhSWUZB?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-d90f550d8ec6",
-   "party": "LPB",
-   "kind": "news",
-   "title": "VÒNG SÁU GIẢI BÓNG ĐÁ LPBANK V.LEAGUE 1-2026/2027: Thép Xanh Nam Định lên ngôi đầu bảng",
-   "url": "https://baolangson.vn/vong-sau-giai-bong-da-lpbank-v-league-1-2026-2027-thep-xanh-nam-dinh-len-ngoi-dau-bang-5107597.html",
-   "source": "baolangson.vn",
-   "source_name": "Baolangson.vn",
-   "published": "2026-11-01T13:01+07:00",
-   "date_precision": "minute",
-   "excerpt": "Tin tức mới nhất, chính thống, chính xác",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcXpabXNYdjhEWFNBSkhSQm1MajYyZ0NaSDNHa2I3Qk11YUVpM1g3Mkk2ckFDVGhsU2VwNmh0U2tGbEEyRDhHRHcwbkFpQlpQSkZoLU1lMVFYWnp3a2NSMkxOZGl4VzB4aHNXckZTdXk1UUdSSkE0Z2QzTjRZdkVnYVdfbG42SkRwYlQzSGNPQkRKRklEYnRRS28yeFpwUjhlU0plYkh0bmlTaG84S0JrWTRNbVEwN04tcWtrN0JB?oc=5",
    "meta_tried": true
   },
   {
