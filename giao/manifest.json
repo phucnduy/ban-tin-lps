@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-09T23:31+07:00",
- "since": "2026-12-07",
- "documents": 2,
- "files": 4,
+ "generated": "2026-12-10T00:07+07:00",
+ "since": "2026-12-08",
+ "documents": 1,
+ "files": 3,
  "batches": [
   [
    {
     "rel": "ban-tin-lps.html",
-    "size": 2929119,
+    "size": 2927890,
     "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/ban-tin-lps.html",
     "sha256": null
    },
@@ -22,15 +22,9 @@
     "size": 2186,
     "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/giao/C%C3%B4ng%20b%E1%BB%91%20th%C3%B4ng%20tin/2026-12-09/_Danh%20s%C3%A1ch%20v%C4%83n%20b%E1%BA%A3n.html",
     "sha256": null
-   },
-   {
-    "rel": "Công bố thông tin\\2026-12-07\\_Danh sách văn bản.html",
-    "size": 4074,
-    "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/giao/C%C3%B4ng%20b%E1%BB%91%20th%C3%B4ng%20tin/2026-12-07/_Danh%20s%C3%A1ch%20v%C4%83n%20b%E1%BA%A3n.html",
-    "sha256": null
    }
   ]
  ],
  "notes": [],
- "db_last_updated": "2026-12-09T23:31+07:00"
+ "db_last_updated": "2026-12-10T00:07+07:00"
 }
