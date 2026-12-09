@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-09T17:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 34 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-09T18:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1869,7 +1869,15 @@
    "https://cafef.vn/hdbank-chuyen-tru-so-ve-mot-trong-nhung-toa-nha-cao-nhat-viet-nam-noi-ty-phu-nguyen-thi-phuong-thao-ky-vong-hoi-tu-gioi-tai-chinh-toan-cau-188261209150330083.chn": "2026-12-09",
    "https://cafef.vn/ngay-9-12-gui-duoi-100-trieu-dong-ky-han-36-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261209165941275.chn": "2026-12-09",
    "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0912-khoi-ngoai-quay-lai-mua-rong-1636-1522128.htm": "2026-12-09",
-   "http://vietstock.vn/2026/12/th1-rut-khoi-3-doanh-nghiep-bat-dong-san-mo-rong-thu-mua-nong-san-737-1522257.htm": "2026-12-09"
+   "http://vietstock.vn/2026/12/th1-rut-khoi-3-doanh-nghiep-bat-dong-san-mo-rong-thu-mua-nong-san-737-1522257.htm": "2026-12-09",
+   "https://cafef.vn/tu-do-phu-den-uy-tin-vai-tro-moi-cua-truyen-thong-bao-chi-trong-ky-nguyen-ai-188261209164910336.chn": "2026-12-09",
+   "http://vietstock.vn/2026/12/vib-thoa-thuan-dot-bien-hon-101-trieu-cp-klb-tang-tran-5-phien-lien-tiep-830-1522352.htm": "2026-12-09",
+   "http://vietstock.vn/2026/12/tya-dat-muc-tieu-lai-sau-thue-gan-100-ty-dong-nam-2027-737-1522339.htm": "2026-12-09",
+   "https://www.tinnhanhchungkhoan.vn/khuyen-nghi-nha-dau-tu-phan-bang-co-phieu-khong-phai-khuyen-nghi-mua-post402906.html": "2026-12-09",
+   "https://www.tinnhanhchungkhoan.vn/su-kien-chung-khoan-dang-chu-y-ngay-1012-post402903.html": "2026-12-09",
+   "https://www.tinnhanhchungkhoan.vn/nhan-dinh-thi-truong-phien-giao-dich-ngay-1012-tap-trung-vao-co-phieu-co-nen-tich-luy-tot-post402902.html": "2026-12-09",
+   "https://www.tinnhanhchungkhoan.vn/thi-truong-tai-chinh-24h-chung-khoan-khoi-sac-post402894.html": "2026-12-09",
+   "https://www.tinnhanhchungkhoan.vn/goc-nhin-ky-thuat-phien-giao-dich-chung-khoan-ngay-1012-ky-vong-duy-tri-da-hoi-phuc-post402901.html": "2026-12-09"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39151,7 +39159,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39167,7 +39175,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 15
+   "miss404": 16
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39189,7 +39197,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39205,7 +39213,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 15
+   "miss404": 16
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39228,7 +39236,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39250,7 +39258,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 15
+   "miss404": 16
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39273,7 +39281,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39295,7 +39303,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 15
+   "miss404": 16
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39318,7 +39326,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39340,7 +39348,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 15
+   "miss404": 16
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39363,7 +39371,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39385,7 +39393,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 15
+   "miss404": 16
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39430,7 +39438,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39464,7 +39472,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 15
+   "miss404": 16
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39498,7 +39506,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39558,7 +39566,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 15
+   "miss404": 16
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39581,7 +39589,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39630,7 +39638,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 15
+   "miss404": 16
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39664,7 +39672,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39692,7 +39700,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 15
+   "miss404": 16
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39715,7 +39723,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39737,7 +39745,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 15
+   "miss404": 16
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -39760,7 +39768,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39782,7 +39790,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 15
+   "miss404": 16
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -39805,7 +39813,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -39823,7 +39831,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40192,7 +40200,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40236,7 +40244,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40273,7 +40281,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40302,7 +40310,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-09T17:30+07:00",
+   "checked": "2026-12-09T18:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -44843,15 +44851,17 @@
    "party": "STB",
    "kind": "news",
    "title": "Ngày 9/12, gửi dưới 100 triệu đồng kỳ hạn 36 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSkd1UzVkQ05hbzNTN2ZyRVByWjBjODF1MWpYNllfdkVFenUxOF9uX0N0VnFKdUtNS2lvN2F6Y0J5VHNQVlc3cFRvcDY2amNqQllTSkxiNUcxWnNVMTJlbGREMFJveUFld2hsYXI1MVkyNzBpVFZmb1BvRVlwXzUwRjBmeGp6dU14QTg1SWdZVXRjeWRFR19pMW5Ia1k1b3dHUkNlbk0yOVZsbHdZSlVxNmlnWjM2WktYeXh4NGRCcUZ2bmp6b3FJR1N3bF80dmlRY0FsUHZsam9DMjZWWkpQbUtTdDFUYVF3MGpXX1EwZVdWR3RhWWIwYllibHgzMkpiTWc?oc=5",
+   "url": "https://cafef.vn/ngay-9-12-gui-duoi-100-trieu-dong-ky-han-36-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261209165941275.chn",
    "source": "cafef.vn",
    "source_name": "CafeF",
    "published": "2026-12-09T16:58+07:00",
    "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
+   "excerpt": "Lãi suất tiết kiệm kỳ hạn 36 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank dao động từ 4,85% đến 7%/năm. Với khoản tiền gửi 90 triệu đồng, khách hàng có thể nhận được từ gần 13,1 triệu đến 18,9 triệu đồng tiền lãi sau 3 năm.",
+   "excerpt_origin": "meta",
    "via": "google",
-   "decode_failed": 1
+   "decode_failed": 1,
+   "google_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSkd1UzVkQ05hbzNTN2ZyRVByWjBjODF1MWpYNllfdkVFenUxOF9uX0N0VnFKdUtNS2lvN2F6Y0J5VHNQVlc3cFRvcDY2amNqQllTSkxiNUcxWnNVMTJlbGREMFJveUFld2hsYXI1MVkyNzBpVFZmb1BvRVlwXzUwRjBmeGp6dU14QTg1SWdZVXRjeWRFR19pMW5Ia1k1b3dHUkNlbk0yOVZsbHdZSlVxNmlnWjM2WktYeXh4NGRCcUZ2bmp6b3FJR1N3bF80dmlRY0FsUHZsam9DMjZWWkpQbUtTdDFUYVF3MGpXX1EwZVdWR3RhWWIwYllibHgzMkpiTWc?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-0bb466dbc423",
@@ -48789,22 +48799,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcDAtZFQxMkVJdkZ4VHFvNWxHVWRkN3hZUWdYdkwzeWxYSVEyUDhvdlBUbG8zTDU2VDlkR0Z3TkhBM0NPUzRmRGNRcENPN2ZxNzhqb2JFUnA3RmpiTUxHYzg2RkhVcm95ZnE0cTVjRE1KSmJJZlRmZW1kN3ZvOGdmZW9LRW5kOFUtb2NuNXdnWXZGOWEtNm9iQ1FOSTlsQ2d4TWdBaVBpT09oWmhzc2ZxNGFrVEtNR2sxVk9yNFpJN0hXNlJRMmRJcHhybFdkQWUz?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-e2627871f098",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK tiếp tục tung gói lãi suất cho vay 7,9%/năm, góp sức cùng mục tiêu tăng trưởng GDP 2 con số",
-   "url": "https://www.sggp.org.vn/sacombank-tiep-tuc-tung-goi-lai-suat-cho-vay-79nam-gop-suc-cung-muc-tieu-tang-truong-gdp-2-con-so-post879681.html",
-   "source": "sggp.org.vn",
-   "source_name": "BÁO SÀI GÒN GIẢI PHÓNG",
-   "published": "2026-11-02T16:50+07:00",
-   "date_precision": "minute",
-   "excerpt": "Hưởng ứng chỉ đạo của Chính phủ, Thủ tướng Chính phủ và Ngân hàng Nhà nước (NHNN) về giảm lãi suất cho vay, hỗ trợ sản xuất, kinh doanh và thúc đẩy tăng trưởng kinh tế 2 con số, ngay từ tháng 8-2026, SACOMBANK đã triển khai gói tín dụng với quy mô gần 100.000 tỷ đồng dành cho khách hàng doanh nghiệp hiện hữu, đang hoạt động trong lĩnh vực xuất nhập khẩu, doanh nghiệp có vốn nước ngoài…",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOM0hsazU4NlJCd0l3QTNpYWU5alZ5Nk8wZXFtaTNFOHM1eDcxZ2h4V3dDX1Z2SV9WX3dZcGcwT3BrZ2xRc3owMnFyZUpIUDg4Q3otSVRDVzdzdi1zYVQzazFCSmhKVnYzTmFERzZxOWdzZ2dUZHRVb1M5NmZ3VGxDV3I4SjViblh0OTJlejVlZkRFTVI0cElmSDZiWmR0SDkwTUItS1NNdDVSS3Npdmg3NnI3d2xLSUctMnU4blhta2ZoVnZuemJxYklCY2pIbVVheS13?oc=5",
    "meta_tried": true
   },
   {
