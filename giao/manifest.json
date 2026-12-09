@@ -1,18 +1,36 @@
 {
- "generated": "2026-12-09T10:01+07:00",
+ "generated": "2026-12-09T10:35+07:00",
  "since": "2026-12-07",
- "documents": 0,
- "files": 1,
+ "documents": 2,
+ "files": 4,
  "batches": [
   [
    {
     "rel": "ban-tin-lps.html",
-    "size": 2494669,
+    "size": 2900862,
     "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/ban-tin-lps.html",
+    "sha256": null
+   },
+   {
+    "rel": "Công bố thông tin\\2026-12-09\\20261207 - LPS - GCN du dieu kien cung cap dich vu bu tru, thanh toan CKPS_signed.pdf",
+    "size": 1829213,
+    "url": "https://www.lpbs.com.vn/upload/files/20261207%20-%20LPS%20-%20GCN%20du%20dieu%20kien%20cung%20cap%20dich%20vu%20bu%20tru%2C%20thanh%20toan%20CKPS_signed.pdf",
+    "sha256": "d2043a28ce01eb3b5f7940f6134566560609022d7d8dfc2a44e61bb9830d7fab"
+   },
+   {
+    "rel": "Công bố thông tin\\2026-12-09\\_Danh sách văn bản.html",
+    "size": 2186,
+    "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/giao/C%C3%B4ng%20b%E1%BB%91%20th%C3%B4ng%20tin/2026-12-09/_Danh%20s%C3%A1ch%20v%C4%83n%20b%E1%BA%A3n.html",
+    "sha256": null
+   },
+   {
+    "rel": "Công bố thông tin\\2026-12-07\\_Danh sách văn bản.html",
+    "size": 4074,
+    "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/giao/C%C3%B4ng%20b%E1%BB%91%20th%C3%B4ng%20tin/2026-12-07/_Danh%20s%C3%A1ch%20v%C4%83n%20b%E1%BA%A3n.html",
     "sha256": null
    }
   ]
  ],
  "notes": [],
- "db_last_updated": "2026-12-09T10:01+07:00"
+ "db_last_updated": "2026-12-09T10:35+07:00"
 }
