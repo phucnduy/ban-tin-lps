@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-11T00:10+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-11T05:12+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 1 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1775,7 +1775,9 @@
    "https://cafef.vn/hai-chu-a-khong-lo-cao-bang-toa-nha-35-tang-giua-song-hau-chan-cam-sau-toi-116-m-be-do-hon-9000-m-be-tong-khoang-giua-hai-thap-dai-450-m-188261210232302504.chn": "2026-12-11",
    "https://cafef.vn/he-lo-doanh-nghiep-viet-nam-dung-sau-bo-doi-quai-vat-boc-thep-nang-22-tan-khang-min-chong-phuc-kich-tai-san-bay-gia-lam-18826121023113895.chn": "2026-12-11",
    "https://cafef.vn/ty-phu-pham-nhat-vuong-dua-gan-700000-tam-pin-len-mat-ho-he-lo-cuoc-dua-dau-tu-gan-50000-ty-dong-cua-cac-tap-doan-lon-188261210231336272.chn": "2026-12-11",
-   "https://cafef.vn/2-cong-ty-hong-kong-trung-quoc-nang-so-huu-tai-2-cong-ty-quan-trong-cua-ty-phu-pham-nhat-vuong-len-45-188261210230931938.chn": "2026-12-11"
+   "https://cafef.vn/2-cong-ty-hong-kong-trung-quoc-nang-so-huu-tai-2-cong-ty-quan-trong-cua-ty-phu-pham-nhat-vuong-len-45-188261210230931938.chn": "2026-12-11",
+   "https://cafef.vn/mbs-du-phong-loi-nhuan-doanh-nghiep-nganh-dien-nam-2027-mot-dai-gia-co-the-tang-hon-40-bat-ngo-cai-ten-sut-giam-18826121022184386.chn": "2026-12-11",
+   "https://cafef.vn/hai-sieu-du-an-nhiet-dien-130000-ty-dong-tai-mien-tay-duoc-de-xuat-hoi-sinh-tong-cong-suat-len-toi-3320-mw-188261210231522442.chn": "2026-12-11"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39334,7 +39336,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39350,7 +39352,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 66
+   "miss404": 67
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39372,7 +39374,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39388,7 +39390,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 66
+   "miss404": 67
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39411,7 +39413,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39433,7 +39435,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 66
+   "miss404": 67
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39456,7 +39458,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39478,7 +39480,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 66
+   "miss404": 67
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39501,7 +39503,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39523,7 +39525,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 66
+   "miss404": 67
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39546,7 +39548,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39568,7 +39570,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 66
+   "miss404": 67
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39613,7 +39615,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39647,7 +39649,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 66
+   "miss404": 67
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39681,7 +39683,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39741,7 +39743,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 66
+   "miss404": 67
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39764,7 +39766,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39813,7 +39815,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 66
+   "miss404": 67
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39847,7 +39849,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39875,7 +39877,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 66
+   "miss404": 67
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39898,7 +39900,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39920,7 +39922,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 66
+   "miss404": 67
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -39943,7 +39945,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39965,7 +39967,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 66
+   "miss404": 67
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -39978,16 +39980,16 @@
      "label": "Chi tiết/Details: Tại đây/Here",
      "url": "https://www.lpbs.com.vn/upload/files/20261207%20-%20LPS%20-%20GCN%20du%20dieu%20kien%20cung%20cap%20dich%20vu%20bu%20tru%2C%20thanh%20toan%20CKPS_signed.pdf",
      "sha256": "d2043a28ce01eb3b5f7940f6134566560609022d7d8dfc2a44e61bb9830d7fab",
-     "size": 147,
-     "etag": "",
-     "lm": "",
+     "size": 1829213,
+     "etag": "W/\"1be95d-66215879c4ed9\"",
+     "lm": "Tue, 08 Dec 2026 01:47:49 GMT",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/d2043a28ce01_20261207_-_LPS_-_GCN_du_dieu_kien_cung_cap_dich_vu_bu_tru_thanh_toan_CKPS_signed.pdf",
      "hashed_at": "2026-12-09T10:34+07:00"
     }
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40028,7 +40030,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40047,9 +40049,9 @@
     {
      "label": "Tại đây",
      "url": "https://www.lpbs.com.vn/upload/files/0412/20261104%20-%20LPS%20-%20Thong%20bao%20chao%20ban%20trai%20phieu%20ra%20cong%20chung_signed.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"249878-661cd6ed10f7d\"",
+     "lm": "Fri, 04 Dec 2026 11:46:55 GMT",
+     "size": 2398328,
      "sha256": "15b8f59397aefcd6aa4088c3e0713f77c20b701108423dd584a9f7068f08d900",
      "hashed_at": "2026-12-09T10:34+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/15b8f59397ae_20261104_-_LPS_-_Thong_bao_chao_ban_trai_phieu_ra_cong_chung_signed.pdf"
@@ -40057,9 +40059,9 @@
     {
      "label": "Here",
      "url": "https://www.lpbs.com.vn/upload/files/0412/20261104%20-%20LPS%20-%20Notice%20on%20the%20offering%20of%20bonds_signed.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"24cb02-661cd6eb307f0\"",
+     "lm": "Fri, 04 Dec 2026 11:46:53 GMT",
+     "size": 2411266,
      "sha256": "9a8e74a63e36171af17ed5bbf762ac7020e7bc968a961e2deba2f30f4de53fa1",
      "hashed_at": "2026-12-09T10:34+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/9a8e74a63e36_20261104_-_LPS_-_Notice_on_the_offering_of_bonds_signed.pdf"
@@ -40067,9 +40069,9 @@
     {
      "label": "Giấy chứng nhận đăng ký chào bán trái phiếu ra công chúng.",
      "url": "https://www.lpbs.com.vn/upload/files/1_%20(VN)%20GCN%20781%20%C4%91%C4%83ng%20k%C3%BD%20ch%C3%A0o%20b%C3%A1n%20TPRCC.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"c008e-661cd07fc35eb\"",
+     "lm": "Fri, 04 Dec 2026 11:18:10 GMT",
+     "size": 786574,
      "sha256": "d65fb50b0bca76103e1c5b77a85ae170a4ad0549bdf139c629db2c4e4e70acbd",
      "hashed_at": "2026-12-09T10:34+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/d65fb50b0bca_1__VN_GCN_781_ng_k_ch_o_b_n_TPRCC.pdf"
@@ -40077,9 +40079,9 @@
     {
      "label": "Certificate of Registration for Public Offering of Bonds.",
      "url": "https://www.lpbs.com.vn/upload/files/0412/1_%20(EN)%20Certificate%20-%20Registration%20for%20Public%20Offering.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"9cac7-661cd6ae890c2\"",
+     "lm": "Fri, 04 Dec 2026 11:45:50 GMT",
+     "size": 641735,
      "sha256": "febd2ee313000ec56a8b6fb3020f280de2be0558a0511bb851fb14d2bcb667bf",
      "hashed_at": "2026-12-09T10:34+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/febd2ee31300_1__EN_Certificate_-_Registration_for_Public_Offering.pdf"
@@ -40087,9 +40089,9 @@
     {
      "label": "Thông báo chào bán trái phiếu ra công chúng.",
      "url": "https://www.lpbs.com.vn/upload/files/0412/2_%20(VN)%20Th%C3%B4ng%20b%C3%A1o%20ch%C3%A0o%20b%C3%A1n%20TP%20RCC.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"114b9f-661cd5a5b79cc\"",
+     "lm": "Fri, 04 Dec 2026 11:41:12 GMT",
+     "size": 1133471,
      "sha256": "c04b992ff1dee8b859e112c67e6f059f62f52b45429f3db4320c4704845a819f",
      "hashed_at": "2026-12-09T10:34+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/c04b992ff1de_2__VN_Th_ng_b_o_ch_o_b_n_TP_RCC.pdf"
@@ -40097,9 +40099,9 @@
     {
      "label": "Notice of Public Offering of Bonds.",
      "url": "https://www.lpbs.com.vn/upload/files/0412/2_%20(EN)%20Notice%20on%20the%20offering%20of%20bonds.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"1274e5-661cd6b0e58b3\"",
+     "lm": "Fri, 04 Dec 2026 11:45:52 GMT",
+     "size": 1209573,
      "sha256": "bd62df57b60e674f815947a7ee385db30ba384362f0384e015187b3ad1a0935e",
      "hashed_at": "2026-12-09T10:34+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/bd62df57b60e_2__EN_Notice_on_the_offering_of_bonds.pdf"
@@ -40107,9 +40109,9 @@
     {
      "label": "Mẫu Giấy đăng ký đặt mua trái phiếu.",
      "url": "https://www.lpbs.com.vn/upload/files/0412/3_%20(Song%20ng%E1%BB%AF)%20M%E1%BA%ABu%20gi%E1%BA%A5y%20%C4%91%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%B7t%20mua%20TP%20(1).pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"2f211c-661cd5acb5aa0\"",
+     "lm": "Fri, 04 Dec 2026 11:41:19 GMT",
+     "size": 3088668,
      "sha256": "0542fc0f616f6fefc50478711027663e3e2b54526ed75e527c75b3ea691a74cb",
      "hashed_at": "2026-12-09T10:34+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/0542fc0f616f_3__Song_ng_M_u_gi_y_ng_k_t_mua_TP_1_.pdf"
@@ -40117,9 +40119,9 @@
     {
      "label": "Bond Subscription Form.",
      "url": "https://www.lpbs.com.vn/upload/files/0412/3_%20(Song%20ng%E1%BB%AF)%20Bond%20purchase%20registration%20form.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"2f211c-661cd6b4aa64e\"",
+     "lm": "Fri, 04 Dec 2026 11:45:56 GMT",
+     "size": 3088668,
      "sha256": "0542fc0f616f6fefc50478711027663e3e2b54526ed75e527c75b3ea691a74cb",
      "hashed_at": "2026-12-09T10:34+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/0542fc0f616f_3__Song_ng_Bond_purchase_registration_form.pdf"
@@ -40127,9 +40129,9 @@
     {
      "label": "Tài liệu",
      "url": "https://www.lpbs.com.vn/upload/files/0412/4_%20(Song%20ng%E1%BB%AF)%20H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20%C4%91%E1%BA%B7t%20mua%20TP.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"504bb9-661cd5b2726ca\"",
+     "lm": "Fri, 04 Dec 2026 11:41:25 GMT",
+     "size": 5262265,
      "sha256": "e498c88f3569b5258790b960bcea7bb37bab0b4fb074831d124fee7a71c215cc",
      "hashed_at": "2026-12-09T11:00+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/e498c88f3569_4__Song_ng_H_ng_d_n_t_mua_TP.pdf"
@@ -40137,9 +40139,9 @@
     {
      "label": "Hướng dẫn đặt mua trái phiếu.",
      "url": "https://www.lpbs.com.vn/upload/files/4_%20(Song%20ng%E1%BB%AF)%20H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20%C4%91%E1%BA%B7t%20mua%20TP.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"504bb9-661cd08cb6d1b\"",
+     "lm": "Fri, 04 Dec 2026 11:18:24 GMT",
+     "size": 5262265,
      "sha256": "e498c88f3569b5258790b960bcea7bb37bab0b4fb074831d124fee7a71c215cc",
      "hashed_at": "2026-12-09T10:34+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/e498c88f3569_4__Song_ng_H_ng_d_n_t_mua_TP.pdf"
@@ -40147,9 +40149,9 @@
     {
      "label": "Bond Subscription Guidelines",
      "url": "https://www.lpbs.com.vn/upload/files/0412/4_%20(Song%20ng%E1%BB%AF)%20Guidelines%20for%20registration%20and%20payment.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"504bb9-661cd6b70fadf\"",
+     "lm": "Fri, 04 Dec 2026 11:45:59 GMT",
+     "size": 5262265,
      "sha256": "e498c88f3569b5258790b960bcea7bb37bab0b4fb074831d124fee7a71c215cc",
      "hashed_at": "2026-12-09T10:34+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/e498c88f3569_4__Song_ng_Guidelines_for_registration_and_payment.pdf"
@@ -40157,9 +40159,9 @@
     {
      "label": "Bản cáo bạch",
      "url": "https://www.lpbs.com.vn/upload/files/0412/5_%20(VN)%20B%E1%BA%A3n%20c%C3%A1o%20b%E1%BA%A1ch%20ch%C3%A0o%20b%C3%A1n%20TP%20RCC.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"c84256-661cd5dc542db\"",
+     "lm": "Fri, 04 Dec 2026 11:42:09 GMT",
+     "size": 13124182,
      "sha256": "d0dc4bf9945dfd94a7142b28905ca960e370e300b9433e76a9df3bdcc198c297",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/d0dc4bf9945d_5__VN_B_n_c_o_b_ch_ch_o_b_n_TP_RCC.pdf"
@@ -40167,9 +40169,9 @@
     {
      "label": "Prospectus",
      "url": "https://www.lpbs.com.vn/upload/files/0412/5_%20(EN)%20Prospectus%20-%20Public%20Offering.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"c4c39a-661cd6bb9eadf\"",
+     "lm": "Fri, 04 Dec 2026 11:46:03 GMT",
+     "size": 12895130,
      "sha256": "92c3458772c8934278b68b449f69dc3bc12be7a4f71a91763deaba1fb2196109",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/92c3458772c8_5__EN_Prospectus_-_Public_Offering.pdf"
@@ -40177,9 +40179,9 @@
     {
      "label": "Phụ lục I – Giấy chứng nhận đăng ký doanh nghiệp",
      "url": "https://www.lpbs.com.vn/upload/files/0412/6_%20(Song%20ng%E1%BB%AF)%20Ph%E1%BB%A5%20l%E1%BB%A5c%20I%20-%20GCN%20%C4%90KDN%20l%E1%BA%A7n%2023.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"d6e57-661cd5dd6d6e3\"",
+     "lm": "Fri, 04 Dec 2026 11:42:10 GMT",
+     "size": 880215,
      "sha256": "cfc9a8ea786b916a1bb3f20cfce1e75939631b41c3355a39ee1016de1f1fe48a",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/cfc9a8ea786b_6__Song_ng_Ph_l_c_I_-_GCN_KDN_l_n_23.pdf"
@@ -40187,9 +40189,9 @@
     {
      "label": "Appendix I – Enterprise Registration Certificate",
      "url": "https://www.lpbs.com.vn/upload/files/0412/6_%20(Song%20ng%E1%BB%AF)%20Ph%E1%BB%A5%20l%E1%BB%A5c%20I%20-%20GCN%20%C4%90KDN%20l%E1%BA%A7n%2023.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"d6e57-661cd5dd6d6e3\"",
+     "lm": "Fri, 04 Dec 2026 11:42:10 GMT",
+     "size": 880215,
      "sha256": "cfc9a8ea786b916a1bb3f20cfce1e75939631b41c3355a39ee1016de1f1fe48a",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/cfc9a8ea786b_6__Song_ng_Ph_l_c_I_-_GCN_KDN_l_n_23.pdf"
@@ -40197,9 +40199,9 @@
     {
      "label": "Phụ lục II – Nghị quyết số 108A/2026/NQ-HĐQT",
      "url": "https://www.lpbs.com.vn/upload/files/0412/7_%20(Song%20ng%E1%BB%AF)%20Ph%E1%BB%A5%20l%E1%BB%A5c%20II%20-%20NQ%20phe%20duyet%20PAPH.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"9bb637-661cd64c4f5e5\"",
+     "lm": "Fri, 04 Dec 2026 11:44:07 GMT",
+     "size": 10204727,
      "sha256": "d31fb44a8886bc8036ada088067b9ebc6424c3e5175737bb76bb3828ced701e5",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/d31fb44a8886_7__Song_ng_Ph_l_c_II_-_NQ_phe_duyet_PAPH.pdf"
@@ -40207,9 +40209,9 @@
     {
      "label": "Appendix II – Resolution No. 108A/2026/NQ-HĐQT",
      "url": "https://www.lpbs.com.vn/upload/files/0412/7_%20(Song%20ng%E1%BB%AF)%20Resolution%20approval%20of%20bond%20issuance%20plan.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"9bb637-661cd6c0c02a4\"",
+     "lm": "Fri, 04 Dec 2026 11:46:09 GMT",
+     "size": 10204727,
      "sha256": "d31fb44a8886bc8036ada088067b9ebc6424c3e5175737bb76bb3828ced701e5",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/d31fb44a8886_7__Song_ng_Resolution_approval_of_bond_issuance_plan.pdf"
@@ -40217,9 +40219,9 @@
     {
      "label": "Phụ lục II – Nghị quyết số 122/2026/NQ-HĐQT",
      "url": "https://www.lpbs.com.vn/upload/files/0412/8_%20(Song%20ng%E1%BB%AF)%20Ph%E1%BB%A5%20l%E1%BB%A5c%20II%20NQ%20H%C4%90QT%20s%E1%BB%ADa%20%C4%91%E1%BB%95i%2C%20b%E1%BB%95%20sung%20PAPH%20TPRCC%20LPS.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"3f3633-661cd6836cd6f\"",
+     "lm": "Fri, 04 Dec 2026 11:45:04 GMT",
+     "size": 4142643,
      "sha256": "fc72a70ff978117a43c4e2002f7ae77b2a89316ad82067f109e248cab321b8a2",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/fc72a70ff978_8__Song_ng_Ph_l_c_II_NQ_H_QT_s_a_i_b_sung_PAPH_TPRCC_LPS.pdf"
@@ -40227,9 +40229,9 @@
     {
      "label": "Appendix II – Resolution No. 122/2026/NQ-HĐQT",
      "url": "https://www.lpbs.com.vn/upload/files/0412/8_%20(Song%20ng%E1%BB%AF)%20Resolution_Amendment%20and%20supplementation.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"3f3633-661cd6c283570\"",
+     "lm": "Fri, 04 Dec 2026 11:46:11 GMT",
+     "size": 4142643,
      "sha256": "fc72a70ff978117a43c4e2002f7ae77b2a89316ad82067f109e248cab321b8a2",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/fc72a70ff978_8__Song_ng_Resolution_Amendment_and_supplementation.pdf"
@@ -40237,9 +40239,9 @@
     {
      "label": "Phụ lục III – Điều lệ Công ty",
      "url": "https://www.lpbs.com.vn/upload/files/0412/9_%20(VN)%20Ph%E1%BB%A5%20l%E1%BB%A5c%20III%20-%20%C4%90i%E1%BB%81u%20l%E1%BB%87%20LPS%202026%20k%C3%A8m%20c%C3%A1c%20ph%E1%BB%A5%20l%E1%BB%A5c.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"b95368-661cd6886c253\"",
+     "lm": "Fri, 04 Dec 2026 11:45:10 GMT",
+     "size": 12145512,
      "sha256": "c56f09a631d54dda0d4bd45d775c29858c6a6fd675c6c789c6517945afdbab4a",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/c56f09a631d5_9__VN_Ph_l_c_III_-_i_u_l_LPS_2026_k_m_c_c_ph_l_c.pdf"
@@ -40247,9 +40249,9 @@
     {
      "label": "Appendix III – Company Charter",
      "url": "https://www.lpbs.com.vn/upload/files/0412/9_%20(EN)_LPS%20Company%20charter%20and%20Appendices.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"bdec8e-661cd6c750d72\"",
+     "lm": "Fri, 04 Dec 2026 11:46:16 GMT",
+     "size": 12446862,
      "sha256": "156531eb2f6a87b707fa9f393f173a062f4069eeb19bebd36efd35a04efc92c3",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/156531eb2f6a_9__EN__LPS_Company_charter_and_Appendices.pdf"
@@ -40257,9 +40259,9 @@
     {
      "label": "Phụ lục IV – Báo cáo tài chính năm 2024 đã được kiểm toán",
      "url": "https://www.lpbs.com.vn/upload/files/0412/10_%20(VN)%20Ph%E1%BB%A5%20l%E1%BB%A5c%20IV%20-%20BCTC%20kiem%20toan%20-%202024.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"a37cb9-661cd68c9b711\"",
+     "lm": "Fri, 04 Dec 2026 11:45:14 GMT",
+     "size": 10714297,
      "sha256": "a44b7bb46bdff1e7663d2d00c327bd527b991d7849465b13ee85cccf8b89ae07",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/a44b7bb46bdf_10__VN_Ph_l_c_IV_-_BCTC_kiem_toan_-_2024.pdf"
@@ -40267,9 +40269,9 @@
     {
      "label": "Appendix IV – Audited Financial Statements for 2024",
      "url": "https://www.lpbs.com.vn/upload/files/0412/10_%20(EN)%20LPBS%20-%20Audit%20FS%2031_12_2024.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"6f6677-661cd6cab11aa\"",
+     "lm": "Fri, 04 Dec 2026 11:46:19 GMT",
+     "size": 7300727,
      "sha256": "5f9fed6d4df4f1f7aa765144b1beb4bdcc9c799d8c7fc0c121fd771d2ee1ed7d",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/5f9fed6d4df4_10__EN_LPBS_-_Audit_FS_31_12_2024.pdf"
@@ -40277,9 +40279,9 @@
     {
      "label": "Phụ lục IV – Báo cáo tài chính năm 2025 đã được kiểm toán",
      "url": "https://www.lpbs.com.vn/upload/files/0412/11_%20(VN)%20Ph%E1%BB%A5%20l%E1%BB%A5c%20IV%20-%20BCTC%20kiem%20toan%20-%202025.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"847f28-661cd68fd0bc8\"",
+     "lm": "Fri, 04 Dec 2026 11:45:17 GMT",
+     "size": 8683304,
      "sha256": "c276154a9e93e16a443994526ce38b6b253fb6be77afd6a50494659da6245c35",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/c276154a9e93_11__VN_Ph_l_c_IV_-_BCTC_kiem_toan_-_2025.pdf"
@@ -40287,9 +40289,9 @@
     {
      "label": "Appendix IV – Audited Financial Statements for 2025.",
      "url": "https://www.lpbs.com.vn/upload/files/0412/11_%20(EN)%20LPBS%20-%20Audit%20FS%2031_12_2025%20ENG.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"87926d-661cd6ce66544\"",
+     "lm": "Fri, 04 Dec 2026 11:46:23 GMT",
+     "size": 8884845,
      "sha256": "70aaeb5540bb9dc347453c6af0152e8d25eddfc6eed3facef2e0360680531991",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/70aaeb5540bb_11__EN_LPBS_-_Audit_FS_31_12_2025_ENG.pdf"
@@ -40297,9 +40299,9 @@
     {
      "label": "Phụ lục IV – Báo cáo tài chính tại ngày 30/06/2026 đã được soát xét",
      "url": "https://www.lpbs.com.vn/upload/files/0412/12_%20(VN)%20Ph%E1%BB%A5%20l%E1%BB%A5c%20IV%20-%20BCTC%2030062026.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"99bb0a-661cd6939d663\"",
+     "lm": "Fri, 04 Dec 2026 11:45:21 GMT",
+     "size": 10074890,
      "sha256": "18040018e4e67b8cd0282f5e3d7d882bbca30813c80bac1c8047fbf1d83ce3ad",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/18040018e4e6_12__VN_Ph_l_c_IV_-_BCTC_30062026.pdf"
@@ -40307,9 +40309,9 @@
     {
      "label": "Appendix IV – Reviewed Financial Statements as of June 30, 2026",
      "url": "https://www.lpbs.com.vn/upload/files/0412/12_%20(EN)%20-%20LPS%20-%20Q2%202026%20Financial%20Statements.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"89b7c3-661cd6d1c4a3c\"",
+     "lm": "Fri, 04 Dec 2026 11:46:27 GMT",
+     "size": 9025475,
      "sha256": "d029d2cfc24a529009ced43395ca4287e22ae6ed1c6880ce89ab58c8334e01bb",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/d029d2cfc24a_12__EN_-_LPS_-_Q2_2026_Financial_Statements.pdf"
@@ -40317,9 +40319,9 @@
     {
      "label": "Phụ lục IV – Báo cáo tài chính tại ngày 30/09/2026",
      "url": "https://www.lpbs.com.vn/upload/files/0412/13_%20(VN)%20Ph%E1%BB%A5%20l%E1%BB%A5c%20IV%20-%20BCTC%20Qu%C3%BD%20III%202026.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"771886-661cd69669397\"",
+     "lm": "Fri, 04 Dec 2026 11:45:24 GMT",
+     "size": 7805062,
      "sha256": "567d2690611ce162c51385ba560f8346d3e2ec6bf8b6af05179d836cc624c879",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/567d2690611c_13__VN_Ph_l_c_IV_-_BCTC_Qu_III_2026.pdf"
@@ -40327,9 +40329,9 @@
     {
      "label": "Appendix IV – Financial Statements as of September 30, 2026",
      "url": "https://www.lpbs.com.vn/upload/files/0412/13_%20(EN)%20-%20LPS%20-%20Q3%202026%20Financial%20Statements.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"74c7be-661cd6d53b5d5\"",
+     "lm": "Fri, 04 Dec 2026 11:46:30 GMT",
+     "size": 7653310,
      "sha256": "1a5a097fa0b0f158c061c9f1334982a84cca49d938c1087b86815aa8ce75c514",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/1a5a097fa0b0_13__EN_-_LPS_-_Q3_2026_Financial_Statements.pdf"
@@ -40337,9 +40339,9 @@
     {
      "label": "Phụ lục V – Văn bản cam kết thực hiện nghĩa vụ của Tổ chức phát hành đối với nhà đầu tư về điều kiện phát hành, thanh toán, bảo đảm quyền và lợi ích hợp pháp của nhà đầu tư và các điều kiện khác.",
      "url": "https://www.lpbs.com.vn/upload/files/0412/14_%20(VN)%20Ph%E1%BB%A5%20l%E1%BB%A5c%20V%20-%20cam%20k%E1%BA%BFt%20th%E1%BB%B1c%20hi%E1%BB%87n%20ngh%C4%A9a%20v%E1%BB%A5%20%C4%91%E1%BB%91i%20v%E1%BB%9Bi%20N%C4%90T%20c%E1%BB%A7a%20TCPH.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"4851a-661cd697170db\"",
+     "lm": "Fri, 04 Dec 2026 11:45:25 GMT",
+     "size": 296218,
      "sha256": "2145f1372cdee20a144160d91edf2d145f707b4cba71b32aee2a3ebb9a8ceca9",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/2145f1372cde_14__VN_Ph_l_c_V_-_cam_k_t_th_c_hi_n_ngh_a_v_i_v_i_N_T_c_a_TCPH.pdf"
@@ -40347,9 +40349,9 @@
     {
      "label": "Appendix V – Written Commitment of the Issuer to Fulfill Its Obligations to Investors Regarding Issuance Conditions, Payments, Protection of Investors’ Lawful Rights and Interests, and Other Conditions.",
      "url": "https://www.lpbs.com.vn/upload/files/0412/14_%20(EN)%20Commitment%20on%20the%20performance%20of%20obligation.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"46694-661cd6d5e3559\"",
+     "lm": "Fri, 04 Dec 2026 11:46:31 GMT",
+     "size": 288404,
      "sha256": "49408909e5f797bfb1ee11c9a8fd31d862d273cf4dd287a6433098f5a3714759",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/49408909e5f7_14__EN_Commitment_on_the_performance_of_obligation.pdf"
@@ -40357,9 +40359,9 @@
     {
      "label": "Phụ lục VI – Hợp đồng đại diện người sở hữu trái phiếu.",
      "url": "https://www.lpbs.com.vn/upload/files/0412/15_%20(VN)%20Ph%E1%BB%A5%20l%E1%BB%A5c%20VI%20-%20HD02-%C4%90%E1%BA%A1i%20di%E1%BB%87n%20NSHTP.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"8e5f36-661cd69a1a8b1\"",
+     "lm": "Fri, 04 Dec 2026 11:45:28 GMT",
+     "size": 9330486,
      "sha256": "f82f2190112627bc12246754a371f78a73302322b199b45bd7fbd611e23fffa1",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/f82f21901126_15__VN_Ph_l_c_VI_-_HD02-_i_di_n_NSHTP.pdf"
@@ -40367,9 +40369,9 @@
     {
      "label": "Appendix VI – Bondholders’ Representative Agreement",
      "url": "https://www.lpbs.com.vn/upload/files/0412/15_%20(EN)%20HD02-%C4%90%E1%BA%A1i%20di%E1%BB%87n%20NSHTP-SHS.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"82b1f6-661cd6d95b092\"",
+     "lm": "Fri, 04 Dec 2026 11:46:34 GMT",
+     "size": 8565238,
      "sha256": "8d9f6480a28bf71127c5762e33d930ad0b65a9ba7ce9ba3c936bbb4e4822a98f",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/8d9f6480a28b_15__EN_HD02-_i_di_n_NSHTP-SHS.pdf"
@@ -40377,9 +40379,9 @@
     {
      "label": "Phụ lục VII – Báo cáo kết quả xếp hạng tín nhiệm",
      "url": "https://www.lpbs.com.vn/upload/files/0412/16_%20(VN)%20Ph%E1%BB%A5%20l%E1%BB%A5c%20VII%20-%20B%C3%A1o%20c%C3%A1o%20k%E1%BA%BFt%20qu%E1%BA%A3%20XHTN.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"1f67ce-661cd69b743fa\"",
+     "lm": "Fri, 04 Dec 2026 11:45:30 GMT",
+     "size": 2058190,
      "sha256": "7818888170f548df1d3e386a1a5691f97d225ca0c12061872b8020d2dcb608ad",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/7818888170f5_16__VN_Ph_l_c_VII_-_B_o_c_o_k_t_qu_XHTN.pdf"
@@ -40387,9 +40389,9 @@
     {
      "label": "Appendix VII – Credit Rating Report",
      "url": "https://www.lpbs.com.vn/upload/files/0412/16_%20(EN)%20Credit%20rating%20announcement_13_03_2026.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"1da0fe-661cd6da9e47b\"",
+     "lm": "Fri, 04 Dec 2026 11:46:36 GMT",
+     "size": 1941758,
      "sha256": "14a79fdc35d8a8fc405a66c5b4f905eb1a99067b44896a970e6349764996ef79",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/14a79fdc35d8_16__EN_Credit_rating_announcement_13_03_2026.pdf"
@@ -40397,7 +40399,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40424,9 +40426,9 @@
     {
      "label": "Tại đây/",
      "url": "https://www.lpbs.com.vn/upload/files/20261203%20-%20LPS%20-%20GCN%20781%20%C4%91%C4%83ng%20k%C3%BD%20ch%C3%A0o%20b%C3%A1n%20TPRCC_signed.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"237253-661bab950e91c\"",
+     "lm": "Thu, 03 Dec 2026 13:27:41 GMT",
+     "size": 2323027,
      "sha256": "4d895fd156e1698169d24591671ff1eb97866f13de8e11618ca887d58fec4b8f",
      "hashed_at": "2026-12-09T11:00+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/4d895fd156e1_20261203_-_LPS_-_GCN_781_ng_k_ch_o_b_n_TPRCC_signed.pdf"
@@ -40434,9 +40436,9 @@
     {
      "label": "Here",
      "url": "https://www.lpbs.com.vn/upload/files/20261203%20-%20LPS%20-%20GCN%20781%20%C4%91%C4%83ng%20k%C3%BD%20ch%C3%A0o%20b%C3%A1n%20TPRCC_signed.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"237253-661bab950e91c\"",
+     "lm": "Thu, 03 Dec 2026 13:27:41 GMT",
+     "size": 2323027,
      "sha256": "4d895fd156e1698169d24591671ff1eb97866f13de8e11618ca887d58fec4b8f",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/4d895fd156e1_20261203_-_LPS_-_GCN_781_ng_k_ch_o_b_n_TPRCC_signed.pdf"
@@ -40444,7 +40446,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40471,9 +40473,9 @@
     {
      "label": "Tại đây/Here",
      "url": "https://www.lpbs.com.vn/upload/files/20261201%20-%20LPS%20-%20Quyet%20dinh%20xu%20phat%20hanh%20chinh%20thue%20(SSC)_signed.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"de8d9-661cde2a45126\"",
+     "lm": "Fri, 04 Dec 2026 12:19:18 GMT",
+     "size": 911577,
      "sha256": "6ab7ae8003587579fa0e0a6fc8a4915aba46ed90f235645d238641a194a7623f",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/6ab7ae800358_20261201_-_LPS_-_Quyet_dinh_xu_phat_hanh_chinh_thue_SSC__signed.pdf"
@@ -40481,7 +40483,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40500,9 +40502,9 @@
     {
      "label": "Tại đây/Here",
      "url": "https://www.lpbs.com.vn/upload/files/20261123%20-%20LPS%20-%20NQ%20HDQT%20thong%20qua%20giao%20dich%20voi%20SCEX_signed(1).pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
+     "etag": "W/\"19a1a2-660fd2612f34c\"",
+     "lm": "Tue, 24 Nov 2026 03:17:22 GMT",
+     "size": 1679778,
      "sha256": "41d80430b03d9a4c57b5a711da670fb843d3073f95323604a5bb1d4eab0b6efc",
      "hashed_at": "2026-12-09T10:35+07:00",
      "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/41d80430b03d_20261123_-_LPS_-_NQ_HDQT_thong_qua_giao_dich_voi_SCEX_signed_1_.pdf"
@@ -40510,7 +40512,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40529,25 +40531,48 @@
     {
      "label": "Tại đây/Here",
      "url": "https://www.lpbs.com.vn/upload/files/20261210%20-%20LPS%20-%20NQ%20phuong%20an%20chao%20ban%20va%20niem%20yet%20chung%20quyen%20co%20bao%20dam%20dot%203%202026_signed.pdf",
-     "etag": "",
-     "lm": "",
-     "size": 147,
      "sha256": "7e2afc6ff5031298309a97c4d0e6d1d00e1ba069cf8b3c671e0d733044487200",
-     "hashed_at": "2026-12-10T17:30+07:00",
-     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/7e2afc6ff503_20261210_-_LPS_-_NQ_phuong_an_chao_ban_va_niem_yet_chung_quyen_co_bao_dam_dot_3_2026_signed.pdf"
+     "size": 5557628,
+     "etag": "W/\"54cd7c-66244dfff0508\"",
+     "lm": "Thu, 10 Dec 2026 10:16:55 GMT",
+     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/7e2afc6ff503_20261210_-_LPS_-_NQ_phuong_an_chao_ban_va_niem_yet_chung_quyen_co_bao_dam_dot_3_2026_signed.pdf",
+     "hashed_at": "2026-12-10T17:30+07:00"
     }
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-11T00:09+07:00",
+   "checked": "2026-12-11T05:10+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
     "files": "37024454cd13f748",
-    "date": ""
+    "date": "2026-12-10"
    },
-   "status": "active"
+   "status": "active",
+   "versions": [
+    {
+     "at": "2026-12-11T05:10+07:00",
+     "title": "Nghị quyết 132/2026/NQ-HĐQT về việc Phê duyệt phương án đăng ký chào bán và niêm yết chứng quyền có bảo đảm đợt 3, năm 2026.",
+     "date": "2026-12-10",
+     "body": "Ngày 09/12/2026, Hội đồng quản trị Công ty Cổ phần Chứng khoán LPS đã ban hành Nghị quyết số 132/2026/NQ-HĐQT về việc Phê duyệt phương án đăng ký chào bán và niêm yết chứng quyền có bảo đảm đợt 3, năm 2026.\n\nOn December 9, 2026, the Board of Directors of LPS Securities Joint Stock Company issued Resolution No. 132/2026/NQ-HĐQT on the Approval of the Registration Plan for the Offering and Listing of Covered Warrants – Third Issuance in 2026.\n\nChi tiết/Details: Tại đây/Here",
+     "files": [
+      {
+       "label": "Tại đây/Here",
+       "url": "https://www.lpbs.com.vn/upload/files/20261210%20-%20LPS%20-%20NQ%20phuong%20an%20chao%20ban%20va%20niem%20yet%20chung%20quyen%20co%20bao%20dam%20dot%203%202026_signed.pdf",
+       "sha256": "7e2afc6ff5031298309a97c4d0e6d1d00e1ba069cf8b3c671e0d733044487200"
+      }
+     ]
+    }
+   ],
+   "changes": [
+    {
+     "at": "2026-12-11T05:10+07:00",
+     "kind": "doi_ngay",
+     "label": "Ngày đăng thay đổi",
+     "detail": "Trước:  → nay: 2026-12-10"
+    }
+   ]
   }
  ],
  "hose": [
@@ -41490,6 +41515,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iV2hfQ1oyeVkzemxUVnRsSUtMb1JVQlI0dHYwVGg2YVlQd0VLbmtCTkNWd2tSV212bUltaVZ6bzFRTHhFeFhYT2tOVGZkejJVdjNUUS1uaWQ4VHEzcEdzQ2p4Q2ltNVgyRHRNLQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-97774562e430",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Phường Phù Liễn phối hợp với hợp Ngân hàng LPBank trao quà tri ân của Tập đoàn Vingroup tới các thương binh hạng 1/4",
+   "url": "https://www.vietnam.vn/de/phuong-phu-lien-phoi-hop-voi-hop-ngan-hang-lpbank-trao-qua-tri-an-cua-tap-doan-vingroup-toi-cac-thuong-binh-hang-1-4",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-07T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "(Haiphong.gov.vn) - Sáng 7/12, UBND phường Phù Liễn phối hợp với Ngân hàng LPBank tổ chức chương trình trao quà tri ân của Tập đoàn Vingroup tới các thương binh hạng 1/4 đang sinh sống trên địa bàn phường.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVE5DR2d1NEluR1pfc2hUNTV3b0xxa2lJWUNVWkNNWnAzMHJlQTlZRnJNM2VKRHBnd3FGVkJTa0dQQ05fSnoxY25HX0pxUzlQbVQwa29Ud1V3d3lfSlh4dkl5d3J5TDE2RG01bVRtTUZOeV8yOFJ0R1VQR01xTFFKUVMxYnlEZzBodGwyajRTSkY1NUcxZVBER0d0WDdRSmZFQkJlVF8za1NHVTZXLXIwTG9kdHQxaG9EQzZEdVRqYk1uUnhuaFl0MnpvSEVCaFhqZmkycVhLTllXdw?oc=5",
    "meta_tried": true
   },
   {
@@ -45059,22 +45100,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVjFWMW94ZnU1bXZwUVZzZnVLYzlxOVlYMVVnejFGQk5kTThzcFl5dFlCaVFOWVMwWUNWNEhuejdHNm9hU09RbTBOdVozYVBKQUQxb2c0T21Kb3ZUVE1fWDJaQkd6VHJCNndaZW1LVE9jY2ZJUHZSZ2J4bkxyZUlFVm9HaWRZcWViUGNNeWs1RUFDNGQtZC14TGhCS0FudEJt?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-932bd2a2fa1f",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Tổng hợp trước vòng 7 LPBank V.League 1 - 2026/27 - LPBank V.League 1 - 2026/27",
-   "url": "https://fptplay.vn/xem-video/tong-hop-truoc-vong-7-lpbank-vleague-1-202627-6aec5937cadbdcf46748df4f",
-   "source": "fptplay.vn",
-   "source_name": "FPT Play",
-   "published": "2026-11-05T19:41+07:00",
-   "date_precision": "minute",
-   "excerpt": "Olaha Mạnh Đức có cơ hội tỏa sáng trong trận derby giữa Công An Hà Nội và Công An TP Hồ Chí Minh trước khi lần đầu được triệu tập lên đội tuyển Việt Nam.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaUV1Vk9pb0htT0FFcFRmX254am9vUzJMQi1OOHJPd3FvcFdEWElCRUw5dUxuWDZxZUhtSkpoblM5Yjh3NmxicDA5Ti05Q0hJLVF5ZkJoQ25pRDd6QU1YZFZBQi1rZzZwN0ZDTkFYa3U1MG1abU5VQkNGUWwtemJMM2Y2blRMTTlySDBRWkZTUTBFa25aMG9kU1pSdktfNlJ2?oc=5",
    "meta_tried": true
   },
   {

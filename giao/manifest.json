@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T00:10+07:00",
+ "generated": "2026-12-11T05:12+07:00",
  "since": "2026-12-09",
  "documents": 1,
  "files": 3,
@@ -7,13 +7,13 @@
   [
    {
     "rel": "ban-tin-lps.html",
-    "size": 2858108,
+    "size": 2862748,
     "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/ban-tin-lps.html",
     "sha256": null
    },
    {
     "rel": "Công bố thông tin\\2026-12-10\\20261210 - LPS - NQ phuong an chao ban va niem yet chung quyen co bao dam dot 3 2026_signed.pdf",
-    "size": 147,
+    "size": 5557628,
     "url": "https://www.lpbs.com.vn/upload/files/20261210%20-%20LPS%20-%20NQ%20phuong%20an%20chao%20ban%20va%20niem%20yet%20chung%20quyen%20co%20bao%20dam%20dot%203%202026_signed.pdf",
     "sha256": "7e2afc6ff5031298309a97c4d0e6d1d00e1ba069cf8b3c671e0d733044487200"
    },
@@ -26,5 +26,5 @@
   ]
  ],
  "notes": [],
- "db_last_updated": "2026-12-11T00:10+07:00"
+ "db_last_updated": "2026-12-11T05:12+07:00"
 }
