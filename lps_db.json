@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-10T17:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-10T17:31+07:00",
+  "last_result": "1 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1859,7 +1859,10 @@
    "http://vietstock.vn/2026/12/dnse-lan-dau-duoc-vinh-danh-tai-cxp-most-trusted-brand-awards-2026-737-1522649.htm": "2026-12-10",
    "https://www.tinnhanhchungkhoan.vn/nganh-dien-don-chu-ky-tang-truong-moi-nang-luong-tai-tao-thanh-diem-sang-post402973.html": "2026-12-10",
    "https://www.tinnhanhchungkhoan.vn/thi-truong-bao-toan-sac-xanh-thanh-khoan-xuong-muc-thap-nhat-trong-nam-post402977.html": "2026-12-10",
-   "https://www.tinnhanhchungkhoan.vn/tcbs-ba-luat-bat-dong-san-moi-lam-phan-hoa-co-phieu-dia-oc-post402974.html": "2026-12-10"
+   "https://www.tinnhanhchungkhoan.vn/tcbs-ba-luat-bat-dong-san-moi-lam-phan-hoa-co-phieu-dia-oc-post402974.html": "2026-12-10",
+   "https://cafef.vn/viettel-gioi-thieu-8-san-pham-ten-lua-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-188261210171259915.chn": "2026-12-10",
+   "https://cafef.vn/nhnn-de-xuat-sua-doi-quy-dinh-ve-su-dung-ngoai-te-trong-hoat-dong-casino-188261210160753347.chn": "2026-12-10",
+   "https://www.tinnhanhchungkhoan.vn/khoi-ngoai-giam-manh-giao-dich-ban-rong-hon-30-ty-dong-trong-phien-1012-post402981.html": "2026-12-10"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39409,7 +39412,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39425,7 +39428,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 52
+   "miss404": 53
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39447,7 +39450,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39463,7 +39466,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 52
+   "miss404": 53
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39486,7 +39489,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39508,7 +39511,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 52
+   "miss404": 53
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39531,7 +39534,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39553,7 +39556,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 52
+   "miss404": 53
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39576,7 +39579,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39598,7 +39601,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 52
+   "miss404": 53
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39621,7 +39624,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39643,7 +39646,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 52
+   "miss404": 53
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39688,7 +39691,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39722,7 +39725,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 52
+   "miss404": 53
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39756,7 +39759,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39816,7 +39819,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 52
+   "miss404": 53
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39839,7 +39842,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39888,7 +39891,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 52
+   "miss404": 53
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39922,7 +39925,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39950,7 +39953,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 52
+   "miss404": 53
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39973,7 +39976,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39995,7 +39998,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 52
+   "miss404": 53
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40018,7 +40021,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40040,7 +40043,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 52
+   "miss404": 53
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40063,7 +40066,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40104,7 +40107,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40473,7 +40476,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40517,7 +40520,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40554,7 +40557,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40583,12 +40586,42 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T17:00+07:00",
+   "checked": "2026-12-10T17:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
     "files": "82473845447cf3ae",
     "date": "2026-11-23"
+   },
+   "status": "active"
+  },
+  {
+   "id": "cbtt-f1081c1633ba",
+   "title": "Nghị quyết 132/2026/NQ-HĐQT về việc Phê duyệt phương án đăng ký chào bán và niêm yết chứng quyền có bảo đảm đợt 3, năm 2026.",
+   "url": "https://www.lpbs.com.vn/nghi-quyet-132-2026-nq-hdqt-ve-viec-phe-duyet-phuong-an-dang-ky-chao-ban-va-niem-yet-chung-quyen-co-bao-dam-dot-3--nam-2026--post796",
+   "date": "2026-12-10",
+   "body": "Ngày 09/12/2026, Hội đồng quản trị Công ty Cổ phần Chứng khoán LPS đã ban hành Nghị quyết số 132/2026/NQ-HĐQT về việc Phê duyệt phương án đăng ký chào bán và niêm yết chứng quyền có bảo đảm đợt 3, năm 2026.\n\nOn December 9, 2026, the Board of Directors of LPS Securities Joint Stock Company issued Resolution No. 132/2026/NQ-HĐQT on the Approval of the Registration Plan for the Offering and Listing of Covered Warrants – Third Issuance in 2026.\n\nChi tiết/Details: Tại đây/Here",
+   "files": [
+    {
+     "label": "Tại đây/Here",
+     "url": "https://www.lpbs.com.vn/upload/files/20261210%20-%20LPS%20-%20NQ%20phuong%20an%20chao%20ban%20va%20niem%20yet%20chung%20quyen%20co%20bao%20dam%20dot%203%202026_signed.pdf",
+     "etag": "W/\"54cd7c-66244dfff0508\"",
+     "lm": "Thu, 10 Dec 2026 10:16:55 GMT",
+     "size": 5557628,
+     "sha256": "7e2afc6ff5031298309a97c4d0e6d1d00e1ba069cf8b3c671e0d733044487200",
+     "hashed_at": "2026-12-10T17:30+07:00",
+     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/7e2afc6ff503_20261210_-_LPS_-_NQ_phuong_an_chao_ban_va_niem_yet_chung_quyen_co_bao_dam_dot_3_2026_signed.pdf"
+    }
+   ],
+   "section": "cbtt",
+   "first_seen": "2026-12-10T17:30+07:00",
+   "date_guess": true,
+   "checked": "2026-12-10T17:30+07:00",
+   "fp": {
+    "title": "c9b1cd23cdcfabad",
+    "body": "e03980087cc46914",
+    "files": "37024454cd13f748",
+    "date": "2026-12-10"
    },
    "status": "active"
   }
@@ -41284,6 +41317,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMUNIeWJJcGRjc2pKSnY3bVVNSDAxM3RacEpMdEhzSVhMSlY2YU04RE1XaUxXVGRCZHY5ZkVEVXh2NUhvb0tiWUhocWNJX3otbGkzMVFnNmUzZWc4MVFDb05sQzF4dHhCcVRpMmNCRDFNNGtCU1dWa1dzU3hRdkt4VGpOaHQxRThKY3FCWEo1YUgzWEJXOUlpRzJkQnFfd1B3UnJGbWJuZG9tMkJCMVdnRUVobmc0ckx6ZWMwMmpkVWcya2VWX2NDeWFPWlJwRV9mLVlKVVVyZnJYN0k1?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-5ccafedac2dd",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank ha sido galardonado durante dos años consecutivos por su trayectoria hacia el desarrollo sostenible.",
+   "url": "https://www.vietnam.vn/es/lpbank-hai-nam-lien-tiep-duoc-vinh-danh-tren-hanh-trinh-phat-trien-ben-vung",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-09T16:48+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank sigue dejando su huella en su camino hacia el desarrollo sostenible al ser galardonado por segundo año consecutivo en la categoría de Liderazgo Verde de los Premios Asia Responsible Enterprise Awards (AREA), y también está incluido en el Top 10 de Bancos ESG Verdes de Vietnam 2026.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSzFJcTV5VWJnQ2dxdE12eVFKZmtvRTkwaFo4dHJUT2lWb0huRWhrUUk5VThWRDBQb3M2V3JXWU9kZXZ0b01zY0s0cE9kdUFPNUxyQ05td3ZBd1V5YkE3Nk83NmV6aHBWRHpoUGViU1hkVGp1UmNTVVAzWU1uWWRBVHdRY2ZYWWxUTUptejdPV3pwMG9ELVpZNU5zN2V4aU8xOTNF?oc=5",
    "meta_tried": true
   },
   {
@@ -45105,19 +45154,19 @@
    "excerpt_origin": "hose"
   },
   {
-   "id": "rel-117e8624094d",
-   "party": "LPB",
+   "id": "rel-2bc897ebfe58",
+   "party": "STB",
    "kind": "news",
-   "title": "Thắng LPBank Ninh Bình 3-0: Đội Công an TPHCM khẳng định sức mạnh",
-   "url": "https://thethao.congan.com.vn/tin-tuc/thang-lpbank-ninh-binh-3-0-doi-cong-an-tphcm-khang-dinh-suc-manh_199579.html",
-   "source": "thethao.congan.com.vn",
-   "source_name": "Báo Công an Thành Phố Hồ Chí Minh",
-   "published": "2026-11-05T10:01+07:00",
+   "title": "Sacombank chốt ngày ứng cử, đề cử nhân sự HĐQT nhiệm kỳ mới, dự kiến bầu 7 thành viên",
+   "url": "https://nhipsongkinhdoanh.vn/sacombank-chot-ngay-ung-cu--de-cu-nhan-su-hdqt-nhiem-ky-moi--du-kien-bau-7-thanh-vien-35971.htm",
+   "source": "nhipsongkinhdoanh.vn",
+   "source_name": "Nhịp sống kinh doanh",
+   "published": "2026-12-10T17:25+07:00",
    "date_precision": "minute",
-   "excerpt": "(CATP) Sau vòng đấu thứ 12, giải bóng chuyền nam vô địch quốc gia (VĐQG) năm 2026, đã chính thức xác định được 4 đội vào tranh bán kết, gồm: Biên...",
+   "excerpt": "Sacombank dự kiến bầu 7 thành viên HĐQT, trong đó có tối thiểu 2 thành",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazhSMC1EUmota2U4QzBENHJvVFp6Rnhna3pPQjRwb3JGeFFuSEJCSmxIRkR6QTVmM1NscnZEQ3FXUHZ1aVM4MTFfeHd2alF1N2UxeThRRVIyaEMwR2FPd0lsSG5Ic19QX2JmTldzOW9PeTlZeEZ4enBPYlNfdFNSM1NGSWI4eXl0enRERU5ROC1Lc2hIZkF6eDJyS2lZcGMyNE9lczBZNmptTll6VnZKY0MzU0Y?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWUF3SmVxYXU5Y3RUMjB6a2pybVBFNE1Fa28wWkFINEJtN0w0alBzSU9sclQydW1JREhLZ3dFSE9vZkV6SkVzYTJXelAxNDlicXV3TWdYcXZNcEFNZUE1OTBrTHJsUkNKVHltSlBYaWpYMjJDelBEZVlkWVJkNVlIT2ZJQ0E4RjBIT09lT2JtRml5cGxNVkZGLWNFUDdVLWNKNm1uM3F1VkpVdXhveS1zLW1JSkFCT3hqRXlpRWU4RzdGQQ?oc=5",
    "meta_tried": true
   },
   {
@@ -49042,22 +49091,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR3g3bWJmWGRSXzlKYnhaaldpakNFdU1MMTBYRHQ2LThrVVJyYXotNUhyWEw2NjRvanRqRFBhVHZEeFFIUk90WlppbnFHZklnLW5qNGQ3eXJBd1lxaDZPdTZvZHR5UllXZHZ2ei1BaVFjN1NTX21WS0pyMmhxdVhTOS1OUHRma285ZkFSNVBCSjlldlpBZUdNcWt0bDRoNWtVLU9OVWRTQjFmVmJ5a3F1dkJ1b1E1UGM4ZU51N2ZZWG9JVGM0bVNRNlVJUTNoYmV6OHk2ZWZOTk9Dd0NZNWlWWFhB?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-1dd077a6c0fb",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK bổ nhiệm Quyền Tổng Giám đốc, thúc đẩy tái cơ cấu ngân hàng",
-   "url": "https://nongthonviet.vn/sacombank-bo-nhiem-quyen-tong-giam-doc-thuc-day-tai-co-cau-ngan-hang-46557.html",
-   "source": "nongthonviet.vn",
-   "source_name": "Tạp chí Nông Thôn Việt",
-   "published": "2026-11-02T20:14+07:00",
-   "date_precision": "minute",
-   "excerpt": "Bà Nguyễn Thị Kiều Anh được giao phụ trách điều hành SACOMBANK từ ngày 2/11/2026, thay ông Loic Faussier – người chuyển sang giữ vai trò Cố vấn cấp cao Hội đồng Quản trị.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUjJtbXZyY3RsbWExWGNyd2xYcDhXZkM2ZTdEUlgzMVlsR3Q3bWRfWW5NQUI1TFdFOXBPclRiVEExS0ZkR2ZUXzQyV0FOS0VhY21ZbTQxSFVDS2ZrS1hqRFI2SGxZQXdWNWtDUG9TcjFzeC10SGM3UkZrUkhoeWRDNk1XQTdqTklLRXJEWnlSZXk1RTN5V3ZfTjZTdVBzUUprSzlWRnZn?oc=5",
    "meta_tried": true
   },
   {
