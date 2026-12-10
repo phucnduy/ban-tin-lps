@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-10T14:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-10T15:02+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1829,7 +1829,12 @@
    "https://cafef.vn/pnj-tang-mien-phi-kim-cuong-trang-suc-188261210141016609.chn": "2026-12-10",
    "https://cafef.vn/bat-ngo-mot-co-phieu-tim-lim-sau-14-phien-giam-san-lien-tiep-188261210140216943.chn": "2026-12-10",
    "https://cafef.vn/vinenergo-xuan-thien-xuan-cau-holdings-cung-day-manh-dau-tu-vao-mot-linh-vuc-giau-tiem-nang-188261210140029644.chn": "2026-12-10",
-   "https://cafef.vn/vingroup-dung-cua-the-gioi-dai-gan-22-km-hai-thap-nga-vao-nhau-tao-hinh-vom-rong-21-m-ton-hon-2300-ty-dong-dua-mot-hon-dao-vao-trung-tam-thanh-pho-chi-trong-5-phut-188261210141048069.chn": "2026-12-10"
+   "https://cafef.vn/vingroup-dung-cua-the-gioi-dai-gan-22-km-hai-thap-nga-vao-nhau-tao-hinh-vom-rong-21-m-ton-hon-2300-ty-dong-dua-mot-hon-dao-vao-trung-tam-thanh-pho-chi-trong-5-phut-188261210141048069.chn": "2026-12-10",
+   "https://cafef.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tham-quan-gian-hang-cong-nghiep-quoc-phong-cua-viettel-188261210145520601.chn": "2026-12-10",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1012-bien-do-ngay-cang-thu-hep-vn-index-3-lan-kiem-chung-nguong-1664-diem-1636-1522560.htm": "2026-12-10",
+   "http://vietstock.vn/2026/12/vietjet-cong-bo-duong-bay-moi-den-chau-au-ket-noi-ha-noi-almaty-berlin-737-1522616.htm": "2026-12-10",
+   "https://vneconomy.vn/dnse-lan-dau-duoc-vinh-danh-tai-giai-thuong-quoc-te-ve-trai-nghiem-khach-hang-cxp-2026.htm": "2026-12-10",
+   "https://www.tinnhanhchungkhoan.vn/dai-bieu-quoc-hoi-phan-duc-hieu-so-giao-dich-dung-cho-phap-ly-moi-nang-chuan-phan-hang-co-phieu-post402931.html": "2026-12-10"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -11875,6 +11880,20 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "gn-98e6e44e0396",
+   "title": "Chứng quyền SHB/LPBS/Call/EU/Cash/6M/20 HOSE: CSHB2619",
+   "url": "https://finance.vietstock.vn/derivatives/CSHB2619/cw-tin-tuc.htm?languageid=1",
+   "source": "finance.vietstock.vn",
+   "source_name": "VietstockFinance",
+   "published": "2026-12-10T11:22+07:00",
+   "date_precision": "minute",
+   "excerpt": "Tin tức và dữ liệu chứng quyền, {Name} CSHB2619: Thống kê giao dịch, tin tức, phân tích kỹ thuật, định giá BlackScholes",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHBOUF9mczJWbXZVZ3F5NG1DbmJXUmlSMC1jOC1fM2VRbDhJMHgzY0t0OXF3RmdiQWRHYWR0MnJ6X3R4bVJUMVNIRDRDR1JkUkotWDRud2U5SjZTS09GNE5ENGR4WkF5UVp2QnVXaUEwU0k2S1RKemphNEE0cnZhdkZOQQ?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
@@ -39365,7 +39384,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39381,7 +39400,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 47
+   "miss404": 48
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39403,7 +39422,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39419,7 +39438,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 47
+   "miss404": 48
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39442,7 +39461,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39464,7 +39483,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 47
+   "miss404": 48
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39487,7 +39506,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39509,7 +39528,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 47
+   "miss404": 48
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39532,7 +39551,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39554,7 +39573,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 47
+   "miss404": 48
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39577,7 +39596,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39599,7 +39618,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 47
+   "miss404": 48
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39644,7 +39663,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39678,7 +39697,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 47
+   "miss404": 48
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39712,7 +39731,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39772,7 +39791,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 47
+   "miss404": 48
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39795,7 +39814,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39844,7 +39863,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 47
+   "miss404": 48
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39878,7 +39897,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39906,7 +39925,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 47
+   "miss404": 48
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39929,7 +39948,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39951,7 +39970,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 47
+   "miss404": 48
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -39974,7 +39993,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39996,7 +40015,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 47
+   "miss404": 48
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40019,7 +40038,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40060,7 +40079,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40429,7 +40448,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40473,7 +40492,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40510,7 +40529,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40539,7 +40558,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T14:30+07:00",
+   "checked": "2026-12-10T15:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -41114,6 +41133,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-961da9f2308f",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank lập \"cú đúp\" tại HR Asia 2026: Khi chiến lược phát triển con người trở thành lợi thế cạnh tranh",
+   "url": "https://thethao247.vn/485-lpbank-lap-cu-dup-tai-hr-asia-2026-khi-chien-luoc-phat-trien-con-nguoi-tro-thanh-loi-the-canh-tranh-c123-d450431.html",
+   "source": "thethao247.vn",
+   "source_name": "Thể Thao 247",
+   "published": "2026-12-10T14:34+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng TMCP Lộc Phát Việt Nam (LPBank) vừa được HR Asia Awards 2026 vinh danh ở hai hạng mục danh giá gồm “Nơi làm việc tốt nhất châu Á 2026” và “Doanh nghiệp Dẫn đầu công nghệ 2026”. Cú đúp giải thưởng ghi nhận những nỗ lực nổi bật của LPBank trong xây dựng văn hóa doanh nghiệp, phát triển nguồn nhân lực và thúc đẩy chuyển đổi số toàn diện.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNl9TQ2xDZ3RvZjUyWEVmbnQxeTZUU3gyaV9HLUpMYUJnbVE4T0ZZdHRVQnJmWWZxa2JWT3JmQ3FsdGhyY2JXNFhMYXFxbXpkaGtzaVppNFRSQkhwcUN1Vms1UlNucGc0X1k2cGV6TXRoT3V6T0daall2Ym1rUFpYWW81aFRqZkhXMEVzRmhwcTM0RXZzMlpqbmFudHg2eFo5bWRXZ3hJdS1nelFlNU9vRFFVSl9BQV82R2dKdE9lSG1yMjhSaVpKNFZJNUQ2VUVqV0YwajI0ckpUMVU?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-7ff92e614166",
    "party": "LPB",
@@ -45061,19 +45096,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-dba8048c21a6",
-   "party": "LPB",
+   "id": "rel-69af8a8de90a",
+   "party": "STB",
    "kind": "news",
-   "title": "Vietnam Post và LPBank: Đồng bộ giải pháp, quyết tâm tăng trưởng 600 tỷ đồng trong 60 ngày cuối năm",
-   "url": "https://vietnampost.vn/vi/hoat-dong-nganh/vietnam-post-va-lpbank-dong-bo-giai-phap-quyet-tam-tang-truong-600-ty-dong-trong-60-ngay-cuoi-nam",
-   "source": "vietnampost.vn",
-   "source_name": "Vietnam Post",
-   "published": "2026-11-04T17:04+07:00",
+   "title": "SACOMBANK chốt thời hạn đề cử nhân sự HĐQT và Ban kiểm soát nhiệm kỳ mới",
+   "url": "https://nhaquanly.vn/sacombank-chot-thoi-han-de-cu-nhan-su-hdqt-va-ban-kiem-soat-nhiem-ky-moi-a20171.html",
+   "source": "nhaquanly.vn",
+   "source_name": "nhaquanly.vn",
+   "published": "2026-12-10T14:51+07:00",
    "date_precision": "minute",
-   "excerpt": "Ngày 03/11/2026, tại TP. Hồ Chí Minh, Ngân hàng TMCP Lộc Phát Việt Nam (LPBank) và Tổng công ty Bưu điện Việt Nam (Vietnam Post) tổ chức Hội thảo “Giải pháp tăng trưởng 600 tỷ huy động trong 60 ngày cuối năm 2026”. Chương trình tập trung đánh giá kết quả kinh doanh, chia sẻ kinh nghiệm và thảo luận các giải pháp thúc đẩy tăng trưởng dịch vụ Tiết kiệm Bưu điện trên địa bàn TP. Hồ Chí Minh trong giai đoạn nước rút cuối năm.",
+   "excerpt": "Ngày 10/12/2026, Hội đồng quản trị (HĐQT) SACOMBANK ban hành Nghị quyết số 0211.2026.NQ.BOD, thông qua một số nội dung chuẩn bị cho Đại hội đồng cổ đông thường niên năm 2027, trọng tâm là công tác nhân sự HĐQT, Ban kiểm soát (BKS) nhiệm kỳ 2027–2031. Trên nền tảng những kết quả tích cực và dấu ấn quản trị của nhiệm kỳ 2022–2026, việc chuẩn bị nhân sự nhiệm kỳ mới hướng đến kế thừa, phát huy các thành quả đã đạt được, nâng cao hiệu quả quản trị.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObGJTOHRhVUtjbGFRWEN5dmswRkNJN2JUc2ZkczM0RmNGNzZZOEdGU3ZJZkY5VmFGRUJZT050YjFiV0l5SmhlcXNmd01iNVNjVXZDWjVOTjZqYjc3TFVUM3VpVVBSWGZZY2dyZzdDYW9rYUxUWU1uSFd6LUpCUmxYWENKUVc0V2JQQ0ZYbktFYkJQRU83Z05YRW1SSEU3WDByaVBvZjk0SElTS3VnZkNnTFJWV0Noc01fTTNZQlFfV1U2UU5mSEpNcm5jMXFiR3RUb0s0b2pB?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRU1ZMFhFM19JeHNpSVlBclBiMkI3bkRyRFZtVFI3dmFsNTUwdXVxWEZPb0xUNEJPWkdNUUliUVR5OFFuTjVkUk9SN3JqUWVzVlNraWplMlY0LVdsVnZLT0hzZUFaUnREblA0b3M3cUkyN1NmVzNhRmtXa3hvUVAxcnR2VjNkU3N4VHRDWXd5aWVFVjNCM3c5TzVjTmdjYWc3aDJtVGtwM0Y?oc=5",
    "meta_tried": true
   },
   {
@@ -45411,6 +45446,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObks5SDhNSTFUMjNkSno5Qlk5cWM5YmNtcV9pMkJoWTZocFNzb09hQkdhbUJqMVBiUDgtckthR0NPSGNKeTlNWGdrcmF5UFJRdld1SkVIbXFxRUlaV3NYekI5OVU3WE1hdjQ3dTRHZ0laMFRialMzNUMzTGtmS1QwVkFWLUFzdnB4Mjc0U0hyTVlsSmFydVJmY2s4a3IyejIwUDlXeDJObw?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-a26980fbf39d",
+   "party": "STB",
+   "kind": "news",
+   "title": "Lãi suất ngân hàng hôm nay 5/12 Vietcombank, Agribank, BIDV, VietinBank và Sacombank cao nhất bao nhiêu?",
+   "url": "https://vietnambiz.vn/lai-suat-ngan-hang-hom-nay-512-vietcombank-agribank-bidv-vietinbank-va-sacombank-cao-nhat-bao-nhieu-202612584717804.htm",
+   "source": "vietnambiz.vn",
+   "source_name": "VietnamBiz",
+   "published": "2026-12-05T08:47+07:00",
+   "date_precision": "minute",
+   "excerpt": "Lãi suất ngân hàng hôm nay 5/12 đồng loạt đi ngang tại các nhà băng được khảo sát, khép lại tuần giao dịch với mặt bằng huy động ổn định. Nhóm Big4 tiếp tục niêm yết lãi suất tại quầy cao nhất 5,5%/năm, trong khi VPBank giữ mức 7,1%/năm trên kênh trực tuyến và HDBank duy trì lãi suất đặc biệt lên tới 7,2%/năm.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONUtUT2FyVEVycE1mNlZpQ3hpZXE3Yld1Q3NOV096S1RmbDRNZGFVMVRoVm5lVjlTSG0xcGFZcWRycm40Vk9vQnFxSmJPT2NIMExLblpza1hQODV6TXpCaVlucWlZdmkzbmlpTVVHV2RvYWFlbDI5M1NhY1R1c1VIWmRjcDU5T0lKOHJoVHI4R0NUMm81NXFhTFFvbHoxcnhHa3B3eXZqN2JlT3d6a1dzcWN5WDZYenpGSExQZ2VGTzYzeUVFeWNzSVd1QWZVR3V6SmJaSk5VWHA?oc=5",
    "meta_tried": true
   },
   {
@@ -48981,38 +49032,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeW5ZOUxTZ3JUTG56UGZQbDBNYk1LcUdEQXRHQ0s4djlFUU8wbUFrSHA3MGFiempuaFA0RUt4VndGb1BIZmRaaFNSVHlCSF84YXdzU0pLd01pZDY1YkdZSzQtNmdIWUFxUnR6ek01MFJtTVViVEl1azN4bHJGMWVfeHZEdm9RYkd3bzJBWE01MS0xVWtEYlE?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-8d06d0d47a78",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank thay quyền tổng giám đốc, bà Nguyễn Thị Kiều Anh tiếp quản điều hành",
-   "url": "https://mekongasean.vn/sacombank-thay-quyen-tong-giam-doc-ba-nguyen-thi-kieu-anh-tiep-quan-dieu-hanh-61374.html",
-   "source": "mekongasean.vn",
-   "source_name": "Mekong ASEAN",
-   "published": "2026-11-02T17:18+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sacombank bổ nhiệm bà Nguyễn Thị Kiều Anh làm quyền tổng giám đốc, trong khi ông Loic Faussier chuyển sang vai trò cố vấn sau gần 4 tháng giữ chức tổng giám đốc.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ00yMkVrRVNmS3gzLUhoNHk4eHlaWmtUZ3Bfemo2UFRRVTgtYVZ3TGQxa3FzS1MtYXNrS3c0cVN0T1RWek52Zml3OG1QM3FJY3drN29IbEQ1UTlIM2ZUdnM4cnkwUnpxYWNzX3NKNkFtSlFLOUZjcTczZWhfd1p0Xy1MVUpEOWtBQVRTOUU4bWE3Nm5VQmNsdFVPQ3VnbWRTVVJxTGl6ZHpRYzYxWUtEeQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-5fc0b2d6a0d9",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK tung gói tín dụng 10.000 tỷ đồng, lãi suất 7,9%/năm",
-   "url": "https://bnews.vn/sacombank-tung-goi-tin-dung-10-000-ty-dong-lai-suat-7-9-nam/442815.html",
-   "source": "bnews.vn",
-   "source_name": "Bnews.vn",
-   "published": "2026-11-02T17:10+07:00",
-   "date_precision": "minute",
-   "excerpt": "Mức lãi suất 7,9%/năm được áp dụng từ ngày 2/11 đến 31/12/2026.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGJvTU9HSmQzS253cGJBZGZLeUhpMm9tYlZfVnJvN1Y4Mll1eDdFTXpIUEJuczZDRDd5WFhPVkpiZEJtaGdacWlvRUNGc1MzWVdtZnBfNXktLWs3dEpBLWJQOUZORnoyUE82dnMzTnMtc2ZiS3VmMVNVd1BQYUQ3RlR1YlYtcnBCVDdxempjTU4xQQ?oc=5",
    "meta_tried": true
   },
   {
