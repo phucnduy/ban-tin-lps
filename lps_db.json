@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-10T11:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-10T12:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1804,7 +1804,9 @@
    "https://cafef.vn/hon-370000-ty-dong-tien-mat-luu-thong-trong-nen-kinh-te-viet-nam-da-di-dau-188261210080109332.chn": "2026-12-10",
    "http://vietstock.vn/2026/12/ttl-lien-tiep-bien-dong-co-dong-cong-ty-me-cung-muon-thoai-bot-von-739-1522418.htm": "2026-12-10",
    "https://cafef.vn/sang-nay-tau-container-dai-hon-ba-san-bong-da-den-hai-phong-suc-cho-hon-13000-teu-ket-noi-viet-nam-voi-bo-tay-nuoc-my-188261210102806162.chn": "2026-12-10",
-   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-sang-1012-hsl-duoc-cuu-klb-bi-chot-loi-post402952.html": "2026-12-10"
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-sang-1012-hsl-duoc-cuu-klb-bi-chot-loi-post402952.html": "2026-12-10",
+   "https://cafef.vn/bau-duc-tinh-trong-them-5000-ha-ca-phe-nam-2027-sau-khi-don-tin-vui-188261210112654955.chn": "2026-12-10",
+   "https://cafef.vn/fed-tang-lai-suat-viet-nam-chiu-tac-dong-gi-188261210111755723.chn": "2026-12-10"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39340,7 +39342,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39356,7 +39358,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 41
+   "miss404": 42
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39378,7 +39380,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39394,7 +39396,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 41
+   "miss404": 42
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39417,7 +39419,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39439,7 +39441,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 41
+   "miss404": 42
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39462,7 +39464,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39484,7 +39486,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 41
+   "miss404": 42
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39507,7 +39509,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39529,7 +39531,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 41
+   "miss404": 42
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39552,7 +39554,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39574,7 +39576,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 41
+   "miss404": 42
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39619,7 +39621,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39653,7 +39655,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 41
+   "miss404": 42
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39687,7 +39689,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39747,7 +39749,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 41
+   "miss404": 42
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39770,7 +39772,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39819,7 +39821,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 41
+   "miss404": 42
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39853,7 +39855,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39881,7 +39883,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 41
+   "miss404": 42
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39904,7 +39906,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39926,7 +39928,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 41
+   "miss404": 42
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -39949,7 +39951,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39971,7 +39973,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 41
+   "miss404": 42
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -39994,7 +39996,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40035,7 +40037,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40404,7 +40406,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40448,7 +40450,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40485,7 +40487,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40514,7 +40516,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T11:30+07:00",
+   "checked": "2026-12-10T12:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -41090,6 +41092,38 @@
  ],
  "related": [
   {
+   "id": "rel-7ffca17a43df",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Học viện LPBank HAGL tuyển sinh tìm kiếm tài năng trẻ",
+   "url": "https://www.vietnam.vn/hoc-vien-lpbank-hagl-tuyen-sinh-tim-kiem-tai-nang-tre",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-10T11:42+07:00",
+   "date_precision": "minute",
+   "excerpt": "(GLO)- Học viện LPBank Hoàng Anh Gia Lai (HAGL) cho biết sẽ tổ chức Festival “Chiến binh tương lai HAGL 2027” nhằm tuyển sinh tìm kiếm tài năng trẻ cho đội bóng phố núi.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeDMwMzM1SW5GX0xleXJnTmthdTI2anJteWs4SUpaNW1FOEJOd1JnTExjVFBJY2JvU0xvalRvSThveTRjNzhsOXVIbDFvR3RLaGo3elNzNWZJT3pyS1VfZ05YT1pLelpDMjFWRU5oQXZuaFFkSlpfQi1reEJjclZaTW5R?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-73bcb15e8036",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank HAGL Academy is recruiting and searching for young talents.",
+   "url": "https://www.vietnam.vn/en/hoc-vien-lpbank-hagl-tuyen-sinh-tim-kiem-tai-nang-tre",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-10T11:42+07:00",
+   "date_precision": "minute",
+   "excerpt": "(GLO) - LPBank Hoang Anh Gia Lai (HAGL) Academy announced that it will organize the \"HAGL Future Warriors 2027\" Festival to recruit and discover young talents for the team from the mountainous region.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ3dzYm5GRjljTENSMXRhSExpWjRlX2k3ZGRSVGw1bzFZYmZUUlk3akdndzRrXzBZeGtwVk04b0FHd3d2VE90ZjlQdnduYzhvb1ROR3N5NHlGYkxIX3RsRS1qT01WZHlhZGJVUkJBdWtJa0JQUlJyeHdJRzVsMlVvUXladVZyQQ?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-b074201a8f3e",
    "party": "LPB",
    "kind": "news",
@@ -41168,6 +41202,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQnVMclNlY2d1NmdQd053TzVDUWt5bmpLMy03WjM3XzdGZHlzcjVoSVg2eVhha2ZnbDhUQkxZQmhkZmhYX3Bqa3RreFFWeDBnUXRwX2JOUmlLY3FFVl8xN0FUVkdiNmV5MDhBaXVQOWMtOW1OZzRpbm1CdFVnLTRULTBB?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-53cf691c8e4b",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Kantor Cabang LPBank Muong La Dibuka",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGcyVGJGZmdUaDZwN21UYS1sLUJNTnBTRW1YNFhiZXZJY20xUnE2eUdnVzlacXpOUFdIa0s5TzlHRFRvZ0xTWjVjWmdpNUdWdDIxYU80R19sVWs1UjdoSzJMOUpveTkyVy03bERBblNsTERnZ0pvNm4zMDZWN2d0UDR3?oc=5",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-09T13:41+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-7abe475ba055",
@@ -45003,54 +45052,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-dd4e34bb47be",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank đạt lợi nhuận trước thuế hơn 10.400 tỷ đồng trong 9 tháng đầu năm",
-   "url": "https://tin.skydoor.net/news/nhanh-viet-nam-lpbank-ghi-nhan-lntt-10-421-ty-8387132",
-   "source": "tin.skydoor.net",
-   "source_name": "tin.skydoor.net",
-   "published": "2026-11-04T11:23+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank ghi nhận lợi nhuận trước thuế 10.421 tỷ đồng trong 9 tháng đầu năm 2026, hoàn thành 70% kế hoạch cả năm.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWGhlR3k5YXBLRXBPMTI5RGQ2Wk8zQ2pxT1VvUHVpRmFKRjMxRWR5UENVbDZXTzFaeDdKbV9xckpmYjl2VjVOVW0xekVEV1AtVTJFRjhDaDFaSmw1NHN4SWE2QnFlblktMGllWjRUZjBRZ09FLWo3VnpJWnpZSjdlc1hjcWdFdnQzUUE?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-243dbff94708",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Tổng hợp sau vòng 6 LPBank V.League 1 - 2026/27 - LPBank V.League 1 - 2026/27",
-   "url": "https://fptplay.vn/xem-video/tong-hop-sau-vong-6-lpbank-vleague-1-202627-6ae85158f4a2373e21af197f",
-   "source": "fptplay.vn",
-   "source_name": "FPT Play",
-   "published": "2026-11-02T20:52+07:00",
-   "date_precision": "minute",
-   "excerpt": "Thép Xanh Nam Định chiếm ngôi đầu bảng, những chiến thắng kịch tính ở phút bù giờ và cuộc chia tay của Thể Công-Viettel với HLV Velizar Popov là những điểm nhấn đáng chú ý của vòng 6 LPBank V.League 1 - 2026/27.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeG5saHN3MUJwa2xaXzNiZjNONWRMUHJxRC04T29GWVYyMjEwZ0VlUUZGeWhLbXhUNk5vNUNfbkxiZElCM3llMDNnTGhuSTRVRGJna2luaVdqS1pZcnVlaHhqcHd5Xzk2bXltWmE1enVYZnlIeEliOFJ0TENTM3YtclVQeVV4OU1ZSVVNMW5lS09QcHRScVc4dGZiVUlqZw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-7800a367179f",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Có vợ chồng tỷ phú Phạm Nhật Vượng là cổ đông, nhân viên LPBank đi làm một năm là dư tiền mua xe Vinfast",
-   "url": "https://doanhnhantrevietnam.vn/co-vo-chong-ty-phu-pham-nhat-vuong-la-co-dong-nhan-vien-lpbank-di-lam-mot-nam-la-du-tien-mua-xe-vinfast-d29478.html",
-   "source": "doanhnhantrevietnam.vn",
-   "source_name": "Doanh Nhân Trẻ",
-   "published": "2026-11-02T15:30+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng TMCP Lộc Phát Việt Nam (LPBank, mã chứng khoán: LPB) vừa công bố báo cáo tài chính quý III/2026 với lợi nhuận trước thuế đạt 4.448 tỷ đồng, tăng 29% so với cùng kỳ năm trước. Khấu trừ thuế thu nhập doanh nghiệp, lợi nhuận sau thuế của ngân hàng đạt 3.562 tỷ đồng, tăng tương ứng 29%.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQW1hZWpYX1dXSzhINkZQelhob1ZSeHpmc2VzemZWS1pVb1BnbFpLWnNscmxvSWIzM3FwX1JCOWV3a05QTWJ3OFBocVFESEdIUmVCdi1PMXg5MmFxTzVlbmZROFRiSjVuOEpfYldxYW1WekpNUDJQNjhXbGFEX1ZEellqOG15eVJrWUh3b2NYNjc5QUpXV083X3NTRmJtZ1BSVG9odEVrRndheDFUNjIzUGRfeFlZX181c20tU1NkVk1nZTdOeVYtWHRGOS1fNFFDLTdhRlZHLUR6bFExOHdz?oc=5",
-   "meta_tried": true
-  },
-  {
    "id": "rel-9770ef12d234",
    "party": "STB",
    "kind": "news",
@@ -46335,6 +46336,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSDRGSndDWS1IaFhVRXpvZml1ajJkWE5UUmgxbFJXMl9wQWRoSkM0d1N3U0h0TUxzdjNPbTBRQXRVUkdLdEZJTGFlMWVhSnZLMnpHWFlGY1hGS3E2WHRrMXMzMDh5UENEUVBaM1U0RDlqN2lvZkRHQ2ZGUmZhNzZTbXRXQ3RSSnRfNDZBM0tuYWc2LTR0cWF2NUlIVkVQWU02MEdCYmRzSzllakNjZlNfOWZEd3NYazFVcVRScy1rbnFlVURQQ3Rpay1pVzB3NlR6c0Q0aXVoa0hRc0ZBM2pmMmZld1RCY0tZSmVLWjY2LU5ZUnBOTkF6YnQ1QQ?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-022fffc3c34e",
+   "party": "STB",
+   "kind": "news",
+   "title": "Từ SCB, LPBank đến SACOMBANK: Những cuộc dịch chuyển trên ghế nóng ngân hàng",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbFZxeE02eEtlSGltbjgzYUVFQm13SXJLMVBBU291Uk92b1B5NDd5c2RHZVQyQ3A2aWxBT1dzdXpiUVU2aU1hLXh6cHp5SFltb3o5TjdpbGhQNFhGcVVPVVdpNVNMU29FRVlqQjUyeDBvaXdmOFJtdlE5NGpRU2d0T3FfUTREaEJjdEdzbkF1SWY1QmhhaHpKWHlrdm5lSk5Vb0NWajNIZ2NiVnBvNUNV?oc=5",
+   "source": "nguoiquansat.vn",
+   "source_name": "nguoiquansat.vn",
+   "published": "2026-11-25T14:30+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-767bdc56007d",
@@ -48987,22 +49003,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGJvTU9HSmQzS253cGJBZGZLeUhpMm9tYlZfVnJvN1Y4Mll1eDdFTXpIUEJuczZDRDd5WFhPVkpiZEJtaGdacWlvRUNGc1MzWVdtZnBfNXktLWs3dEpBLWJQOUZORnoyUE82dnMzTnMtc2ZiS3VmMVNVd1BQYUQ3RlR1YlYtcnBCVDdxempjTU4xQQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-27ac4bce1711",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK tung gói vay 10.000 tỷ đồng, lãi suất chỉ 7,9%/năm",
-   "url": "https://thuonghieucongluan.com.vn/sacombank-tung-goi-vay-10-000-ty-dong-lai-suat-chi-7-9-nam-a340397.html",
-   "source": "thuonghieucongluan.com.vn",
-   "source_name": "Thuonghieucongluan.com.vn",
-   "published": "2026-11-02T17:03+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sau gói tín dụng gần 100.000 tỷ đồng triển khai từ tháng 8/2026 với mức giảm lãi suất 1,5-2 điểm phần trăm, SACOMBANK tiếp tục đẩy mạnh chính sách hỗ trợ doanh nghiệp, hướng tới giảm chi phí vốn, thúc đẩy sản xuất, xuất nhập khẩu và đóng góp vào mục",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW9OMVppTm9zNXluSHM0REw1Q1R4a2RYMHBteE5IMWNicGZnOEFycHdITG9SM3ZtTWdSb1BRSlBQamJKLWpFTm9ZcHhOWkVSMlNjNTR3WjhFYUFCWUYwRFBhVHlLcG85NW1CVWc2Ql8wV3lWQjAtd0VNaHVtWHdxUzBBMlJJaEdjVUlVNi1wQjRxdU9SY3dxVFZ5TnQ0NXhVUnlIcUdNOTk?oc=5",
    "meta_tried": true
   },
   {
