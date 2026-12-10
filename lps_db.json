@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-10T16:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-10T16:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 37 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1843,7 +1843,18 @@
    "https://cafef.vn/mot-co-phieu-hot-duoc-khoi-ngoai-nguoc-chieu-gom-hang-phien-10-12-188261210153404802.chn": "2026-12-10",
    "https://cafef.vn/bien-dong-co-dong-eximbank-moi-nhat-dai-gia-cang-bien-hai-phong-bat-ngo-giam-so-huu-188261210153215584.chn": "2026-12-10",
    "https://cafef.vn/sacombank-chot-ngay-22-12-2026-de-co-dong-ung-cu-de-cu-nhan-su-vao-hoi-dong-quan-tri-va-ban-kiem-soat-nhiem-ky-moi-188261210153020856.chn": "2026-12-10",
-   "http://vietstock.vn/2026/12/fico-muon-nang-so-huu-len-100-tai-thuong-hieu-gach-men-hon-50-nam-tuoi-phia-nam-739-1522614.htm": "2026-12-10"
+   "http://vietstock.vn/2026/12/fico-muon-nang-so-huu-len-100-tai-thuong-hieu-gach-men-hon-50-nam-tuoi-phia-nam-739-1522614.htm": "2026-12-10",
+   "https://cafef.vn/quy-cua-tap-doan-vingroup-trao-tang-11000-ty-dong-de-lam-3-viec-y-nghia-o-vn-don-tin-vui-lon-tu-nha-nuoc-18826121015553931.chn": "2026-12-10",
+   "https://cafef.vn/shark-thuy-xin-loi-bi-hai-vi-neu-giai-phap-khac-phuc-hau-qua-co-phan-ao-tuong-188261210155656212.chn": "2026-12-10",
+   "https://cafef.vn/shark-thuy-nhan-trach-nhiem-khac-phuc-hau-qua-gui-loi-xin-loi-cac-bi-hai-188261210152454491.chn": "2026-12-10",
+   "https://cafef.vn/vingroup-dua-quai-vat-thep-duong-kinh-13-m-vao-long-dat-tphcm-can-10000-nguoi-duc-1300-dam-be-tong-de-mo-duong-cho-doan-tau-chay-350-km-h-18826121016075397.chn": "2026-12-10",
+   "https://cafef.vn/mua-sam-trang-suc-tai-doji-co-co-hoi-ruoc-o-to-skoda-ve-nha-18826121016003185.chn": "2026-12-10",
+   "https://cafef.vn/vpbank-khoi-dong-mua-tet-li-xi-ho-kinh-doanh-gan-16-ty-dong-188261210161204452.chn": "2026-12-10",
+   "http://vietstock.vn/2026/12/tu-doanh-mua-rong-co-phieu-hnx-trong-thang-11-830-1522637.htm": "2026-12-10",
+   "http://vietstock.vn/2026/12/co-phieu-hsg-tim-tran-sau-ke-hoach-mua-lai-100-trieu-co-phieu-quy-830-1522635.htm": "2026-12-10",
+   "https://vneconomy.vn/ban-thao-co-phieu-ai-gay-suc-ep-len-chung-khoan-my-nghiem-trong-hon-ve-be-ngoai.htm": "2026-12-10",
+   "https://vneconomy.vn/blog-chung-khoan-tien-luon-lach-danh-nho.htm": "2026-12-10",
+   "https://www.tinnhanhchungkhoan.vn/dnse-duoc-vinh-danh-giai-thuong-trai-nghiem-khach-hang-khu-vuc-chau-a-thai-binh-duong-post402976.html": "2026-12-10"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39393,7 +39404,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39409,7 +39420,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 50
+   "miss404": 51
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39431,7 +39442,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39447,7 +39458,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 50
+   "miss404": 51
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39470,7 +39481,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39492,7 +39503,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 50
+   "miss404": 51
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39515,7 +39526,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39537,7 +39548,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 50
+   "miss404": 51
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39560,7 +39571,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39582,7 +39593,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 50
+   "miss404": 51
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39605,7 +39616,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39627,7 +39638,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 50
+   "miss404": 51
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39672,7 +39683,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39706,7 +39717,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 50
+   "miss404": 51
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39740,7 +39751,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39800,7 +39811,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 50
+   "miss404": 51
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39823,7 +39834,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39872,7 +39883,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 50
+   "miss404": 51
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39906,7 +39917,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39934,7 +39945,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 50
+   "miss404": 51
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39957,7 +39968,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39979,7 +39990,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 50
+   "miss404": 51
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40002,7 +40013,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40024,7 +40035,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 50
+   "miss404": 51
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40047,7 +40058,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40088,7 +40099,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40457,7 +40468,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40501,7 +40512,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40538,7 +40549,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40567,7 +40578,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T16:00+07:00",
+   "checked": "2026-12-10T16:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -45105,6 +45116,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-ec6e16a652f4",
+   "party": "STB",
+   "kind": "news",
+   "title": "Sacombank chuẩn bị bầu HĐQT và ban kiểm soát nhiệm kỳ mới",
+   "url": "https://mekongasean.vn/sacombank-chuan-bi-bau-hdqt-va-ban-kiem-soat-nhiem-ky-moi-62793.html",
+   "source": "mekongasean.vn",
+   "source_name": "Mekong ASEAN",
+   "published": "2026-12-10T16:09+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sacombank sẽ chốt danh sách cổ đông vào ngày 22/12 để thực hiện quyền ứng cử, đề cử nhân sự HĐQT và ban kiểm soát nhiệm kỳ 2027 - 2031.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkZWcEtFc05xeUZQejJ6bFNLMEF6aDhWMTItSUdPenM1UjRSbEt6RG9fNlJkNUFKVDctZ0xRYnFjTENEZUxtS1VGLWxoeW9KSjRVMHpIZUN5Q3FVZnpISEY1R3kyU2J5dzdRRUpmR2Z4U243MHdYY3U3VmUtdjllNjZGc0lMRno3SGczZXdoeDFWdkVtWHc?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-6da0bbbac82b",
    "party": "STB",
    "kind": "news",
@@ -45125,15 +45152,33 @@
    "party": "STB",
    "kind": "news",
    "title": "Sacombank chốt danh sách cổ đông ứng cử, đề cử nhân sự nhiệm kỳ mới",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOGJjQVREX3ZmU3BaZFJtV1FXNnFpdlN6NU9hb3hweExHMGNPMTltQjBRZVJEQ2s3dlhEbDdoTVU3U2RYNXBSU0RPU2tZSzBOY3VXUEgtSFUyb3FZSm1qd2VQOVh5Qkgta0hrLU5KUUdGME9paHRsTGVYbVVCY2hnRmVoblM1eGFydHZRaHQ1aFZMbEVmazVfR2VBX2xPT082?oc=5",
+   "url": "https://theleader.vn/sacombank-chot-danh-sach-co-dong-ung-cu-de-cu-nhan-su-nhiem-ky-moi-d48921.html",
    "source": "theleader.vn",
    "source_name": "theleader.vn",
    "published": "2026-12-10T15:31+07:00",
    "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
+   "excerpt": "Sacombank vừa thông qua kế hoạch bầu 7 thành viên HĐQT và 5 thành viên BKS nhiệm kỳ 2027 - 2031. Thời hạn cuối để cổ đông thực hiện quyền ứng cử, đề cử nhân sự là ngày 22/12/2026.",
+   "excerpt_origin": "meta",
    "via": "google",
-   "decode_failed": 1
+   "decode_failed": 1,
+   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOGJjQVREX3ZmU3BaZFJtV1FXNnFpdlN6NU9hb3hweExHMGNPMTltQjBRZVJEQ2s3dlhEbDdoTVU3U2RYNXBSU0RPU2tZSzBOY3VXUEgtSFUyb3FZSm1qd2VQOVh5Qkgta0hrLU5KUUdGME9paHRsTGVYbVVCY2hnRmVoblM1eGFydHZRaHQ1aFZMbEVmazVfR2VBX2xPT082?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-6b09c57e6b65",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK chốt ngày 22/12/2026 để cổ đông ứng cử, đề cử nhân sự vào Hội đồng quản trị và Ban Kiểm soát nhiệm kỳ mới",
+   "url": "https://cafef.vn/sacombank-chot-ngay-22-12-2026-de-co-dong-ung-cu-de-cu-nhan-su-vao-hoi-dong-quan-tri-va-ban-kiem-soat-nhiem-ky-moi-188261210153020856.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-10T15:30+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 10/12/2026, Hội đồng quản trị (HĐQT) SACOMBANK ban hành Nghị quyết số 0211.2026.NQ.BOD, thông qua một số nội dung chuẩn bị cho Đại hội đồng cổ đông thường niên năm 2027, trọng tâm là công tác nhân sự HĐQT, Ban kiểm soát (BKS) nhiệm kỳ 2027–2031.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTTlQYi1RekU4Q0I2UFltNlhhRWM0dnNrNWdEVTZmeFZFWi1lR1dZYUlRbEE0eVNwZlBoS05EX3liODB4aVhkWEJUNFowQ1FSb0xyODNvWG5pWmI4djJNQTU5R2Vnbk1VUmNiTG9xV25vWllObDBsb1NjQ1p3V0VITjduT2xNLVdsQW52SG42UzZ5czE4T2VWXzBIei1CUzczNTItWVZ4ZUNNRm00QmRwOGp0NlBzbFZ6T1NNUUZOS1RFay05ZVBiYXpHQi15V1VxV3F3bmx3UDlWNjBlck5raDNWb3VkR2NIbXc?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-6605a9701bb2",
@@ -46612,21 +46657,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNTI1R25jSGozdkpIRmZnelJpb2xhOUt0SGNYWWVIbGhyOG1qeThRZXRzRG92OG1oZFhMbDJwd2lWZXlwanE4bHFadFVXSkNWYVBwVUk0djliUDU1dS1aN292OVQ0LWlfYkJ0a2xMcmlEQUJ6WTcyWU1nS1hibXdKVmc1Y0JYbUpVZllxRVBtT0IxU1M2UjI5OVhtTkM2Y1hDZTlRWWc0dkhQNHpYMVJpeGdwVWNBZEVnaFZDUzE4VG81eEtoRHRwRE5HaXk4RTd5cmY0UmVOUUVtdmJFMmtHaE9jSXFxWW92TXNuTDlwMC1GdFZLVVltWkM5dU9SXy1zRThn?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-d3be2f5418c3",
-   "party": "STB",
-   "kind": "news",
-   "title": "Cổ phiếu Vietcombank không còn được định giá cao nhất ngành ngân hàng, 8 mã bank đang giao dịch dưới giá trị sổ sách, LPBank và Sacombank bỏ xa phần còn lại",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNHJyLXRxVUx1Y0UtaEJWNTBHXzQwaUtfdV9uaFRMRWdiRVFLTWRCVHFveGFiQ3ZBT1ZyRkFnSmNLWENJcTZCenhKRG41cmJaQ0twdmNMMkk3a3lUd2g2VEF2azlDYkJmaWl2LVl6bHU1T2xxbG0zdUVlNzN6c0hNOWppbEpQUFVwR1RUM09UbU1PbDFSWkxwREVBa21Da2gyYlhpSDI2bjJsNXQ3OXN5OVFHZ1g1V20xUkw3U1ByelRQYWU2RU1yWHd0TVJ4MUwwVEFBWTdVWkZra3VOazVaRV96bnNyYVA0cERYaEZTRGk0d0xUSUtWS2hRQUJDTHFqSGNDbkVQZXN3LTNJNDhUOHg3LXZnZXNOTFJJck03dw?oc=5",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-22T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 2
   },
   {
    "id": "rel-89ed0dc7e185",
@@ -49023,38 +49053,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnRFckx3bmY1RlpGQzh0YXB3U1VnTzRBVWtYT2NNSlAtcmRycDdFdHV6LWFuZWR3UlBtM2IwSEZuaFBBUHl4MHQyYzhjUVNabC1KWHphVl81bDA4WTlCUUFfS3RXVnNWbHg5S1VBcS1ZcHNCc1U5YTlBM1Y2NlQwamxsZnpVRm9mWm9lWWFlMDZBSGpQWVFGYU1VZGE2S1E?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-e5bd8af249a3",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank giảm 4.000 người, Vietnam Airlines và PNJ \"chia tay\" hàng nghìn nhân sự",
-   "url": "https://viettimes.vn/sacombank-giam-4000-nguoi-vietnam-airlines-va-pnj-chia-tay-hang-nghin-nhan-su-post207859.html",
-   "source": "viettimes.vn",
-   "source_name": "VIETTIMES",
-   "published": "2026-11-02T18:44+07:00",
-   "date_precision": "minute",
-   "excerpt": "Trong 9 tháng đầu năm 2026, Sacombank giảm hơn 4.200 nhân sự, ACV giảm gần 3.700 người. Vietnam Airlines và PNJ cũng ghi nhận số lao động giảm hơn 1.000 người tại mỗi doanh nghiệp.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0o4VWhmWTYzLTFrV0tuelRJcE5JQVd3aDNLWWJ3UjBIby1XY1lIMFdieXE4THlWX2sxc1JuMmRwVGV1Y0pHUElmUE1rV3RFaFQ1Wi1udFlCUld4YWVQRjI3bXdqSkliZkRUdmNkaVNidHdmQllrMTJLNThXTE5pbHI2OUw5TDhhTUdKX3B5cDdzbnpiYWx2TTRfSDlvT0dfRFZWY0VuX3hFSkE0LVhXbWZiQW4?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-5fc19864cc98",
-   "party": "STB",
-   "kind": "news",
-   "title": "Chân dung Quyền Tổng Giám đốc sinh năm 1983 của Sacombank: Từ chuyên viên tín dụng đến vị trí điều hành ngân hàng triệu tỷ đồng",
-   "url": "https://cafef.vn/chan-dung-quyen-tong-giam-doc-sinh-nam-1983-cua-sacombank-tu-chuyen-vien-tin-dung-den-vi-tri-dieu-hanh-ngan-hang-trieu-ty-dong-188261102171304049.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-02T18:35+07:00",
-   "date_precision": "minute",
-   "excerpt": "Gia nhập Sacombank cuối năm 2025, bà Nguyễn Thị Kiều Anh được giao quyền điều hành ngân hàng chưa đầy 11 tháng sau đó.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSVFheDdvbmFaaHhjOTlOVlNtVF9qQ2pTQzg5N1duSDBObHktd2NPRFJpT0RrLWVnRnpaNWxoZXdYTXpLNEh5TzlEVHVKVUMwRkxCVE9fVVNtRE1qTEN6X3pPbWZydnBuLWE1a1NETlVvR190ZTdKXzVxYTJIZ1JSU3dLMmg3bWs1Z1VmdTdSSkZpcV9YOEZMVWRLX2IxVVpDVjFPRldUSGVlLTlJSnVOalZmMEpOUDNaNnFyMGFPZEpvNm5CaHhfd09UdUQ2UGh1Zkp0WmZ1ZlZXai1lY1lSMWxiUVByWHpvYkIwWDdxNlMzSFhha0ppbXVn?oc=5",
    "meta_tried": true
   },
   {
