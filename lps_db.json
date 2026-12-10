@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-10T22:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-10T23:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1893,7 +1893,9 @@
    "https://cafef.vn/techcombank-mo-rong-merchant-ket-noi-ho-kinh-doanh-voi-he-sinh-thai-tang-truong-toan-dien-188261209210844226.chn": "2026-12-10",
    "https://cafef.vn/cong-an-se-dieu-tra-neu-phat-hien-cac-giao-dich-quet-ma-qr-va-chuyen-tien-nhu-sau-188261210145527142.chn": "2026-12-10",
    "https://cafef.vn/thai-cong-ban-ly-ca-phe-1000-dong-188261210212911957.chn": "2026-12-10",
-   "https://cafef.vn/hai-ong-lon-udic-va-handico-dang-trien-khai-nhung-du-an-nao-tai-thu-do-188261210212653475.chn": "2026-12-10"
+   "https://cafef.vn/hai-ong-lon-udic-va-handico-dang-trien-khai-nhung-du-an-nao-tai-thu-do-188261210212653475.chn": "2026-12-10",
+   "https://cafef.vn/them-10-ca-nhan-bi-khoi-to-trong-vu-an-tai-hoa-chat-duc-giang-188261210223310338.chn": "2026-12-10",
+   "https://cafef.vn/ngay-10-12-gui-duoi-100-trieu-dong-ky-han-1-nam-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-18826121022484866.chn": "2026-12-10"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39443,7 +39445,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39459,7 +39461,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 63
+   "miss404": 64
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39481,7 +39483,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39497,7 +39499,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 63
+   "miss404": 64
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39520,7 +39522,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39542,7 +39544,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 63
+   "miss404": 64
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39565,7 +39567,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39587,7 +39589,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 63
+   "miss404": 64
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39610,7 +39612,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39632,7 +39634,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 63
+   "miss404": 64
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39655,7 +39657,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39677,7 +39679,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 63
+   "miss404": 64
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39722,7 +39724,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39756,7 +39758,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 63
+   "miss404": 64
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39790,7 +39792,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39850,7 +39852,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 63
+   "miss404": 64
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39873,7 +39875,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39922,7 +39924,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 63
+   "miss404": 64
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39956,7 +39958,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39984,7 +39986,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 63
+   "miss404": 64
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40007,7 +40009,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40029,7 +40031,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 63
+   "miss404": 64
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40052,7 +40054,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40074,7 +40076,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 63
+   "miss404": 64
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40097,7 +40099,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40138,7 +40140,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40507,7 +40509,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40551,7 +40553,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40588,7 +40590,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40617,7 +40619,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40647,7 +40649,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-10T22:30+07:00",
+   "checked": "2026-12-10T23:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -45185,6 +45187,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-9c34616b78cb",
+   "party": "STB",
+   "kind": "news",
+   "title": "Ngày 10/12, gửi dưới 100 triệu đồng kỳ hạn 1 năm tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+   "url": "https://cafef.vn/ngay-10-12-gui-duoi-100-trieu-dong-ky-han-1-nam-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-18826121022484866.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-10T22:47+07:00",
+   "date_precision": "minute",
+   "excerpt": "Lãi suất tiết kiệm kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB hiện dao động từ 4,8% đến 6,8%/năm.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWnVNT1FCNUpiS0lWQUQ0YmZDNUhnWjk3OWgzd090d3I1ZXB5SUdPdHRQQTBpR3E5cUF5MHZhX3NXSjNaQ18yNTdYaDJPbk5OOUZoaFl6MmFCN1ZHSlF6bDZhUGllVHh6bFdXd1VDT3g4YmFnTTlDNDBZU3F3NG5hWWJVRTlldS1GMEhpMi0yUzBxSFZ3WW5Pckc2aU5hUy1DSC1MdFMxR1NqeWctZGxGbDA5Q0tMcDlTYzBXNHhVaGNRSDBFLU82bHdLNjFhcG9pUXZLQmViYWpMa3RfdGwzbnRYcklCZzc4T0R5QTloOHVwNXdYR1RKXzFhWEJydw?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-364f949ec45c",
    "party": "STB",
    "kind": "news",
@@ -49086,22 +49104,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeVBCUS1iTUlSdkFxWm13Tm5jSzJlbEFWd0RXWG1jMFpoVGxCRDY5SW5ZZHFYdUs5bjVhRXpDZXhQUjQ0c0dDYm5jdUZaNTNBQ0xyazltLXNsQWhKZjRGNlFvZkx2SW9XRlFGUGNZV09iOE85YVd3X3hGQWc1V09zajRtNA?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-ad68edcfb609",
-   "party": "STB",
-   "kind": "news",
-   "title": "Chân dung Quyền Giám đốc mới của SACOMBANK",
-   "url": "https://doanhnghiepkinhtexanh.vn/chan-dung-quyen-giam-doc-moi-cua-sacombank-a55396.html",
-   "source": "doanhnghiepkinhtexanh.vn",
-   "source_name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
-   "published": "2026-11-03T10:34+07:00",
-   "date_precision": "minute",
-   "excerpt": "SACOMBANK vừa bổ nhiệm bà Nguyễn Thị Kiều Anh giữ quyền Tổng Giám đốc từ ngày 2/11/2026, tiếp nối quá trình kiện toàn bộ máy điều hành và triển khai các mục tiêu tái cơ cấu của nhà băng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmwzM0dzSlo5TjNmQ1M2U3RtTjNCblkwWFc3dGwzeXBNSDlBbGtNMTR6SU5KN29BbTlnV1VSb1gtcWl5SEhFdTNKS2NEYjFETElFTnFZQmNoVmozVFVZYVRlRl9yNUZRYWJqQkRBXzU3eG83cGt6ZUZfRk5oeW5jczlNaW05bWxuaVg5QmtCaF8?oc=5",
    "meta_tried": true
   },
   {
