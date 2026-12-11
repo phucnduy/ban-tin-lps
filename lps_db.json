@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-11T11:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 1 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-11T12:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1812,7 +1812,14 @@
    "https://cafef.vn/masan-consumer-don-co-dong-moi-la-ga-khong-lo-nhat-ban-lap-doi-chuyen-trach-de-dua-hang-viet-ra-the-gioi-188261211103537138.chn": "2026-12-11",
    "https://cafef.vn/sieu-du-thuyen-dai-242m-voi-226-phong-hang-sang-lien-tiep-chon-cang-hon-1000-ty-dong-do-sun-group-dau-tu-lam-diem-dung-188261211102505712.chn": "2026-12-11",
    "https://cafef.vn/nha-pho-co-dong-tien-cho-viettel-store-thue-nam-ngay-nga-tu-nhung-ngan-hang-thanh-ly-mai-khong-thanh-cong-gia-da-giam-hon-10-ty-188261211105820346.chn": "2026-12-11",
-   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-1112-pnj-duoc-gom-manh-post403015.html": "2026-12-11"
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-1112-pnj-duoc-gom-manh-post403015.html": "2026-12-11",
+   "https://cafef.vn/mot-cong-ty-chung-khoan-sap-phat-hon-500-ty-cho-co-dong-vao-dau-nam-moi-188261211114805354.chn": "2026-12-11",
+   "https://cafef.vn/viettel-gioi-thieu-ha-tang-ai-tai-trien-lam-quoc-phong-quoc-te-188261211115600495.chn": "2026-12-11",
+   "https://cafef.vn/viettel-ky-8-van-kien-hop-tac-ngay-ngay-dau-trien-lam-quoc-phong-co-hop-dong-voi-doanh-nghiep-thuoc-vingroup-188261211104327477.chn": "2026-12-11",
+   "https://cafef.vn/hds-mo-rong-quy-mo-hoat-dong-truoc-them-ipo-va-niem-yet-188261211113814826.chn": "2026-12-11",
+   "https://cafef.vn/hai-thai-cuc-trong-nganh-ngan-hang-nha-bang-lon-nhat-san-chung-khoan-roi-ve-day-4-nam-mot-ngan-hang-nho-len-dinh-4-nam-188261211112920831.chn": "2026-12-11",
+   "http://vietstock.vn/2026/12/con-gai-chu-tich-nam-kim-mua-xong-5-trieu-co-phieu-nkg-739-1522863.htm": "2026-12-11",
+   "https://vneconomy.vn/dnse-duoc-vinh-danh-thuong-hieu-hang-dau-ve-trai-nghiem-khach-hang-khu-vuc-chau-a.htm": "2026-12-11"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39371,7 +39378,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39387,7 +39394,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 79
+   "miss404": 80
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39409,7 +39416,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39425,7 +39432,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 79
+   "miss404": 80
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39448,7 +39455,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39470,7 +39477,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 79
+   "miss404": 80
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39493,7 +39500,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39515,7 +39522,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 79
+   "miss404": 80
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39538,7 +39545,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39560,7 +39567,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 79
+   "miss404": 80
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39583,7 +39590,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39605,7 +39612,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 79
+   "miss404": 80
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39650,7 +39657,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39684,7 +39691,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 79
+   "miss404": 80
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39718,7 +39725,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39778,7 +39785,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 79
+   "miss404": 80
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39801,7 +39808,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39850,7 +39857,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 79
+   "miss404": 80
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39884,7 +39891,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39912,7 +39919,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 79
+   "miss404": 80
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39935,7 +39942,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39957,7 +39964,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 79
+   "miss404": 80
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -39980,7 +39987,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40002,7 +40009,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 79
+   "miss404": 80
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40024,7 +40031,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40065,7 +40072,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40434,7 +40441,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40481,7 +40488,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40518,7 +40525,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40547,7 +40554,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40577,7 +40584,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-11T11:30+07:00",
+   "checked": "2026-12-11T12:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41190,6 +41197,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-396922aa2eb4",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank triển khai giải pháp tài chính dành cho khách hàng an sinh xã hội",
+   "url": "https://baoxaydung.vn/lpbank-trien-khai-giai-phap-tai-chinh-danh-cho-khach-hang-an-sinh-xa-hoi-192261211032830003.htm",
+   "source": "baoxaydung.vn",
+   "source_name": "Báo Xây dựng",
+   "published": "2026-12-11T11:46+07:00",
+   "date_precision": "minute",
+   "excerpt": "Xu hướng nhận lương hưu và trợ cấp qua tài khoản ngân hàng ngày càng phổ biến nhờ sự thuận tiện, an toàn và minh bạch. Nắm bắt nhu cầu đó, LPBank triển khai chương trình “Mở Tài khoản An Khang – Nhận ưu đãi vàng”.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR1lHSUgwYmFvZkZaME1rUmpEbnJobjRnSEk4TlAwNDN2M0d3YW5mNGpVaG5obl9NX1VLSFUtZVlmSFRURmt2VkVyX3hXZmJRRXBBR0xqYU5EcWQ0ZHBFY1N1STFabEdwN0tkMHlDTW1CTkwwcG9xcG5jTm5CVGZ3a0tmWWVNX3NCTEJJZV8zQlNyc3ItR0tXcmxCY0xOd3RfSXlhcE12NDZCd1lwT1pXRzdLZVRjMFpm?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-hose-2520363",
    "party": "LPB",
@@ -45134,22 +45157,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNk9nR3J0QkQ4VWlRc2FzSkJncVEyaEViYVY4T25JR2J5aEp0Vzh1anZrclozX3VjOVpBbVBtcVZlcmtwbzZWM1JicG1LNzZEdGd5WlByeENtLWdiVVBidFBDdTVZZ0ctelZyRzFhLVpfNmJSVHRJZkxOaE5YRS0wc3ROSjlJQkNHUWtMXzFvNlZGekM5b0pBR2Z6SVlSMGZoanJ4cmM2WlFtdGNFeWpBT2NvY1RTSWhKcU5LOHVacTk5cXg2UkFnaHpJLXRHUllFMmhuYmhLalhPNUZHMThYaWtyajlRcVZmeFJ6YUdB?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-98447abb7720",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank mua lại 4.100 tỷ đồng trái phiếu trước hạn",
-   "url": "https://antt.nguoiduatin.vn/lpbank-mua-lai-4100-ty-dong-trai-phieu-truoc-han-205261105204233331.htm",
-   "source": "antt.nguoiduatin.vn",
-   "source_name": "An ninh Tiền tệ",
-   "published": "2026-11-06T06:25+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank vừa chi tổng cộng 1.400 tỷ đồng để mua lại trước hạn toàn bộ 3 lô trái phiếu mã LPB12512, LPB12511 và LPB12411.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVjFWMW94ZnU1bXZwUVZzZnVLYzlxOVlYMVVnejFGQk5kTThzcFl5dFlCaVFOWVMwWUNWNEhuejdHNm9hU09RbTBOdVozYVBKQUQxb2c0T21Kb3ZUVE1fWDJaQkd6VHJCNndaZW1LVE9jY2ZJUHZSZ2J4bkxyZUlFVm9HaWRZcWViUGNNeWs1RUFDNGQtZC14TGhCS0FudEJt?oc=5",
    "meta_tried": true
   },
   {
@@ -49119,6 +49126,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1ZPYXh6bTBsQWtiSU5GbjJCbVFacTBVM1dyajBsVUlBT21wSjZINDF0X1RLYW55UWhLMGYySGJnQWNxaURGYTBLb2F6V19YaklrS1gweDBjZVBGdGZwT3hMc1RnYll6a0tBMHY2c2U5R2J6ZzRjRklhRHJEOGszd3Jsc053UzZEMEJ2QnVQQUJsTXhKZmg3UA?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-2816311e35c5",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sacombank hợp tác với SCEX để đưa dịch vụ tài sản mã hóa lên ứng dụng ngân hàng",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3RDSFRNc205T1JDdUFiZDdZWklXMEk4UkZ1UExuOVdQRTktZG9WbGhwUGZoSFBtUmFPbGxoemVSSDQzb1RsRTdIWS16aUdBSEdHcjhLX0pYV05nS1FWRGFkT0wyZlJtU0RxY2w0c0JKbUhMRHdEd0tMdmgyc0dHNWI5ZjdGdzFvdURwNmxnUXE4cTZORDY5OWE0Q3N3NnhKMmQ0dWtFR0s?oc=5",
+   "source": "bbw.vn",
+   "source_name": "Bloomberg Businessweek Vietnam",
+   "published": "2026-12-04T14:06+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-d3998632458b",
