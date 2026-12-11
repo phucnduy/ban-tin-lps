@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-11T11:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-11T11:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 1 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1808,7 +1808,11 @@
    "https://cafef.vn/gap-dai-dien-imf-wb-adb-thong-doc-phat-di-thong-diep-ve-chinh-sach-tien-te-nam-2027-188261211103042549.chn": "2026-12-11",
    "https://cafef.vn/nhnn-de-xuat-quy-dinh-moi-ve-quan-ly-ngoai-hoi-trong-kinh-doanh-casino-188261211095722545.chn": "2026-12-11",
    "https://cafef.vn/xet-xu-vu-an-shark-thuy-vien-kiem-sat-de-nghi-khong-xu-ly-hinh-su-510-nhan-vien-kinh-doanh-188261211071501037.chn": "2026-12-11",
-   "http://vietstock.vn/2026/12/masan-va-mitsubishi-thiet-lap-quan-he-doi-tac-chien-luoc-dua-thuong-hieu-viet-vuon-ra-the-gioi-737-1522845.htm": "2026-12-11"
+   "http://vietstock.vn/2026/12/masan-va-mitsubishi-thiet-lap-quan-he-doi-tac-chien-luoc-dua-thuong-hieu-viet-vuon-ra-the-gioi-737-1522845.htm": "2026-12-11",
+   "https://cafef.vn/masan-consumer-don-co-dong-moi-la-ga-khong-lo-nhat-ban-lap-doi-chuyen-trach-de-dua-hang-viet-ra-the-gioi-188261211103537138.chn": "2026-12-11",
+   "https://cafef.vn/sieu-du-thuyen-dai-242m-voi-226-phong-hang-sang-lien-tiep-chon-cang-hon-1000-ty-dong-do-sun-group-dau-tu-lam-diem-dung-188261211102505712.chn": "2026-12-11",
+   "https://cafef.vn/nha-pho-co-dong-tien-cho-viettel-store-thue-nam-ngay-nga-tu-nhung-ngan-hang-thanh-ly-mai-khong-thanh-cong-gia-da-giam-hon-10-ty-188261211105820346.chn": "2026-12-11",
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-1112-pnj-duoc-gom-manh-post403015.html": "2026-12-11"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39367,7 +39371,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39383,7 +39387,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 78
+   "miss404": 79
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39405,7 +39409,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39421,7 +39425,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 78
+   "miss404": 79
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39444,7 +39448,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39466,7 +39470,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 78
+   "miss404": 79
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39489,7 +39493,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39511,7 +39515,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 78
+   "miss404": 79
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39534,7 +39538,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39556,7 +39560,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 78
+   "miss404": 79
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39579,7 +39583,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39601,7 +39605,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 78
+   "miss404": 79
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39646,7 +39650,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39680,7 +39684,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 78
+   "miss404": 79
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39714,7 +39718,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39774,7 +39778,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 78
+   "miss404": 79
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39797,7 +39801,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39846,7 +39850,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 78
+   "miss404": 79
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39880,7 +39884,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39908,7 +39912,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 78
+   "miss404": 79
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39931,7 +39935,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39953,7 +39957,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 78
+   "miss404": 79
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -39976,7 +39980,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39998,7 +40002,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 78
+   "miss404": 79
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40020,7 +40024,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40061,7 +40065,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40430,7 +40434,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40477,7 +40481,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40514,7 +40518,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40543,7 +40547,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40573,7 +40577,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-11T11:00+07:00",
+   "checked": "2026-12-11T11:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41166,6 +41170,21 @@
     {
      "label": "20261207 - LPS - GCN du dieu kien cung cap dich vu bu tru, thanh toan CKPS_signed.pdf",
      "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2519803/20261207%20-%20LPS%20-%20GCN%20du%20dieu%20kien%20cung%20cap%20dich%20vu%20bu%20tru%2C%20thanh%20toan%20CKPS_signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hose-2520505",
+   "hose_id": 2520505,
+   "title": "Nghị quyết HĐQT phê duyệt phương án đăng ký chào bán và niêm yết chứng quyền có bảo đảm đợt 3 năm 2026",
+   "type": "Tin tổ chức niêm yết",
+   "posted": "2026-12-11T11:18",
+   "summary": "Công ty Cổ phần Chứng khoán LPS công bố Nghị quyết HĐQT phê duyệt phương án đăng ký chào bán và niêm yết chứng quyền có bảo đảm đợt 3 năm 2026 như sau:",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2520505",
+   "files": [
+    {
+     "label": "20261210 - LPS - NQ phuong an chao ban va niem yet chung quyen co bao dam dot 3 2026_signed.pdf",
+     "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2520505/20261210%20-%20LPS%20-%20NQ%20phuong%20an%20chao%20ban%20va%20niem%20yet%20chung%20quyen%20co%20bao%20dam%20dot%203%202026_signed.pdf"
     }
    ]
   }
@@ -47802,6 +47821,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-1b46688d7f1a",
+   "party": "STB",
+   "kind": "news",
+   "title": "Xử lý lô cổ phần 32,5% liên quan ông Trầm Bê sẽ tác động thế nào đến Sacombank?",
+   "url": "https://viettimes.vn/xu-ly-lo-co-phan-325-lien-quan-ong-tram-be-se-tac-dong-the-nao-den-sacombank-post208282.html",
+   "source": "viettimes.vn",
+   "source_name": "VIETTIMES",
+   "published": "2026-11-12T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Phương án xử lý lô cổ phiếu tương đương 32,5% vốn Sacombank liên quan nhóm ông Trầm Bê đang có chuyển động mới. Theo VNDIRECT, tổng dư nợ gốc và lãi dự thu gắn với các khoản vay được bảo đảm bằng lô cổ phần này ước tính khoảng 63.250 tỷ đồng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNHhBWTZEQlp4NVkzMlhRNmF6T3VhUWpuVnBCb2pZZGRGbVc3Y0YyWFowNkxBVDlCa0l5QnBoQnlMMzV2dU1kd1Zud1BqbC0zNUJGN2RJSTNpTHRWb2t2Zl9VV0h0SmhaT0JSNnBleXQyTnpBWUNkT1NGTXRuOU5fUEtUcFczd2hxLVA2QXNLM0M1MjU3VEZ0Q2JUQzhiV0IwQ0IwNjdlWmhVU0xRNDFpbHVWSQ?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-8e6609b78eff",
    "party": "STB",
    "kind": "news",
@@ -49035,22 +49070,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTTZORFZ1b2hEcUNMYXhWN3JWS3Zzb0tKb0llZjc4U196WHl5emdBMlRlRkFDcVhEQnZNajdrLTNXR2J3alROeENjRkEzajFTcm81ai1rcXhNN1o5NVctWkV5czRXQ3F3UUJnMFRBMF9WT3MyaDZzOTNtMnZXcktYQjBkWnJxN21qUVpQamhjZ0MxdVVrZ0xVZzNiR3ZaUFdaQkRQby00SUxxNGVsRE5SUlpmTHJwYVlwdEh1TDZxU29NaktfN1h6MVQ2bmJXWXlfWUpUVjJDMA?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-c2c1ee453bd5",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank cho vay 7,9% một năm với nhóm xuất nhập khẩu, FDI",
-   "url": "https://vnexpress.net/sacombank-cho-vay-7-9-mot-nam-voi-nhom-xuat-nhap-khau-fdi-5140282.html",
-   "source": "vnexpress.net",
-   "source_name": "VnExpress",
-   "published": "2026-11-03T16:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sacombank dành gói vay 10.000 tỷ cho khách hàng doanh nghiệp mới, hoạt động trong lĩnh vực xuất nhập khẩu và FDI, mức lãi suất 7,9% một năm.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWVWM1Y5OUtHUXN6M1hIZFNIZFlRaTMwX1pUS1N6RjlRRXRtMmFmRDhZRlJycXA4Z3RqeWpzTUtwRURDM3NyakEyc1F1c0dzZXlFVHNhOU0teTZZTDZDYTM1a1p4dWJVcVlkTmhkaml2SnRMRmdXSV9OV25zX0t4UVhJNU1rdEYxWFdNRmNiQlJDQkhHbXEw?oc=5",
    "meta_tried": true
   },
   {
