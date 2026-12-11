@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-11T10:33+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-11T11:02+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -25,11 +25,7 @@
    "LPB": 2955,
    "STB": 2271
   },
-  "last_errors": [
-   "[2026-12-11 10:31:47] RSS lỗi https://cafef.vn/thi-truong-chung-khoan.rss: HTTPSConnectionPool(host='cafef.vn', port=443): Read timed out. (read timeout=25)",
-   "[2026-12-11 10:32:16] RSS lỗi https://cafef.vn/doanh-nghiep.rss: 502 Server Error: Bad Gateway for url: https://cafef.vn/doanh-nghiep.rss",
-   "[2026-12-11 10:32:45] RSS lỗi https://cafef.vn/tai-chinh-ngan-hang.rss: 502 Server Error: Bad Gateway for url: https://cafef.vn/tai-chinh-ngan-hang.rss"
-  ],
+  "last_errors": [],
   "last_full_verify": "2026-12-11",
   "rss_body_checked": {
    "https://cafef.vn/honda-tang-doanh-so-xe-may-dien-gap-4-lan-vinfast-selex-motors-tang-nhanh-gap-13-lan-dat-bike-188261126214920611.chn": "2026-11-27",
@@ -1795,7 +1791,24 @@
    "https://www.tinnhanhchungkhoan.vn/fed-tang-lai-suat-chung-khoan-them-ap-luc-post402991.html": "2026-12-11",
    "http://vietstock.vn/2026/12/nganh-dien-truoc-nguy-co-thieu-cung-nam-2027-75-co-phieu-van-chim-trong-sac-do-830-1522808.htm": "2026-12-11",
    "http://vietstock.vn/2026/12/khong-phat-sinh-thong-tin-trong-yeu-vi-sao-thi-gia-klb-tang-85-sau-12-phien-830-1522816.htm": "2026-12-11",
-   "https://vneconomy.vn/lich-su-minh-chung-moi-lan-fed-tang-lai-suat-dien-bien-cua-vn-index-thuong-kem-tich-cuc.htm": "2026-12-11"
+   "https://vneconomy.vn/lich-su-minh-chung-moi-lan-fed-tang-lai-suat-dien-bien-cua-vn-index-thuong-kem-tich-cuc.htm": "2026-12-11",
+   "https://cafef.vn/gia-vang-hom-nay-11-12-pnj-giam-soc-4-trieu-dong-luong-vang-trong-nuoc-xuong-day-1-tuan-188261211104112366.chn": "2026-12-11",
+   "https://cafef.vn/pnj-chay-hang-sau-khi-tung-chinh-sach-bat-ngo-188261211103630866.chn": "2026-12-11",
+   "https://cafef.vn/gia-vang-bac-11-12-sjc-doji-phu-quy-btmc-dong-loat-lao-doc-188261211101242239.chn": "2026-12-11",
+   "https://cafef.vn/gia-vang-9999-doji-hom-nay-11-12-2026-bao-nhieu-1-chi-188261211084722978.chn": "2026-12-11",
+   "https://cafef.vn/may-bay-254-tan-mang-hinh-sieu-nhan-va-nguoi-doi-vua-den-viet-nam-he-lo-nuoc-co-cua-ong-lon-trung-dong-188261211094623966.chn": "2026-12-11",
+   "https://cafef.vn/mot-doanh-nghiep-trung-quoc-dang-hoi-mua-500000-tan-dam-go-moi-thang-noi-lo-cua-nganh-noi-that-viet-nam-188261211103836875.chn": "2026-12-11",
+   "https://cafef.vn/o-lai-voi-khach-hang-cam-ket-dai-han-cua-koda-duoc-do-bang-dieu-gi-188261209124123837.chn": "2026-12-11",
+   "https://cafef.vn/4000-ha-ca-phe-cua-bau-duc-dat-chuan-quoc-te-mo-duong-vao-thi-truong-au-my-nhat-ky-vong-thu-hang-tram-ty-ngay-nam-dau-188261211093051824.chn": "2026-12-11",
+   "https://cafef.vn/bac-thay-day-lam-giau-kiem-tien-tu-loi-hua-suong-vi-sao-hoc-vien-biet-sap-bay-van-khong-the-thoat-ra-188261211090424723.chn": "2026-12-11",
+   "https://cafef.vn/con-gai-chu-tich-thep-nam-kim-mua-5-trieu-co-phieu-nkg-188261211073119503.chn": "2026-12-11",
+   "https://cafef.vn/khoi-nghiep-kien-tri-toi-dau-dung-luc-nao-188261210184839393.chn": "2026-12-11",
+   "https://cafef.vn/ngan-hang-co-the-dong-tai-khoan-khong-giao-dich-3-nam-188261211104250453.chn": "2026-12-11",
+   "https://cafef.vn/ty-gia-usd-ngan-hang-dong-loat-tang-188261211100928542.chn": "2026-12-11",
+   "https://cafef.vn/gap-dai-dien-imf-wb-adb-thong-doc-phat-di-thong-diep-ve-chinh-sach-tien-te-nam-2027-188261211103042549.chn": "2026-12-11",
+   "https://cafef.vn/nhnn-de-xuat-quy-dinh-moi-ve-quan-ly-ngoai-hoi-trong-kinh-doanh-casino-188261211095722545.chn": "2026-12-11",
+   "https://cafef.vn/xet-xu-vu-an-shark-thuy-vien-kiem-sat-de-nghi-khong-xu-ly-hinh-su-510-nhan-vien-kinh-doanh-188261211071501037.chn": "2026-12-11",
+   "http://vietstock.vn/2026/12/masan-va-mitsubishi-thiet-lap-quan-he-doi-tac-chien-luoc-dua-thuong-hieu-viet-vuon-ra-the-gioi-737-1522845.htm": "2026-12-11"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39354,7 +39367,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39370,7 +39383,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 77
+   "miss404": 78
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39392,7 +39405,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39408,7 +39421,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 77
+   "miss404": 78
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39431,7 +39444,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39453,7 +39466,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 77
+   "miss404": 78
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39476,7 +39489,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39498,7 +39511,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 77
+   "miss404": 78
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39521,7 +39534,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39543,7 +39556,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 77
+   "miss404": 78
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39566,7 +39579,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39588,7 +39601,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 77
+   "miss404": 78
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39633,7 +39646,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39667,7 +39680,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 77
+   "miss404": 78
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39701,7 +39714,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39761,7 +39774,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 77
+   "miss404": 78
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39784,7 +39797,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39833,7 +39846,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 77
+   "miss404": 78
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39867,7 +39880,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39895,7 +39908,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 77
+   "miss404": 78
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39918,7 +39931,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39940,7 +39953,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 77
+   "miss404": 78
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -39963,7 +39976,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39985,7 +39998,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 77
+   "miss404": 78
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40007,7 +40020,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40048,7 +40061,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40417,7 +40430,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40464,7 +40477,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40501,7 +40514,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40530,7 +40543,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40560,7 +40573,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-11T10:30+07:00",
+   "checked": "2026-12-11T11:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -45121,6 +45134,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-cafd3e5ec5d2",
+   "party": "STB",
+   "kind": "news",
+   "title": "Giá bạc sáng nay 11/12 lao dốc tại Ancarat, DOJI, Sacombank, Bảo Tín Mạnh Hải",
+   "url": "https://cafef.vn/gia-bac-sang-nay-11-12-lao-doc-tai-ancarat-doji-sacombank-bao-tin-manh-hai-188261211104343518.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-11T10:43+07:00",
+   "date_precision": "minute",
+   "excerpt": "Giá bạc trong nước giảm khoảng 3,5% so với phiên hôm qua.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0VJcUY1SzZZRmNrMThRNTBFeFJ2U3FPRV82OEtNa3FlaFBxYU4wLURvUGw4U25rWFg3cHlCNUdqV3M4YlMxWUF5ZEoyWmFScTQtQmtJYVRzWUhTU3FJZldaUnI2ZlA5UEU5V2htSzlsb3hCeUJvTW5LeHFBZlZmdngwelAzby1PQjVmR3hUT2J2ZmZ0VTFxQU01LTE5Z19rS0Z1SUU0LUJBUjNIWE1Gb1dNaUU?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-9662b638fee7",
    "party": "STB",
    "kind": "news",
@@ -49022,22 +49051,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWVWM1Y5OUtHUXN6M1hIZFNIZFlRaTMwX1pUS1N6RjlRRXRtMmFmRDhZRlJycXA4Z3RqeWpzTUtwRURDM3NyakEyc1F1c0dzZXlFVHNhOU0teTZZTDZDYTM1a1p4dWJVcVlkTmhkaml2SnRMRmdXSV9OV25zX0t4UVhJNU1rdEYxWFdNRmNiQlJDQkhHbXEw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-a1f2fec9ed7a",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank Núi Thành chuyển đến địa điểm mới, nâng cao trải nghiệm khách hàng",
-   "url": "https://baodanang.vn/sacombank-nui-thanh-chuyen-den-dia-diem-moi-nang-cao-trai-nghiem-khach-hang-3357274.html",
-   "source": "baodanang.vn",
-   "source_name": "Báo Đà Nẵng",
-   "published": "2026-11-03T15:19+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sacombank vừa chính thức chuyển địa điểm hoạt động Phòng giao dịch Núi Thành (trực thuộc Chi nhánh Sông Hàn) đến Tòa nhà ThaiGrand Casa Riva, đường Trần Văn Trứ, phường Hòa Cường, TP. Đà Nẵng. Với cơ sở vật chất khang trang cùng vị trí thuận lợi tại khu vực trung tâm Thành phố, địa điểm mới giúp Sacombank tiếp tục nâng cao chất lượng phục vụ, đáp ứng nhu cầu tài chính ngày càng đa dạng của khách hàng cá nhân và doanh nghiệp.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2RxaTBVT3NYS1liOFYzWXFpb3N1QUNpYVVsQkdQaHVEVUR1OUg0Uk9GZGlqVEczdjh2cUJ4Zy1QTVVYbi1uWDhyU211SGVzMXNOMURfYTVSYV9VMjJOVFBBZV9PYnVGNkthTDcwejlBNUNqb0FNWlh2MG5TdE5rZFQzOXJmT1ZheWFYNmI3MXN4MWFnckxlT2ttUXVLb0NycTExUFBqeWdSLWRxRGc?oc=5",
    "meta_tried": true
   },
   {
