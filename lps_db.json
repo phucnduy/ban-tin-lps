@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-11T16:00+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-11T16:30+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1845,7 +1845,9 @@
    "https://cafef.vn/to-chuc-quoc-te-du-bao-gdp-viet-nam-tang-truong-96-nam-2027-dung-dau-chau-a-188261211143546293.chn": "2026-12-11",
    "https://cafef.vn/cong-ty-viet-nam-dua-7000-tan-thep-sang-xay-qua-sau-rieng-khong-lo-cao-73-m-giua-long-trung-dong-188261211143335416.chn": "2026-12-11",
    "https://cafef.vn/moodys-nang-xep-hang-rui-ro-doi-tac-cua-ocb-len-ba2-188261211143028147.chn": "2026-12-11",
-   "https://www.tinnhanhchungkhoan.vn/vn-index-giam-gan-12-diem-lui-ve-nguong-1660-diem-post403035.html": "2026-12-11"
+   "https://www.tinnhanhchungkhoan.vn/vn-index-giam-gan-12-diem-lui-ve-nguong-1660-diem-post403035.html": "2026-12-11",
+   "https://cafef.vn/khoi-ngoai-manh-tay-xa-hon-500-ty-dong-mot-co-phieu-ngan-hang-trong-phien-cuoi-tuan-188261211155936216.chn": "2026-12-11",
+   "https://cafef.vn/tai-khoan-ngan-hang-khong-giao-dich-tu-3-nam-co-the-bi-dong-188261211153025857.chn": "2026-12-11"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -11917,6 +11919,20 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "gn-812829b0b81b",
+   "title": "LPS: Nghị quyết HĐQT phê duyệt phương án đăng ký chào bán và niêm yết chứng quyền có bảo đảm đợt 3 năm 2026",
+   "url": "https://vietstock.vn/2026/12/lps-nghi-quyet-hdqt-phe-duyet-phuong-an-dang-ky-chao-ban-va-niem-yet-chung-quyen-co-bao-dam-dot-3-nam-2026-737-1522904.amp",
+   "source": "vietstock.vn",
+   "source_name": "Vietstock",
+   "published": "2026-12-11T11:18+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPS: Nghị quyết HĐQT phê duyệt phương án đăng ký chào bán và niêm yết chứng quyền có bảo đảm đợt 3 năm 2026",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNlNSUTlualB6QjFwdlh1MlprTUplQlpEQUNEeE9uRzZpTmxVSkVFTWZQNEdyQng1SW56NVVfcHFuR3JhWGJDWTE1Y2ZWYlEzNkcxdzIyZkliLUxIZWpXb3o0alpPVmZ0QkFlVlZYOWlpQUwxRUFhdkFjNkdMSnk1TnlUd1ZNSkVJVTc2UW43ZWFneGc5YVdsbWpPc01KR2NPY0dlaXRUdHZvOVhsdllJemhMQ2hfeXpONTYyczBzemJydnNKSk9kWV84MEtIWlAzTlJ1aS1FeF83YW9pOFE3WkxjZkI5Zw?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
@@ -39416,7 +39432,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39432,7 +39448,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 88
+   "miss404": 89
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39454,7 +39470,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39470,7 +39486,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 88
+   "miss404": 89
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39493,7 +39509,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39515,7 +39531,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 88
+   "miss404": 89
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39538,7 +39554,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39560,7 +39576,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 88
+   "miss404": 89
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39583,7 +39599,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39605,7 +39621,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 88
+   "miss404": 89
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39628,7 +39644,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39650,7 +39666,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 88
+   "miss404": 89
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39695,7 +39711,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39729,7 +39745,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 88
+   "miss404": 89
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39763,7 +39779,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39823,7 +39839,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 88
+   "miss404": 89
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39846,7 +39862,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39895,7 +39911,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 88
+   "miss404": 89
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39929,7 +39945,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39957,7 +39973,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 88
+   "miss404": 89
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39980,7 +39996,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40002,7 +40018,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 88
+   "miss404": 89
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40025,7 +40041,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40047,7 +40063,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 88
+   "miss404": 89
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40069,7 +40085,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40110,7 +40126,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40479,7 +40495,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40526,7 +40542,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40563,7 +40579,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40592,7 +40608,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40622,7 +40638,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-11T16:00+07:00",
+   "checked": "2026-12-11T16:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -43400,6 +43416,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-d99a0545d870",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank bổ nhiệm Quyền Tổng Giám đốc mới, sẵn sàng cho chu kỳ tăng trưởng 2026 – 2030",
+   "url": "https://www.vietnam.vn/ro/lpbank-bo-nhiem-quyen-tong-giam-doc-moi-san-sang-cho-chu-ky-tang-truong-2026-2030",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-11-23T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank a anunțat numirea dnei Vu Nam Huong în funcția de Director General Interimar, începând cu 23 noiembrie 2026. Acesta este un pas către consolidarea echipei de conducere, bazându-se pe o creștere pozitivă și pregătindu-se pentru faza de dezvoltare strategică a băncii din 2026 până în 2030.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLVRpRlNCRHMtZVRmeS03NXlieWt1My1RWm5WTFNhekxqQnU3U0RGdU9CLUdfLTE5T1Q5TTZrR3hpZGYtVVFEcFg2eC1MbHNKRGZaZXNUWk1UbURjdXBfYkFSR2pTLWNudzlDZW9JMzVrbGJJRkc4Ump5dVVLMGRkOV93VDhyc1Zfb0RPU09vTW5PN0tuVzlXVGpMREh1LUdubEdWdWw5Q1VPWUU?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-5f68f4a6fd58",
    "party": "LPB",
    "kind": "news",
@@ -45179,22 +45211,6 @@
    "excerpt_origin": "",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZHdrQVlYbzdxY0hUYzM4Z055Wk9ScW43NlhVV3VtdTNXajRsWDlyUGkzVXdVODduRWtBdGZ3ZTFZUDFPWml2Z0NzRGdkNVNvX013bUc1TEg3UFR5bWdJOW51ekd2TzhOdnhBVWlDUElzaDg5M3lLQ0JEallwRm5TcUxtVjVhS0poV1poQ3VvRVZPdDZMTkJsOUNsTXZDZDA4NHFjaXV6XzFNQUVoMTdmZGxtMkdiNGhoZkYzUHFKQ1lpU1IwQmxnd2JZNjR1RDlTNTJQb3l1TlRUQmVKQmkxaEdiQ1l0ZFhiTjEzOV9acC1OTUpBbXVmb0hhWlRYMUZnSnRxMFEwRjRCeFU2bFFxYm5zdlhhelVPS0loa2staw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-f5da4fe79f75",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Tiền gửi tại NHNN của 28 ngân hàng giảm gần 113.000 tỷ đồng sau 9 tháng, MB và LPBank giảm mạnh nhất",
-   "url": "https://vietnambiz.vn/tien-gui-tai-nhnn-cua-28-ngan-hang-giam-gan-113000-ty-dong-sau-9-thang-mb-va-lpbank-giam-manh-nhat-2026115195916430.htm",
-   "source": "vietnambiz.vn",
-   "source_name": "VietnamBiz",
-   "published": "2026-11-06T14:02+07:00",
-   "date_precision": "minute",
-   "excerpt": "Tiền gửi tại NHNN của các ngân hàng biến động trái chiều trong 9 tháng đầu năm, với tổng số dư tăng trở lại sau quý I. Cơ chế giảm 50% tỷ lệ dự trữ bắt buộc cũng được triển khai tại bốn nhà băng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZnBudnBMenpRSmI5VTB6eWxqbzBIeGxWU2tqLVoxMUw2THNWWTRFNU05LWM2WE5WT3dqUmx6bmNXYnQ0N1U0a1kyVzk2ZTM4WThVdHJuSlhtX0xMRzRJWTNDZVN5TnkwTzFKMlNxUktRcjg4MDNsQlZkdk5RUWNhQ2tTTGRuMWV3UVFOYlc1d0FXSEdGanZKeG5ZSUJwMG1zcHNmdVN3Um5Ock0tUGEwV1dEeklUMVJJM09INklVcTZPLURYcVNIQ2w3T2Fhbl84dlk1ZjRCb0M?oc=5",
    "meta_tried": true
   },
   {
