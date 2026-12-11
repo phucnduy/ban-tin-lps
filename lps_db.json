@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-11T08:33+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-11T09:03+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,9 +26,9 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-11 08:30:58] RSS lỗi https://cafef.vn/thi-truong-chung-khoan.rss: 502 Server Error: Bad Gateway for url: https://cafef.vn/thi-truong-chung-khoan.rss",
-   "[2026-12-11 08:31:27] RSS lỗi https://cafef.vn/doanh-nghiep.rss: 502 Server Error: Bad Gateway for url: https://cafef.vn/doanh-nghiep.rss",
-   "[2026-12-11 08:32:15] RSS lỗi https://cafef.vn/tai-chinh-ngan-hang.rss: 502 Server Error: Bad Gateway for url: https://cafef.vn/tai-chinh-ngan-hang.rss"
+   "[2026-12-11 09:01:15] RSS lỗi https://cafef.vn/thi-truong-chung-khoan.rss: 502 Server Error: Bad Gateway for url: https://cafef.vn/thi-truong-chung-khoan.rss",
+   "[2026-12-11 09:01:46] RSS lỗi https://cafef.vn/doanh-nghiep.rss: 502 Server Error: Bad Gateway for url: https://cafef.vn/doanh-nghiep.rss",
+   "[2026-12-11 09:02:33] RSS lỗi https://cafef.vn/tai-chinh-ngan-hang.rss: HTTPSConnectionPool(host='cafef.vn', port=443): Read timed out. (read timeout=25)"
   ],
   "last_full_verify": "2026-12-11",
   "rss_body_checked": {
@@ -39350,7 +39350,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39366,7 +39366,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 73
+   "miss404": 74
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39388,7 +39388,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39404,7 +39404,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 73
+   "miss404": 74
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39427,7 +39427,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39449,7 +39449,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 73
+   "miss404": 74
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39472,7 +39472,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39494,7 +39494,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 73
+   "miss404": 74
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39517,7 +39517,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39539,7 +39539,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 73
+   "miss404": 74
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39562,7 +39562,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39584,7 +39584,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 73
+   "miss404": 74
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39629,7 +39629,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39663,7 +39663,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 73
+   "miss404": 74
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39697,7 +39697,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39757,7 +39757,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 73
+   "miss404": 74
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39780,7 +39780,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39829,7 +39829,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 73
+   "miss404": 74
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39863,7 +39863,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39891,7 +39891,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 73
+   "miss404": 74
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39914,7 +39914,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39936,7 +39936,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 73
+   "miss404": 74
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -39959,7 +39959,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -39981,7 +39981,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 73
+   "miss404": 74
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40003,7 +40003,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40044,7 +40044,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40413,7 +40413,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40460,7 +40460,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40497,7 +40497,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40526,7 +40526,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40556,7 +40556,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-11T08:30+07:00",
+   "checked": "2026-12-11T09:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -45117,6 +45117,54 @@
    "meta_tried": true
   },
   {
+   "id": "rel-9662b638fee7",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK dự kiến bầu 7 thành viên HĐQT nhiệm kỳ 2027–2031",
+   "url": "https://thitruongtaichinhtiente.vn/sacombank-du-kien-bau-7-thanh-vien-hdqt-nhiem-ky-2027-2031-87680.html",
+   "source": "thitruongtaichinhtiente.vn",
+   "source_name": "thitruongtaichinhtiente.vn",
+   "published": "2026-12-11T08:55+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) dự kiến bầu 7 thành viên Hội đồng quản trị (HĐQT), trong đó có ít nhất 2 thành viên độc lập và 5 thành viên Ban kiểm soát nhiệm kỳ 2027–2031. Ngày 22/12/2026 là thời hạn đăng ký cuối cùng để cổ đông thực hiện quyền ứng cử, đề cử nhân sự.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSkZMQk9iTkhjUGxTQmRsazR4WGN4d3FjcWx1enluaUM5cW54Q2t0d0IyMzY0UWIzNHZnS1M1N1ZfVDJWR2VjQmdBQl9tRHZsbUlwNjdDQkNtako0a0FGZ1UtaDY4SGtvdVBjcWMzMmhIWTF3bC0zS0FVYkVEc0Zhb09ldlMwRU81RHlycDlhLUlUM1A0WFRwblpfSktOODFiaEM1QmZnTQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-95e9ee8888bc",
+   "party": "STB",
+   "kind": "news",
+   "title": "Sacombank vượt mốc 1 triệu tỷ đồng tài sản, chuẩn bị nhân sự cho nhiệm kỳ mới",
+   "url": "https://nongthonviet.vn/sacombank-vuot-moc-1-trieu-ty-dong-tai-san-chuan-bi-nhan-su-cho-nhiem-ky-moi-46918.html",
+   "source": "nongthonviet.vn",
+   "source_name": "Tạp chí Nông Thôn Việt",
+   "published": "2026-12-11T08:52+07:00",
+   "date_precision": "minute",
+   "excerpt": "Tổng tài sản vượt 1 triệu tỷ đồng, dư nợ cho vay khách hàng đạt hơn 700.000 tỷ đồng, trong khi chi phí hoạt động giảm gần 20% là những điểm đáng chú ý trong bức tranh kinh doanh của Ngân hàng TMCP Sài Gòn Thương Tín (Sacombank) sau 9 tháng đầu năm 2026. Cùng với những chuyển biến này, ngân hàng đang chuẩn bị nhân sự Hội đồng quản trị (HĐQT) và Ban kiểm soát cho nhiệm kỳ 2027–2031.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTU4xUW5DT2YyaHJTVDlfeDJtRnQtdk41dGlNR09DeWVMa2psd0NfTUNQeGxEQlNZTHBlb2dJbFV4bjhIdVlheTVOakRGNTB4NTRLbHpTMndaOVN6Tk1QcVhMNW5oT05yeVhTMWhHeHUzRXlXNFBNd0tCQXJEeGlvWWpVTXUtVFlpbzIzQzhlNHc5TUxWQWVoZ2c0MnJ1Mno4d2MyYnZtV2NtWXNaNHRLcA?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-d738516323a9",
+   "party": "STB",
+   "kind": "news",
+   "title": "Sacombank chốt lịch bầu HĐQT nhiệm kỳ 2027 - 2031, mở rộng quy mô Ban kiểm soát",
+   "url": "https://etime.danviet.vn/sacombank-chot-lich-bau-hdqt-nhiem-ky-2027--2031-mo-rong-quy-mo-ban-kiem-soat-d1481797.html",
+   "source": "etime.danviet.vn",
+   "source_name": "Báo Dân Việt",
+   "published": "2026-12-11T08:22+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sacombank dự kiến giữ nguyên số lượng thành viên HĐQT nhưng tăng thêm một thành viên Ban kiểm soát trong nhiệm kỳ 2027 - 2031. Ngân hàng sẽ chốt danh sách cổ đông thực hiện quyền ứng cử, đề cử nhân sự vào ngày 22/12.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLVZtLWtWQi1EVUdya2V2WDVtNWMwdDVvbTBuYUxVNS1rOVRZMjhoQ0JQelc2Ykl1c29MbHQzalpyQ3l5YkxxRVpIMFlLR2xabW95ZWxYTUktaHgwVEt2cVp3OXFJbGViM2R5LUpJekVfNnRRWUN3ajRDNGtQUDk0ZWhZbVg5bllWWUFfTVE5SXQtWVRSY05NNFVKdzY1TXBPbFp5YW9hNHRMb0NJTl9fZktCRHZLT2s?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-9c34616b78cb",
    "party": "STB",
    "kind": "news",
@@ -48986,54 +49034,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObjhmV2FITzk0cnIwcXU4bG5idlNTZTNuMzllcFdlc0JEX1VfdGVFYVRGWUNVeEF1SUFSVmdiZTFrdF92SlJvMnQ1Q2xLVFhIbzgxWTNSeTEwcE5VS0x2a2E3dGJsZ0IzcEw4UWVsUU1PLWtjSlVvZnp1Q1J5bHlpclNpb3FmdmJGcE4ySUFNNElieUFraEZGeUI2Tm5hNnktNlNXZm5kUUx4ajk1NDZ1Q2tRM1QyT2Y2S1o3bl8xYmtEUEE?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-ed491dca06e4",
-   "party": "STB",
-   "kind": "news",
-   "title": "VNDirect Research: SACOMBANK có động lực tăng trưởng từ quá trình tái cơ cấu và hợp tác với Vingroup",
-   "url": "https://nguoiquansat.vn/vndirect-research-sacombank-co-dong-luc-tang-truong-tu-qua-trinh-tai-co-cau-va-hop-tac-voi-vingroup-325862.html",
-   "source": "nguoiquansat.vn",
-   "source_name": "nguoiquansat.vn",
-   "published": "2026-11-03T14:38+07:00",
-   "date_precision": "minute",
-   "excerpt": "VNDirect đánh giá tích cực quá trình xử lý nợ xấu của SACOMBANK, đồng thời chỉ ra những động lực có thể hỗ trợ ngân hàng bước vào chu kỳ tăng trưởng mới.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREY0QXJwRHc3Q1ltWmtfcWNJMlFDUTZvaHp1Zy0xVTkwZkpKdE5SRk85X1hRc3FOZVlZV1ByX0ZpRWRwN0x0MWRXRThBcHlnSmFDZ0puMTJQUHd3YldyeUZqMkhtTjVFVi1INl9ocF9XZE83SmNsZzkxNmV0elBfU3FUUHkxbXlET2YtSGZLaXhrdFRIMHF2SFh6aHhJM1hqYWptRHhTZDlBd3puQnJYTWpfaEhjX1ZiU3UwXzN5QV9nMnJ6SXpPNzBsTjA3S1l6?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-ed74ba46007a",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK dành 10.000 tỷ đồng cho vay doanh nghiệp xuất nhập khẩu, FDI",
-   "url": "https://doanhnghiepkinhtexanh.vn/sacombank-danh-10000-ty-dong-cho-vay-doanh-nghiep-xuat-nhap-khau-fdi-a55424.html",
-   "source": "doanhnghiepkinhtexanh.vn",
-   "source_name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
-   "published": "2026-11-03T13:15+07:00",
-   "date_precision": "minute",
-   "excerpt": "Từ ngày 2/11 đến 31/12/2026, SACOMBANK triển khai gói tín dụng 10.000 tỷ đồng với lãi suất cho vay 7,9%/năm dành cho khách hàng doanh nghiệp mới hoạt động trong lĩnh vực xuất nhập khẩu và FDI.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0N5NjQwcTR1MFk2RFJKYVZXS0ZLNWVzRU93bFNMeG85TjR6cXJ5UVk1bmhDNWtxdXItWWk3TjQ4YUc5OENHUktKMWFkelgwajRqTE5xOVpDT3NxMGZPUjVjRjJEMy00Q2dPUnd6dWhLNFhLY1RSMm4xTFItc2FiOEF4a0JZa3FaTWZsQUo0ejZaYl9YejNNZ040R280Y0gtVEw2TkppY2toM3BSZ19UTE1rOA?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-c144b3828311",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank adds a new preferential loan package with an interest rate of 7.9% per year.",
-   "url": "https://www.vietnam.vn/en/sacombank-them-goi-tin-dung-uu-dai-lai-suat-7-9-nam",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-03T10:54+07:00",
-   "date_precision": "minute",
-   "excerpt": "(DTTC) - On November 2nd, Sacombank continued to launch a preferential credit package worth VND 10,000 billion specifically for new corporate customers operating in the import-export and FDI sectors.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeVBCUS1iTUlSdkFxWm13Tm5jSzJlbEFWd0RXWG1jMFpoVGxCRDY5SW5ZZHFYdUs5bjVhRXpDZXhQUjQ0c0dDYm5jdUZaNTNBQ0xyazltLXNsQWhKZjRGNlFvZkx2SW9XRlFGUGNZV09iOE85YVd3X3hGQWc1V09zajRtNA?oc=5",
    "meta_tried": true
   },
   {
