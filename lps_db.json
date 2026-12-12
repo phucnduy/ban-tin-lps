@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-12T13:30+07:00",
+  "last_updated": "2026-12-12T14:04+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -25,7 +25,13 @@
    "LPB": 2955,
    "STB": 2271
   },
-  "last_errors": [],
+  "last_errors": [
+   "[2026-12-12 14:00:32] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 523 Server Error: <none> for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-12 14:00:47] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 523 Server Error: <none> for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-12 14:01:02] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 523 Server Error: <none> for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-12 14:01:18] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 523 Server Error: <none> for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-12 14:01:33] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 523 Server Error: <none> for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+  ],
   "last_full_verify": "2026-12-12",
   "rss_body_checked": {
    "https://cafef.vn/chung-khoan-tang-hon-24-diem-trong-ngay-sinh-nhat-thi-truong-188261127231711003.chn": "2026-11-28",
@@ -1776,7 +1782,8 @@
    "https://cafef.vn/thanh-tra-chinh-phu-70-loai-thuoc-nhap-khau-tang-gia-gan-75-khi-den-tay-nguoi-benh-13-loai-dat-hon-gap-doi-188261212110249678.chn": "2026-12-12",
    "https://cafef.vn/pho-chu-tich-hdqt-misa-nhieu-chu-doanh-nghiep-nghi-duong-bat-dong-san-da-tu-dung-ai-lam-phan-mem-du-chang-biet-gi-ve-lap-trinh-188261212092853951.chn": "2026-12-12",
    "https://cafef.vn/ke-toan-truong-eximbank-nop-don-xin-thoi-viec-188261212123147493.chn": "2026-12-12",
-   "https://cafef.vn/5-ca-nhan-moi-nguoi-dang-ky-gop-hon-1000-ty-dong-lap-cong-ty-38-ngay-sau-trung-dau-gia-18313-ty-dong-tai-thu-thiem-188261212132328979.chn": "2026-12-12"
+   "https://cafef.vn/5-ca-nhan-moi-nguoi-dang-ky-gop-hon-1000-ty-dong-lap-cong-ty-38-ngay-sau-trung-dau-gia-18313-ty-dong-tai-thu-thiem-188261212132328979.chn": "2026-12-12",
+   "https://cafef.vn/5-ca-nhan-o-ha-noi-hai-phong-dung-sau-thuong-vu-18313-ty-dong-mua-3790-can-ho-thu-thiem-18826121213442854.chn": "2026-12-12"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
