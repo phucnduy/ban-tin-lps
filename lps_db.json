@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-12T15:49+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-12T16:34+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-12 15:31:35] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: HTTPSConnectionPool(host='www.lpbs.com.vn', port=443): Read timed out. (read timeout=25)",
-   "[2026-12-12 15:32:56] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: HTTPSConnectionPool(host='www.lpbs.com.vn', port=443): Read timed out. (read timeout=25)",
-   "[2026-12-12 15:34:01] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 522 Server Error: <none> for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-12 15:35:06] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 522 Server Error: <none> for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-12 15:36:10] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 522 Server Error: <none> for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-12 16:30:37] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 523 Server Error: <none> for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-12 16:30:52] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 523 Server Error: <none> for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-12 16:31:05] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 523 Server Error: <none> for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-12 16:31:20] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 523 Server Error: <none> for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-12 16:32:08] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 522 Server Error: <none> for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-12",
   "rss_body_checked": {
@@ -1786,7 +1786,10 @@
    "https://cafef.vn/5-ca-nhan-o-ha-noi-hai-phong-dung-sau-thuong-vu-18313-ty-dong-mua-3790-can-ho-thu-thiem-18826121213442854.chn": "2026-12-12",
    "https://cafef.vn/tong-giam-doc-ey-viet-nam-co-doanh-nghiep-trong-linh-vuc-dau-tu-lon-chu-tich-va-tong-giam-doc-phai-di-thu-xep-tu-10-trieu-dong-lo-luong-thuong-cho-nhan-vien-18826121214181468.chn": "2026-12-12",
    "https://cafef.vn/nguoi-phu-nu-bi-hoan-xuat-canh-vi-bong-dung-dung-ten-3-cong-ty-ma-188261212144001784.chn": "2026-12-12",
-   "https://cafef.vn/sun-phuquoc-airways-dat-muc-tieu-gi-cho-nam-2027-188261212152214373.chn": "2026-12-12"
+   "https://cafef.vn/sun-phuquoc-airways-dat-muc-tieu-gi-cho-nam-2027-188261212152214373.chn": "2026-12-12",
+   "https://cafef.vn/viettel-fpt-cmc-va-vng-muon-duoc-hoan-tien-dien-da-tra-theo-gia-cao-bo-cong-thuong-phan-hoi-ra-sao-188261212163258059.chn": "2026-12-12",
+   "https://cafef.vn/de-xuat-ngan-hang-tu-nhan-duoc-nhan-tien-gui-cua-kho-bac-nha-nuoc-188261212161146514.chn": "2026-12-12",
+   "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-xa-rong-gan-1500-ty-phien-cuoi-tuan.htm": "2026-12-12"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -11905,6 +11908,18 @@
    "published": "2026-12-11T19:30+07:00",
    "date_precision": "minute",
    "excerpt": "Trước đó, CTCP Chứng khoán LPS thông báo dự kiến bán giải chấp 556,000 cp RYG thuộc sở hữu của ông Việt Anh, bắt đầu từ ngày 07/12 cho đến khi thu hồi hết nợ.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-ae44cbee4775",
+   "title": "Tự doanh và Khối ngoại đồng loạt xả ròng gần 1.500 tỷ phiên cuối tuần",
+   "url": "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-xa-rong-gan-1500-ty-phien-cuoi-tuan.htm",
+   "source": "vneconomy.vn",
+   "published": "2026-12-12T16:25+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPS đóng góp tích cực nhất với 0,23 điểm, HDB đóng góp 0,20 điểm, VPI đóng góp 0,17 điểm và EIB đóng góp 0,15 điểm.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -40492,7 +40507,7 @@
      "status": 404,
      "etag": "",
      "lm": "",
-     "size": 7241
+     "size": 7189
     },
     {
      "label": "Tại đây/",
