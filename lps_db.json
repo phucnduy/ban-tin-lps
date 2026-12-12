@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-12T14:49+07:00",
+  "last_updated": "2026-12-12T15:19+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-12 14:31:31] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: HTTPSConnectionPool(host='www.lpbs.com.vn', port=443): Read timed out. (read timeout=25)",
-   "[2026-12-12 14:32:52] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: HTTPSConnectionPool(host='www.lpbs.com.vn', port=443): Read timed out. (read timeout=25)",
-   "[2026-12-12 14:34:03] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 522 Server Error: <none> for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-12 14:35:08] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 522 Server Error: <none> for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-12 14:36:13] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 522 Server Error: <none> for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-12 15:01:43] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: HTTPSConnectionPool(host='www.lpbs.com.vn', port=443): Read timed out. (read timeout=25)",
+   "[2026-12-12 15:03:04] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: HTTPSConnectionPool(host='www.lpbs.com.vn', port=443): Read timed out. (read timeout=25)",
+   "[2026-12-12 15:04:25] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: HTTPSConnectionPool(host='www.lpbs.com.vn', port=443): Read timed out. (read timeout=25)",
+   "[2026-12-12 15:05:46] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: HTTPSConnectionPool(host='www.lpbs.com.vn', port=443): Read timed out. (read timeout=25)",
+   "[2026-12-12 15:07:08] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: HTTPSConnectionPool(host='www.lpbs.com.vn', port=443): Read timed out. (read timeout=25)"
   ],
   "last_full_verify": "2026-12-12",
   "rss_body_checked": {
