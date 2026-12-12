@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-12T19:30+07:00",
+  "last_updated": "2026-12-12T20:12+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -25,7 +25,13 @@
    "LPB": 2955,
    "STB": 2271
   },
-  "last_errors": [],
+  "last_errors": [
+   "[2026-12-12 20:01:32] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: HTTPSConnectionPool(host='www.lpbs.com.vn', port=443): Read timed out. (read timeout=25)",
+   "[2026-12-12 20:02:37] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 522 Server Error: <none> for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-12 20:03:42] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 522 Server Error: <none> for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-12 20:04:47] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 522 Server Error: <none> for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-12 20:05:52] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 522 Server Error: <none> for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+  ],
   "last_full_verify": "2026-12-12",
   "rss_body_checked": {
    "https://cafef.vn/chung-khoan-tang-hon-24-diem-trong-ngay-sinh-nhat-thi-truong-188261127231711003.chn": "2026-11-28",
@@ -40566,7 +40572,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-12T19:30+07:00",
+   "checked": "2026-12-12T20:11+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40595,7 +40601,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-12T19:30+07:00",
+   "checked": "2026-12-12T20:11+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40625,7 +40631,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-12T19:30+07:00",
+   "checked": "2026-12-12T20:11+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
