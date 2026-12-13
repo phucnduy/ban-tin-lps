@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-13T15:00+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-13T15:30+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1766,7 +1766,10 @@
    "https://cafef.vn/hop-tac-chien-luoc-da-nang-sacombank-scex-dong-hanh-de-da-nang-tro-thanh-trung-tam-tai-chinh-so-va-tai-san-ma-hoa-cua-khu-vuc-188261213141647395.chn": "2026-12-13",
    "https://cafef.vn/lai-suat-sacombank-moi-nhat-thang-12-2026-gui-tiet-kiem-online-huong-lai-suat-len-toi-73-nam-188261213140959179.chn": "2026-12-13",
    "https://vneconomy.vn/vay-von-tu-thi-truong-trai-phieu-cac-chinh-phu-yeu-co-the-kho-canh-tranh-voi-doanh-nghiep-ai.htm": "2026-12-13",
-   "https://vneconomy.vn/nhung-luu-y-voi-co-phieu-hnx-chuyen-san-sang-hose.htm": "2026-12-13"
+   "https://vneconomy.vn/nhung-luu-y-voi-co-phieu-hnx-chuyen-san-sang-hose.htm": "2026-12-13",
+   "https://cafef.vn/ca-map-nguyen-van-nghia-co-dong-thai-moi-sau-nhieu-lan-bi-giai-chap-co-phieu-188261213150949739.chn": "2026-12-13",
+   "https://cafef.vn/shb-khoi-cong-tru-so-chinh-tai-loi-thu-do-kien-tao-diem-nhan-kien-truc-giao-thoa-ban-sac-viet-va-tinh-than-thoi-dai-188261213151421122.chn": "2026-12-13",
+   "https://www.tinnhanhchungkhoan.vn/ba-yeu-to-chi-phoi-trien-vong-cua-thi-truong-chung-khoan-post403100.html": "2026-12-13"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39413,7 +39416,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39429,7 +39432,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 155
+   "miss404": 156
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39451,7 +39454,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39467,7 +39470,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 155
+   "miss404": 156
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39490,7 +39493,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39512,7 +39515,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 155
+   "miss404": 156
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39535,7 +39538,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39557,7 +39560,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 155
+   "miss404": 156
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39580,7 +39583,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39602,7 +39605,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 155
+   "miss404": 156
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39625,7 +39628,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39647,7 +39650,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 155
+   "miss404": 156
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39692,7 +39695,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39726,7 +39729,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 155
+   "miss404": 156
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39760,7 +39763,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39820,7 +39823,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 155
+   "miss404": 156
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39843,7 +39846,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39892,7 +39895,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 155
+   "miss404": 156
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39926,7 +39929,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39954,7 +39957,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 155
+   "miss404": 156
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39977,7 +39980,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39999,7 +40002,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 155
+   "miss404": 156
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40022,7 +40025,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40044,7 +40047,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 155
+   "miss404": 156
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40066,7 +40069,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40107,7 +40110,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40476,7 +40479,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40523,7 +40526,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40560,7 +40563,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40589,7 +40592,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40619,7 +40622,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-13T15:00+07:00",
+   "checked": "2026-12-13T15:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41300,6 +41303,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkc0dTFaZmtmdUpoMFlzblpUbnFlYTdZeWd1X28zeG1sZVZIYXBXVWlSQjFyMlBQdEI2MVhHZGplV203Um1DRVhJcHNsc3hLeF82QjZtTlMyN3dIRE1faTZJZHcyYjlpV3ROSUVkdkw0M3lqM3g2YmFVWG81UEhoRlZJUmFoX0RUSHJxM2FSR0lXNUNNVXlYOHhIeUJ1aVVFR255NDVsZ3FDVl9ldFN5Z2hubE9MVGc?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-80ebbadbab62",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank V.League 2026-2027: Dong Nai determined to stop Ninh Binh.",
+   "url": "https://www.vietnam.vn/en/lpbank-v-league-2026-2027-dong-nai-quyet-can-buoc-ninh-binh",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-12T09:14+07:00",
+   "date_precision": "minute",
+   "excerpt": "(Dong Nai) - A 2-0 victory away at Hoang Anh Gia Lai (HAGL) in Round 10 helped Dong Nai relieve pressure and gain more confidence before hosting Ninh Binh at 6 PM on December 12th, in Round 11 of the LPBank V.League 2026-2027. At their home ground in Binh Phuoc, coach Nguyen Viet Thang's team not only hoped to capitalize on home advantage but also awaited the return of Cong Phuong to create more momentum in the clash against one of the league's strongest teams.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON3gtWVA1cDlDVUc5TFU4d2k0R0N3MkVsbFVYeC1FTkZHVjJmVE93cFpFdENEdEFNdDdfTm5SOXNYejVTcVNPYnU5Z1FnYjBFUHhoNFdqLXhTbmRpOGNCYktna2I2WmdfaUV5cm8yTWlPWFlzeFl0a281emlFcGM0U1hmT2FqOGFzcktRdVhn?oc=5",
    "meta_tried": true
   },
   {
@@ -45214,22 +45233,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVjdpMURtdVJMZDZPOU5Fam5WdWRKWHF0dmRzWnlSUFMzZ0hsSkEzZml5dno2MmY2Wm1lUUpINE9UYTkxY1JyS3dpYzliVXlUNExzc3ZDZVp3bGc1N1hDTC13ck04YWgtS2Y2X3JhSnNWanRzRzg0dlVoRVRGckhnWlQ4aktoQQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-f692488315cf",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank V.League 2026/27 - 7e journée : Le stade Lạch Tray, un bastion",
-   "url": "https://www.vietnam.vn/fr/lpbank-v-league-2026-27-vong-7-diem-tua-lach-tray",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-07T11:36+07:00",
-   "date_precision": "minute",
-   "excerpt": "Face à Song Lam Nghe An au stade Lach Tray à 18h le 7 novembre, Hai Phong vise sa deuxième victoire à domicile.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNExhUXg2OVlFTllOXzRINDRHdTZIalV6ejc5ZmJzbFI2SDdtRkkzMkN5YUUxRDQ5alRsZlJEN2FxSkVLMnRFdUJ4cXFNQWx1YXB4T2NXdmhOWUNENWhkbGZjcmo5eGNyemtaWEhDUWJ4aEYtSkI3bWl4RURnUjZVRw?oc=5",
    "meta_tried": true
   },
   {
