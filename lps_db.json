@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-13T10:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-13T11:00+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1750,7 +1750,9 @@
    "https://vneconomy.vn/muc-dinh-gia-re-ky-luc-hien-nay-dang-phan-anh-loi-nhuan-suy-yeu-trong-cac-quy-toi.htm": "2026-12-13",
    "https://cafef.vn/con-gai-22-tuoi-cua-chu-tich-samsung-chinh-thuc-dau-quan-cho-google-vi-tri-chuyen-gia-khoa-hoc-du-lieu-188261213100011206.chn": "2026-12-13",
    "https://cafef.vn/chung-khoan-tuan-qua-pnj-chay-hang-dcl-giam-san-17-phien-lien-tiep-mot-co-phieu-bluechip-bi-xa-gan-2000-ty-dong-18826121310012784.chn": "2026-12-13",
-   "https://cafef.vn/lo-dien-cong-ty-khai-khoang-cua-ty-phu-pham-nhat-vuong-tai-chau-phi-duoc-ghi-nhan-cap-quyen-tham-do-khoang-san-tren-hon-9400-ha-188261213095854335.chn": "2026-12-13"
+   "https://cafef.vn/lo-dien-cong-ty-khai-khoang-cua-ty-phu-pham-nhat-vuong-tai-chau-phi-duoc-ghi-nhan-cap-quyen-tham-do-khoang-san-tren-hon-9400-ha-188261213095854335.chn": "2026-12-13",
+   "https://vneconomy.vn/thanh-khoan-tiep-tuc-mat-hut-trong-nhung-phien-cuoi-nam-tu-doanh-cung-xa-hang.htm": "2026-12-13",
+   "https://vneconomy.vn/xu-the-dong-tien-thi-truong-thieu-dong-luc-trong-ngan-han.htm": "2026-12-13"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39397,7 +39399,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "a9e09a61862f14f2",
     "body": "6d79f92f7be65698",
@@ -39413,7 +39415,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 146
+   "miss404": 147
   },
   {
    "id": "cbtt-c099b7a98c2d",
@@ -39435,7 +39437,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-29T15:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "c5a792ddf8b8ca94",
     "body": "7ac25962f9e8e2d0",
@@ -39451,7 +39453,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 146
+   "miss404": 147
   },
   {
    "id": "cbtt-b935a81bb18d",
@@ -39474,7 +39476,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39496,7 +39498,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 146
+   "miss404": 147
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39519,7 +39521,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39541,7 +39543,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 146
+   "miss404": 147
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39564,7 +39566,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39586,7 +39588,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 146
+   "miss404": 147
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39609,7 +39611,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39631,7 +39633,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 146
+   "miss404": 147
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39676,7 +39678,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39710,7 +39712,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 146
+   "miss404": 147
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39744,7 +39746,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39804,7 +39806,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 146
+   "miss404": 147
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39827,7 +39829,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39876,7 +39878,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 146
+   "miss404": 147
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39910,7 +39912,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39938,7 +39940,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 146
+   "miss404": 147
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39961,7 +39963,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -39983,7 +39985,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 146
+   "miss404": 147
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40006,7 +40008,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40028,7 +40030,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 146
+   "miss404": 147
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40050,7 +40052,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40091,7 +40093,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40460,7 +40462,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40507,7 +40509,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40544,7 +40546,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40573,7 +40575,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40603,7 +40605,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-13T10:30+07:00",
+   "checked": "2026-12-13T11:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -45217,6 +45219,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-57344add4ea5",
+   "party": "STB",
+   "kind": "news",
+   "title": "Hợp tác chiến lược Đà Nẵng - SACOMBANK - SCEX: Đồng hành để Đà Nẵng trở thành trung tâm tài chính số và tài sản mã hóa của khu vực",
+   "url": "https://markettimes.vn/hop-tac-chien-luoc-da-nang-sacombank-scex-dong-hanh-de-da-nang-tro-thanh-trung-tam-tai-chinh-so-va-tai-san-ma-hoa-cua-khu-vuc-135729.html",
+   "source": "markettimes.vn",
+   "source_name": "Tạp chí Nhịp sống thị trường",
+   "published": "2026-12-13T10:32+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 12/12/2026, trong khuôn khổ Diễn đàn “Đà Nẵng vươn ra toàn cầu”, Trung tâm Đổi mới sáng tạo Đà Nẵng (DNIC), Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) và Công ty Cổ phần Sàn giao dịch tài sản mã hóa Sacom (SCEX) triển khai ký kết hợp tác nhằm thúc đẩy đổi mới sáng tạo, thu hút đầu tư, đặc biệt trong các lĩnh vực tài sản mã hóa, công nghệ chuỗi khối (blockchain) và tài chính số .",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVndlQlJ6elJKY2pKdTVkOGZKZWI4WXZoaDl2ZUY5cHYxVXExYUR4WDFJTFNCMDFQcHRNZy15aTVtdVFuOUNLRENicGN0Z1FhSDZkLU5RUm80RHIzQjlVdGFwdUdOUDFSc2FnWUdpTUpEbU5uOTZPUDZ5RWRDdVl1Sk11ZWp1eGZIRnJWajF6WmxZMkVSck1UYXZoQlo1TUU2TWNnMEs1bHRxUVNqWkh0dDk4M1d0WTlVdEJyeFAxcmtSWlI5eS04MWFuT25iU05jVzFaYXU1OVFwZms4YXVVYnl3VjEyZ01zeUswVi1iUTNfZw?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-e7fd3d1e78e0",
    "party": "STB",
    "kind": "news",
@@ -49122,22 +49140,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONXFlal90WVB5S1ZLa3JYQ1k1S0RpTUNwT3NWc2RxNDgyY0dpWnlzU3F1R1V5MmJETjVJVjU1ekJHaVUyLXd2dFZRVzU2WGdvZVNFNk1VLUtuM0xObHByUzZORjA4eFRvazlhLTVKbl9BRVk1bW1nQktFVERKN0czeC1ESWIwMVNERmJPdGc5TXB1LXlvY3oweTl6a25PRFJmSnJReEF1OHZQb1R4OTFhem1HT19rd0xkQzNQVXJTZ0N4QlktRHBKS09LRVZ2cUZVWGhtZFl3WS16V2hXQlNlUUp3?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-a7910309d57f",
-   "party": "STB",
-   "kind": "news",
-   "title": "Ngày 3/11, gửi 200 triệu đồng kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-   "url": "https://cafef.vn/ngay-3-11-gui-200-trieu-dong-ky-han-12-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261103170626883.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-03T19:26+07:00",
-   "date_precision": "minute",
-   "excerpt": "Với khoản tiền gửi 200 triệu đồng kỳ hạn 12 tháng, số tiền lãi khách hàng nhận được tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB dao động từ 9,6 triệu đến 13,6 triệu đồng nếu gửi theo biểu lãi suất tại quầy và online đã cung cấp. Trong khi đó, lãi suất được chào mời trực tiếp trong một số trường hợp có thể lên tới 8–9%/năm, nhưng đi kèm những điều kiện nhất định.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZm54V2NzTzhGcHB3R0RwaGtGTjZtRUZQMkdYWnM5Z1VhYWtHM3NyZ1VGUTVfRmdERnA0aFUwYVF4WXMxM0Y2UE5Dd2dPMnZzTTk4YVc2ek9OY21KejVvbllINUhIMEFuZzk3bjNCMGNGOUJaOXJ2M2lPTFdWMm9fd21ld295RDNLTDZ0dFZUQUxZNFFtVmlaU3FGdnFPOWFGS1V6UjNaNUwxRWlET21VRXNZOXBhQjNEclE0NDNkQzB4Mzd2UHJZZ2Q1a0tPU2I3U19UdV9fR09zX0NnaEpfMk85eURzZS1vamk4QUl2TVl4M3dKaE9xaFNJdw?oc=5",
    "meta_tried": true
   },
   {
