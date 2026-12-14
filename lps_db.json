@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-14T12:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-14T12:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1787,7 +1787,10 @@
    "https://cafef.vn/ha-tang-giao-thong-deo-ca-mien-nhiem-mot-pho-tong-giam-doc-188261214112954326.chn": "2026-12-14",
    "https://cafef.vn/tt-cung-doi-tac-hoa-ky-phat-trien-nha-may-san-xuat-biocarbon-tai-viet-nam-188261214112513995.chn": "2026-12-14",
    "https://cafef.vn/cong-an-se-dieu-tra-khi-phat-hien-cac-giao-dich-gui-ma-qr-va-chuyen-tien-nhu-sau-188261214094606141.chn": "2026-12-14",
-   "http://vietstock.vn/2026/12/hhp-hoan-tat-thoai-von-tai-cong-ty-con-dau-tu-3c-pro-737-1523490.htm": "2026-12-14"
+   "http://vietstock.vn/2026/12/hhp-hoan-tat-thoai-von-tai-cong-ty-con-dau-tu-3c-pro-737-1523490.htm": "2026-12-14",
+   "http://vietstock.vn/2026/12/chot-tieu-chi-phan-loai-co-phieu-hose-vao-bang-prime-board-va-standard-board-143-1523496.htm": "2026-12-14",
+   "http://vietstock.vn/2026/12/chu-hang-taxi-911-duyet-giao-dich-vay-lai-suat-0-voi-cong-ty-con-mot-lanh-dao-xin-tu-nhiem-737-1523495.htm": "2026-12-14",
+   "https://vneconomy.vn/ap-luc-ban-nho-thi-truong-phuc-hoi-co-phieu-lon-keo-vn-index-len-sat-1680.htm": "2026-12-14"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39511,7 +39514,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39533,7 +39536,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 187
+   "miss404": 188
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39556,7 +39559,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39578,7 +39581,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 187
+   "miss404": 188
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39601,7 +39604,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39623,7 +39626,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 187
+   "miss404": 188
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39646,7 +39649,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39668,7 +39671,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 187
+   "miss404": 188
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39713,7 +39716,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39747,7 +39750,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 187
+   "miss404": 188
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39781,7 +39784,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39841,7 +39844,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 187
+   "miss404": 188
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39864,7 +39867,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39913,7 +39916,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 187
+   "miss404": 188
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39947,7 +39950,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39975,7 +39978,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 187
+   "miss404": 188
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -39998,7 +40001,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40020,7 +40023,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 187
+   "miss404": 188
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40043,7 +40046,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40065,7 +40068,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 187
+   "miss404": 188
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40087,7 +40090,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40128,7 +40131,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40497,7 +40500,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40544,7 +40547,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40581,7 +40584,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40610,7 +40613,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40640,7 +40643,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-14T12:00+07:00",
+   "checked": "2026-12-14T12:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -45289,6 +45292,38 @@
    "meta_tried": true
   },
   {
+   "id": "rel-c5895edbdd5b",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK đồng hành để Đà Nẵng trở thành trung tâm tài chính số và tài sản mã hóa của khu vực",
+   "url": "https://viettimes.vn/sacombank-dong-hanh-de-da-nang-tro-thanh-trung-tam-tai-chinh-so-va-tai-san-ma-hoa-cua-khu-vuc-post209576.html",
+   "source": "viettimes.vn",
+   "source_name": "VIETTIMES",
+   "published": "2026-12-14T11:12+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 12/12, trong khuôn khổ Diễn đàn “Đà Nẵng vươn ra toàn cầu”, Trung tâm Đổi mới sáng tạo Đà Nẵng (DNIC), Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) và Công ty Cổ phần Sàn giao dịch tài sản mã hóa Sacom (SCEX) triển khai ký kết hợp tác nhằm thúc đẩy đổi mới sáng tạo, thu hút đầu tư, đặc biệt trong các lĩnh vực tài sản mã hóa, công nghệ chuỗi khối (blockchain) và tài chính số .",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU0ZOeEpBUURkdzVGVU81TEdSRUZYYWwxdzBuT190Y3NxMTN6TjJqYWtPZV9FMC1oX25oOHNFSDRreEgwT3FFSlIwUXh0alNFWHdKMi1QdjM0OUV5SDU1Skh4V1VOTWFIZWxzZTdIVXJyVHkzQ0tTZmJNUGR5RTFRN2ktOHkxVWFLanFRMXk2MDhvUVJsOTlJa3dSRkdTWkZaa3JEZ09JLVhPaGhsY21wWFNOTWlEYmc1N2JCeEZ1YjdMRUZ5Zmlhck1R?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-234f74cddae2",
+   "party": "STB",
+   "kind": "news",
+   "title": "Lịch thi đấu và kết quả vòng 12 SACOMBANK V.League 2-2026/27",
+   "url": "https://vff.org.vn/lich-thi-dau-va-ket-qua-vong-12-sacombank-v-league-2-2026-27/",
+   "source": "vff.org.vn",
+   "source_name": "VFF",
+   "published": "2026-12-14T10:49+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVHFlcHB5dzV1clh1RjZTdGNOeUpNUXhkTHVaY1BXX1J5a0Vlc0pmNFdHaWg1VjlyLWV6VUkxRG1yZmtkTmswTzRNR3ZqMUxDMHJVaXYzQ2hjMnR5UHhyWWFjWV91RWs2UHRuYnlxN0V6ZW1ZRjhEZ3p6SENHUDhnY3Y0VXJfTkE?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-62b4e21ee170",
    "party": "STB",
    "kind": "news",
@@ -47337,21 +47372,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-d3be2f5418c3",
-   "party": "STB",
-   "kind": "news",
-   "title": "Cổ phiếu Vietcombank không còn được định giá cao nhất ngành ngân hàng, 8 mã bank đang giao dịch dưới giá trị sổ sách, LPBank và Sacombank bỏ xa phần còn lại",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNHJyLXRxVUx1Y0UtaEJWNTBHXzQwaUtfdV9uaFRMRWdiRVFLTWRCVHFveGFiQ3ZBT1ZyRkFnSmNLWENJcTZCenhKRG41cmJaQ0twdmNMMkk3a3lUd2g2VEF2azlDYkJmaWl2LVl6bHU1T2xxbG0zdUVlNzN6c0hNOWppbEpQUFVwR1RUM09UbU1PbDFSWkxwREVBa21Da2gyYlhpSDI2bjJsNXQ3OXN5OVFHZ1g1V20xUkw3U1ByelRQYWU2RU1yWHd0TVJ4MUwwVEFBWTdVWkZra3VOazVaRV96bnNyYVA0cERYaEZTRGk0d0xUSUtWS2hRQUJDTHFqSGNDbkVQZXN3LTNJNDhUOHg3LXZnZXNOTFJJck03dw?oc=5",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-22T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
-  },
-  {
    "id": "rel-89ed0dc7e185",
    "party": "STB",
    "kind": "news",
@@ -49178,38 +49198,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdTJ6Rk5kcllTemlaTkFzeTFNYVB2bG1maGRIUVdrLXdsYkJIV1RjUFA3MElkVmNHaVk0NnNuTFhHdGljMWUyV2VUMDdkakFldS1KMThWdjFFTTF0R1ZLM2hEczJFY0ViNVRMaVBaRHFjR0VLUlR6bDJ1VUxvVGdlWi10d1M3ZkVyODUyQzA1RXpLbHN0N1FlaXpvOUV5ZjNGSEZESmlhRHhhV244LUpiUmln?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-38e28ff9b158",
-   "party": "STB",
-   "kind": "news",
-   "title": "Quỹ ngoại 800 triệu euro PYN Elite lỗ gần 15%, Sacombank và Hòa Phát chiếm 1/3 danh mục",
-   "url": "https://vietnamfinance.vn/quy-ngoai-800-trieu-euro-pyn-elite-lo-gan-15-sacombank-va-hoa-phat-chiem-1-3-danh-muc-d153299.html",
-   "source": "vietnamfinance.vn",
-   "source_name": "VietnamFinance",
-   "published": "2026-11-06T11:15+07:00",
-   "date_precision": "minute",
-   "excerpt": "(VNF) - Quỹ đầu tư Phần Lan PYN Elite tiếp tục ghi nhận hiệu suất âm trong tháng 10/2026, nâng mức thua lỗ từ đầu năm lên gần 15%. Trong khi Sacombank và FPT trở thành những cổ phiếu giảm mạnh nhất danh mục, quỹ ngoại này vẫn duy trì tỷ trọng đầu tư lớn vào nhóm ngân hàng, thép và bán lẻ Việt Nam.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX2hyeHFuaVp6QkozT2RObXFzM0hQRmtxUEpNcnpINEw3a0dXbHVhNWJMUkc4TndGMW9YZjBCTEdSTTZPWElKM1NEamdpLWpVSWs5bEpNdTBIU0F4Sy1jOVpQOWJwamk0QU5zTFNvZzJDYUNkUy1UcEE1MVhQWjNwN3k0d1pjQWRSZ2tkS0JxWjlqZkVzNHlxTFhIRjdFS0laeXU5anBCc1BvbHpBLXVkN194elk0SzZFRE5nMmZOMHkxZw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-495420de6722",
-   "party": "STB",
-   "kind": "news",
-   "title": "Quỹ ngoại gần 800 triệu euro PYN Elite lỗ gần 15%, Sacombank và Hòa Phát chiếm 1/3 danh mục",
-   "url": "https://vietnamfinance.vn/quy-ngoai-gan-800-trieu-euro-pyn-elite-lo-gan-15-sacombank-va-hoa-phat-chiem-1-3-danh-muc-d153299.html",
-   "source": "vietnamfinance.vn",
-   "source_name": "VietnamFinance",
-   "published": "2026-11-06T10:45+07:00",
-   "date_precision": "minute",
-   "excerpt": "Tạp chí tin tức cập nhật 24h, nhận định, phân tích chuyên sâu về thị trường tài chính, ngân hàng, chứng khoán, giá cả thị trường, kinh tế Việt Nam và thế giới nóng nhất, mới nhất hàng ngày.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVjkzdlBaQk45a1ZDNTBBaEZWYjZvdlFSalVoa2NCRkMtUWxzMWdQOTN1Y3ZFMFF6WUMteHJTbGxTUmJCZTIwOTh5RzdvbjFTRWQ0SHktdjM4WktxYlRDQ040TjUxY2lMaEpTaVB0aDVscTRVQ0R4VWZHUE9vaUFodkgwLU9UaW9kWU5FZVdSZ2l1VTJWYlVJdWpOS1hrNFFBZG5KYU1xWXRJbTZUTG4tSnFXVEh6VG81U01iaVNCZHJ4bkNSem5j?oc=5",
    "meta_tried": true
   },
   {
