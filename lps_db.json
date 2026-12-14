@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-14T21:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-14T21:31+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1863,7 +1863,10 @@
    "https://www.tinnhanhchungkhoan.vn/tu-phan-tich-du-lieu-vietcap-research-tren-ai-den-dat-lenh-lon-voi-twap-vwap-tro-luc-moi-cho-nha-dau-tu-ca-nhan-post403216.html": "2026-12-14",
    "https://cafef.vn/pnj-vua-thoai-sach-von-khoi-cong-ty-cam-do-188261214205417683.chn": "2026-12-14",
    "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-toi-14-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-dong-loat-giam-toi-2-trieu-dong-luong-18826121320574401.chn": "2026-12-14",
-   "https://cafef.vn/ong-pham-doan-son-bat-ngo-tro-lai-nganh-ngan-hang-lam-pho-tong-giam-doc-thuong-truc-pgbank-188261214203332327.chn": "2026-12-14"
+   "https://cafef.vn/ong-pham-doan-son-bat-ngo-tro-lai-nganh-ngan-hang-lam-pho-tong-giam-doc-thuong-truc-pgbank-188261214203332327.chn": "2026-12-14",
+   "https://cafef.vn/chu-tich-doanh-nghiep-chi-tien-mua-co-phieu-dat-hon-4-lan-thi-gia-188261214210913844.chn": "2026-12-14",
+   "https://cafef.vn/co-phieu-klb-pnj-dong-loat-chay-hang-trong-phien-dau-tuan-188261214210808499.chn": "2026-12-14",
+   "https://cafef.vn/truy-to-cuu-chu-tich-bamboo-capital-nguyen-ho-nam-va-15-dong-pham-188261214211126377.chn": "2026-12-14"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12035,6 +12038,20 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "gn-3e7f35aa1649",
+   "title": "Chứng khoán LPBank (LPBS): Thông qua kế hoạch IPO và niêm yết HoSE, bầu bổ sung 4 thành viên Hội đồng quản trị",
+   "url": "https://doanhnhan.baophapluat.vn/chung-khoan-lpbank-lpbs-thong-qua-ke-hoach-ipo-va-niem-yet-hose-bau-bo-sung-4-thanh-vien-hoi-dong-quan-tri.html",
+   "source": "doanhnhan.baophapluat.vn",
+   "source_name": "Báo Pháp Luật Việt Nam",
+   "published": "2026-02-05T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Đại hội đồng cổ đông Công ty Cổ phần Chứng khoán LPBank vừa thông qua phương án chào bán cổ phiếu lần đầu ra công chúng (IPO) với khối lượng hơn 141 triệu đơn vị, đồng thời kiện toàn bộ máy quản trị với việc bầu bổ sung 4 thành viên mới cho nhiệm kỳ 2023-2028.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdnZhYnJYdFBFeVdEV21BNlF6eG5NbjlYdzN0M0lYaFp5YXoxTkVsQkxwcmxSRlg1TUt1b1l1SWEtMGFaUjhOWmk2Mkx1ZGJZSUVOaUJja3VFcnZLNlJWTldSbnh3bzJ0OHd2bXYzYnhlQnd5Q1paYkpja05VUkhMY3paVThxOHJoSnd2ZEFrMVQtYXpUei1IWlpTRXdqV2o5UndVOXpBNGdoRnpBUXFIekd1STlQaklQcWQyczdkNXZ4Tmh6Rk5FYklFbmJORTNzendNY1MxYmc4X1hf?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
@@ -39611,7 +39628,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39633,7 +39650,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 204
+   "miss404": 205
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39656,7 +39673,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39678,7 +39695,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 204
+   "miss404": 205
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39701,7 +39718,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39723,7 +39740,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 204
+   "miss404": 205
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39746,7 +39763,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39768,7 +39785,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 204
+   "miss404": 205
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39813,7 +39830,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39847,7 +39864,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 204
+   "miss404": 205
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39881,7 +39898,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39941,7 +39958,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 204
+   "miss404": 205
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39964,7 +39981,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40013,7 +40030,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 204
+   "miss404": 205
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40047,7 +40064,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40075,7 +40092,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 204
+   "miss404": 205
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40098,7 +40115,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40120,7 +40137,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 204
+   "miss404": 205
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40143,7 +40160,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40165,7 +40182,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 204
+   "miss404": 205
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40187,7 +40204,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40228,7 +40245,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40597,7 +40614,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40644,7 +40661,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40681,7 +40698,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40710,7 +40727,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40740,7 +40757,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-14T21:00+07:00",
+   "checked": "2026-12-14T21:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41410,6 +41427,38 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-149f777ea11c",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Former Vice Chairman of LPBank makes a comeback in a new role at PGBank.",
+   "url": "https://www.vietnam.vn/en/cuu-pho-chu-tich-lpbank-tai-xuat-trong-vai-tro-moi-tai-pgbank",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-14T21:27+07:00",
+   "date_precision": "minute",
+   "excerpt": "Prosperity and Development Commercial Bank (PGBank) has just announced the appointment of Mr. Pham Doan Son as the Permanent Deputy General Director.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYXJvQXoyVXVvUW5jREZlTWZmeHhNdDJ0ZjZkWERPQzRjZER2TGxFVHFVcURnR3pfWElqSjc3Mkx1d0V3bXNxSHd1QXBIQzYyTEhjN2swX19xUGVhdVY0QjNITkRjOS1IelRUUFFnV0oyZEZMakhxb2QySGtPdDM0MFlnSHdMRWdBUDhUV0RQRzI?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-d001d2012ebc",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Cựu CEO LPBank Phạm Doãn Sơn sau 3 năm rời ghế nóng nay bất ngờ xuất hiện tại PGBank",
+   "url": "https://nhaquanly.vn/cuu-ceo-lpbank-pham-doan-son-sau-3-nam-roi-ghe-nong-nay-bat-ngo-xuat-hien-tai-pgbank-a20220.html",
+   "source": "nhaquanly.vn",
+   "source_name": "Nhaquanly",
+   "published": "2026-12-14T21:26+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau 3 năm rời vị trí Tổng giám đốc LPBank, ông Phạm Doãn Sơn bất ngờ trở lại đường đua ngân hàng khi được bổ nhiệm làm Phó Tổng giám đốc thường trực PGBank với nhiệm kỳ 3 năm, kể từ ngày 14/12/2026.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONzBhSUgtRGh5UEJQdndNd1VTNkN2TDNmNFB3eXlKNEo1UmlxcmNhZDNoRjhydnFPN1VxYm84NWZoQkxBVmJxODJBRGpVaDI3cnpGSmFsaEprTUR6UjAyOUlrc2hHLUFrUVN2Yi1rNUhuRUFSQThnTjRTdVBHN21aRDVyVXNUQWg5Wk5GUTZ5OFpLRldUZVpuVUd4Um5JVUp3T2gzYm9sbkc0TFhHSHl4a2dkMHJoSDBO?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-7af33d2afaaa",
    "party": "LPB",
@@ -45338,38 +45387,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT0xvcjNoX0NaMFM0dnVFWmE4MUREQU0xdkNqbnJJaTFyZFNvUVF3ckI5ZFNzV0dzS3dNbktycmtpOGE5TW9KRFhueHNhUjI3MG9XMDk1NEVwQnRqMWdHajlNS0VGRVRjZU1CODQwU1ltb3VIUlpKa0tlQTZSTU1GOF8zWlZtMlZ0S2dFTXlMQzRZdzkzSVFtWjFBMGhmMEN6eVBacmM2UWRkNnVEanBFUVhXeXpCR0JSX3VmbGJDN1dzLW1CeGp4ZmFyMEhnejl4dXdMRVQtRFJwQzQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-a0a9fb29bdd0",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Cuộc đua vô địch LPBank V.League 1: Nhiều ẩn số khó lường",
-   "url": "https://tienphong.vn/cuoc-dua-vo-dich-lpbank-vleague-1-nhieu-an-so-kho-luong-post1892501.tpo",
-   "source": "tienphong.vn",
-   "source_name": "Báo Tiền Phong",
-   "published": "2026-11-08T13:06+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sau 7 vòng đầu, cuộc đua đến ngôi vương LPBank V.League 1 đang biến thành một võ đài rực lửa với hàng loạt diễn biến giằng co và khó lường. Các trật tự cũ đang bị xô đổ, nhường chỗ cho sự trỗi dậy mạnh mẽ của những thế lực mới và cả những \"ngựa ô\" đầy ngoan cường.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHFReXVRUjJKV0ZwQm9Lb2hFMF85YzJGQmxUN0pvWHdVODdIcURNMVZzZzVOU2tRM0ZjUXdRbEoxRF81Vlo3NG13bGhWeTFXS0lHY21Mc0I3OEFRazJaN1VKM3NIcUlFRk43VmxzV2tZV2YteUpITXloRkZBc2NnNHVOR0pwNE1jS1Y2bGpSbC0yYUtrbDJZ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-6f8c0166745b",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank chào bán thành công hơn 2.950 tỷ đồng trái phiếu ra công chúng",
-   "url": "https://antt.nguoiduatin.vn/lpbank-chao-ban-thanh-cong-hon-2950-ty-dong-trai-phieu-ra-cong-chung-205261108092445142.htm",
-   "source": "antt.nguoiduatin.vn",
-   "source_name": "An ninh Tiền tệ",
-   "published": "2026-11-08T09:29+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank đã phân phối thành công gần 29,6 triệu trái phiếu, tương ứng 74,19% tổng số trái phiếu chào bán, qua đó huy động hơn 2.955,2 tỷ đồng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXlkQ25YY2s3bV9PRVhfRG1UMjB0Zm1qVlhPTjVPTkdLMlpfWEUyYUFiX09kV18xZlZHTWx0Vkl6dGYtbUtFSEFyRVppUzRXRTNManp0TjNOQ1ZwZm5tRjI2NnVUUlB2SGJSXzNkMXFwZDRlNWs5ZGlJUmxfVjg3Tm9IREprMlVVY0hhajNjYjdVTzljUkFhdFVjbTJKcl9jaXhhajVqcGp1SHJsN3RrZDBNajROVnNOOVVr?oc=5",
    "meta_tried": true
   },
   {
