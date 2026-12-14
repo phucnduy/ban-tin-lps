@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-14T15:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-14T16:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1815,7 +1815,14 @@
    "https://cafef.vn/dung-2-tuan-nua-hang-trieu-nha-dau-tu-chung-khoan-se-chung-kien-mot-thay-doi-mang-tinh-lich-su-18826121415065186.chn": "2026-12-14",
    "https://cafef.vn/10h-sang-14-12-may-bay-dac-biet-228-tan-cua-anh-ha-canh-tai-phu-quoc-cao-bang-toa-nha-5-tang-mang-thuong-hieu-du-lich-viet-nam-vuot-hon-25000-km-188261214142345779.chn": "2026-12-14",
    "https://cafef.vn/sun-group-ky-thuong-vu-hon-500000-ty-dong-mua-20-sieu-may-bay-dac-biet-co-the-gap-canh-nang-351-tan-cao-bang-toa-nha-6-tang-bay-thang-gan-15000-km-188261214145825823.chn": "2026-12-14",
-   "https://vneconomy.vn/co-phieu-lon-ha-do-cao-vn-index-mat-sach-da-tang-thanh-khoan-van-cuc-nho.htm": "2026-12-14"
+   "https://vneconomy.vn/co-phieu-lon-ha-do-cao-vn-index-mat-sach-da-tang-thanh-khoan-van-cuc-nho.htm": "2026-12-14",
+   "https://cafef.vn/vinhomes-bat-ngo-tang-gia-manh-188261214152217174.chn": "2026-12-14",
+   "https://cafef.vn/mot-co-phieu-ngan-hang-bi-khoi-ngoai-xa-gan-700-ty-dong-phien-14-12-188261214151740951.chn": "2026-12-14",
+   "https://cafef.vn/ty-phu-pham-nhat-vuong-muon-xuat-khau-mo-hinh-phat-trien-bat-dong-san-ra-nuoc-ngoai-188261214154344646.chn": "2026-12-14",
+   "https://cafef.vn/dai-do-thi-du-lich-lon-nhat-dao-cat-ba-bat-ngo-muon-nang-von-dau-tu-len-hon-72000-ty-dong-gap-66-lan-ban-dau-188261214143831733.chn": "2026-12-14",
+   "https://cafef.vn/dau-an-mobifone-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-188261214152323369.chn": "2026-12-14",
+   "https://cafef.vn/ngan-hang-siet-quyen-tu-chu-cua-ai-trong-giao-dich-tai-chinh-188261214154621779.chn": "2026-12-14",
+   "http://vietstock.vn/2026/12/lanh-dao-mua-ban-co-phieu-xuan-cau-holdings-roi-viwaseen-gia-dinh-lanh-dao-vinasun-nang-so-huu-vuot-51-739-1523560.htm": "2026-12-14"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39563,7 +39570,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39585,7 +39592,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 193
+   "miss404": 194
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39608,7 +39615,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39630,7 +39637,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 193
+   "miss404": 194
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39653,7 +39660,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39675,7 +39682,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 193
+   "miss404": 194
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39698,7 +39705,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39720,7 +39727,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 193
+   "miss404": 194
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39765,7 +39772,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39799,7 +39806,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 193
+   "miss404": 194
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39833,7 +39840,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39893,7 +39900,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 193
+   "miss404": 194
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39916,7 +39923,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39965,7 +39972,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 193
+   "miss404": 194
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39999,7 +40006,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40027,7 +40034,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 193
+   "miss404": 194
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40050,7 +40057,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40072,7 +40079,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 193
+   "miss404": 194
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40095,7 +40102,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40117,7 +40124,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 193
+   "miss404": 194
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40139,7 +40146,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40180,7 +40187,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40549,7 +40556,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40596,7 +40603,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40633,7 +40640,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40662,7 +40669,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40692,7 +40699,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-14T15:30+07:00",
+   "checked": "2026-12-14T16:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -45325,6 +45332,38 @@
    "meta_tried": true
   },
   {
+   "id": "rel-46e86f0a19f9",
+   "party": "STB",
+   "kind": "news",
+   "title": "13 năm liên tiếp đạt chuẩn PCI DSS Level 1: SACOMBANK củng cố lá chắn an toàn cho hệ sinh thái số",
+   "url": "https://baophapluat.vn/13-nam-lien-tiep-dat-chuan-pci-dss-level-1-sacombank-cung-co-la-chan-an-toan-cho-he-sinh-thai-so.html",
+   "source": "baophapluat.vn",
+   "source_name": "Báo Pháp Luật Việt Nam",
+   "published": "2026-12-14T14:38+07:00",
+   "date_precision": "minute",
+   "excerpt": "Đáp ứng phiên bản PCI DSS 4.0.1 mới nhất với cấp độ cao nhất, SACOMBANK tiếp tục khẳng định năng lực bảo vệ dữ liệu thẻ trên các ứng dụng thanh toán hàng đầu, góp phần đảm bảo an toàn giao dịch và củng cố niềm tin khách hàng trong hệ sinh thái thanh toán số.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV2pqRV90Q3NoM29iS0ZDelgyVUpNYlRkZ1R4LWJsQ2NJdWxDajhUaU5wbmhuYm1iU3IyaVJubWpibW01S1ZaUjRtVkQ3ZVlydHBEWkNjLWlLTm1ZOUg4QTl2bE9rSEVXbFdYc3pETk5jQXR0ZXdfR0c1MXVNVWQzRjJYQ01KYloxcHkwQmlzU3VycGFGaXRWZ1dqYm5QTVY1enFueFI1OU5aQVEtWjNrTnNNTEJZOUJhdXZ0elUtTGltQQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-b73707def9ef",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK 13 năm liên tiếp đạt chuẩn bảo mật thẻ cao nhất",
+   "url": "https://tapchikinhtetaichinh.vn/sacombank-13-nam-lien-tiep-dat-chuan-bao-mat-the-cao-nhat-175371.html",
+   "source": "tapchikinhtetaichinh.vn",
+   "source_name": "Tạp chí Kinh tế - Tài chính Online",
+   "published": "2026-12-14T13:56+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sacombank vượt qua hơn 250 yêu cầu bảo mật để duy trì chứng nhận PCI DSS 4.0.1 Level 1, cấp độ cao nhất của tiêu chuẩn bảo vệ dữ liệu thẻ quốc tế.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlJSZU5CbXl6MzVRSy1PVFhvaWhFUU1Ib3lPQzUxWVViVUVvNThjdm5GSHM2N2ZQS01Ud0FabWhQRXJWbkplR05fMjFyam95dmdRWHd3RTg5aFZ2M0ZjUEdaRVFVODQ2bExTWHFvUlJRTENvM3Q0cDMwYlRkd1o3a05nZ1ZlUVBiTzFPOTNkc3NuMGVoMzQtWFpOc25aZWRmcnVz?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-abb50f0e287c",
    "party": "STB",
    "kind": "news",
@@ -49215,38 +49254,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ0JzTDlBUkxJV21Jc1d5RGl6blN3dllBZ09iaXNILS1YS3Y2ajg1NnBOR21fWjdERGZ4X1pBaEZOeEx5TkRUNHk0LWI4emtDRHAtMGxnUjZBanEwNXA1TFVaSC1Jc2ZrSzMzN2t1aXhoV1BwcDBCQVVkX3ZSLWZIck5sdTc2WUtMcU9zV1loRFN0ZWk1LXNkWk5LdUhZMERnX0FQMHhPREgyeTJaMEk2blF4NkxpVHM?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-3b6267435bcc",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank hút thêm 4.500 tỷ đồng từ trái phiếu",
-   "url": "https://nhipsongkinhdoanh.vn/sacombank-hut-them-4-500-ty-dong-tu-trai-phieu-34827.htm",
-   "source": "nhipsongkinhdoanh.vn",
-   "source_name": "Nhịp sống kinh doanh",
-   "published": "2026-11-06T15:42+07:00",
-   "date_precision": "minute",
-   "excerpt": "Trong nửa cuối tháng 10, Sacombank đã huy động thêm 4.500 tỷ đồng từ",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVBpZ3N1R1RrMUFMaXFpX3ZPcERnZ2gzQUtfZHQ2TlVLMHU1YjFlX3BCWldmRFZ5aWZ5RTVYdUVVclk2NEtfT2E4WGtXZzZQaEQ1MDZZamxtOUJRallJNzJqV3QxbjlaZkNVSHBuNG5iUTB5cm8yZ1hOVXdaR2pfTlVyQjNqbVJfRFFrMmZB?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-4347be21f6bb",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK thông báo thay đổi địa điểm Phòng giao dịch Đăk Hà từ ngày 9/11/2026",
-   "url": "https://baoquangngai.vn/sacombank-thong-bao-thay-doi-dia-diem-phong-giao-dich-dak-ha-tu-ngay-9-11-2026-4069840.html",
-   "source": "baoquangngai.vn",
-   "source_name": "baoquangngai.vn",
-   "published": "2026-11-06T13:31+07:00",
-   "date_precision": "minute",
-   "excerpt": "Báo Quảng Ngãi điện tử, cơ quan của Đảng bộ Đảng Cộng sản Việt Nam, tiếng nói của Đảng bộ, chính quyền, và nhân dân Quảng Ngãi",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUWU5MTF1clhCQjJ5SjEydzcxR2xoeFFyVndqd1Npd281TTRGOU5uZ1JBOVRVOTcybnNxaExmYzJGOWVlVkp5UUloRWxHUTlubUtvbFNSZDVVRS1vVEMyYXdpcXhoVkl4UmdHN2VLek11TktmUV8yZy1fclFwelVEU3VHTnEzTGdlRnc5ZU45R3JsOVdBQjBGX1RnQlllQ0hVVmJDNkRMSS15TUdYRWRNdUwxT0JoQQ?oc=5",
    "meta_tried": true
   },
   {
