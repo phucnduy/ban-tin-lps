@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-14T13:31+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-14T14:01+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1797,7 +1797,14 @@
    "http://vietstock.vn/2026/12/thi-truong-chung-khoan-co-the-tao-ra-bao-nhieu-von-830-1519942.htm": "2026-12-14",
    "http://vietstock.vn/2026/12/duoc-cuu-long-giam-san-19-phien-lien-tiep-830-1523518.htm": "2026-12-14",
    "http://vietstock.vn/2026/12/thanh-vien-hdqt-lizen-dang-ky-ban-8-trieu-co-phieu-du-kien-roi-ghe-co-dong-lon-739-1523486.htm": "2026-12-14",
-   "https://www.tinnhanhchungkhoan.vn/chung-khoan-cho-nhip-hoi-post403142.html": "2026-12-14"
+   "https://www.tinnhanhchungkhoan.vn/chung-khoan-cho-nhip-hoi-post403142.html": "2026-12-14",
+   "https://cafef.vn/mot-co-phieu-ngan-hang-tang-dot-bien-100-sau-3-tuan-vuot-dinh-lich-su-18826121413432928.chn": "2026-12-14",
+   "https://cafef.vn/cuoi-nam-soi-dong-pinetree-tung-margin-t-lai-0-cho-nha-dau-tu-188261214102244287.chn": "2026-12-14",
+   "https://cafef.vn/tin-cuc-vui-dai-gia-ban-le-phat-mien-phi-100000-noi-com-dien-va-1-trieu-kg-gao-tren-ca-nuoc-188261214132727815.chn": "2026-12-14",
+   "https://cafef.vn/sau-masan-tiki-va-coolmate-ca-map-han-quoc-muon-chi-hon-5000-ty-dong-thau-tom-tap-doan-logistics-co-3-cong-ty-tai-viet-nam-188261214133411915.chn": "2026-12-14",
+   "https://cafef.vn/khong-can-cho-cuoi-ngay-rau-cu-thit-ca-tuoi-ngon-vua-len-ke-da-giam-den-40-18826121411253179.chn": "2026-12-14",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1412-duy-tri-sac-xanh-1636-1523487.htm": "2026-12-14",
+   "https://vneconomy.vn/chung-khoan-my-giao-dich-23-gio-moi-ngay-thanh-khoan-tren-thi-truong-chau-a-them-ap-luc.htm": "2026-12-14"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -11954,6 +11961,18 @@
    "published": "2026-12-14T12:42+07:00",
    "date_precision": "minute",
    "excerpt": "Đà khởi sắc tiếp tục trong nửa đầu năm 2026 khi có thêm 4 doanh nghiệp IPO, gồm Điện Máy Xanh ( DMX ), Chứng khoán LPS , Hạ tầng Gelex ( GEL ) và Phát triển Nông nghiệp Hòa Phát ( HPA ), huy động tổng cộng 830 triệu USD .",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-41e718799004",
+   "title": "Chứng khoán Mỹ giao dịch 23 giờ mỗi ngày: Thanh khoản trên thị trường châu Á thêm áp lực?",
+   "url": "https://vneconomy.vn/chung-khoan-my-giao-dich-23-gio-moi-ngay-thanh-khoan-tren-thi-truong-chau-a-them-ap-luc.htm",
+   "source": "vneconomy.vn",
+   "published": "2026-12-14T13:51+07:00",
+   "date_precision": "minute",
+   "excerpt": "Về mặt kỹ thuật, Chứng khoán LPBS cho thấy: Trên đồ thị ngày, nến phiên cuối tuần có thân hẹp, bóng trên dài và bóng dưới ngắn, cho thấy áp lực bán gia tăng khi chỉ số tiến lên vùng 1.673 điểm. VN-Index đóng cửa dưới MA5 (1.660,97 điểm), MA20 (1.678,04 điểm) và MA50 (1.711,62 điểm), xác nhận xu hướng ngắn hạn vẫn yếu.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -39533,7 +39552,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-10-30T14:30+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "fe7917f661178913",
     "body": "2cc95fb41445d0e8",
@@ -39555,7 +39574,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 190
+   "miss404": 191
   },
   {
    "id": "cbtt-1bbb786f501e",
@@ -39578,7 +39597,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39600,7 +39619,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 190
+   "miss404": 191
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39623,7 +39642,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39645,7 +39664,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 190
+   "miss404": 191
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39668,7 +39687,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39690,7 +39709,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 190
+   "miss404": 191
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39735,7 +39754,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39769,7 +39788,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 190
+   "miss404": 191
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39803,7 +39822,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39863,7 +39882,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 190
+   "miss404": 191
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39886,7 +39905,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39935,7 +39954,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 190
+   "miss404": 191
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -39969,7 +39988,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -39997,7 +40016,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 190
+   "miss404": 191
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40020,7 +40039,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40042,7 +40061,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 190
+   "miss404": 191
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40065,7 +40084,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40087,7 +40106,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 190
+   "miss404": 191
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40109,7 +40128,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40150,7 +40169,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40519,7 +40538,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40566,7 +40585,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40603,7 +40622,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40632,7 +40651,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40662,7 +40681,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-14T13:30+07:00",
+   "checked": "2026-12-14T14:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -49218,6 +49237,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUWU5MTF1clhCQjJ5SjEydzcxR2xoeFFyVndqd1Npd281TTRGOU5uZ1JBOVRVOTcybnNxaExmYzJGOWVlVkp5UUloRWxHUTlubUtvbFNSZDVVRS1vVEMyYXdpcXhoVkl4UmdHN2VLek11TktmUV8yZy1fclFwelVEU3VHTnEzTGdlRnc5ZU45R3JsOVdBQjBGX1RnQlllQ0hVVmJDNkRMSS15TUdYRWRNdUwxT0JoQQ?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-7169033274b0",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Da Nang - SACOMBANK - SCEX: Partnering to make Da Nang a regional hub for digital finance and cryptocurrency.",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNFRLNnRyYnhlT1JEejlXVTJHclJFOWpWOTVIRlJRRjVXZGFuV1dNSDZfRVctb01sZkFQU2VfZ3M5c21mYVZCZGlNUnRsZG9rb0tpanAxTWdYMjU0NFdVaDFLa2hTNTh6SWd3M2g0Q3FPT2NrSVI4RlF2S2hXZ2prSVdLVGxxdEV5UVNyWnVYNDRnZ2lEcENhd291RzN4ekpDdWNqYWwybWFqVjhwWG9QXzRhMTZaTlQ4RS1LMHVVRE12Z01vQWhqYU05emY?oc=5",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-13T17:53+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-7c6aa648b248",
