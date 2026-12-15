@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-15T14:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-15T14:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1793,7 +1793,11 @@
    "https://cafef.vn/mung-tuoi-moi-trao-uu-dai-tnex-finance-tri-an-khach-hang-dong-hanh-188261215130424331.chn": "2026-12-15",
    "https://cafef.vn/vpbank-bat-ngo-lay-y-kien-lap-them-ngan-hang-con-188261215133501187.chn": "2026-12-15",
    "https://cafef.vn/co-mot-ngan-hang-duoc-yeu-bang-ca-trai-tim-188261215113004521.chn": "2026-12-15",
-   "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-1512-tam-ly-than-trong-van-hien-huu-585-1523927.htm": "2026-12-15"
+   "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-1512-tam-ly-than-trong-van-hien-huu-585-1523927.htm": "2026-12-15",
+   "https://cafef.vn/vn-index-chi-giam-7-vi-sao-nhieu-nha-dau-tu-van-thua-lo-nang-188261215142609891.chn": "2026-12-15",
+   "https://cafef.vn/ong-le-cao-quyen-bi-bat-doanh-nghiep-ra-thong-bao-quan-trong-188261215140514245.chn": "2026-12-15",
+   "https://vneconomy.vn/warren-buffett-de-lai-tien-cho-tat-ca-nhan-vien-lau-nam-rieng-tro-ly-nhan-3-trieu-usd.htm": "2026-12-15",
+   "https://vneconomy.vn/gioi-chuc-fed-tiep-tuc-bay-to-lo-ngai-ve-lam-phat.htm": "2026-12-15"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39660,7 +39664,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39682,7 +39686,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 228
+   "miss404": 229
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39705,7 +39709,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39727,7 +39731,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 228
+   "miss404": 229
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39750,7 +39754,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39772,7 +39776,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 228
+   "miss404": 229
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39817,7 +39821,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39851,7 +39855,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 228
+   "miss404": 229
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39885,7 +39889,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39945,7 +39949,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 228
+   "miss404": 229
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39968,7 +39972,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40017,7 +40021,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 228
+   "miss404": 229
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40051,7 +40055,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40079,7 +40083,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 228
+   "miss404": 229
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40102,7 +40106,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40124,7 +40128,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 228
+   "miss404": 229
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40147,7 +40151,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40169,7 +40173,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 228
+   "miss404": 229
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40191,7 +40195,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40232,7 +40236,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40601,7 +40605,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40648,7 +40652,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40685,7 +40689,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40714,7 +40718,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40744,7 +40748,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-15T14:00+07:00",
+   "checked": "2026-12-15T14:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41433,6 +41437,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-e49606592564",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank nhận Giải thưởng Chuyển đổi số Việt Nam 2026 với tổng đài AI Lumi",
+   "url": "https://vietnamnet.vn/lpbank-nhan-giai-thuong-chuyen-doi-so-viet-nam-2026-voi-tong-dai-ai-lumi-2585430.html",
+   "source": "vietnamnet.vn",
+   "source_name": "Báo VietNamNet",
+   "published": "2026-12-15T14:15+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank được vinh danh tại Giải thưởng Chuyển đổi số Việt Nam lần thứ 9 - Vietnam Digital Awards 2026, hạng mục Doanh nghiệp, đơn vị sự nghiệp chuyển đổi số xuất sắc với giải pháp Lumi - AI Customer Experience Platform (Lumi).",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQUJicTdrOVFOaWdPaXRsM1lfNTFwYXY3b1VFbGZjbjhtTmpNUFN1R2p1S1Zob3FFeFJXOHNXb2gyLWZ0dFEwcll2RkgxalQ2NGp4M01ldGI3SEJyWEJSRkJBRUFxNU9kS2FnSzdvT2lmSUFZUnl3QkgtdWtpS19BUDVEUEpyUVhGRzBYeEpCUlJOcGVkbHhhNG9XUWNReFRaTk1GbTZheUI4Zkk?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-58a5db5f8b82",
    "party": "LPB",
@@ -45382,22 +45402,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUDdhQnpJSWg2ckl0N1pRZzZ5Wl9QNHhwVlItNkVkSlRQUUlXakJWcHVyMHoxR0dQY2drTkc2QkxpSGJmMW9KN2xiYWdoZWY0VHBQZmhfVTh2UTBsYkdSeVQ0dDRGZzZTT1lLVUFKTmgyVlVjdHd1NDFpNUNCSkZCOXJhaDFMS1JVZ194T09Na29IUmZVN2FLTDZsWnFjaUtSWjNSZUliYm93WF9PaTZNRElYbF84ekxQanRxTXd5M2g0SktK?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-9722add180e3",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank (LPB) restructured its capital, spending VND 173 billion to repurchase bonds and raising nearly VND 3,000 billion in new funds.",
-   "url": "https://www.vietnam.vn/en/lpbank-lpb-co-cau-lai-nguon-von-chi-173-ty-dong-mua-lai-trai-phieu-va-huy-dong-moi-gan-3-000-ty-dong",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-11T22:21+07:00",
-   "date_precision": "minute",
-   "excerpt": "Loc Phat Vietnam Commercial Joint Stock Bank (stock code: LPB) has just approved a plan to spend over 173 billion VND to repurchase ahead of schedule a batch of bonds issued in 2021.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdlRkR081Z2liOEpmZFdSZFMwalhPQjluRy00X3BBcjJlM0dFdVJxcl9hY3FqSDdvY01YcktxNEFTdjRSamxOcVAybXdaUDFUV19jZEl6N29YS3JLb19CR3d2cEV6b1lIVmNtNTI5YXR5ZWpoRHRkVEtWTmFHeGdIbzFfNXlsR1BhMjNZQ095WXFyZ01vUnFJeG5ZV1lfVXRlQ3pwRTZ1Z1FGV25YcVdscV9ES0NXUFQwdGFYQ09mS3dydThY?oc=5",
    "meta_tried": true
   },
   {
