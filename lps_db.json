@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-15T10:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-15T11:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 44 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1762,7 +1762,12 @@
    "https://cafef.vn/gia-vang-hom-nay-15-12-lui-ve-moc-thap-nhat-trong-12-ngay-qua-188261215094201238.chn": "2026-12-15",
    "https://cafef.vn/ngay-mai-toa-xet-xu-nu-doanh-nhan-trong-vu-an-huy-dong-hon-9100-ty-dong-188261215094552038.chn": "2026-12-15",
    "https://cafef.vn/ssi-chi-ten-loat-co-phieu-dang-chu-y-nam-2027-mot-nganh-hot-duoc-ky-vong-tang-toc-188261215100550843.chn": "2026-12-15",
-   "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-15-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-dong-loat-giam-188261214223435358.chn": "2026-12-15"
+   "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-sang-15-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-dong-loat-giam-188261214223435358.chn": "2026-12-15",
+   "https://cafef.vn/viet-nam-suyt-co-ngan-hang-lot-top-200-nha-bang-lon-nhat-the-gioi-188261215104246856.chn": "2026-12-15",
+   "http://vietstock.vn/2026/12/ngay-15122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1523717.htm": "2026-12-15",
+   "http://vietstock.vn/2026/12/vietinbank-tiep-tuc-dang-ky-ban-toan-bo-193-trieu-cp-cang-sai-gon-739-1523846.htm": "2026-12-15",
+   "https://vneconomy.vn/viet-nam-va-my-hoan-tat-dam-phan-hiep-dinh-thuong-mai-doi-ung-tac-dong-nao-toi-doanh-nghiep-niem-yet.htm": "2026-12-15",
+   "https://vneconomy.vn/tam-ly-ne-tranh-rui-ro-tren-toan-cau-khien-dong-von-ngoai-kho-quay-lai-viet-nam-trong-ngan-han.htm": "2026-12-15"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39617,7 +39622,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39639,7 +39644,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 221
+   "miss404": 222
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39662,7 +39667,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39684,7 +39689,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 221
+   "miss404": 222
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39707,7 +39712,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39729,7 +39734,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 221
+   "miss404": 222
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39774,7 +39779,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39808,7 +39813,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 221
+   "miss404": 222
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39842,7 +39847,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39902,7 +39907,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 221
+   "miss404": 222
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39925,7 +39930,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39974,7 +39979,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 221
+   "miss404": 222
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40008,7 +40013,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40036,7 +40041,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 221
+   "miss404": 222
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40059,7 +40064,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40081,7 +40086,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 221
+   "miss404": 222
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40104,7 +40109,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40126,7 +40131,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 221
+   "miss404": 222
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40148,7 +40153,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40189,7 +40194,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40558,7 +40563,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40605,7 +40610,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40642,7 +40647,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40671,7 +40676,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40701,7 +40706,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-15T10:30+07:00",
+   "checked": "2026-12-15T11:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41390,6 +41395,54 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-0e81034c5184",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Cựu CEO LPBank Phạm Doãn Sơn gia nhập PGBank",
+   "url": "https://vnbusiness.vn/cuu-ceo-lpbank-tro-lai-gia-nhap-ban-dieu-hanh-pgbank.html",
+   "source": "vnbusiness.vn",
+   "source_name": "VnBusiness",
+   "published": "2026-12-15T10:54+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ông Phạm Doãn Sơn trở lại ngành ngân hàng với vai trò Phó Tổng giám đốc PGBank, trong bối cảnh ngân hàng đang mở rộng quy mô.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSlhreVFyOXVLV0k2UmpfTzhILUtJMXJVNmVJb1UxOW1xVzAxaDFJeXVBMEl0eWdFUFl2MS1PWG1XSkRBc3d4eFV1RFgxbExHN3RTMTIycmphRW1CQzFXVm83RkYtZWFaWS15eHZUUWNZOVZGWUxyaWo1MTduWWg1TFBCNUdqQQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-af1e3c167431",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank triển khai Bảo hiểm Giao dịch trực tuyến, tăng cường bảo vệ tài chính khách hàng",
+   "url": "https://baoxaydung.vn/lpbank-trien-khai-bao-hiem-giao-dich-truc-tuyen-tang-cuong-bao-ve-tai-chinh-khach-hang-192261214220145416.htm",
+   "source": "baoxaydung.vn",
+   "source_name": "Báo Xây dựng",
+   "published": "2026-12-15T10:52+07:00",
+   "date_precision": "minute",
+   "excerpt": "Từ lúc triển khai Bảo hiểm Giao dịch trực tuyến do Tổng Công ty Cổ phần Bảo hiểm LPBank (LPBI) cung cấp vào 6/8/2026, Ngân hàng TMCP Lộc Phát Việt Nam giúp khách hàng giảm thiểu tổn thất tài chính từ các giao dịch trái phép.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeS1CUW9KSzhHOWtvUEhiM05nOXNVUkgtZ3d0aWRYclZFNnM0YWUxMlMzcTkxZnRvZ00wcXhneklUQ0twTEhrZ29zQVBRUVIxa3N3Q1Q3WXpacUQzeHlwTHFXQ0ZGdDR6Z0E3RnFndEFPNkF5a3JzNWFnd25sLUhQSEpPQm9XRHUxSHNTUUwwVHo3M1M5MkJzcTB6SjBSeUdzWjBwUmhHZlZlYkxfMHJaMm9IODNMd3F1ZEhBR3ZJZ0M2dm1wSTRfZnFEOA?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-a439b33fc43a",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Tổng đài AI Lumi của LPBank thắng Giải thưởng Chuyển đổi số Việt Nam 2026",
+   "url": "https://thethao247.vn/485-tong-dai-ai-lumi-cua-lpbank-thang-giai-thuong-chuyen-doi-so-viet-nam-2026-c123-d451332.html",
+   "source": "thethao247.vn",
+   "source_name": "Thể Thao 247",
+   "published": "2026-12-15T09:24+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng TMCP Lộc Phát Việt Nam (LPBank) được vinh danh tại Giải thưởng Chuyển đổi số Việt Nam lần thứ 9 – Vietnam Digital Awards 2026, hạng mục Doanh nghiệp, đơn vị sự nghiệp chuyển đổi số xuất sắc với giải pháp Lumi – AI Customer Experience Platform (Lumi). Giải thưởng ghi nhận hiệu quả ứng dụng trí tuệ nhân tạo (AI) và khai thác dữ liệu theo thời gian thực nhằm mang lại trải nghiệm chăm sóc khách hàng vượt trội, nhanh chóng và thuận tiện.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRFFxSDg4bEdTNE5vTGllS1BCMmZfRzFuS18zTjVSbUxwVk1wVFV0TG5DWE9VeG93dENZbXhqZjNoUkFCM19GU3FpYUQzbHpxbHpUSFNYbGlwdlpVWGpLUTA4STVLd2MxSlFtVmxtOERZQUI1U1k1VkhBaXVYWmtuNVNaOHBRdzY5SnZFbkxUN29LSlRER1liRUVrN2FqVFk0cTFiRFhiNEVZaURCdkVaODduelpzQUtF?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-308ac229488d",
    "party": "LPB",
@@ -45310,51 +45363,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-5638ab2b62bc",
-   "party": "LPB",
+   "id": "rel-fb62abf74616",
+   "party": "STB",
    "kind": "news",
-   "title": "LPBank ranked second in the Top 50 Most Efficient Listed Companies in Vietnam 2026.",
-   "url": "https://www.vietnam.vn/en/lpbank-gianh-a-quan-top-50-cong-ty-niem-yet-kinh-doanh-hieu-qua-nhat-viet-nam-2026",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-11T17:59+07:00",
+   "title": "Giá bạc sáng ngày 15/12 đồng loạt giảm mạnh tại Ancarat, Bảo Tín Mạnh Hải, DOJI, Sacombank",
+   "url": "https://cafef.vn/gia-bac-sang-ngay-15-12-dong-loat-giam-manh-tai-ancarat-bao-tin-manh-hai-doji-sacombank-18826121510263148.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-15T10:26+07:00",
    "date_precision": "minute",
-   "excerpt": "Continuing to affirm its position and growth capacity, LPBank excellently ranked 2nd in the Top 50 Most Efficient Listed Companies in Vietnam 2026. This is the 4th consecutive year the Bank has been included in the ranking, recognizing its sustained performance and business efficiency over many years.",
+   "excerpt": "Giá bạc trong nước giảm gần 4% so với phiên hôm qua.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV1VKU29Nelg0UkpCbm1sZkhCWGV4c1pSajdGeER6bHF1ZkxUU0hzQ29sT21WeGJqUHRFVkhQTTRWeDBreGdEb0pXXzVQZFVvNlduR0sxQzFnN3JjbDFUc1pmSXVOazFUU29WUVQ2Z3RWUlZjRTVJWjU5TnJxNHVsWjBoNUFoZDZTMUZnX0diWHo4Q0tuYktkLVl1bFB5TWpoV3RWa0ZtLS1MNUZy?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-3cf8874f545e",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank huy động gần 3.000 tỷ đồng trái phiếu, đạt 74% lượng chào bán",
-   "url": "https://doanhnghiepkinhtexanh.vn/lpbank-huy-dong-gan-3000-ty-dong-trai-phieu-dat-74-luong-chao-ban-a55764.html",
-   "source": "doanhnghiepkinhtexanh.vn",
-   "source_name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
-   "published": "2026-11-11T17:16+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank phân phối thành công gần 29,6 triệu trái phiếu ra công chúng, huy động hơn 2.955 tỷ đồng, tương ứng 74,19% khối lượng chào bán.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT3lhV2o3ZHhFLVFPSzBOdnhpZnp5LTRNR185TVFWTmR5ekdoYUtNcE5QaURNQkF6ODctcl84d19SLXZpb2lZMVBPN3NFQVFHdDY2SERLLVJwVVBDczNpNnJwUHV3YTNMWFdCRVRFQk1CakVHYXpHb0N4V2tLcm9iQ1R6VjBNTDRyUHh0MzVDNEZHcjdJbEdCTXAtRXRjZDdNVjhmLXBhN1FSc2dRZUpF?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-3dce097a35ca",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank đứng thứ 2 trong Top 50 Công ty niêm yết kinh doanh hiệu quả nhất Việt Nam 2026",
-   "url": "https://tienphong.vn/lpbank-dung-thu-2-trong-top-50-cong-ty-niem-yet-kinh-doanh-hieu-qua-nhat-viet-nam-2026-post1893509.tpo",
-   "source": "tienphong.vn",
-   "source_name": "Báo Tiền Phong",
-   "published": "2026-11-11T17:14+07:00",
-   "date_precision": "minute",
-   "excerpt": "Tiếp tục khẳng định vị thế và năng lực tăng trưởng, LPBank xuất sắc xếp thứ 2 ngành ngân hàng trong Top 50 Công ty niêm yết kinh doanh hiệu quả nhất Việt Nam 2026. Đây là năm thứ 4 liên tiếp Ngân hàng góp mặt trong bảng xếp hạng, ghi nhận kết quả hoạt động và hiệu quả kinh doanh được duy trì qua nhiều năm.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdlZSa0tBQmdPWkpNQ1hjMzBDN1lUV1RLNjNWLWFLWk1wOEdnQ3RnQVBUcTFpeFVPd0UyeThnb2xJZTJQdmdVMkFSUUhCNlJyYUFkaUJDSy1DTjBZX0Q1Y0JRd2l5Vkh2QVQ3eTRBbWtHQ0xVRFZndGNMUlFqZ195Wk8yOWh4ckpwSnVYVlN1MWhiUGFQNXpIcTh4a3ZhWDczQWtHTXp0Z0ttbHdTU1cycjlPUmE1R3R6ajdKa0M0SS0?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmRyN2Z1a0h1VUp1OVBqQzBRa3lvR0ZlREwydUZqSDJVRUxhblA3RXBwWTlhanFwS0VBekwxRXE5Z212cl82czBuUm0ycHl5MjVZdkdMOVJ3QVZXbVZQMng4cDdPUEZCM2c4bG1RdUJ1Q01rcjFhaXhHejVkbWVPeGdBMFZ5M1VoQ2s5dU4tbl9rWnh3T0UxdXBXQzFqVnVuYXdwdDBhN2JUUG1odFVKcm00a3IzQWdGMEY5Rkt3RVlEeEpW?oc=5",
    "meta_tried": true
   },
   {
