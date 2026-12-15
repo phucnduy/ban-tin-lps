@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-15T15:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-15T15:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1804,7 +1804,13 @@
    "https://cafef.vn/dao-han-trai-phieu-2027-ap-luc-tap-trung-va-bai-toan-tu-can-doi-dong-tien-188261215142654684.chn": "2026-12-15",
    "https://cafef.vn/thu-tuong-chung-kien-ty-phu-tran-ba-duong-nhan-bien-ban-ghi-nho-du-an-khu-cong-nghiep-48-ty-usd-tai-da-nang-188261215144459552.chn": "2026-12-15",
    "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-15-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261214223435358.chn": "2026-12-15",
-   "http://vietstock.vn/2026/12/chien-luoc-phat-trien-ben-vung-cua-vietjet-tiep-tuc-duoc-vinh-danh-quoc-te-737-1523935.htm": "2026-12-15"
+   "http://vietstock.vn/2026/12/chien-luoc-phat-trien-ben-vung-cua-vietjet-tiep-tuc-duoc-vinh-danh-quoc-te-737-1523935.htm": "2026-12-15",
+   "https://cafef.vn/giam-doc-phan-tich-shs-goi-ten-6-nhom-nganh-tiem-nang-trong-nam-2027-he-lo-thoi-diem-giai-ngan-18826121514504121.chn": "2026-12-15",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1512-thanh-khoan-chu-yeu-den-tu-giao-dich-thoa-thuan-1636-1523898.htm": "2026-12-15",
+   "http://vietstock.vn/2026/12/hai-lanh-dao-hanoimilk-lai-co-dong-thai-sang-tay-10-trieu-cp-739-1523932.htm": "2026-12-15",
+   "https://www.tinnhanhchungkhoan.vn/vn-index-giam-nhe-nhieu-ma-tang-kich-tran-trong-phien-1512-post403264.html": "2026-12-15",
+   "https://www.tinnhanhchungkhoan.vn/dong-tien-cho-co-hoi-tu-thoai-von-scic-va-co-cau-etf-post403250.html": "2026-12-15",
+   "https://www.tinnhanhchungkhoan.vn/ssi-mo-rong-danh-muc-san-pham-dau-tu-voi-15-ma-chung-quyen-co-bao-dam-moi-post403254.html": "2026-12-15"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39671,7 +39677,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39693,7 +39699,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 230
+   "miss404": 231
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39716,7 +39722,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39738,7 +39744,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 230
+   "miss404": 231
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39761,7 +39767,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39783,7 +39789,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 230
+   "miss404": 231
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39828,7 +39834,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39862,7 +39868,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 230
+   "miss404": 231
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39896,7 +39902,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39956,7 +39962,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 230
+   "miss404": 231
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39979,7 +39985,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40028,7 +40034,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 230
+   "miss404": 231
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40062,7 +40068,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40090,7 +40096,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 230
+   "miss404": 231
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40113,7 +40119,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40135,7 +40141,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 230
+   "miss404": 231
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40158,7 +40164,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40180,7 +40186,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 230
+   "miss404": 231
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40202,7 +40208,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40243,7 +40249,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40612,7 +40618,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40659,7 +40665,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40696,7 +40702,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40725,7 +40731,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40755,7 +40761,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-15T15:00+07:00",
+   "checked": "2026-12-15T15:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -46251,21 +46257,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-31d09dc86001",
-   "party": "STB",
-   "kind": "news",
-   "title": "Vietcombank, Sacombank, HDBank, ACB, LPBank... cùng nhiều ngân hàng lọt Top nơi làm việc tốt nhất châu Á năm 2026",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLVdrQ3ZlTzlLX1Q1eGRsa0Ezd1VPaW9DN2tHZ3dVZXhQN0hzY1RiZDVXRFhQLVRud2s0UTlncDluQzZ2aVRBbDZCVGR6QUhpX0Qyd0dpZ1RXODN2Y21IcHNueGdjS0k3Q251Tmw1TzNYN2Fub0wzSl9LQXZ1RGoybWVjMTZKM3kxVEVXcmR0RWtBbzgydlBlbTFtTk9TdjBZRGd1R1huTE1NZl9selRuMndoZU1DdnZ6Z1NHTzk0YmRRR3JnMkZUTXMxd1VMUVpSTzZkTFJHMHR0ZVpJa0lj?oc=5",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-12-07T17:18+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
-  },
-  {
    "id": "rel-1842d2b5832f",
    "party": "STB",
    "kind": "news",
@@ -47503,6 +47494,21 @@
    "meta_tried": true
   },
   {
+   "id": "rel-022fffc3c34e",
+   "party": "STB",
+   "kind": "news",
+   "title": "Từ SCB, LPBank đến SACOMBANK: Những cuộc dịch chuyển trên ghế nóng ngân hàng",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbFZxeE02eEtlSGltbjgzYUVFQm13SXJLMVBBU291Uk92b1B5NDd5c2RHZVQyQ3A2aWxBT1dzdXpiUVU2aU1hLXh6cHp5SFltb3o5TjdpbGhQNFhGcVVPVVdpNVNMU29FRVlqQjUyeDBvaXdmOFJtdlE5NGpRU2d0T3FfUTREaEJjdEdzbkF1SWY1QmhhaHpKWHlrdm5lSk5Vb0NWajNIZ2NiVnBvNUNV?oc=5",
+   "source": "nguoiquansat.vn",
+   "source_name": "Người Quan Sát",
+   "published": "2026-11-25T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
+  },
+  {
    "id": "rel-767bdc56007d",
    "party": "STB",
    "kind": "news",
@@ -47613,21 +47619,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNTI1R25jSGozdkpIRmZnelJpb2xhOUt0SGNYWWVIbGhyOG1qeThRZXRzRG92OG1oZFhMbDJwd2lWZXlwanE4bHFadFVXSkNWYVBwVUk0djliUDU1dS1aN292OVQ0LWlfYkJ0a2xMcmlEQUJ6WTcyWU1nS1hibXdKVmc1Y0JYbUpVZllxRVBtT0IxU1M2UjI5OVhtTkM2Y1hDZTlRWWc0dkhQNHpYMVJpeGdwVWNBZEVnaFZDUzE4VG81eEtoRHRwRE5HaXk4RTd5cmY0UmVOUUVtdmJFMmtHaE9jSXFxWW92TXNuTDlwMC1GdFZLVVltWkM5dU9SXy1zRThn?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-d3be2f5418c3",
-   "party": "STB",
-   "kind": "news",
-   "title": "Cổ phiếu Vietcombank không còn được định giá cao nhất ngành ngân hàng, 8 mã bank đang giao dịch dưới giá trị sổ sách, LPBank và Sacombank bỏ xa phần còn lại",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNHJyLXRxVUx1Y0UtaEJWNTBHXzQwaUtfdV9uaFRMRWdiRVFLTWRCVHFveGFiQ3ZBT1ZyRkFnSmNLWENJcTZCenhKRG41cmJaQ0twdmNMMkk3a3lUd2g2VEF2azlDYkJmaWl2LVl6bHU1T2xxbG0zdUVlNzN6c0hNOWppbEpQUFVwR1RUM09UbU1PbDFSWkxwREVBa21Da2gyYlhpSDI2bjJsNXQ3OXN5OVFHZ1g1V20xUkw3U1ByelRQYWU2RU1yWHd0TVJ4MUwwVEFBWTdVWkZra3VOazVaRV96bnNyYVA0cERYaEZTRGk0d0xUSUtWS2hRQUJDTHFqSGNDbkVQZXN3LTNJNDhUOHg3LXZnZXNOTFJJck03dw?oc=5",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-22T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
   },
   {
    "id": "rel-89ed0dc7e185",
