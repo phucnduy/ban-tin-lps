@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-15T12:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-15T12:30+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1778,7 +1778,9 @@
    "https://cafef.vn/ba-chu-cong-ty-nhat-nam-tieu-gan-5000-ty-dong-chiem-doat-cua-nha-dau-tu-nhu-the-nao-188261215105546495.chn": "2026-12-15",
    "http://vietstock.vn/2026/12/vietjet-la-thuong-hieu-hang-khong-tang-truong-nhanh-nhat-the-gioi-nam-2026-737-1523901.htm": "2026-12-15",
    "http://vietstock.vn/2026/12/thien-long-cong-bo-danh-gia-de-nghi-chao-mua-hon-175-trieu-cp-cua-doi-tac-nhat-ban-739-1523882.htm": "2026-12-15",
-   "https://vneconomy.vn/dong-tien-kho-kiet.htm": "2026-12-15"
+   "https://vneconomy.vn/dong-tien-kho-kiet.htm": "2026-12-15",
+   "https://cafef.vn/hai-lanh-dao-hanoimilk-10-lan-dang-ky-giao-dich-gan-89-trieu-co-phieu-tri-gia-hon-700-ty-dong-cu-nguoi-nay-ban-nguoi-kia-lai-mua-188261215114136352.chn": "2026-12-15",
+   "http://vietstock.vn/2026/12/danh-sach-du-kien-phan-bang-hose-131-ma-vao-prime-board-nhieu-doanh-nghiep-lon-van-o-standard-board-830-1523904.htm": "2026-12-15"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12009,6 +12011,18 @@
    "published": "2026-12-15T09:11+07:00",
    "date_precision": "minute",
    "excerpt": "Các mã khác góp mặt trong top cổ phiếu mạnh thanh khoản như LPS , BSI , APS , MBS , PVS , EVS.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-168d601f95c1",
+   "title": "Danh sách dự kiến phân bảng HOSE: 131 mã vào Prime Board, nhiều doanh nghiệp lớn vẫn ở Standard Board",
+   "url": "http://vietstock.vn/2026/12/danh-sach-du-kien-phan-bang-hose-131-ma-vao-prime-board-nhieu-doanh-nghiep-lon-van-o-standard-board-830-1523904.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-15T11:53+07:00",
+   "date_precision": "minute",
+   "excerpt": "Danh sách 131 mã bảng Prime dự kiến gồm: AAA , ACB , AGG , AGR , ANV , APH , ASM , BAF , BID , BSR , BVH , CII , CKG , CMG , CRE , CRV , CTD , CTG , CTS , DBC , DCM , DGW , DIG , DMX , DPM , DSE , DXG , DXS , EIB , ELC , EVF , EVG , FCN , FPT , FRT , FTS , GAS , GEG , GEL , GEX , GIL , GMD , HAG , HAH , HAX , HCM, HDB , HDC , HDG , HHS , HHV , HPG , HPX , HQC , HSG , IJC , KBC , KDC , KDH , KHG , KLB , KOS , KSB , LCG , LPB , LPS , MBB , MCH , MSB , MSN , MWG , MZG , NAB , NKG , NLG , NT2 , NTL , NVL , OCB , ORS , PAN , PC1 , PDR , PLX , PNJ , POW , PPC , PVD , PVT , QCG , REE , SAB , SAM , SB",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -39633,7 +39647,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39655,7 +39669,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 224
+   "miss404": 225
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39678,7 +39692,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39700,7 +39714,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 224
+   "miss404": 225
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39723,7 +39737,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39745,7 +39759,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 224
+   "miss404": 225
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39790,7 +39804,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39824,7 +39838,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 224
+   "miss404": 225
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39858,7 +39872,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39918,7 +39932,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 224
+   "miss404": 225
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39941,7 +39955,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -39990,7 +40004,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 224
+   "miss404": 225
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40024,7 +40038,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40052,7 +40066,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 224
+   "miss404": 225
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40075,7 +40089,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40097,7 +40111,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 224
+   "miss404": 225
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40120,7 +40134,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40142,7 +40156,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 224
+   "miss404": 225
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40164,7 +40178,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40205,7 +40219,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40574,7 +40588,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40621,7 +40635,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40658,7 +40672,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40687,7 +40701,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40717,7 +40731,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-15T12:00+07:00",
+   "checked": "2026-12-15T12:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41406,6 +41420,38 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-58a5db5f8b82",
+   "party": "LPB",
+   "kind": "news",
+   "title": "PGBank có thêm Phó Tổng Giám đốc thứ hai chỉ sau 10 ngày, là cựu CEO LPBank",
+   "url": "https://cafef.vn/pgbank-co-them-pho-tong-giam-doc-thu-hai-chi-sau-10-ngay-la-cuu-ceo-lpbank-188261215110048009.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-15T11:01+07:00",
+   "date_precision": "minute",
+   "excerpt": "PGBank liên tiếp bổ sung hai nhân sự cấp Phó Tổng Giám đốc, người mới nhất từng có gần 11 năm điều hành LPBank.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQU0wNmVIbjZTa1hQTGgyZVhrNWltbHVkVGZhOWc2ZGxYQUVqQ0ppYTJvbW5tOEpoeXF6Rm5uUUliUW8yUzBLdzUtaUVZbTVIWWVqWEhGbGlYc1FBRWdiLVhnVWU4cUl2ZGFrVW1jQzVyRUhUcHJ4alF5eU53VWxWYml4cFpXd0tOMWJoeGpYc09JVExxU1RfdDZjT3BxYVlSVzRBT2JNREVGU1hwZXNkUzZocUs?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-66340d259ffa",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Thêm lô trái phiếu 'đổ' về LPBank",
+   "url": "https://antt.nguoiduatin.vn/them-lo-trai-phieu-do-ve-lpbank-205261215105711029.htm",
+   "source": "antt.nguoiduatin.vn",
+   "source_name": "An ninh Tiền tệ",
+   "published": "2026-12-15T10:58+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank vừa huy động thành công 50 tỷ đồng thông qua việc phát hành lô trái phiếu mã LPBL12618, kỳ hạn 7 năm.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX2p2S1NoZDdCNHpNRGFFOE5RM2NoQThDLVVNdzE1Z3F0THZ3ajRVcndxU2JZd2pWNHlGdklFb21PTk5TVkNENFFzWGVReGRPTFZFRThLV1VialJjMnZGalV1eUUtaWV0Snl5MDI1MWY5Ylp2QUxBS0hsNGE4d3ZjZlRIamdJUTdPQ2c?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-0e81034c5184",
    "party": "LPB",
@@ -45342,38 +45388,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-8e1acdd94b33",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank (LPB) cơ cấu lại nguồn vốn chi 173 tỷ đồng mua lại trái phiếu và huy động mới gần 3.000 tỷ đồng",
-   "url": "https://doanhnhan.baophapluat.vn/lpbank-lpb-co-cau-lai-nguon-von-chi-173-ty-dong-mua-lai-trai-phieu-va-huy-dong-moi-gan-3-000-ty-dong.html",
-   "source": "doanhnhan.baophapluat.vn",
-   "source_name": "Báo Pháp Luật Việt Nam",
-   "published": "2026-11-11T21:29+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng TMCP Lộc Phát Việt Nam (mã chứng khoán: LPB) vừa thông qua kế hoạch chi hơn 173 tỷ đồng để mua lại trước hạn một lô trái phiếu phát hành từ năm 2021.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRHdfVTNMZXZ5Z3l0RmNpaEEzSVI3bENTSmtSaUJvUkstZGJFNTdDaU55cTFzV2FYaHZxdlE0cE50UmRZOEdXY3Q4QXNsVHVaNkhTWHJ3N0xsYnMwVTRCNGxTaGp3ckQwV0dMb0pLNXlnTVl0MmNMVi1tZkU2S3JlR0ozX2hZTWozeDkzTHdmS0lENnBfWTJ3LTg1S2ZFbWxzMlpoVEhQOGdZMHhXS1Z3MDdubzhvelZuWUxpdmhTSTJkR2swalFLOG00RDVRUVFTbnRvTQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-79e8cd4f9eda",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank giành Á quân Ngân hàng niêm yết kinh doanh hiệu quả nhất Việt Nam 2026",
-   "url": "https://doanhnghiepkinhtexanh.vn/lpbank-gianh-a-quan-ngan-hang-niem-yet-kinh-doanh-hieu-qua-nhat-viet-nam-2026-a55774.html",
-   "source": "doanhnghiepkinhtexanh.vn",
-   "source_name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
-   "published": "2026-11-11T18:41+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank xếp thứ hai trong nhóm ngân hàng thuộc Top 50 Công ty niêm yết kinh doanh hiệu quả nhất Việt Nam năm 2026. Đây là năm thứ tư liên tiếp ngân hàng góp mặt trong bảng xếp hạng, ghi nhận hiệu quả hoạt động được duy trì qua nhiều năm.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ01iUnpYVW80eTBuSm95YmRwbUV2b252emt1dXVTX0ZXMWNUdkl1YTF1UXBpNzNZcUNTS1VJdE1YRl9kc3V1XzJrMWY1S2hpbnpWeng3RzJXcUdqQjBMb2doekZMV3JicFozZVloWGNEeHZwLW1IdG9ZbmRnSGdvRzBaOF9va1VwanhkeFlNUjFHQWNSWVkzZ3RSUk9LS1FzRXVFQUd5WkZBNEJqNlVwWVd1M1I2dXRwOTFQVnNmZw?oc=5",
-   "meta_tried": true
-  },
-  {
    "id": "rel-fb62abf74616",
    "party": "STB",
    "kind": "news",
@@ -47450,21 +47464,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-022fffc3c34e",
-   "party": "STB",
-   "kind": "news",
-   "title": "Từ SCB, LPBank đến SACOMBANK: Những cuộc dịch chuyển trên ghế nóng ngân hàng",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbFZxeE02eEtlSGltbjgzYUVFQm13SXJLMVBBU291Uk92b1B5NDd5c2RHZVQyQ3A2aWxBT1dzdXpiUVU2aU1hLXh6cHp5SFltb3o5TjdpbGhQNFhGcVVPVVdpNVNMU29FRVlqQjUyeDBvaXdmOFJtdlE5NGpRU2d0T3FfUTREaEJjdEdzbkF1SWY1QmhhaHpKWHlrdm5lSk5Vb0NWajNIZ2NiVnBvNUNV?oc=5",
-   "source": "nguoiquansat.vn",
-   "source_name": "Người Quan Sát",
-   "published": "2026-11-25T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
-  },
-  {
    "id": "rel-767bdc56007d",
    "party": "STB",
    "kind": "news",
@@ -49308,6 +49307,18 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObTNEWGNRbnFQejNjZzRydS12LU9DeE9FRW9WQi1tUWlTSlpuQkFsNmRxazJtNEpzYU5YNkpQR3h3SllGbkRydnh2eUVoTXpJTThHNVVPbmJ5Y1pDSEUzbVJwNkRhVlZMYWFTNXJCTmcySzA4MEZaUlpIQjJuN1FZaDdLYXdNeVI4YWhWbXN0SnJ1RWh0MGw2WEN1bWdFZnVSS0ttdG1yeEhUazRqTVlPRzkxalVxcTQ?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-hose-2511267",
+   "party": "STB",
+   "kind": "hose",
+   "title": "STB: Giấy ủy quyền thực hiện CBTT",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2511267",
+   "source": "hsx.vn",
+   "published": "2026-11-03T17:05",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo Giấy ủy quyền thực hiện CBTT như sau:",
+   "excerpt_origin": "hose"
   },
   {
    "id": "rel-7c6aa648b248",
