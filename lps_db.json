@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-15T20:00+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-15T20:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1849,7 +1849,10 @@
    "http://vietstock.vn/2026/12/vietstock-daily-16122026-hoi-phuc-con-nhieu-tro-ngai-1636-1524056.htm": "2026-12-15",
    "https://cafef.vn/ong-tran-ba-duong-dai-dien-sun-group-th-group-heineken-cung-gop-mat-tai-su-kien-xuc-tien-dau-tu-hon-400900-ty-dong-cua-da-nang-188261215143628039.chn": "2026-12-15",
    "https://cafef.vn/ban-linh-dan-dau-cua-piaggio-trong-hanh-trinh-phat-trien-ben-vung-188261215192548962.chn": "2026-12-15",
-   "http://vietstock.vn/2026/12/pnj-thoai-von-cong-ty-cam-do-sau-9-thang-thanh-lap-lien-tiep-bo-nhiem-pho-tong-737-1524187.htm": "2026-12-15"
+   "http://vietstock.vn/2026/12/pnj-thoai-von-cong-ty-cam-do-sau-9-thang-thanh-lap-lien-tiep-bo-nhiem-pho-tong-737-1524187.htm": "2026-12-15",
+   "https://cafef.vn/aig-duoc-bo-cong-thuong-vinh-danh-vi-nhung-dong-gop-tich-cuc-cho-kinh-te-viet-nam-188261215192946617.chn": "2026-12-15",
+   "https://cafef.vn/xu-ly-no-xau-khong-chi-la-cau-chuyen-thu-hoi-no-cua-ngan-hang-188261215201424065.chn": "2026-12-15",
+   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1512-khoi-ngoai-mua-rong-manh-fpt-830-1524192.htm": "2026-12-15"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39716,7 +39719,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39738,7 +39741,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 240
+   "miss404": 241
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39761,7 +39764,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39783,7 +39786,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 240
+   "miss404": 241
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39806,7 +39809,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39828,7 +39831,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 240
+   "miss404": 241
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39873,7 +39876,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39907,7 +39910,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 240
+   "miss404": 241
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39941,7 +39944,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40001,7 +40004,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 240
+   "miss404": 241
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40024,7 +40027,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40073,7 +40076,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 240
+   "miss404": 241
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40107,7 +40110,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40135,7 +40138,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 240
+   "miss404": 241
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40158,7 +40161,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40180,7 +40183,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 240
+   "miss404": 241
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40203,7 +40206,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40225,7 +40228,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 240
+   "miss404": 241
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40247,7 +40250,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40288,7 +40291,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40657,7 +40660,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40704,7 +40707,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40741,7 +40744,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40770,7 +40773,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40800,7 +40803,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-15T20:00+07:00",
+   "checked": "2026-12-15T20:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41489,6 +41492,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-daf3ac5e26f2",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank (LPB) phát hành thêm 50 tỷ đồng trái phiếu kỳ hạn 7 năm, mua lại trước hạn lô 173,1 tỷ đồng",
+   "url": "https://doanhnhan.baophapluat.vn/lpbank-lpb-phat-hanh-them-50-ty-dong-trai-phieu-ky-han-7-nam-mua-lai-truoc-han-lo-173-1-ty-dong.html",
+   "source": "doanhnhan.baophapluat.vn",
+   "source_name": "Báo Pháp Luật Việt Nam",
+   "published": "2026-12-15T19:22+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng TMCP Lộc Phát Việt Nam (LPBank, mã chứng khoán: LPB, sàn HoSE) vừa báo cáo phát hành thành công 50 tỷ đồng trái phiếu mã LPBL12618 có kỳ hạn 7 năm vào ngày 1/12/2026. Ở chiều ngược lại, ngân hàng đã thông qua phương án mua lại toàn bộ lô trái phiếu phát hành ra công chúng mã LPB10Y202102 trị giá 173,1 tỷ đồng vào ngày 30/12/2026.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUGRFak5VS2pUWWktZjZKLXJ3SlY2aExNc3FFUm9UekVjOHoxa2N4MDd1dFc2cDdYSmhxaDJiNlZCSkZHRWh6VVMyNVdPdEdzM2hjeG9tUnEtWlFKZlV2bzhjQ2ZZelBQQTREOTBlenJQUmlnUl9yNFk4UTZUdWgwSFFxRmlHMkdIU2h3WW9sOVR2Rkl2QlB1ZlFsd3B3LU9KQThfdkdsanZCdzJRc3F6V2d6UVdSNWdzYWpKR3RJR1Bjc2t1ZXFnblBQYUFtdw?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-e49606592564",
    "party": "LPB",
@@ -45438,22 +45457,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSkhGdW5FNUJzbFd6azNJMXdWdHFkY3pjU28yeFlCOVB6NVU2R1ZoLWtvbWF2UklHTktzdjhLMTJvWEtnRlFrd21iZFVaMjdUNGJBeW55SzVvTGhOUkI4YkNMYkRybE5iVTdDSnBKR1JDdUJRcnVFMGtneGg4MTdHNm0yWDljQ2I0RzNYUXZPS2tDWVdBUWs0NDZkM3hzUGI4SDNKSDg3VXl3SjhhUmgyamd6a2UyS1FvZHRPSnJ1TTJIMm5J?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-687141cdf795",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank (LPB) heeft zijn kapitaal geherstructureerd door 173 miljard VND te besteden aan de terugkoop van obligaties en het aantrekken van bijna 3.000 miljard VND aan nieuw kapitaal.",
-   "url": "https://www.vietnam.vn/nl/lpbank-lpb-co-cau-lai-nguon-von-chi-173-ty-dong-mua-lai-trai-phieu-va-huy-dong-moi-gan-3-000-ty-dong",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-11T22:44+07:00",
-   "date_precision": "minute",
-   "excerpt": "Loc Phat Vietnam Commercial Joint Stock Bank (beursnotering: LPB) heeft zojuist een plan goedgekeurd om meer dan 173 miljard VND te besteden aan de vervroegde terugkoop van een partij obligaties die in 2021 zijn uitgegeven.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUDdhQnpJSWg2ckl0N1pRZzZ5Wl9QNHhwVlItNkVkSlRQUUlXakJWcHVyMHoxR0dQY2drTkc2QkxpSGJmMW9KN2xiYWdoZWY0VHBQZmhfVTh2UTBsYkdSeVQ0dDRGZzZTT1lLVUFKTmgyVlVjdHd1NDFpNUNCSkZCOXJhaDFMS1JVZ194T09Na29IUmZVN2FLTDZsWnFjaUtSWjNSZUliYm93WF9PaTZNRElYbF84ekxQanRxTXd5M2g0SktK?oc=5",
    "meta_tried": true
   },
   {
