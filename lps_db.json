@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-15T19:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-15T19:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 43 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -25,7 +25,9 @@
    "LPB": 2955,
    "STB": 2271
   },
-  "last_errors": [],
+  "last_errors": [
+   "[2026-12-15 19:30:54] Google News lỗi (\"tài sản mã hóa Sacom\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22t%C3%A0i%20s%E1%BA%A3n%20m%C3%A3%20h%C3%B3a%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
+  ],
   "last_full_verify": "2026-12-15",
   "rss_body_checked": {
    "https://cafef.vn/vinfast-da-phai-doi-dau-truc-dien-voi-2-ong-lon-o-to-trung-quoc-byd-va-geely-de-gianh-mua-nha-may-duoc-mercedes-benz-va-nissan-dau-tu-1-ty-usd-188261130224754885.chn": "2026-12-01",
@@ -1846,7 +1848,8 @@
    "https://www.tinnhanhchungkhoan.vn/goc-nhin-ky-thuat-phien-giao-dich-chung-khoan-ngay-1612-vung-1670-1690-diem-la-nguong-can-can-chinh-phuc-post403274.html": "2026-12-15",
    "https://www.tinnhanhchungkhoan.vn/thi-truong-tai-chinh-24h-dinh-gia-thap-mo-ra-co-hoi-tich-luy-post403258.html": "2026-12-15",
    "https://cafef.vn/ngan-hang-can-chuyen-tu-canh-tranh-bang-quy-mo-tin-dung-sang-hieu-qua-phan-bo-von-188261215165027653.chn": "2026-12-15",
-   "http://vietstock.vn/2026/12/vietstock-daily-16122026-hoi-phuc-con-nhieu-tro-ngai-1636-1524056.htm": "2026-12-15"
+   "http://vietstock.vn/2026/12/vietstock-daily-16122026-hoi-phuc-con-nhieu-tro-ngai-1636-1524056.htm": "2026-12-15",
+   "https://cafef.vn/ong-tran-ba-duong-dai-dien-sun-group-th-group-heineken-cung-gop-mat-tai-su-kien-xuc-tien-dau-tu-hon-400900-ty-dong-cua-da-nang-188261215143628039.chn": "2026-12-15"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39713,7 +39716,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39735,7 +39738,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 238
+   "miss404": 239
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39758,7 +39761,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39780,7 +39783,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 238
+   "miss404": 239
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39803,7 +39806,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39825,7 +39828,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 238
+   "miss404": 239
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39870,7 +39873,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39904,7 +39907,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 238
+   "miss404": 239
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39938,7 +39941,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39998,7 +40001,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 238
+   "miss404": 239
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40021,7 +40024,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40070,7 +40073,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 238
+   "miss404": 239
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40104,7 +40107,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40132,7 +40135,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 238
+   "miss404": 239
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40155,7 +40158,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40177,7 +40180,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 238
+   "miss404": 239
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40200,7 +40203,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40222,7 +40225,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 238
+   "miss404": 239
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40244,7 +40247,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40285,7 +40288,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40654,7 +40657,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40701,7 +40704,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40738,7 +40741,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40767,7 +40770,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40797,7 +40800,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-15T19:00+07:00",
+   "checked": "2026-12-15T19:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -45454,6 +45457,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-e1f3e565aebc",
+   "party": "STB",
+   "kind": "news",
+   "title": "Chạm nhẹ tênh, di chuyển nhanh với bộ đôi thẻ thanh toán của Sacombank",
+   "url": "https://znews.vn/cham-nhe-tenh-di-chuyen-nhanh-voi-bo-doi-the-thanh-toan-cua-sacombank-post1703509.html",
+   "source": "znews.vn",
+   "source_name": "Znews",
+   "published": "2026-12-15T17:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Giữa dòng người đông đúc giờ cao điểm, việc di chuyển liền mạch qua cổng soát vé xe buýt hay metro mà không bị gián đoạn mang đến trải nghiệm giao thông tích cực.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQXNXblczUjNMV0oza0p2d2JGQ0g1OXQ0Sm9CTnB4YnhQcTNhcmZQUkxQbnNQOVIwR1Vya0ZHUDQ2b19oYjRSblJxeDM2Rk9ERkM2MFByQmRnbTBwU09lZ05zNmIzUkc2Uk9HeEJIVk1MZ05PdllraktDNHRSam90N0hTc2VkTW5ybTVMMVlFRGhhVE95LVlVdVZaSmVxdll6ZHRqbUxn?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-fb62abf74616",
    "party": "STB",
    "kind": "news",
@@ -45467,6 +45486,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmRyN2Z1a0h1VUp1OVBqQzBRa3lvR0ZlREwydUZqSDJVRUxhblA3RXBwWTlhanFwS0VBekwxRXE5Z212cl82czBuUm0ycHl5MjVZdkdMOVJ3QVZXbVZQMng4cDdPUEZCM2c4bG1RdUJ1Q01rcjFhaXhHejVkbWVPeGdBMFZ5M1VoQ2s5dU4tbl9rWnh3T0UxdXBXQzFqVnVuYXdwdDBhN2JUUG1odFVKcm00a3IzQWdGMEY5Rkt3RVlEeEpW?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-00a2483b00a8",
+   "party": "STB",
+   "kind": "news",
+   "title": "Giá bạc thế giới rơi về 42 USD/ounce, bạc Phú Quý, DOJI, SACOMBANK cùng giảm mạnh",
+   "url": "https://thitruongtaichinhtiente.vn/gia-bac-the-gioi-roi-ve-42-usd-ounce-bac-phu-quy-doji-sacombank-cung-giam-manh-87753.html",
+   "source": "thitruongtaichinhtiente.vn",
+   "source_name": "thitruongtaichinhtiente.vn",
+   "published": "2026-12-15T09:55+07:00",
+   "date_precision": "minute",
+   "excerpt": "Giá bạc thế giới giảm về quanh 42 USD/ounce, kéo giá bạc trong nước đi xuống. Dù vậy, giá bạc Phú Quý vẫn cao hơn giá quy đổi thế giới khoảng 6,3 triệu đồng/kg ở chiều bán ra.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2tPTnd3WHplWUM3OGpCZGU4SE92dFZ6cVlMUWwzVDYwVVBXdzhxQmZYQ2RyVzFlaDRBUlppRTY2Q1JVZFE0X3JuWjFUb3FObGRia0VSOUJOV2ZRd091eHRjLUdaOFhFZGNRVG1ldlo3eFNMZmQ3d0lOa2YwcWMyeXVHYU5nbFZtbjVBWWZZYkdyZE85alVUZkQ1R0RudmZIRmQ3V2pHYWJOY0VVZW5HTWtzdFFSZXBPdmp2NTBKMFFWUQ?oc=5",
    "meta_tried": true
   },
   {
@@ -49340,38 +49375,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYkxGOVprbkxTRV9fel9lMm1RNXA3WC0yUVUzSC01VGdUTHVSaC1aekZKYTZfV0ZWSm1neWc1bGhDQXNfRVRKLVVrcURMWjFKalIxaXk0akhZdlRfYXJMVTZkWF9HMXRWRmdtdzJ3Z2J4X2tUM0JSVjV4WXQzSlU1TmU4Uld4cTNTLW01QldfMHpwTEdzUjgyanNlZ3NrZVB4bUgyNGV3TEtldw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-a4787d6e1a05",
-   "party": "STB",
-   "kind": "news",
-   "title": "Vòng 7 giải hạng Nhất Sacombank 2026/27: Huế tạo cú sốc trước Đại học Văn Hiến",
-   "url": "https://bongdaplus.vn/hang-nhat-quoc-gia/vong-7-giai-hang-nhat-sacombank-2026-27-hue-tao-cu-soc-truoc-dai-hoc-van-hien-5283012611.html",
-   "source": "bongdaplus.vn",
-   "source_name": "Tạp chí Bóng đá",
-   "published": "2026-11-06T19:25+07:00",
-   "date_precision": "minute",
-   "excerpt": "Huế tạo bất ngờ khi đánh bại Đại học Văn Hiến ngay trên sân khách ở vòng 7 giải hạng Nhất Sacombank 2026/27. Đây cũng là chiến thắng đầu tiên của đội bóng Cố đô ở mùa giải năm nay.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS0N4WmswcWp4dXVwQ0liVlRERkpINXhtRmw0ZWlMWVdJOU03WGozUmNKWFd3ZTRScGJ0Q2lWcUMtVDhOWC1rN0NhemlXMHdVOEFTRndIdXR0S2staTlfcUN2X3VGUklxUGVWNHozWUtvT0RLak5YR2lSaXZIbkNMY29sSHdadnNXLV9hZmZZeWdBM25Edlh1dTdydjRIVGYzZ3ZmUlBsX2Q4RUFHV1JnRTI1eklaODM0NWw3VFNpbEFKRE1acFU5NmYtaHI3SEE?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-5cbc51acb442",
-   "party": "STB",
-   "kind": "news",
-   "title": "Lãi suất ngân hàng Sacombank tháng 8/2026: Mức lãi suất cao nhất là bao nhiêu?",
-   "url": "https://cafef.vn/lai-suat-ngan-hang-sacombank-thang-8-2026-muc-lai-suat-cao-nhat-la-bao-nhieu-188260811155952654.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-06T18:06+07:00",
-   "date_precision": "minute",
-   "excerpt": "Lãi suất tiền gửi tại Sacombank trong tháng 8/2026 có sự phân hóa theo số tiền gửi và hình thức gửi. Đáng chú ý, khách hàng gửi tiết kiệm trực tuyến từ 500 triệu đồng trở lên có thể hưởng lãi suất cao nhất 7,1%/năm ở kỳ hạn 24 và 36 tháng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObTNEWGNRbnFQejNjZzRydS12LU9DeE9FRW9WQi1tUWlTSlpuQkFsNmRxazJtNEpzYU5YNkpQR3h3SllGbkRydnh2eUVoTXpJTThHNVVPbmJ5Y1pDSEUzbVJwNkRhVlZMYWFTNXJCTmcySzA4MEZaUlpIQjJuN1FZaDdLYXdNeVI4YWhWbXN0SnJ1RWh0MGw2WEN1bWdFZnVSS0ttdG1yeEhUazRqTVlPRzkxalVxcTQ?oc=5",
    "meta_tried": true
   },
   {
