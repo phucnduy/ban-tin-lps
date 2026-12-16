@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:09+07:00",
+ "generated": "2026-12-17T05:10+07:00",
  "since": "2026-12-15",
  "documents": 1,
  "files": 3,
@@ -7,13 +7,13 @@
   [
    {
     "rel": "ban-tin-lps.html",
-    "size": 2873971,
+    "size": 2878224,
     "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/ban-tin-lps.html",
     "sha256": null
    },
    {
     "rel": "Công bố thông tin\\2026-12-16\\CBTT_TK chuyen dung_LPB 501_signed.pdf",
-    "size": 147,
+    "size": 992245,
     "url": "https://www.lpbs.com.vn/upload/files/CBTT_TK%20chuyen%20dung_LPB%20501_signed.pdf",
     "sha256": "5524110a778b35eece1beb323f47af371bf38bc78bce947e66f3a1755cbcd952"
    },
@@ -26,5 +26,5 @@
   ]
  ],
  "notes": [],
- "db_last_updated": "2026-12-17T00:09+07:00"
+ "db_last_updated": "2026-12-17T05:10+07:00"
 }
