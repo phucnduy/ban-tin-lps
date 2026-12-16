@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-16T11:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-16T12:00+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1755,7 +1755,10 @@
    "https://cafef.vn/ty-phu-pham-nhat-vuong-khai-truong-benh-vien-co-loi-the-chua-lanh-doc-nhat-vo-nhi-tai-mot-trong-29-vinh-bien-dep-nhat-hanh-tinh-188261216110036832.chn": "2026-12-16",
    "https://cafef.vn/techcom-life-vung-tam-manh-ghep-moi-trong-quan-ly-gia-san-cua-khach-hang-cao-cap-188261216110418487.chn": "2026-12-16",
    "http://vietstock.vn/2026/12/dong-son-holdings-bi-phat-va-truy-thu-thue-hon-211-trieu-737-1524264.htm": "2026-12-16",
-   "https://vneconomy.vn/ceo-pyn-fund-management-tiem-nang-gia-tang-gia-tri-duoc-tich-luy-dan-den-thoi-diem-se-bung-no.htm": "2026-12-16"
+   "https://vneconomy.vn/ceo-pyn-fund-management-tiem-nang-gia-tang-gia-tri-duoc-tich-luy-dan-den-thoi-diem-se-bung-no.htm": "2026-12-16",
+   "https://cafef.vn/nha-quan-ly-de-xuat-siet-tran-nam-giu-cong-ty-chung-khoan-nao-dang-nam-nhieu-trai-phieu-nhat-188261216103643662.chn": "2026-12-16",
+   "https://cafef.vn/pnj-tim-tran-4-phien-lien-tiep-nhung-phai-tang-gan-500-moi-bang-dinh-dau-nam-188261216103144652.chn": "2026-12-16",
+   "http://vietstock.vn/2026/12/lanh-dao-ssm-muon-ban-ra-hon-33-von-739-1524287.htm": "2026-12-16"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12027,6 +12030,18 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMEtDdnhkZHJWRDdsRVpMX1R0MTRaeXA2dTdRdXB6TENxdHBvVl8wOW9aSTE3b1dVY0FXX2F0OGh0emRTSjBlNURad0FJOXlnTVl1RGozSXpGOHZkUmxmeXJxVDAzdUZsamx2NmhEczRpNWZvcm9pX0Q3cGEwcEZuMDRpV0tNV0tXSVNkOVptTDJXS1RBa2NQRS11YTYxMEpEQkhtamtzdFVya0FYLWk2UE1KX1JBaEto?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "news-b8680dae1aaf",
+   "title": "Nhà quản lý đề xuất siết trần nắm giữ, công ty chứng khoán nào đang nắm nhiều trái phiếu nhất?",
+   "url": "https://cafef.vn/nha-quan-ly-de-xuat-siet-tran-nam-giu-cong-ty-chung-khoan-nao-dang-nam-nhieu-trai-phieu-nhat-188261216103643662.chn",
+   "source": "cafef.vn",
+   "published": "2026-12-16T11:33+07:00",
+   "date_precision": "minute",
+   "excerpt": "Chứng khoán BSC (mã BSI) nắm giữ khoảng 4.244 tỷ đồng, tương đương 72,5% vốn chủ sở hữu; Chứng khoán CTS có khoảng 2.009 tỷ đồng, tương đương 70,3%; Chứng khoán SHS ghi nhận khoảng 7.982 tỷ đồng trái phiếu, tương đương 63,7% vốn chủ sở hữu; FPTS có khoảng 2.760 tỷ đồng, tương đương 61,8%; HSC nắm giữ khoảng 8.000 tỷ đồng, tương đương 55,2%; Chứng khoán LPS có vốn chủ 17.912, nắm giữ trái phiếu 7.974 tỷ đồng (tỷ lệ 44,5%); Chứng khoán VCK vốn chủ 32.074, nắm giữ trái phiếu 5.928 tỷ đồng, tỷ lệ tương đương 18,5%; Chứng khoán MBS có vốn chủ 11.256, nắm giữ trái phiếu 5.111 tỷ đồng với tỷ lệ tương",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
   }
  ],
  "cbtt": [
@@ -39648,7 +39663,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39670,7 +39685,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 261
+   "miss404": 262
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39693,7 +39708,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39715,7 +39730,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 261
+   "miss404": 262
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39738,7 +39753,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39760,7 +39775,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 261
+   "miss404": 262
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39805,7 +39820,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39839,7 +39854,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 261
+   "miss404": 262
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39873,7 +39888,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39933,7 +39948,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 261
+   "miss404": 262
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39956,7 +39971,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40005,7 +40020,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 261
+   "miss404": 262
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40039,7 +40054,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40067,7 +40082,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 261
+   "miss404": 262
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40090,7 +40105,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40112,7 +40127,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 261
+   "miss404": 262
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40135,7 +40150,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40157,7 +40172,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 261
+   "miss404": 262
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40179,7 +40194,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40220,7 +40235,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40589,7 +40604,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40636,7 +40651,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40673,7 +40688,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40702,7 +40717,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40732,7 +40747,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-16T11:30+07:00",
+   "checked": "2026-12-16T12:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
