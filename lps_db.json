@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-16T14:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-16T14:30+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1778,7 +1778,14 @@
    "https://cafef.vn/vpbank-tien-phong-ket-noi-ha-tang-thanh-toan-cho-san-du-lieu-quoc-gia-188261216133655544.chn": "2026-12-16",
    "https://cafef.vn/nong-ngan-hang-nha-nuoc-hoan-doi-them-1-ty-usd-phien-16-12-mo-rong-doi-tuong-tham-gia-188261216130758208.chn": "2026-12-16",
    "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-1612-tiep-tuc-giang-co-tai-day-cu-585-1524308.htm": "2026-12-16",
-   "http://vietstock.vn/2026/12/quy-singapore-lai-khung-khi-dau-tu-vao-doanh-nghiep-nong-nghiep-viet-nam-737-1524261.htm": "2026-12-16"
+   "http://vietstock.vn/2026/12/quy-singapore-lai-khung-khi-dau-tu-vao-doanh-nghiep-nong-nghiep-viet-nam-737-1524261.htm": "2026-12-16",
+   "https://cafef.vn/ftse-russell-vua-bat-ngo-sua-so-lieu-chung-khoan-viet-nam-mot-chi-tieu-gap-hon-4-lan-188261216140950968.chn": "2026-12-16",
+   "https://cafef.vn/mot-tap-doan-nuoc-ngoai-bat-ngo-muon-chi-hon-1100-ty-dong-thau-tom-nha-may-da-ngung-hoat-dong-2-nam-tai-hai-phong-188261216120239514.chn": "2026-12-16",
+   "https://cafef.vn/truy-to-cuu-chu-tich-tinh-dong-nai-dinh-quoc-thai-va-4-cap-pho-trong-vu-an-dai-gia-vu-minh-ly-188261216135038695.chn": "2026-12-16",
+   "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-16-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261215222738424.chn": "2026-12-16",
+   "https://vneconomy.vn/co-phieu-chung-khoan-boc-hoi-20-trong-nam-2026-co-hoi-dinh-gia-hap-dan.htm": "2026-12-16",
+   "https://vneconomy.vn/bitcoin-lung-lay-truoc-moi-de-doa-tu-ai-va-luong-tu.htm": "2026-12-16",
+   "https://vneconomy.vn/nhung-yeu-to-day-dong-euro-mat-gia-manh-trong-nam-2026.htm": "2026-12-16"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12059,6 +12066,18 @@
    "published": "2026-12-16T11:33+07:00",
    "date_precision": "minute",
    "excerpt": "Chứng khoán BSC (mã BSI) nắm giữ khoảng 4.244 tỷ đồng, tương đương 72,5% vốn chủ sở hữu; Chứng khoán CTS có khoảng 2.009 tỷ đồng, tương đương 70,3%; Chứng khoán SHS ghi nhận khoảng 7.982 tỷ đồng trái phiếu, tương đương 63,7% vốn chủ sở hữu; FPTS có khoảng 2.760 tỷ đồng, tương đương 61,8%; HSC nắm giữ khoảng 8.000 tỷ đồng, tương đương 55,2%; Chứng khoán LPS có vốn chủ 17.912, nắm giữ trái phiếu 7.974 tỷ đồng (tỷ lệ 44,5%); Chứng khoán VCK vốn chủ 32.074, nắm giữ trái phiếu 5.928 tỷ đồng, tỷ lệ tương đương 18,5%; Chứng khoán MBS có vốn chủ 11.256, nắm giữ trái phiếu 5.111 tỷ đồng với tỷ lệ tương",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-1cc807af1ed4",
+   "title": "FTSE Russell vừa bất ngờ \"sửa\" số liệu chứng khoán Việt Nam, một chỉ tiêu gấp hơn 4 lần",
+   "url": "https://cafef.vn/ftse-russell-vua-bat-ngo-sua-so-lieu-chung-khoan-viet-nam-mot-chi-tieu-gap-hon-4-lan-188261216140950968.chn",
+   "source": "cafef.vn",
+   "published": "2026-12-16T14:09+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngay từ ngày 4/12, FTSE Russell đã thông báo bổ sung duy nhất cổ phiếu LPS của CTCP Chứng khoán LPS vào rổ FTSE Vietnam All-Share FOL-adjusted Index.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -39683,7 +39702,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39705,7 +39724,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 266
+   "miss404": 267
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39728,7 +39747,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39750,7 +39769,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 266
+   "miss404": 267
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39773,7 +39792,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39795,7 +39814,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 266
+   "miss404": 267
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39840,7 +39859,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39874,7 +39893,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 266
+   "miss404": 267
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39908,7 +39927,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39968,7 +39987,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 266
+   "miss404": 267
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39991,7 +40010,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40040,7 +40059,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 266
+   "miss404": 267
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40074,7 +40093,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40102,7 +40121,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 266
+   "miss404": 267
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40125,7 +40144,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40147,7 +40166,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 266
+   "miss404": 267
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40170,7 +40189,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40192,7 +40211,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 266
+   "miss404": 267
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40214,7 +40233,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40255,7 +40274,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40624,7 +40643,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40671,7 +40690,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40708,7 +40727,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40737,7 +40756,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40767,7 +40786,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-16T14:00+07:00",
+   "checked": "2026-12-16T14:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -47581,21 +47600,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSDRGSndDWS1IaFhVRXpvZml1ajJkWE5UUmgxbFJXMl9wQWRoSkM0d1N3U0h0TUxzdjNPbTBRQXRVUkdLdEZJTGFlMWVhSnZLMnpHWFlGY1hGS3E2WHRrMXMzMDh5UENEUVBaM1U0RDlqN2lvZkRHQ2ZGUmZhNzZTbXRXQ3RSSnRfNDZBM0tuYWc2LTR0cWF2NUlIVkVQWU02MEdCYmRzSzllakNjZlNfOWZEd3NYazFVcVRScy1rbnFlVURQQ3Rpay1pVzB3NlR6c0Q0aXVoa0hRc0ZBM2pmMmZld1RCY0tZSmVLWjY2LU5ZUnBOTkF6YnQ1QQ?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-022fffc3c34e",
-   "party": "STB",
-   "kind": "news",
-   "title": "Từ SCB, LPBank đến SACOMBANK: Những cuộc dịch chuyển trên ghế nóng ngân hàng",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbFZxeE02eEtlSGltbjgzYUVFQm13SXJLMVBBU291Uk92b1B5NDd5c2RHZVQyQ3A2aWxBT1dzdXpiUVU2aU1hLXh6cHp5SFltb3o5TjdpbGhQNFhGcVVPVVdpNVNMU29FRVlqQjUyeDBvaXdmOFJtdlE5NGpRU2d0T3FfUTREaEJjdEdzbkF1SWY1QmhhaHpKWHlrdm5lSk5Vb0NWajNIZ2NiVnBvNUNV?oc=5",
-   "source": "nguoiquansat.vn",
-   "source_name": "Người Quan Sát",
-   "published": "2026-11-25T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
   },
   {
    "id": "rel-767bdc56007d",
