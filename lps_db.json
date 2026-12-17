@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-17T17:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 2 thay đổi văn bản",
+  "last_updated": "2026-12-17T17:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1763,7 +1763,10 @@
    "https://cafef.vn/tin-nhiem-quoc-gia-tam-ho-chieu-don-dong-von-cho-muc-tieu-tang-truong-188261217163425323.chn": "2026-12-17",
    "http://vietstock.vn/2026/12/co-dong-dmx-don-tin-vui-tu-thuong-vu-erablue-thu-hut-nha-dau-tu-quoc-te-cdh-830-1524820.htm": "2026-12-17",
    "https://www.tinnhanhchungkhoan.vn/giao-dich-khoi-ngoai-ngay-1712-tiep-tuc-ban-rong-720-ty-dong-post403388.html": "2026-12-17",
-   "https://www.tinnhanhchungkhoan.vn/vn-index-thung-moc-1650-diem-nhieu-ma-bank-vua-va-nho-day-song-post403381.html": "2026-12-17"
+   "https://www.tinnhanhchungkhoan.vn/vn-index-thung-moc-1650-diem-nhieu-ma-bank-vua-va-nho-day-song-post403381.html": "2026-12-17",
+   "https://cafef.vn/sieu-lua-duong-thanh-cuong-linh-an-chung-than-thu-hai-188261217163320502.chn": "2026-12-17",
+   "http://vietstock.vn/2026/12/hang-dich-vu-hang-khong-nasco-uoc-lai-truoc-thue-gan-34-ty-trong-2026-vuot-88-ke-hoach-737-1524821.htm": "2026-12-17",
+   "https://www.tinnhanhchungkhoan.vn/acbs-chuyen-doi-mo-hinh-hoat-dong-nang-cao-chat-luong-phuc-vu-nha-dau-tu-post403392.html": "2026-12-17"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39718,7 +39721,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39740,7 +39743,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 310
+   "miss404": 311
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39763,7 +39766,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39785,7 +39788,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 310
+   "miss404": 311
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39808,7 +39811,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39830,7 +39833,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 310
+   "miss404": 311
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39875,7 +39878,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39909,7 +39912,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 310
+   "miss404": 311
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39943,7 +39946,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40003,7 +40006,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 310
+   "miss404": 311
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40026,7 +40029,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40075,7 +40078,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 310
+   "miss404": 311
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40109,7 +40112,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40137,7 +40140,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 310
+   "miss404": 311
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40160,7 +40163,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40182,7 +40185,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 310
+   "miss404": 311
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40205,7 +40208,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40227,7 +40230,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 310
+   "miss404": 311
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40249,7 +40252,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40290,7 +40293,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40659,7 +40662,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40706,7 +40709,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40743,7 +40746,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40772,7 +40775,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40801,7 +40804,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40949,7 +40952,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41033,13 +41036,14 @@
      "lm": "Thu, 17 Dec 2026 09:41:12 GMT",
      "size": 935762,
      "sha256": "4ab6dfa7f4f9a56b8c23cbbb08cae937f35d3d6c93e9f916c4a2f803c450f991",
-     "hashed_at": "2026-12-17T17:00+07:00"
+     "hashed_at": "2026-12-17T17:30+07:00",
+     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/4ab6dfa7f4f9_CBTT_TK_chuyen_dung_LPB_501_signed_1_.pdf"
     }
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-17T17:00+07:00",
+   "checked": "2026-12-17T17:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -45620,6 +45624,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-d4ea1398c373",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK was honored by the Ministry of Industry and Trade as one of the top 100 outstanding enterprises in 2026.",
+   "url": "https://www.vietnam.vn/en/sacombank-duoc-bo-cong-thuong-vinh-danh-trong-top-100-doanh-nghiep-tieu-bieu-2026",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-17T15:32+07:00",
+   "date_precision": "minute",
+   "excerpt": "SACOMBANK has just been honored by the Ministry of Industry and Trade as one of the Top 100 Outstanding Vietnamese Industrial, Commercial, and Service Enterprises in 2026. This award recognizes SACOMBANK's achievements in innovating its operational model, enhancing its competitiveness, and achieving sustainable development.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZWZPRTdFVEIyckVVckNHRVlZQVAwZXVTTXZmNjhKS1IwNXFZRGgyUVZILTV2OGp4NFNCYnVneGd2TGRjdG1Sd3I5V0pseFpJU3FSeGdrMUFhTEp3Mlc4YnEtRXpYVlIxclFhUDdQeWZjTHlKMzB2ME1YQU9mMTgwTmNCM1ljS0hOZHR0b0dyQ2hpZTdYbDFXSlFzbllyelFWTjFHMnNXUWxjbUk?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-7ce9fe0a9758",
    "party": "STB",
    "kind": "news",
@@ -49538,22 +49558,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQkVjaWQ1NVVjNlg1MS1TaWEzcXJ2bmJRclMxMG40Q1k3SGIyUnpUbk0zcmRkX2xOVlBKZzNfRTdQT1hIeEtETXlKbFV4ODFXZGtkUnJhOHQ1cFNGTTRUdWViRDIzeGg5YTBJVThZYjZKTXdraDB5NmRmTGtndHNEeHB6SjdkUGFhSkVPNmg4RUdzRS1BLWJ5cUxrdnBUV2VraHVmdU9lSVllOXJzRFhjOXpB?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-3e4031a711dd",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank (STB) huy động 3.500 tỷ đồng từ trái phiếu và bổ nhiệm tân Quyền Tổng Giám đốc",
-   "url": "https://doanhnhan.baophapluat.vn/sacombank-stb-huy-dong-3-500-ty-dong-tu-trai-phieu-va-bo-nhiem-tan-quyen-tong-giam-doc.html",
-   "source": "doanhnhan.baophapluat.vn",
-   "source_name": "Báo Pháp Luật Việt Nam",
-   "published": "2026-11-07T16:48+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Thương Tín (Sacombank) vừa phát hành thành công hai lô trái phiếu hút về 3.500 tỷ đồng. Đi cùng với hoạt động bổ sung nguồn vốn trung dài hạn, nhà băng này cũng ghi nhận sự thay đổi lớn trong ban điều hành khi bổ nhiệm nữ lãnh đạo sinh năm 1983 vào vị trí Quyền Tổng Giám đốc.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMTQ2OEhSa1lMVHM3S3ZHTTVRTGU4Yk91QjBwOFhWUmpoSEJzeHhEVVVPZWtjSFNWYWRUSFlnVjQzRkxJbnRoeF9YMG1mWEhZRnZnTmd4LTNtTUFPaHBzMHdoQnBKVld0SFZpTzBQQ2VoSklKVm9vNTdUWHI4Q25Rc3U5V3FWeEt5MDFLeXhqWnhnaE1STzJaRHllNmNYUUFieWU5bk42N3phNlc0ZUhWSGFiQ3cwaHlpVUpfSXRDWEJzZw?oc=5",
    "meta_tried": true
   },
   {
