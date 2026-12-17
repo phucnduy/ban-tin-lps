@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-17T16:30+07:00",
-  "last_result": "1 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 1 thay đổi văn bản",
+  "last_updated": "2026-12-17T17:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 2 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1758,7 +1758,12 @@
    "https://cafef.vn/khanh-thanh-nha-may-san-xuat-pin-xe-dien-130-trieu-usd-tai-hue-188261217150638225.chn": "2026-12-17",
    "https://vneconomy.vn/ap-luc-ban-tang-co-phieu-nho-bi-chot-loi-vn-index-mat-moc-1650.htm": "2026-12-17",
    "https://cafef.vn/nong-nhan-vien-viags-bi-tam-dinh-chi-sau-bai-dang-thong-tin-khach-hang-len-mang-xa-hoi-188261217135416625.chn": "2026-12-17",
-   "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-17-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261216214448671.chn": "2026-12-17"
+   "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-17-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261216214448671.chn": "2026-12-17",
+   "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn": "2026-12-17",
+   "https://cafef.vn/tin-nhiem-quoc-gia-tam-ho-chieu-don-dong-von-cho-muc-tieu-tang-truong-188261217163425323.chn": "2026-12-17",
+   "http://vietstock.vn/2026/12/co-dong-dmx-don-tin-vui-tu-thuong-vu-erablue-thu-hut-nha-dau-tu-quoc-te-cdh-830-1524820.htm": "2026-12-17",
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-khoi-ngoai-ngay-1712-tiep-tuc-ban-rong-720-ty-dong-post403388.html": "2026-12-17",
+   "https://www.tinnhanhchungkhoan.vn/vn-index-thung-moc-1650-diem-nhieu-ma-bank-vua-va-nho-day-song-post403381.html": "2026-12-17"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39713,7 +39718,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39735,7 +39740,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 309
+   "miss404": 310
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39758,7 +39763,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39780,7 +39785,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 309
+   "miss404": 310
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39803,7 +39808,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39825,7 +39830,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 309
+   "miss404": 310
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39870,7 +39875,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39904,7 +39909,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 309
+   "miss404": 310
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39938,7 +39943,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39998,7 +40003,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 309
+   "miss404": 310
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40021,7 +40026,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40070,7 +40075,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 309
+   "miss404": 310
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40104,7 +40109,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40132,7 +40137,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 309
+   "miss404": 310
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40155,7 +40160,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40177,7 +40182,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 309
+   "miss404": 310
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40200,7 +40205,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40222,7 +40227,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 309
+   "miss404": 310
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40244,7 +40249,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40285,7 +40290,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40654,7 +40659,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40701,7 +40706,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40738,7 +40743,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40767,7 +40772,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40796,7 +40801,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40932,23 +40937,23 @@
    "files": [
     {
      "label": "Tại đây/Here.",
-     "url": "https://www.lpbs.com.vn/upload/files/CBTT_TK%20chuyen%20dung_LPB%20501_signed.pdf",
-     "sha256": "5524110a778b35eece1beb323f47af371bf38bc78bce947e66f3a1755cbcd952",
-     "size": 992245,
-     "etag": "W/\"f23f5-662bdd0f92963\"",
-     "lm": "Wed, 16 Dec 2026 10:34:14 GMT",
-     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/5524110a778b_CBTT_TK_chuyen_dung_LPB_501_signed.pdf",
-     "hashed_at": "2026-12-16T18:00+07:00"
+     "url": "https://www.lpbs.com.vn/upload/files/CBTT_TK%20chuyen%20dung_LPB%20501_signed(1).pdf",
+     "etag": "W/\"e4752-662d1312bd9cb\"",
+     "lm": "Thu, 17 Dec 2026 09:41:12 GMT",
+     "size": 935762,
+     "sha256": "4ab6dfa7f4f9a56b8c23cbbb08cae937f35d3d6c93e9f916c4a2f803c450f991",
+     "hashed_at": "2026-12-17T17:00+07:00",
+     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/4ab6dfa7f4f9_CBTT_TK_chuyen_dung_LPB_501_signed_1_.pdf"
     }
    ],
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
-    "files": "f56d3c3dc873c31a",
+    "files": "b871c4b2283bb9fa",
     "date": "2026-12-16"
    },
    "status": "active",
@@ -40978,6 +40983,19 @@
        "sha256": "5524110a778b35eece1beb323f47af371bf38bc78bce947e66f3a1755cbcd952"
       }
      ]
+    },
+    {
+     "at": "2026-12-17T17:00+07:00",
+     "title": "LPS mở và sử dụng tài khoản thanh toán chuyên dụng với Ngân hàng TMCP Đầu tư và Phát triển Việt Nam",
+     "date": "2026-12-16",
+     "body": "Công ty Cổ phần Chứng khoán LPS công bố thông tin về việc mở và sử dụng tài khoản thanh toán chuyên dụng tại Ngân hàng TMCP Lộc Phát Việt Nam.\n\nLPS Securities Joint Stock Company announces the opening and use of a dedicated payment account at the Fortune Vietnam Joint Stock Commercial Bank.\n\nChi tiết/Details: Tại đây/Here.",
+     "files": [
+      {
+       "label": "Tại đây/Here.",
+       "url": "https://www.lpbs.com.vn/upload/files/CBTT_TK%20chuyen%20dung_LPB%20501_signed.pdf",
+       "sha256": "5524110a778b35eece1beb323f47af371bf38bc78bce947e66f3a1755cbcd952"
+      }
+     ]
     }
    ],
    "changes": [
@@ -40992,6 +41010,12 @@
      "kind": "sua_noi_dung",
      "label": "Nội dung thay đổi",
      "detail": ""
+    },
+    {
+     "at": "2026-12-17T17:00+07:00",
+     "kind": "doi_tep",
+     "label": "Danh sách tệp đính kèm thay đổi",
+     "detail": "Thêm: CBTT_TK chuyen dung_LPB 501_signed(1).pdf; Bỏ: CBTT_TK chuyen dung_LPB 501_signed.pdf"
     }
    ]
   },
@@ -41004,26 +41028,48 @@
    "files": [
     {
      "label": "Tại đây/Here.",
-     "url": "https://www.lpbs.com.vn/upload/files/CBTT_TK%20chuyen%20dung_LPB%20501_signed.pdf",
-     "etag": "W/\"f23f5-662bdd0f92963\"",
-     "lm": "Wed, 16 Dec 2026 10:34:14 GMT",
-     "size": 992245,
-     "sha256": "5524110a778b35eece1beb323f47af371bf38bc78bce947e66f3a1755cbcd952",
-     "hashed_at": "2026-12-17T16:30+07:00",
-     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/5524110a778b_CBTT_TK_chuyen_dung_LPB_501_signed.pdf"
+     "url": "https://www.lpbs.com.vn/upload/files/CBTT_TK%20chuyen%20dung_LPB%20501_signed(1).pdf",
+     "etag": "W/\"e4752-662d1312bd9cb\"",
+     "lm": "Thu, 17 Dec 2026 09:41:12 GMT",
+     "size": 935762,
+     "sha256": "4ab6dfa7f4f9a56b8c23cbbb08cae937f35d3d6c93e9f916c4a2f803c450f991",
+     "hashed_at": "2026-12-17T17:00+07:00"
     }
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-17T16:30+07:00",
+   "checked": "2026-12-17T17:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
-    "files": "f56d3c3dc873c31a",
+    "files": "b871c4b2283bb9fa",
     "date": "2026-12-17"
    },
-   "status": "active"
+   "status": "active",
+   "versions": [
+    {
+     "at": "2026-12-17T17:00+07:00",
+     "title": "LPS mở và sử dụng tài khoản thanh toán chuyên dụng với Ngân hàng TMCP Lộc Phát Việt Nam",
+     "date": "2026-12-17",
+     "body": "Công ty Cổ phần Chứng khoán LPS công bố thông tin về việc mở và sử dụng tài khoản thanh toán chuyên dụng tại Ngân hàng TMCP Lộc Phát Việt Nam.\n\nLPS Securities Joint Stock Company announces the opening and use of a dedicated payment account at the Fortune Vietnam Joint Stock Commercial Bank.\n\nChi tiết/Details: Tại đây/Here.",
+     "files": [
+      {
+       "label": "Tại đây/Here.",
+       "url": "https://www.lpbs.com.vn/upload/files/CBTT_TK%20chuyen%20dung_LPB%20501_signed.pdf",
+       "sha256": "5524110a778b35eece1beb323f47af371bf38bc78bce947e66f3a1755cbcd952"
+      }
+     ]
+    }
+   ],
+   "changes": [
+    {
+     "at": "2026-12-17T17:00+07:00",
+     "kind": "doi_tep",
+     "label": "Danh sách tệp đính kèm thay đổi",
+     "detail": "Thêm: CBTT_TK chuyen dung_LPB 501_signed(1).pdf; Bỏ: CBTT_TK chuyen dung_LPB 501_signed.pdf"
+    }
+   ]
   }
  ],
  "hose": [
