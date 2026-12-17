@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-17T08:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-17T09:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1708,7 +1708,12 @@
    "https://cafef.vn/cong-ty-dung-sau-toa-thap-trump-86-tang-tai-ha-noi-dang-tuyen-nguoi-co-vi-tri-phai-tot-nghiep-1-trong-2-truong-dai-hoc-nay-188261216161718364.chn": "2026-12-17",
    "https://cafef.vn/hd-securities-lap-ky-luc-ipo-5-nam-hut-hon-16000-ty-dong-dang-ky-mua-188261217074246081.chn": "2026-12-17",
    "https://cafef.vn/ceo-doan-van-hieu-em-mong-lan-toi-anh-tai-tro-lai-indonesia-chung-ta-se-cung-chuc-mung-ipo-va-niem-yet-erablue-188261217080934619.chn": "2026-12-17",
-   "https://vneconomy.vn/dow-jones-hoi-phuc-sau-chuoi-5-phien-giam-lien-tiep-gia-dau-tang-3.htm": "2026-12-17"
+   "https://vneconomy.vn/dow-jones-hoi-phuc-sau-chuoi-5-phien-giam-lien-tiep-gia-dau-tang-3.htm": "2026-12-17",
+   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1712-830-1524494.htm": "2026-12-17",
+   "http://vietstock.vn/2026/12/masan-high-tech-materials-phat-huy-loi-the-trong-chu-ky-vonfram-moi-737-1524441.htm": "2026-12-17",
+   "https://www.tinnhanhchungkhoan.vn/ocbs-hai-kich-ban-cho-thi-truong-trai-phieu-doanh-nghiep-nam-2027-post403323.html": "2026-12-17",
+   "https://www.tinnhanhchungkhoan.vn/uobam-viet-nam-uu-tien-bao-toan-von-chon-loc-co-hoi-dau-tu-huong-toi-nam-2027-post403324.html": "2026-12-17",
+   "https://www.tinnhanhchungkhoan.vn/shinhan-securities-viet-nam-chi-phi-von-dinh-hinh-lai-trien-vong-co-phieu-nam-2027-post403328.html": "2026-12-17"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39663,7 +39668,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39685,7 +39690,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 293
+   "miss404": 294
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39708,7 +39713,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39730,7 +39735,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 293
+   "miss404": 294
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39753,7 +39758,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39775,7 +39780,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 293
+   "miss404": 294
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39820,7 +39825,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39854,7 +39859,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 293
+   "miss404": 294
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39888,7 +39893,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39948,7 +39953,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 293
+   "miss404": 294
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39971,7 +39976,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40020,7 +40025,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 293
+   "miss404": 294
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40054,7 +40059,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40082,7 +40087,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 293
+   "miss404": 294
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40105,7 +40110,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40127,7 +40132,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 293
+   "miss404": 294
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40150,7 +40155,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40172,7 +40177,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 293
+   "miss404": 294
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40194,7 +40199,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40235,7 +40240,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40604,7 +40609,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40651,7 +40656,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40688,7 +40693,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40717,7 +40722,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40746,7 +40751,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40894,7 +40899,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-17T08:30+07:00",
+   "checked": "2026-12-17T09:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "c60ac13775a38a20",
@@ -41537,6 +41542,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZVNfbTZmUDBWQTdRNU1JT3pURnBjYjMycWM1RmE4d1JSVVdiTHg2XzlVMlpUYWkwdnlyOTBQRGxKaHVLamI3azM5OW9keFg2QWdTNllrVFl2ZFVuTldWNEwzdHd5STRkN013aFV2aktlUXJzeVRTUklzQmxrdW0zNzAySjZSX3dNM2hkX0daWHVzRUptblgzZ0lnWWhlRWN3YTJ6ZVFrNGR2dVNVVUFHMkJ2UjdjSThL?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-3a0bb0dc07c2",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Giữa tháng 12 gửi 100 triệu tại BIDV, VietinBank, Vietcombank, Agribank, SHB, LPBank,… tới 2027 lãi bao nhiêu?",
+   "url": "https://cafef.vn/giua-thang-12-gui-100-trieu-tai-bidv-vietinbank-vietcombank-agribank-shb-lpbank-toi-2027-lai-bao-nhieu-188261216065642539.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-16T07:57+07:00",
+   "date_precision": "minute",
+   "excerpt": "Cuối năm, lãi suất tiết kiệm ngân hàng vẫn đang duy trì ở mức ổn định.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa09PRU15TTZxaEFZNEhzdVNnWUNmZHV6d3hERkJfbVNyb1ozcGZkUXM2U1B2M25nRS03UlFRN1VZVm42Zzg3dGZkSzZiS29abUlmY0kyRzBFdjd5ZWFpQ3ZydHhlLXphVW96LUhHMFJmejk3Z1oxYUNGcy13aUNVYkxIUDlaZ2dqSGJLUmROTFNVSmZXTmtUeGxxNDRmLXh2cHFCaERrTkR2SnpBb2dJbVBkdGkzR21Zd2NrTDhqMTY3WHRLcHppWDdiOEpaY0JDcjZjZklieGtWQQ?oc=5",
    "meta_tried": true
   },
   {
@@ -45456,22 +45477,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUpjWFZDaGl3SU00Y1FGbThwWFVJYlBlbFhsN0d2NmF5QXFiUFd0ZjJUT0RFTXhLQlJadW04N0pGOW8xUHFhVGhFamdxTUdyR0s4QkVqWHJIRF8yRUhEbUJySEJ5bDJMcmhuVWNuOHNJLTNXNXVjdXIwOGw0XzdHdFo2SDMwU3lzOVliTkNOc2xxRDNCTHhhUUhtUG8zUG4taElv?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-c22a1fee8202",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank achieves a 'hat-trick' of recognition from Visa for credit card growth for the third consecutive year.",
-   "url": "https://www.vietnam.vn/en/lpbank-lap-hat-trick-3-nam-lien-tiep-duoc-visa-vinh-danh-ve-tang-truong-the-tin-dung",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-12T10:03+07:00",
-   "date_precision": "minute",
-   "excerpt": "Recently, within the framework of the Visa Vietnam Client Forum 2026 held in Hue, Loc Phat Commercial Joint Stock Bank (LPBank) was honored to receive the \"Leadership in Payment Volume & Outstanding Growth\" award from Visa, recognizing its impressive results in developing Visa credit cards.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUi1tZXkxTG11ckl3cUp4b255bEdRcDNzbmwzbnNfSjVHbTU3NlVERHBNb3FSZFhubTVCQ0FLWTBzWUVZUGVhR0hsdVdYZ09EcFpySS1QUmVhRTV1dTgxaDRpakQtZlViVTdRRm1wRjdPY3lWT0wydzFnUUV1RlI3R2lxajRsVDdWXy1NRWlDd0pjOUotX0tvNDVhUVNhRHNwWXNYRlZsWjRTeHhzT21J?oc=5",
    "meta_tried": true
   },
   {
