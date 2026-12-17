@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-17T15:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-17T15:30+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1750,7 +1750,9 @@
    "https://cafef.vn/vietinbank-chuan-bi-chia-co-tuc-bang-co-phieu-tang-von-dieu-le-len-gan-92000-ty-dong-188261217145643377.chn": "2026-12-17",
    "https://cafef.vn/khach-hang-cua-scb-buc-xuc-vi-bi-tinh-phi-cham-tra-du-gap-su-co-bao-tri-188261217140819097.chn": "2026-12-17",
    "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1712-suc-ep-duy-tri-vn-index-ket-phien-sang-tai-1650-diem-1636-1524660.htm": "2026-12-17",
-   "https://vneconomy.vn/san-luong-dien-khi-uoc-tinh-tang-gan-80-trong-nam-2027-co-phieu-nao-duoc-goi-ten.htm": "2026-12-17"
+   "https://vneconomy.vn/san-luong-dien-khi-uoc-tinh-tang-gan-80-trong-nam-2027-co-phieu-nao-duoc-goi-ten.htm": "2026-12-17",
+   "https://cafef.vn/vay-tieu-dung-qua-cong-ty-tai-chinh-de-xuat-cho-vay-len-den-400-trieu-dong-188261217141801665.chn": "2026-12-17",
+   "http://vietstock.vn/2026/12/fpt-hoan-thanh-944-ke-hoach-loi-nhuan-nam-sau-11-thang-doanh-thu-dich-vu-ai-tang-617-737-1524737.htm": "2026-12-17"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39705,7 +39707,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39727,7 +39729,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 306
+   "miss404": 307
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39750,7 +39752,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39772,7 +39774,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 306
+   "miss404": 307
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39795,7 +39797,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39817,7 +39819,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 306
+   "miss404": 307
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39862,7 +39864,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39896,7 +39898,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 306
+   "miss404": 307
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39930,7 +39932,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39990,7 +39992,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 306
+   "miss404": 307
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40013,7 +40015,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40062,7 +40064,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 306
+   "miss404": 307
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40096,7 +40098,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40124,7 +40126,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 306
+   "miss404": 307
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40147,7 +40149,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40169,7 +40171,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 306
+   "miss404": 307
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40192,7 +40194,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40214,7 +40216,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 306
+   "miss404": 307
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40236,7 +40238,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40277,7 +40279,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40646,7 +40648,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40693,7 +40695,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40730,7 +40732,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40759,7 +40761,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40788,7 +40790,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40936,7 +40938,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-17T15:00+07:00",
+   "checked": "2026-12-17T15:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "c60ac13775a38a20",
@@ -45517,6 +45519,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-7ce9fe0a9758",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK được Bộ Công Thương vinh danh trong top 100 doanh nghiệp tiêu biểu 2026",
+   "url": "https://www.vietnam.vn/sacombank-duoc-bo-cong-thuong-vinh-danh-trong-top-100-doanh-nghiep-tieu-bieu-2026",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-17T15:25+07:00",
+   "date_precision": "minute",
+   "excerpt": "SACOMBANK vừa được Bộ Công Thương vinh danh trong Top 100 doanh nghiệp Công nghiệp, Thương mại, Dịch vụ Việt Nam tiêu biểu 2026. Giải thưởng là sự ghi nhận đối với những kết quả SACOMBANK đạt được trong quá trình đổi mới mô hình hoạt động, nâng cao năng lực cạnh tranh và phát triển bền vững.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVmF4WFk4c0kySVJCcTlxQWVoUkhLRHlWcUNfSWlZT1BybUpidmlTLXUySDh1VXZSbkdIT21JX05jbkpsQ200QUNScWVNdFpLeGJqOUJ0MTFsalRzUTRQaDRXNml5QVhZbFpnRXB3cmdsREFBZ0xZcTNSN3Q1aVJjbzhfU3dNb1V2azBNRVZWWTdtbmRZNURINW5YNjBmMm5NLWh1T2tGRQ?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-3b8ad80a2b02",
    "party": "STB",
    "kind": "news",
@@ -47429,6 +47447,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXQ0NVNpTVRrR21XSU9mZ215TUo3QkZKSGRpTzVnQ0FYN2Rvc2lEUU5Mby1PLUdtTk44VUdQdV9GazZJdnJfMmVETmJxN212UGdGZWQ3WWo3Z3p5TFoyT3FGOTBiclFWNjlFNGIyWm1UVnZZbTFLOFo2ajI5MXA2YmRFUjZOTUdaTllyWjU2V08xMmhhYk52SnRFekF5Z25tRzY4S2RXdHhYNG5zd01TVkxnZnNMTE5Gcjhn?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-a3e0f86d005a",
+   "party": "STB",
+   "kind": "news",
+   "title": "Sacombank spreads digital finance knowledge to thousands of students in Da Nang.",
+   "url": "https://www.vietnam.vn/en/sacombank-lan-toa-kien-thuc-tai-chinh-so-den-hang-nghin-sinh-vien-da-nang",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-11-28T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "(Dan Tri Newspaper) - On November 28th, Sacombank, the Central Committee of the Vietnam Student Association, in coordination with the Vietnam Student Association of Da Nang City and Duy Tan University, organized the S-FinFest 2026 Digital Finance Festival, attracting 7,000 student participants.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRERxWHZkMnhWZmdLWlkxVFJXR3NqeXpPUzhlMDdhdG9meXpRVmdYZUJXTXVCNEdjRHlPZGlrQ3J5Y2p2dngtbXY1dUpscFphN1pOeU9GaUItX2xyblkybTl4Zm9KT3Q1ZTQ2X2lHOHNneW42dmo3RjZ2SHZneDRYcXZwczZFbnYyeTNBdzQxajJmcWlFcFRCd21WdjhDYzYw?oc=5",
    "meta_tried": true
   },
   {
@@ -49419,38 +49453,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMTQ2OEhSa1lMVHM3S3ZHTTVRTGU4Yk91QjBwOFhWUmpoSEJzeHhEVVVPZWtjSFNWYWRUSFlnVjQzRkxJbnRoeF9YMG1mWEhZRnZnTmd4LTNtTUFPaHBzMHdoQnBKVld0SFZpTzBQQ2VoSklKVm9vNTdUWHI4Q25Rc3U5V3FWeEt5MDFLeXhqWnhnaE1STzJaRHllNmNYUUFieWU5bk42N3phNlc0ZUhWSGFiQ3cwaHlpVUpfSXRDWEJzZw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-0ffc1b53ff3c",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK có hơn 1,3 triệu khách hàng thẻ tín dụng, 10 năm liên tiếp được Visa vinh danh",
-   "url": "https://nongthonviet.vn/sacombank-co-hon-1-3-trieu-khach-hang-the-tin-dung-10-nam-lien-tiep-duoc-visa-vinh-danh-46609.html",
-   "source": "nongthonviet.vn",
-   "source_name": "Tạp chí Nông Thôn Việt",
-   "published": "2026-11-07T13:34+07:00",
-   "date_precision": "minute",
-   "excerpt": "Với hơn 1,3 triệu khách hàng thẻ tín dụng, SACOMBANK tiếp tục được Visa vinh danh năm 2026 ở nhiều hạng mục về phát hành, thanh toán và đổi mới giải pháp số. Đây là năm thứ 10 liên tiếp ngân hàng nhận được ghi nhận từ tổ chức thẻ quốc tế này.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpjbC1sWEdlTWh1Z0xEOTMzVVB3a1UxNWxsWGZfWW9vRlJ5amhlbEFlYkxWRFNNVXZpLVRNU18ycTBCTmJlYTc0RXRSNXRCR3c0TWcxeDc4a3c3bldiSGhlOTRoTkN6Mm9DY19Obk5jZ1g1NXJINkZaTUVOcl9WTDByVVdqSHRqbXJMN2hwcG85NnZVLTBydkxSVnRXMFA0a0sxWUVqX0NvWmV0U1RlMnFydXI4Tkh6bnJPRkhyUQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-4167f9916667",
-   "party": "STB",
-   "kind": "news",
-   "title": "Ngày 7/11, gửi dưới 1 tỷ đồng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi sau 3 tháng?",
-   "url": "https://kenh14.vn/ngay-7-11-gui-duoi-1-ty-dong-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-sau-3-thang-215261107061256422.chn",
-   "source": "kenh14.vn",
-   "source_name": "Kenh14.vn",
-   "published": "2026-11-07T06:12+07:00",
-   "date_precision": "minute",
-   "excerpt": "Với khoản tiền gửi kỳ hạn 3 tháng, lãi suất tại 7 ngân hàng được khảo sát dao động từ 3,6% đến 4,75%/năm, tùy ngân hàng, số tiền gửi và hình thức giao dịch.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVExfUDBxeDNaeVU5cTBockdkSE1CTllreENtRV9hbUZib1laMHc1aXRCQmEyTjhRbThOdkZFUG0xMml2ME1UTDdVLVdyWUpUdzEtX2V0ZmlJcmdpcTd0MS0wQ0QzaDRVVnU1UUYyOTJaT3hLZElUdzhVaWZnOXVSSW1QNzRwSjh5NUgzQVpwNHhrWEZzaWNVRnd5bHFLUVlONG03ekJ0azNaeS02ZTVyaG1iTi1iWGRKM3R1M29xWkxnbUxFR0I1cDhITHNWeG5XQkQzRjlvYlZZRWxsTGNNay0taG9jakhTVmhpZWNhdng4RGFTTDQ4?oc=5",
    "meta_tried": true
   },
   {
