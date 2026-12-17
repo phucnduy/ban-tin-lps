@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-17T09:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-17T10:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 43 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1715,7 +1715,8 @@
    "https://www.tinnhanhchungkhoan.vn/uobam-viet-nam-uu-tien-bao-toan-von-chon-loc-co-hoi-dau-tu-huong-toi-nam-2027-post403324.html": "2026-12-17",
    "https://www.tinnhanhchungkhoan.vn/shinhan-securities-viet-nam-chi-phi-von-dinh-hinh-lai-trien-vong-co-phieu-nam-2027-post403328.html": "2026-12-17",
    "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn": "2026-12-17",
-   "https://cafef.vn/cuoc-chuyen-dich-mo-hinh-kinh-doanh-cua-shs-tu-cong-ty-chung-khoan-truyen-thong-den-dinh-che-quan-ly-tai-san-toan-dien-188261217085309687.chn": "2026-12-17"
+   "https://cafef.vn/cuoc-chuyen-dich-mo-hinh-kinh-doanh-cua-shs-tu-cong-ty-chung-khoan-truyen-thong-den-dinh-che-quan-ly-tai-san-toan-dien-188261217085309687.chn": "2026-12-17",
+   "https://cafef.vn/ty-phu-pham-nhat-vuong-se-rot-hon-22000-ty-dong-phu-17-trieu-tam-pin-1050-mw-tren-mat-ho-thuy-dien-tay-bac-vao-thang-4-2027-18826121708384776.chn": "2026-12-17"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39670,7 +39671,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-02T17:30+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "6d06af5fd2c0f937",
     "body": "41ccfcde0efb7f2f",
@@ -39692,7 +39693,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 295
+   "miss404": 296
   },
   {
    "id": "cbtt-6ddea0edb54f",
@@ -39715,7 +39716,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39737,7 +39738,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 295
+   "miss404": 296
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39760,7 +39761,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39782,7 +39783,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 295
+   "miss404": 296
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39827,7 +39828,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39861,7 +39862,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 295
+   "miss404": 296
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39895,7 +39896,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39955,7 +39956,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 295
+   "miss404": 296
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39978,7 +39979,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40027,7 +40028,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 295
+   "miss404": 296
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40061,7 +40062,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40089,7 +40090,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 295
+   "miss404": 296
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40112,7 +40113,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40134,7 +40135,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 295
+   "miss404": 296
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40157,7 +40158,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40179,7 +40180,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 295
+   "miss404": 296
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40201,7 +40202,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40242,7 +40243,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40611,7 +40612,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40658,7 +40659,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40695,7 +40696,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40724,7 +40725,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40753,7 +40754,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40901,7 +40902,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-17T09:30+07:00",
+   "checked": "2026-12-17T10:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "c60ac13775a38a20",
@@ -42533,6 +42534,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-962886ca1a28",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Phu Lien Ward, in coordination with LPBank, presented gifts of gratitude from Vingroup Corporation to war invalids of category 1/4.",
+   "url": "https://www.vietnam.vn/en/phuong-phu-lien-phoi-hop-voi-hop-ngan-hang-lpbank-trao-qua-tri-an-cua-tap-doan-vingroup-toi-cac-thuong-binh-hang-1-4",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-07T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "(Haiphong.gov.vn) - On the morning of December 7th, the People's Committee of Phu Lien Ward, in coordination with LPBank, organized a program to present gifts of gratitude from Vingroup to war invalids of category 1/4 residing in the ward.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc010SFRDZEpRdkZYa1BiaWFwZE5lYm5XdEFpT1ZBTmxidE1ReGQ0bHp1R0hCVGlld3AxZURyV2FFcndOeTc3REYxQWFHQlJGd3IzTWhGbXlDMHJnRkNWcWozWUNQQXA2eGdKX18wdVY5eDZpYlBRWjZTZU9oME5KMzhta1BucnJwWXFLdENfLThXbUd4ZHh1SmV4RmpkNnJST2JKNXRJRFo3bzBZblFfVXA1RnJFcHAzTVVrUGs5UnB5cWotNHY2TmVyMVdXLWlMbVRSTHFLeU1qdw?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-6aa8ca15b01b",
    "party": "LPB",
    "kind": "news",
@@ -42955,6 +42972,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9Tc3Y2cldja0JFMVBJQlMwamlJU0wwazBoWkhjQUk1eGRHYWgzRHNFZzJlVFhpNVE5bUFIZ1VIWFkyWEk?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-204205488cfc",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Wedstrijdschema en live-uitzending van ronde 10 LPBank V.League 1 - 2026/27: Hoogtepunt is de wedstrijd tussen Ninh Binh en Hanoi Police.",
+   "url": "https://www.vietnam.vn/nl/lich-thi-dau-va-truc-tiep-vong-10-lpbank-v-league-1-2026-27-tam-diem-ninh-binh-doi-dau-cong-an-ha-noi",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-04T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "VTV.vn - De tiende speelronde van de LPBank V.League 1 - 2026/27 vond plaats van 4 tot en met 7 december, met als hoogtepunt de wedstrijd tussen Ninh Binh Club en Hanoi Police Club.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaTJqV2FUSzB6Um1Zc25rOU9hd2dNOW52OEJpSzg4UnNJMVYtVm1udDlVa2VNN3FKQXJPdFFmZkhEQUllNHdnOG9LSVZYcGNuMmE1aVIxd2pnUVdlTFZZT0pWbWp3X0tFSlBzT1U3MFczNDl0TENjdGg5T0syUVlndmZCRmh2TE1mZkxQVV90aHNRSl9TeVhYR0lmaFdabEhkR0ItSEpxTnJ1eFdvS0JLUzlkM0QtcjBYVE8zbkNrNmtyclV5V1E?oc=5",
    "meta_tried": true
   },
   {
@@ -45450,35 +45483,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-8d2f392a8e14",
-   "party": "LPB",
+   "id": "rel-3b8ad80a2b02",
+   "party": "STB",
    "kind": "news",
-   "title": "LPBank đứng thứ 2 ngành ngân hàng về hiệu quả kinh doanh",
-   "url": "https://thuonghieucongluan.com.vn/lpbank-dung-thu-2-nganh-ngan-hang-ve-hieu-qua-kinh-doanh-a341634.html",
-   "source": "thuonghieucongluan.com.vn",
-   "source_name": "thuonghieucongluan.com.vn",
-   "published": "2026-11-12T13:49+07:00",
+   "title": "Giá bạc sáng ngày 17/12 tại Phú Quý, DOJI, Sacombank, Bảo Tín Mạnh Hải tăng bao nhiêu?",
+   "url": "https://markettimes.vn/gia-bac-sang-ngay-17-12-tai-phu-quy-doji-sacombank-bao-tin-manh-hai-tang-bao-nhieu-136059.html",
+   "source": "markettimes.vn",
+   "source_name": "Tạp chí Nhịp sống thị trường",
+   "published": "2026-12-17T08:51+07:00",
    "date_precision": "minute",
-   "excerpt": "LPBank xếp thứ 2 ngành ngân hàng trong Top 50 Công ty niêm yết kinh doanh hiệu quả nhất Việt Nam 2026. Kết quả này được ghi nhận trong bối cảnh ngân hàng đạt lợi nhuận trước thuế 10.421 tỷ đồng sau 9 tháng, tổng tài sản tăng 29% và đẩy mạnh chiến lượ",
+   "excerpt": "Giá bạc trong nước tăng 1,6% so với phiên hôm qua.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWkFYRTA3R2ViM0RiYjh0WU11dUlQRUFrZzdQamxvNDVQa1BLTVFLNlQxQnRQaWFCcTVUMFlCUWZLMVdaaEdkUjdRSy1uMl8zU3RYTHY1dUh3MzhqYUstY1ZKcVhMTG9nVzUwOU5QMjF4WHF4QVVTVm1RcVA0aU5VNW5tSk1EZXB0YmlZQjIwNHVQeUxUN0ZHb214MjB1VTZZNXpHMWh3?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-2b58013863be",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank ba năm liền được Visa vinh danh về tăng trưởng thẻ tín dụng",
-   "url": "https://vnexpress.net/lpbank-ba-nam-lien-duoc-visa-vinh-danh-ve-tang-truong-the-tin-dung-5143798.html",
-   "source": "vnexpress.net",
-   "source_name": "VnExpress",
-   "published": "2026-11-12T12:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank nhận giải \"Ngân hàng dẫn đầu về doanh số thanh toán và tăng trưởng vượt trội\" nhờ doanh số giao dịch 9 tháng tăng 85%, thẻ lưu hành vượt 29% so với cùng kỳ.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUpjWFZDaGl3SU00Y1FGbThwWFVJYlBlbFhsN0d2NmF5QXFiUFd0ZjJUT0RFTXhLQlJadW04N0pGOW8xUHFhVGhFamdxTUdyR0s4QkVqWHJIRF8yRUhEbUJySEJ5bDJMcmhuVWNuOHNJLTNXNXVjdXIwOGw0XzdHdFo2SDMwU3lzOVliTkNOc2xxRDNCTHhhUUhtUG8zUG4taElv?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZl9tcWUyM2k5cmtKaVpzLXlESzc5OFlRWU4xMDFJdG12MUZvUVRfbGlnQUNpak42ZGI2U042allmbS1aX1R2NUxzdUc0bDZqdVE0NFBZcTJtWjY4R2g1MlZWVEpoVG1BMzVGQ2JUa0sxNjhqQWNYQnVFNk0zQ0w2QnlyNURseFIwakxCUDUwMnltTjJ4Y0h3TFo1eml0UllMX0Y5UlRXWkdsc3RvbHAyUTJZbUV4empM?oc=5",
    "meta_tried": true
   },
   {
@@ -49400,22 +49417,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVExfUDBxeDNaeVU5cTBockdkSE1CTllreENtRV9hbUZib1laMHc1aXRCQmEyTjhRbThOdkZFUG0xMml2ME1UTDdVLVdyWUpUdzEtX2V0ZmlJcmdpcTd0MS0wQ0QzaDRVVnU1UUYyOTJaT3hLZElUdzhVaWZnOXVSSW1QNzRwSjh5NUgzQVpwNHhrWEZzaWNVRnd5bHFLUVlONG03ekJ0azNaeS02ZTVyaG1iTi1iWGRKM3R1M29xWkxnbUxFR0I1cDhITHNWeG5XQkQzRjlvYlZZRWxsTGNNay0taG9jakhTVmhpZWNhdng4RGFTTDQ4?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-b6a8a6d9b14a",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK en het Centraal Comité van de Vietnamese Studentenvereniging breiden de mogelijkheid om digitale financiën onder de knie te krijgen uit naar studenten in heel Vietnam.",
-   "url": "https://www.vietnam.vn/nl/sacombank-va-trung-uong-hoi-sinh-vien-viet-nam-mo-rong-hanh-trinh-lam-chu-tai-chinh-so-den-sinh-vien-toan-quoc",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-06T22:30+07:00",
-   "date_precision": "minute",
-   "excerpt": "Na het succes van S-FinFest 2025 zet SACOMBANK de samenwerking met het Centraal Comité van de Vietnamese Studentenvereniging voort om de S-FinFest 2026 Digital Finance-reeks te organiseren. Het programma is erop gericht financiële kennis dichter bij studenten te brengen door een combinatie van financiële educatie, ervaringen met digitale technologie en interactieve en vermakelijke activiteiten.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUEoycFRTZ3ZNLVpJNk03WDhLYlV6SHdBQTR6UHBqdHZuanJ1bFotUC1VTUlvSENsRXZyS2NWX3luSDBxaE4zcGk0dEliamNoZXNwdnV0TnlPRWdGUVlsaFBkSlZwOVNFcVdaRDE4ZUNRMG1fMl9GbG1YU19aMkNheGNISkFKblpJbEphcmtIT1g4THRzeGs1dlF1Rl9VSkZEMEp6TE53UUE0bXMxZm5JY1JnenpDcmdNbzMxaFotaE9jNGJkWkFzSjJIX0lpOHd0Z3c?oc=5",
    "meta_tried": true
   },
   {
