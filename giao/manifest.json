@@ -1,54 +1,54 @@
 {
- "generated": "2026-12-17T23:31+07:00",
- "since": "2026-12-15",
+ "generated": "2026-12-18T00:09+07:00",
+ "since": "2026-12-16",
  "documents": 3,
  "files": 7,
  "batches": [
   [
    {
     "rel": "ban-tin-lps.html",
-    "size": 2897674,
+    "size": 2876575,
     "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/ban-tin-lps.html",
     "sha256": null
    },
    {
-    "rel": "Công bố thông tin\\2026-12-17\\CBTT_TK chuyen dung_LPB 501_signed(1).pdf",
-    "size": 935762,
-    "url": "https://www.lpbs.com.vn/upload/files/CBTT_TK%20chuyen%20dung_LPB%20501_signed(1).pdf",
-    "sha256": "4ab6dfa7f4f9a56b8c23cbbb08cae937f35d3d6c93e9f916c4a2f803c450f991"
-   },
-   {
     "rel": "Công bố thông tin\\2026-12-17\\20261217 - LPS - Bao cao su dung von_signed.pdf",
-    "size": 1842753,
+    "size": 147,
     "url": "https://www.lpbs.com.vn/upload/files/20261217%20-%20LPS%20-%20Bao%20cao%20su%20dung%20von_signed.pdf",
     "sha256": "359fe4f343bf19a575cd7cd91426d26193dfdb0b7e9f01697504c7c669adeb42"
    },
    {
     "rel": "Công bố thông tin\\2026-12-17\\20261217 - LPS - report on the use of funds_signed.pdf",
-    "size": 1804161,
+    "size": 147,
     "url": "https://www.lpbs.com.vn/upload/files/20261217%20-%20LPS%20-%20report%20on%20the%20use%20of%20funds_signed.pdf",
     "sha256": "e9a1132cfa0cc23a95efd58f8e5a767322256e934ccc243e5e0b9f5ca9ab44d0"
    },
    {
     "rel": "Công bố thông tin\\2026-12-16\\CBTT_TK chuyen dung_LPB 501_signed(1).pdf",
-    "size": 935762,
+    "size": 147,
+    "url": "https://www.lpbs.com.vn/upload/files/CBTT_TK%20chuyen%20dung_LPB%20501_signed(1).pdf",
+    "sha256": "4ab6dfa7f4f9a56b8c23cbbb08cae937f35d3d6c93e9f916c4a2f803c450f991"
+   },
+   {
+    "rel": "Công bố thông tin\\2026-12-16\\CBTT_TK chuyen dung_LPB 501_signed(1).pdf",
+    "size": 147,
     "url": "https://www.lpbs.com.vn/upload/files/CBTT_TK%20chuyen%20dung_LPB%20501_signed(1).pdf",
     "sha256": "4ab6dfa7f4f9a56b8c23cbbb08cae937f35d3d6c93e9f916c4a2f803c450f991"
    },
    {
     "rel": "Công bố thông tin\\2026-12-17\\_Danh sách văn bản.html",
-    "size": 3121,
+    "size": 2109,
     "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/giao/C%C3%B4ng%20b%E1%BB%91%20th%C3%B4ng%20tin/2026-12-17/_Danh%20s%C3%A1ch%20v%C4%83n%20b%E1%BA%A3n.html",
     "sha256": null
    },
    {
     "rel": "Công bố thông tin\\2026-12-16\\_Danh sách văn bản.html",
-    "size": 1726,
+    "size": 2740,
     "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/giao/C%C3%B4ng%20b%E1%BB%91%20th%C3%B4ng%20tin/2026-12-16/_Danh%20s%C3%A1ch%20v%C4%83n%20b%E1%BA%A3n.html",
     "sha256": null
    }
   ]
  ],
  "notes": [],
- "db_last_updated": "2026-12-17T23:31+07:00"
+ "db_last_updated": "2026-12-18T00:09+07:00"
 }
