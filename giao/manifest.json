@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:09+07:00",
+ "generated": "2026-12-19T05:10+07:00",
  "since": "2026-12-17",
  "documents": 1,
  "files": 4,
@@ -7,19 +7,19 @@
   [
    {
     "rel": "ban-tin-lps.html",
-    "size": 2883746,
+    "size": 2888446,
     "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/ban-tin-lps.html",
     "sha256": null
    },
    {
     "rel": "Công bố thông tin\\2026-12-17\\20261217 - LPS - Bao cao su dung von_signed.pdf",
-    "size": 147,
+    "size": 1842753,
     "url": "https://www.lpbs.com.vn/upload/files/20261217%20-%20LPS%20-%20Bao%20cao%20su%20dung%20von_signed.pdf",
     "sha256": "359fe4f343bf19a575cd7cd91426d26193dfdb0b7e9f01697504c7c669adeb42"
    },
    {
     "rel": "Công bố thông tin\\2026-12-17\\20261217 - LPS - report on the use of funds_signed.pdf",
-    "size": 147,
+    "size": 1804161,
     "url": "https://www.lpbs.com.vn/upload/files/20261217%20-%20LPS%20-%20report%20on%20the%20use%20of%20funds_signed.pdf",
     "sha256": "e9a1132cfa0cc23a95efd58f8e5a767322256e934ccc243e5e0b9f5ca9ab44d0"
    },
@@ -32,5 +32,5 @@
   ]
  ],
  "notes": [],
- "db_last_updated": "2026-12-19T00:09+07:00"
+ "db_last_updated": "2026-12-19T05:10+07:00"
 }
