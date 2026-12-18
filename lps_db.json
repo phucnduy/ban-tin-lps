@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-18T22:35+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 35 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-18T23:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 37 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,16 +26,7 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-18 22:31:37] Google News lỗi (\"cổ phiếu LPS\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22c%E1%BB%95%20phi%E1%BA%BFu%20LPS%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-18 22:31:50] Google News lỗi (\"LPBS\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22LPBS%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-18 22:32:18] Google News lỗi (\"Chứng khoán LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ch%E1%BB%A9ng%20kho%C3%A1n%20LPBank%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-18 22:32:52] Google News lỗi (\"LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LPBank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-18 22:33:23] Google News lỗi (\"Ngân hàng Lộc Phát\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ng%C3%A2n%20h%C3%A0ng%20L%E1%BB%99c%20Ph%C3%A1t%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-18 22:33:54] Google News lỗi (\"Sacombank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sacombank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-18 22:34:21] Google News lỗi (\"SCEX\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SCEX%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-18 22:34:48] Google News lỗi (\"tài sản mã hóa Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22t%C3%A0i%20s%E1%BA%A3n%20m%C3%A3%20h%C3%B3a%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-18 22:35:17] Google News lỗi (\"Sacom Life\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sacom%20Life%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2026-12-18 22:35:45] Google News lỗi (\"Nhân thọ Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Nh%C3%A2n%20th%E1%BB%8D%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
+   "[2026-12-18 23:00:59] Google News lỗi (\"Nhân thọ Sacom\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Nh%C3%A2n%20th%E1%BB%8D%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
   ],
   "last_full_verify": "2026-12-18",
   "rss_body_checked": {
@@ -1769,7 +1760,8 @@
    "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong-142-ty-dong-phien-cuoi-tuan.htm": "2026-12-18",
    "https://www.tinnhanhchungkhoan.vn/nhung-thay-doi-dang-chu-y-trong-van-hanh-thi-truong-chung-khoan-nam-2027-post403454.html": "2026-12-18",
    "https://cafef.vn/bkav-cua-ong-nguyen-tu-quang-canh-bao-11600-may-chu-viet-nam-chua-va-mot-sieu-lo-hong-nguy-co-tin-tac-chiem-quyen-dieu-khien-188261218200207058.chn": "2026-12-18",
-   "https://cafef.vn/ly-do-ngan-hang-dua-tang-von-188261218220446458.chn": "2026-12-18"
+   "https://cafef.vn/ly-do-ngan-hang-dua-tang-von-188261218220446458.chn": "2026-12-18",
+   "https://cafef.vn/phat-trien-chuoi-khep-kin-tu-chan-nuoi-den-sieu-thi-baf-duoc-du-bao-lai-tang-gan-250-trong-nam-2027-188261218155441435.chn": "2026-12-18"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39793,7 +39785,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39815,7 +39807,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 359
+   "miss404": 360
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39838,7 +39830,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39860,7 +39852,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 359
+   "miss404": 360
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39905,7 +39897,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39939,7 +39931,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 359
+   "miss404": 360
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39973,7 +39965,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40033,7 +40025,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 359
+   "miss404": 360
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40056,7 +40048,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40105,7 +40097,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 359
+   "miss404": 360
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40139,7 +40131,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40167,7 +40159,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 359
+   "miss404": 360
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40190,7 +40182,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40212,7 +40204,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 359
+   "miss404": 360
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40235,7 +40227,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40257,7 +40249,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 359
+   "miss404": 360
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40279,7 +40271,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40320,7 +40312,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40689,7 +40681,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40736,7 +40728,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40773,7 +40765,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40802,7 +40794,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40831,7 +40823,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40979,7 +40971,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41075,7 +41067,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41138,7 +41130,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41195,7 +41187,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41203,7 +41195,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 13,
+   "miss404": 14,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41233,7 +41225,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-18T22:30+07:00",
+   "checked": "2026-12-18T23:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -45806,6 +45798,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-2a3edfecb27f",
+   "party": "STB",
+   "kind": "news",
+   "title": "Ngày 18/12, gửi dưới 100 triệu đồng kỳ hạn 18 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+   "url": "https://cafef.vn/ngay-18-12-gui-duoi-100-trieu-dong-ky-han-18-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261218160418729.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-18T16:02+07:00",
+   "date_precision": "minute",
+   "excerpt": "Lãi suất tiết kiệm kỳ hạn 18 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB dao động từ 4,85% đến 7,1%/năm. Với khoản tiền gửi 50 triệu đồng, khách hàng có thể nhận được từ hơn 3,6 triệu đến hơn 5,3 triệu đồng tiền lãi khi đáo hạn.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSnNEZ0prQTRJU3JvWXNHajIxa2VlZUROdkM2ZHBWRElLdjIzWE5BQzgxQ1R2Vl8wSGtPVFpNM1lvOXY0SmZwcWxmTncyRDRrakQxUjJRbXZ1OUhiZ0RWMHVvUUQ1amJhYWFNZEl5YTlJNFF4Tm1kZy1OZG1rcUkxQUttNWF3aVU5NnNqbERfMmF4UnB6cnp6N1BiUWx3RnFtRlY2a2RrWGdKU0MtTzhQZGJIdDh4bkdTN1c3Ti1KWkJFeHdTUkJaU1B0Yzl4eEV5SkFKd2hLZ2dhSzRJX0YwOFhoMEQ3aEpNUWVVaWtJVW5BN2JKRkZERjVKaGNMMXczb3dv?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-848aa0070c4b",
    "party": "STB",
    "kind": "news",
@@ -49741,46 +49749,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVWZoTThrdUFQTmRUdVpuaFhENlpLWldFWXhBUEZtaTRmM3RQdDA2azFrREt6bjUxaDBEd1A2Mk5sb2NFUDUwLVRlaU16a1N3MkgzbGIxRUJST29ESnpkcHc4bXpLMC05NVZ3WlZ1U3dwbTRrUWxQSEpRdDdzSm9RUGtxZk5LNVg0MnZuaG16UUo0eGI5bG42YXdjb1c1ODM1YS1kWk95cFZ5S0VsMVRvZ3BmNC1OUmtTblRZVjhzV0xuSXMweG9pajN5aVNOaG1DS3Nub2JOT0p6dw?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-f8c8a1e4afad",
-   "party": "STB",
-   "kind": "news",
-   "title": "Lãi suất ngân hàng ngày 8/11 tại Agribank, Vietcombank, BIDV, VietinBank, MB, VPBank, Techcombank, Sacombank, HDBank,...",
-   "url": "https://cafef.vn/lai-suat-ngan-hang-ngay-8-11-tai-agribank-vietcombank-bidv-vietinbank-mb-vpbank-techcombank-sacombank-hdbank-188261108174222107.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-08T17:41+07:00",
-   "date_precision": "minute",
-   "excerpt": "Lãi suất huy động trực tuyến tại nhiều ngân hàng đang được niêm yết ở mức 6–7%/năm đối với các kỳ hạn từ 6 tháng trở lên. Trong đó, VPBank có mức lãi suất cao nhất ở kỳ hạn 18 tháng với 7,4%/năm, trong khi 5 ngân hàng cùng niêm yết 7%/năm ở kỳ hạn 12 tháng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWV9JNlhjMUVZQUd3TG53S3RtSFFvVFd4UEc4Tm9tSzNubWE2R09xY01HN0FacVhadGZkVGRpZjBqN0JJb21xQjBScVhjWUFhb0hFUzVVb1o0WUQwekVYdEhvbDlxR0IyUkU5cVBiT19VSGJEalJhakh6QmdJMWxtOWlIMFhIeEppM3VPTWQwX21KN0NWRkhFUVN2RmNyeTByUlRFT3RlT2tqSmltZ3lfcDBKTy10STJzNm1yNHBTRkRmZ3NXaXg4Z1pxMl9faTN6SjJaZEN3bHpDbGxGeVZLMEFR?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2511267",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Giấy ủy quyền thực hiện CBTT",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2511267",
-   "source": "hsx.vn",
-   "published": "2026-11-03T17:05",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo Giấy ủy quyền thực hiện CBTT như sau:",
-   "excerpt_origin": "hose"
-  },
-  {
-   "id": "rel-hose-2511266",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Nghị quyết HĐQT về việc thuận duyệt cấp tín dụng năm 2026 cho SACOMBANK-SBL",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2511266",
-   "source": "hsx.vn",
-   "published": "2026-11-03T17:05",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo Nghị quyết HĐQT về việc thuận duyệt cấp tín dụng năm 2026 cho SACOMBANK-SBL như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-7c6aa648b248",
