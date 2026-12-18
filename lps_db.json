@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-18T14:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-18T15:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -25,7 +25,9 @@
    "LPB": 2955,
    "STB": 2271
   },
-  "last_errors": [],
+  "last_errors": [
+   "[2026-12-18 15:00:47] RSS lỗi https://vneconomy.vn/chung-khoan.rss: 503 Server Error: Service Unavailable for url: https://vneconomy.vn/chung-khoan.rss"
+  ],
   "last_full_verify": "2026-12-18",
   "rss_body_checked": {
    "https://cafef.vn/chung-khoan-viet-nam-hoi-tu-nhieu-yeu-to-tich-cuc-nhung-khong-tang-dieu-gi-dang-niu-chan-thi-truong-188261203230102942.chn": "2026-12-04",
@@ -1721,7 +1723,10 @@
    "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-1812-dien-bien-trai-chieu-585-1525236.htm": "2026-12-18",
    "https://cafef.vn/tasco-thau-tom-coc-coc-188261218131522406.chn": "2026-12-18",
    "https://cafef.vn/giai-phap-thanh-toan-vnpay-pos-duoc-vinh-danh-tai-chuong-trinh-tin-dung-2026-188261218135626784.chn": "2026-12-18",
-   "https://cafef.vn/heineken-viet-nam-dong-hanh-cung-da-nang-hien-thuc-hoa-muc-tieu-tang-truong-ben-vung-188261218135536007.chn": "2026-12-18"
+   "https://cafef.vn/heineken-viet-nam-dong-hanh-cung-da-nang-hien-thuc-hoa-muc-tieu-tang-truong-ben-vung-188261218135536007.chn": "2026-12-18",
+   "https://cafef.vn/ong-phan-minh-thong-noi-khong-co-tien-nhung-vo-van-chot-mua-di-chuyen-thu-vi-dang-sau-khoan-dau-tu-1200-ty-dong-cua-vua-tieu-188261218143607076.chn": "2026-12-18",
+   "https://cafef.vn/du-bao-moi-ve-lai-suat-huy-dong-nam-2027-188261218145342508.chn": "2026-12-18",
+   "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-18-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-dong-loat-tang-188261217204149775.chn": "2026-12-18"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39733,7 +39738,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39755,7 +39760,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 343
+   "miss404": 344
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39778,7 +39783,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39800,7 +39805,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 343
+   "miss404": 344
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39845,7 +39850,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39879,7 +39884,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 343
+   "miss404": 344
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39913,7 +39918,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39973,7 +39978,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 343
+   "miss404": 344
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39996,7 +40001,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40045,7 +40050,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 343
+   "miss404": 344
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40079,7 +40084,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40107,7 +40112,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 343
+   "miss404": 344
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40130,7 +40135,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40152,7 +40157,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 343
+   "miss404": 344
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40175,7 +40180,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40197,7 +40202,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 343
+   "miss404": 344
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40219,7 +40224,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40260,7 +40265,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40629,7 +40634,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40676,7 +40681,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40713,7 +40718,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40742,7 +40747,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40771,7 +40776,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40919,7 +40924,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41015,7 +41020,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41078,7 +41083,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-18T14:30+07:00",
+   "checked": "2026-12-18T15:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -45664,6 +45669,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-848aa0070c4b",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK chinh phục 3 giải thưởng tại Mastercard Customer Appreciation Dinner 2026",
+   "url": "https://www.sacombank.com.vn/trang-chu/tin-tuc/tin-sacombank/2026/sacombank-chinh-phuc-3-giai-thuong-tai-mastercard-customer-appreciation-dinner-2026.html",
+   "source": "sacombank.com.vn",
+   "source_name": "Sacombank",
+   "published": "2026-12-18T13:45+07:00",
+   "date_precision": "minute",
+   "excerpt": "Tại Mastercard Customer Appreciation Dinner 2026, SACOMBANK được vinh danh tại 3 hạng mục",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNb2k1TU83bGd1UnFjdTFaamw1NHBuSTBfWjY1QzhBQWE0RDdzWGtpLWR2bmp5V25LZEJQLUhLNm9DeHg5MTVicTJld3puN1FSdHRyaWlEMEIzU01fNEVUTEdldWVTbkszc2Zma1NyZFVLbXJfT2cxTTVsQUhlV2tmZDRMVm5jNDdkY0M5X2o2TkVfYVFIaGZfb0lqQ0laUnAwTVRCUzBfOUgwcF9HR0dlQUVfNHVDU1hUekpQX0EwZU5vdWZxakk5bS1nQzk5aEpqNkZyTHBLdGMxM093X29CQWdOa21qMlBHbkE?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-339eb9df2186",
    "party": "STB",
    "kind": "news",
@@ -49598,22 +49619,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQnRoUm8xNnlEcFlQT3N0aVZQX1E2c2dwV2RhVk5pb0w3S2RsUWtjMVpsVnhjWkNsUkJTM3NUV0xHX2VzckVPakZzc1hDanRjM3ZTaDhZdHp4ZEhub2lzLWV3Vi1RZHVhLUl3VUVzMWdjYWVIN3JSU29vck42QU5IeFoyVzd2SUJwWjlvU0RPYl9rSFVRZzM0OHRFRmt6QTZGb2ZRWnhnN29RTXJOeUZyNjVVZGo2eVd6WFd2b2wwUzA2Wkh5RVVKeGtjbV9nMUxteGRJOWZYdnA4cHlVSS0xdTB0U2NQM2VtNnQzY04wdXVrbmZzSDlYai1R?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-09b46194b08a",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank: Lãi suất, vay, tỷ giá và thông tin ngân hàng",
-   "url": "https://dantocphattrien.vietnamnet.vn/ngan-hang/sacombank",
-   "source": "dantocphattrien.vietnamnet.vn",
-   "source_name": "Dân tộc và Phát triển",
-   "published": "2026-11-07T23:41+07:00",
-   "date_precision": "minute",
-   "excerpt": "Lãi suất tiết kiệm, lãi suất vay và tỷ giá ngoại tệ Sacombank mới nhất, kèm thông tin liên hệ và so sánh với các ngân hàng khác.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wNVlwSTVJYnZYWXcxTk1Qb1JxcTAtQTFmZkhFbi1ENjBld2pBbGoydnpnUTlJbmVabndqVlJiQkxJMkJPWmVSckRvOEU3OGxEVjQ3WmhBWkhrT0VyZTdSNk1fVkMyTW1w?oc=5",
    "meta_tried": true
   },
   {
