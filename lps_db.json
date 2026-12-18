@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-18T15:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-18T16:00+07:00",
+  "last_result": "1 văn bản mới, 0 tin mới, 1 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1725,7 +1725,11 @@
    "https://cafef.vn/ong-phan-minh-thong-noi-khong-co-tien-nhung-vo-van-chot-mua-di-chuyen-thu-vi-dang-sau-khoan-dau-tu-1200-ty-dong-cua-vua-tieu-188261218143607076.chn": "2026-12-18",
    "https://cafef.vn/du-bao-moi-ve-lai-suat-huy-dong-nam-2027-188261218145342508.chn": "2026-12-18",
    "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-18-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-dong-loat-tang-188261217204149775.chn": "2026-12-18",
-   "https://cafef.vn/khong-can-cong-nhan-bang-rung-cho-drone-mang-tai-toi-70-kg-bay-luon-day-qua-tung-cot-dien-tai-2-cong-trinh-154-tru-tren-dao-ngoc-188261218140009968.chn": "2026-12-18"
+   "https://cafef.vn/khong-can-cong-nhan-bang-rung-cho-drone-mang-tai-toi-70-kg-bay-luon-day-qua-tung-cot-dien-tai-2-cong-trinh-154-tru-tren-dao-ngoc-188261218140009968.chn": "2026-12-18",
+   "https://cafef.vn/hateco-group-cua-dai-gia-tran-van-ky-de-che-bat-dong-san-cang-bien-nghin-ty-dong-va-nhung-lum-xum-tai-cac-du-an-188261218155418688.chn": "2026-12-18",
+   "http://vietstock.vn/2026/12/thanh-vien-gelex-chuan-bi-lam-nha-may-dien-gio-129mw-o-can-tho-737-1525230.htm": "2026-12-18",
+   "https://vneconomy.vn/thanh-khoan-soi-dong-ap-luc-chot-loi-van-de-nang.htm": "2026-12-18",
+   "https://www.tinnhanhchungkhoan.vn/thieu-tro-luc-vn-index-quay-dau-giam-trong-phien-chieu-ngay-1812-post403439.html": "2026-12-18"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39737,7 +39741,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-04T19:30+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "8980d02cb0f9d16f",
     "body": "14d1232526bc791e",
@@ -39759,7 +39763,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 345
+   "miss404": 346
   },
   {
    "id": "cbtt-2704e21a261a",
@@ -39782,7 +39786,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39804,7 +39808,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 345
+   "miss404": 346
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39849,7 +39853,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39883,7 +39887,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 345
+   "miss404": 346
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39917,7 +39921,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39977,7 +39981,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 345
+   "miss404": 346
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40000,7 +40004,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40049,7 +40053,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 345
+   "miss404": 346
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40083,7 +40087,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40111,7 +40115,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 345
+   "miss404": 346
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40134,7 +40138,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40156,7 +40160,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 345
+   "miss404": 346
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40179,7 +40183,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40201,7 +40205,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 345
+   "miss404": 346
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40223,7 +40227,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40264,7 +40268,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40633,7 +40637,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40680,7 +40684,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40717,7 +40721,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40746,7 +40750,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40775,7 +40779,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40923,7 +40927,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41019,7 +41023,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41082,7 +41086,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-18T15:30+07:00",
+   "checked": "2026-12-18T16:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41118,6 +41122,35 @@
      "detail": "Trước:  → nay: 2026-12-17"
     }
    ]
+  },
+  {
+   "id": "cbtt-9106211cf3bf",
+   "title": "LPS mở Tài khoản chuyên dụng tại Ngân hàng TMCP Đầu tư và Phát triển Việt Nam – Chi nhánh Hà Nội – Phòng giao dịch Hai Bà Trưng",
+   "url": "https://www.lpbs.com.vn/lps-mo-tai-khoan-chuyen-dung-tai-ngan-hang-tmcp-dau-tu-va-phat-trien-viet-nam-----chi-nhanh-ha-noi-----phong-giao-dich-hai-ba-trung-post789",
+   "date": "2026-11-27",
+   "body": "Công ty Cổ phần Chứng khoán LPS công bố thông tin về việc mở và sử dụng tài khoản thanh toán chuyên dụng tại Ngân hàng TMCP Đầu tư và Phát triển Việt Nam – Chi nhánh Hà Nội – Phòng giao dịch Hai Bà Trưng.\n\nLPS Securities Joint Stock Company announces the opening and use of a dedicated payment account at the Joint Stock Commercial Bank for Investment and Development of Vietnam – Hanoi Branch – Hai Ba Trung Transaction Office.\n\nChi tiết/Details: Tại đây/Here",
+   "files": [
+    {
+     "label": "Tại đây/Here",
+     "url": "https://www.lpbs.com.vn/upload/files/CBTT_CV%20920_%20TKCD%20Vietbank_26_11_2026.pdf",
+     "etag": "W/\"7770e-662e46a5aae30\"",
+     "lm": "Fri, 18 Dec 2026 08:37:16 GMT",
+     "size": 489230,
+     "sha256": "8c990fa19a373b895c8d0163cf69000362c3be33d27b63d57a5531a0f6227276",
+     "hashed_at": "2026-12-18T16:00+07:00",
+     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/8c990fa19a37_CBTT_CV_920__TKCD_Vietbank_26_11_2026.pdf"
+    }
+   ],
+   "section": "cbtt",
+   "first_seen": "2026-12-18T16:00+07:00",
+   "checked": "2026-12-18T16:00+07:00",
+   "fp": {
+    "title": "4676df0824862159",
+    "body": "b3335477df770fe4",
+    "files": "006c3a942ae3d82d",
+    "date": "2026-11-27"
+   },
+   "status": "active"
   }
  ],
  "hose": [
@@ -41695,6 +41728,21 @@
     {
      "label": "20261210 - LPS - NQ phuong an chao ban va niem yet chung quyen co bao dam dot 3 2026_signed.pdf",
      "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2520505/20261210%20-%20LPS%20-%20NQ%20phuong%20an%20chao%20ban%20va%20niem%20yet%20chung%20quyen%20co%20bao%20dam%20dot%203%202026_signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hose-2522674",
+   "hose_id": 2522674,
+   "title": "Báo cáo tiến độ sử dụng vốn thu được từ đợt chào bán cổ phiếu lần đầu ra công chúng",
+   "type": "Tin tổ chức niêm yết",
+   "posted": "2026-12-18T15:52",
+   "summary": "Công ty Cổ phần Chứng khoán LPS công bố báo cáo tiến độ sử dụng vốn thu được từ đợt chào bán cổ phiếu lần đầu ra công chúng như sau:",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2522674",
+   "files": [
+    {
+     "label": "20261217 - LPS - Bao cao su dung von_signed.pdf",
+     "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2522674/20261217%20-%20LPS%20-%20Bao%20cao%20su%20dung%20von_signed.pdf"
     }
    ]
   }
