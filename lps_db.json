@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-20T15:00+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-20T15:30+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1656,7 +1656,9 @@
    "https://cafef.vn/goc-nhin-chuyen-gia-chung-khoan-tuan-toi-co-the-mat-them-40-diem-hoi-hop-cho-mot-thong-tin-quan-trong-sap-cong-bo-188261220142509841.chn": "2026-12-20",
    "https://vneconomy.vn/hop-dong-quyen-chon-chi-so-buoc-tien-moi-cho-thi-truong-chung-khoan-phai-sinh-viet-nam.htm": "2026-12-20",
    "https://cafef.vn/hop-nhat-thi-truong-co-phieu-niem-yet-buoc-chuyen-quan-trong-nang-chat-luong-thi-truong-chung-khoan-188261220135935437.chn": "2026-12-20",
-   "https://cafef.vn/lai-suat-ngan-hang-quan-doi-mb-ngay-20-12-gui-tiet-kiem-ky-han-nao-huong-lai-suat-cao-nhat-188261220145431394.chn": "2026-12-20"
+   "https://cafef.vn/lai-suat-ngan-hang-quan-doi-mb-ngay-20-12-gui-tiet-kiem-ky-han-nao-huong-lai-suat-cao-nhat-188261220145431394.chn": "2026-12-20",
+   "https://cafef.vn/du-bao-nim-cua-cac-ngan-hang-vietcombank-vietinbank-bidv-vpbank-hdbank-mb-techcombank-sacombank-trong-nam-2027-188261220150930908.chn": "2026-12-20",
+   "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-20-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-giam-toi-4-trieu-dong-luong-trong-tuan-qua-188261220092124897.chn": "2026-12-20"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39779,7 +39781,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39801,7 +39803,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 420
+   "miss404": 421
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39846,7 +39848,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39880,7 +39882,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 420
+   "miss404": 421
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39914,7 +39916,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39974,7 +39976,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 420
+   "miss404": 421
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -39997,7 +39999,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40046,7 +40048,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 420
+   "miss404": 421
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40080,7 +40082,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40108,7 +40110,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 420
+   "miss404": 421
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40131,7 +40133,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40153,7 +40155,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 420
+   "miss404": 421
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40176,7 +40178,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40198,7 +40200,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 420
+   "miss404": 421
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40220,7 +40222,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40261,7 +40263,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40630,7 +40632,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40677,7 +40679,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40714,7 +40716,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40743,7 +40745,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40772,7 +40774,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40920,7 +40922,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41016,7 +41018,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41079,7 +41081,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41184,7 +41186,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41192,7 +41194,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 74,
+   "miss404": 75,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41222,7 +41224,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-20T15:00+07:00",
+   "checked": "2026-12-20T15:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -43462,6 +43464,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV2hST09aRGhtNDU0ZkRrYXVCMnBQNTgyRU81aDRPOWhLUXE1M19ubjNKM01yN3diX2k5cl9nZFVzTGEzMnkxU1F6QWw4RVFuYkdmc2RmeXp3X18wZVI0TEVVWVRGMTNtVzVYVnp0bmFUOElXa0tjWC0tU3Q4cHNMLW1xMnAyT0UxeEl5d3llNWJXZWF0SlBJRg?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-04d2c6b7108a",
+   "party": "LPB",
+   "kind": "news",
+   "title": "UBND xã Quỳnh Phụ phối hợp với Tập đoàn VINGRUP Quỹ Thiện Tâm, Ngân hàng Thương mại, Cổ phần Lộc phát Việt Nam LPBank trao quà tri ân các Thương binh hạng 1/4",
+   "url": "https://quynhphu.hungyen.gov.vn/ubnd-xa-quynh-phu-phoi-hop-voi-tap-doan-vingrup-quy-thien-tam-ngan-hang-thuong-mai-co-phan-loc-phat--c21700.html",
+   "source": "quynhphu.hungyen.gov.vn",
+   "source_name": "CỔNG THÔNG TIN ĐIỆN TỬ XÃ QUỲNH PHỤ",
+   "published": "2026-12-04T07:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Chiều ngày 03 tháng 12 năm 2026, UBND xã Quỳnh Phụ phối hợp với Tập đoàn VINGRUP Quỹ Thiện Tâm trao quà tri ân các Thương binh hạng 1/4. Về dự có đồng chí Vũ Hà Thu, đại diện Tập đoàn VINGRUP Quỹ Thiện Tâm; đồng chí Vũ Đức Cảnh, đại diện Ngân Hàng Thương mại, Cổ phần Lộc phát Việt Nam LPBank; đồng […]",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPakh3MHBFY1dudjlncmJ1ODc5VWh3V2ZaZ3ZfNzh6blZPQk4tUUExY3g1Tk5EWkJybWpOMUJaZ3loeWR6ZzJha0NuN0hqZEYzQXk1a1dnMUkxWEx1WTAzWFlXQ05iaXVNUTZEcEpSU1JieDBpRGJsYjNlcTJnMmdHQ2NOZmlYVXZqWWUyWWJXM002ZmRTZEhXbGd4TXo1YTFOVGNwS1ZZRGVkd19uVFlIbG9pV28zZlNGdzhvbnZRa3FoX3JnTS12MkdZTUtvaGw3Y0s5elUyZUY2SU1p?oc=5",
    "meta_tried": true
   },
   {
@@ -45782,22 +45800,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQamVKdTdLTDRUalFNa2o2enBEVTk2bFZkVmtaeVdldWtwX3Z4dE5LdGFLZ1dDbnZOWkJiekhONGl0WFFkLVQ3TThLMVR1S3l4WXJVVzNzWnZpX2ZmNWMxdHdfRXp6ZGxsSHQ5UTRNcTV1NEJIZkF5bmU2NDZNY0Z1N0xBUDZqLTdXeldMS05KMFFkRWVKNmhSUGN0cU9kZw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-321e5a46c21c",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Gần 8.800 tỷ đồng cổ phiếu LPBank được giao dịch thỏa thuận trong 9 phiên",
-   "url": "https://vietnambiz.vn/gan-8800-ty-dong-co-phieu-lpbank-duoc-giao-dich-thoa-thuan-trong-9-phien-2026111311382403.htm",
-   "source": "vietnambiz.vn",
-   "source_name": "VietnamBiz",
-   "published": "2026-11-13T11:59+07:00",
-   "date_precision": "minute",
-   "excerpt": "Loạt giao dịch thỏa thuận quy mô lớn diễn ra liên tiếp trong 9 phiên, song danh tính các bên tham gia và chủ thể đứng sau những thương vụ này vẫn chưa được xác định.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcmtJMEpUcGZOVnFLS2l6TzhrN0duSjdBdGt4NzNacHdlS3l4VWhDbGdndy1mYWpSak9mMVVxdlFuMmJRSW5BcWdhcjQ2eG5JU0xZWE5ITERvUjQ1V0Z1QXEzV2ZJc3BNMVBmZlA0eGhsS0p3RkxBa2RxejExMjBiajBQbWkzTmdKR1B2UWdjTGhOMFRTdkpUS0ZsY2xuWkFoeXEyd0xKRldka183dDRreDlCMlNydw?oc=5",
    "meta_tried": true
   },
   {
