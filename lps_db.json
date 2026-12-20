@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-20T17:30+07:00",
+  "last_updated": "2026-12-20T18:14+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -25,7 +25,13 @@
    "LPB": 2955,
    "STB": 2271
   },
-  "last_errors": [],
+  "last_errors": [
+   "[2026-12-20 18:01:51] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 522 Server Error: <none> for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-20 18:02:56] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 522 Server Error: <none> for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-20 18:04:01] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 522 Server Error: <none> for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-20 18:05:06] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 522 Server Error: <none> for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-20 18:06:10] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 522 Server Error: <none> for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+  ],
   "last_full_verify": "2026-12-20",
   "rss_body_checked": {
    "https://cafef.vn/ca-map-quy-mo-22000-ty-dong-thua-lo-thang-thu-3-lien-tiep-188261204225226931.chn": "2026-12-06",
@@ -1666,7 +1672,8 @@
    "https://www.tinnhanhchungkhoan.vn/goc-nhin-ky-thuat-phien-giao-dich-chung-khoan-ngay-2112-can-them-thoi-gian-de-cung-co-nen-gia-post403493.html": "2026-12-20",
    "https://www.tinnhanhchungkhoan.vn/co-phieu-can-quan-tam-ngay-2112-post403481.html": "2026-12-20",
    "https://www.tinnhanhchungkhoan.vn/mascham-mua-9-khep-lai-nha-dau-tu-ban-linh-vuot-qua-nam-thi-truong-nhieu-bien-dong-post403496.html": "2026-12-20",
-   "https://www.tinnhanhchungkhoan.vn/goc-nhin-chuyen-gia-chung-khoan-tuan-moi-chon-nhom-co-phieu-don-chu-ky-dau-tu-moi-post403495.html": "2026-12-20"
+   "https://www.tinnhanhchungkhoan.vn/goc-nhin-chuyen-gia-chung-khoan-tuan-moi-chon-nhom-co-phieu-don-chu-ky-dau-tu-moi-post403495.html": "2026-12-20",
+   "https://cafef.vn/dao-gieng-sau-535-m-xuyen-long-dat-dung-thung-cui-4-tang-dua-tho-xuong-tan-day-doanh-nghiep-viet-khai-thac-mo-than-voi-cong-suat-thiet-ke-35-trieu-tan-nam-188261220173849007.chn": "2026-12-20"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40662,7 +40669,7 @@
      "status": 404,
      "etag": "",
      "lm": "",
-     "size": 147
+     "size": 7239
     },
     {
      "label": "Tại đây/",
@@ -46810,6 +46817,21 @@
    "meta_tried": true
   },
   {
+   "id": "rel-f67bd5d3df54",
+   "party": "STB",
+   "kind": "news",
+   "title": "Chốt ngày ứng cử, đề cử nhân sự vào HĐQT Sacombank",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUpHWks1dlZxSWFOMm1TQjhhU0xhWFhGQ2xzZUxsUEZmd0ZJbm1zNE8tOVZVdkxBNm42UDJVS3Z6T3JvakJhZFpsN0E5ZDk5SF9QYlpNZkl1NjZnbm1DZWgwTHNxaFhEaHpzcmJPR3djZVpDMlhkZG9TUEJZX0pGRmhxN2UzWEZjdXZuOGZfWQ?oc=5",
+   "source": "viettimes.vn",
+   "source_name": "VIETTIMES",
+   "published": "2026-12-10T15:22+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
+  },
+  {
    "id": "rel-5d1a11f74973",
    "party": "STB",
    "kind": "news",
@@ -48222,6 +48244,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSDRGSndDWS1IaFhVRXpvZml1ajJkWE5UUmgxbFJXMl9wQWRoSkM0d1N3U0h0TUxzdjNPbTBRQXRVUkdLdEZJTGFlMWVhSnZLMnpHWFlGY1hGS3E2WHRrMXMzMDh5UENEUVBaM1U0RDlqN2lvZkRHQ2ZGUmZhNzZTbXRXQ3RSSnRfNDZBM0tuYWc2LTR0cWF2NUlIVkVQWU02MEdCYmRzSzllakNjZlNfOWZEd3NYazFVcVRScy1rbnFlVURQQ3Rpay1pVzB3NlR6c0Q0aXVoa0hRc0ZBM2pmMmZld1RCY0tZSmVLWjY2LU5ZUnBOTkF6YnQ1QQ?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-022fffc3c34e",
+   "party": "STB",
+   "kind": "news",
+   "title": "Từ SCB, LPBank đến SACOMBANK: Những cuộc dịch chuyển trên ghế nóng ngân hàng",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbFZxeE02eEtlSGltbjgzYUVFQm13SXJLMVBBU291Uk92b1B5NDd5c2RHZVQyQ3A2aWxBT1dzdXpiUVU2aU1hLXh6cHp5SFltb3o5TjdpbGhQNFhGcVVPVVdpNVNMU29FRVlqQjUyeDBvaXdmOFJtdlE5NGpRU2d0T3FfUTREaEJjdEdzbkF1SWY1QmhhaHpKWHlrdm5lSk5Vb0NWajNIZ2NiVnBvNUNV?oc=5",
+   "source": "nguoiquansat.vn",
+   "source_name": "Người Quan Sát",
+   "published": "2026-11-25T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-767bdc56007d",
@@ -49826,6 +49863,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1ZPYXh6bTBsQWtiSU5GbjJCbVFacTBVM1dyajBsVUlBT21wSjZINDF0X1RLYW55UWhLMGYySGJnQWNxaURGYTBLb2F6V19YaklrS1gweDBjZVBGdGZwT3hMc1RnYll6a0tBMHY2c2U5R2J6ZzRjRklhRHJEOGszd3Jsc053UzZEMEJ2QnVQQUJsTXhKZmg3UA?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-2816311e35c5",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sacombank hợp tác với SCEX để đưa dịch vụ tài sản mã hóa lên ứng dụng ngân hàng",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3RDSFRNc205T1JDdUFiZDdZWklXMEk4UkZ1UExuOVdQRTktZG9WbGhwUGZoSFBtUmFPbGxoemVSSDQzb1RsRTdIWS16aUdBSEdHcjhLX0pYV05nS1FWRGFkT0wyZlJtU0RxY2w0c0JKbUhMRHdEd0tMdmgyc0dHNWI5ZjdGdzFvdURwNmxnUXE4cTZORDY5OWE0Q3N3NnhKMmQ0dWtFR0s?oc=5",
+   "source": "bbw.vn",
+   "source_name": "Bloomberg Businessweek Vietnam",
+   "published": "2026-12-04T14:06+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-d3998632458b",
