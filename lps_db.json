@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-21T16:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-21T16:32+07:00",
+  "last_result": "1 văn bản mới, 1 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -25,9 +25,7 @@
    "LPB": 2955,
    "STB": 2271
   },
-  "last_errors": [
-   "[2026-12-21 16:01:07] Google News lỗi (\"Nhân thọ Sacom\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Nh%C3%A2n%20th%E1%BB%8D%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
-  ],
+  "last_errors": [],
   "last_full_verify": "2026-12-21",
   "rss_body_checked": {
    "https://cafef.vn/cuoc-dua-gia-nhap-trung-tam-tai-chinh-quoc-te-vndirect-goi-ten-3-ngan-hang-co-vi-the-huong-loi-nhat-188261206165231647.chn": "2026-12-07",
@@ -1705,7 +1703,18 @@
    "https://cafef.vn/giai-phap-toi-uu-phi-chuyen-tien-va-ty-gia-cho-doanh-nghiep-xuat-nhap-khau-18826122115013881.chn": "2026-12-21",
    "https://cafef.vn/dieu-it-ai-ngo-toi-gia-co-phieu-kienlongbank-vuot-bidv-techcombank-acb-techcombank-dat-gan-gap-ruoi-mb-va-gap-doi-shb-188261221152646623.chn": "2026-12-21",
    "http://vietstock.vn/2026/12/viettel-construction-lam-nha-o-xa-hoi-dau-tien-tai-phu-tho-nghien-cuu-11-du-an-khac-von-hon-10-ngan-ty-737-1525779.htm": "2026-12-21",
-   "https://vneconomy.vn/ong-petri-deryng-vua-viet-thu-xin-loi-nha-dau-tu-khi-quy-pyn-elite-lo-nang-16-trong-nam.htm": "2026-12-21"
+   "https://vneconomy.vn/ong-petri-deryng-vua-viet-thu-xin-loi-nha-dau-tu-khi-quy-pyn-elite-lo-nang-16-trong-nam.htm": "2026-12-21",
+   "https://cafef.vn/chung-khoan-vps-muon-dau-tu-ra-nuoc-ngoai-188261221154143517.chn": "2026-12-21",
+   "https://cafef.vn/chu-tich-tap-doan-vingroup-hoa-phat-techcombank-vpbank-hoc-truong-dai-hoc-nao-188261221161847097.chn": "2026-12-21",
+   "https://cafef.vn/vinataba-nop-ngan-sach-hon-24000-ty-dong-giu-vi-the-dan-dau-toan-nganh-188261221161621335.chn": "2026-12-21",
+   "https://cafef.vn/nhua-an-phat-xanh-bi-phat-do-vi-pham-trong-linh-vuc-hai-quan-188261221155856846.chn": "2026-12-21",
+   "https://cafef.vn/doanh-thu-gan-48000-ty-dong-mot-nam-tra-luong-nguoi-lao-dong-33-trieu-dong-thang-vinataba-duoc-yeu-cau-dam-bao-tang-truong-loi-nhuan-hai-con-so-18826122115065046.chn": "2026-12-21",
+   "https://cafef.vn/dieu-it-ai-ngo-toi-gia-co-phieu-kienlongbank-vuot-bidv-techcombank-acb-vpbank-dat-gan-gap-ruoi-mb-va-gap-doi-shb-188261221152646623.chn": "2026-12-21",
+   "http://vietstock.vn/2026/12/rox-group-xay-dung-nen-tang-hop-tac-dai-han-tai-thi-truong-moi-737-1525870.htm": "2026-12-21",
+   "http://vietstock.vn/2026/12/pomina-len-tieng-sau-khi-bi-chu-no-yeu-cau-mo-thu-tuc-pha-san-737-1525852.htm": "2026-12-21",
+   "https://vneconomy.vn/blog-chung-khoan-nguy-co-pha-day.htm": "2026-12-21",
+   "https://www.tinnhanhchungkhoan.vn/nhung-dau-an-cua-thi-truong-chung-khoan-nam-2026-post403555.html": "2026-12-21",
+   "https://www.tinnhanhchungkhoan.vn/phien-giao-dich-chieu-2112-rung-lac-manh-vn-index-giam-gan-25-diem-post403568.html": "2026-12-21"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12126,6 +12135,18 @@
    "published": "2026-12-21T11:01+07:00",
    "date_precision": "minute",
    "excerpt": "Về mặt kỹ thuật, Chứng khoán LPS cho rằng, đồ thị ghi nhận nến đỏ với bóng trên tương đối dài, đóng cửa gần mức thấp nhất phiên, cho thấy áp lực bán gia tăng về cuối ngày và lực cầu bắt đáy còn yếu. VN-Index tiếp tục nằm dưới MA5 (1.654,15), MA20 (1.662,02) và MA50 (1.702,18), xu hướng ngắn hạn vẫn giảm.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-be3eaab5f650",
+   "title": "Những dấu ấn của thị trường chứng khoán năm 2026",
+   "url": "https://www.tinnhanhchungkhoan.vn/nhung-dau-an-cua-thi-truong-chung-khoan-nam-2026-post403555.html",
+   "source": "tinnhanhchungkhoan.vn",
+   "published": "2026-12-21T16:08+07:00",
+   "date_precision": "minute",
+   "excerpt": "Đến ngày 18/8, CTCP Chứng khoán LPBank (LPS) tiếp tục đưa hơn 1,4 tỷ cổ phiếu lên sàn. … Thực tế, tính theo giá điều chỉnh từ phiên giao dịch đầu tiên trên HOSE đến ngày 18/12/2026, các cổ phiếu IPO và niêm yết trong năm như LPS, CTCP Hạ tầng Gelex (mã GEL), DMX, CTCP Phát triển Nông nghiệp Hòa Phát (mã HPA), DatViet VAC Group Holdings (mã DVV)… đều ghi nhận hiệu suất âm hậu IPO.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -39840,7 +39861,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39862,7 +39883,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 459
+   "miss404": 460
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39907,7 +39928,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39941,7 +39962,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 459
+   "miss404": 460
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39975,7 +39996,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40035,7 +40056,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 459
+   "miss404": 460
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40058,7 +40079,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40107,7 +40128,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 459
+   "miss404": 460
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40141,7 +40162,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40169,7 +40190,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 459
+   "miss404": 460
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40192,7 +40213,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40214,7 +40235,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 459
+   "miss404": 460
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40237,7 +40258,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40259,7 +40280,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 459
+   "miss404": 460
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40281,7 +40302,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40322,7 +40343,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40691,7 +40712,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40738,7 +40759,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40775,7 +40796,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40804,7 +40825,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40833,7 +40854,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40981,7 +41002,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41077,7 +41098,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41140,7 +41161,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41269,7 +41290,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41277,7 +41298,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 113,
+   "miss404": 114,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41307,7 +41328,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41337,11 +41358,41 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-21T16:00+07:00",
+   "checked": "2026-12-21T16:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
     "files": "e2b97628c99a7970",
+    "date": "2026-12-21"
+   },
+   "status": "active"
+  },
+  {
+   "id": "cbtt-ebc7e322a068",
+   "title": "LPS mở và sử dụng tài khoản thanh toán chuyên dụng với Ngân hàng TMCP Đầu tư và Phát triển Việt Nam (BIDV) – Chi nhánh Nam Kỳ Khởi Nghĩa",
+   "url": "https://www.lpbs.com.vn/lps-mo-va-su-dung-tai-khoan-thanh-toan-chuyen-dung-voi-ngan-hang-tmcp-dau-tu-va-phat-trien-viet-nam--bidv------chi-nhanh-nam-ky-khoi-nghia-post804",
+   "date": "2026-12-21",
+   "body": "Công ty Cổ phần Chứng khoán LPS công bố thông tin về việc mở và sử dụng tài khoản thanh toán chuyên dụng tại Ngân hàng TMCP Đầu tư và Phát triển Việt Nam (BIDV) – Chi nhánh Nam Kỳ Khởi Nghĩa.\n\nLPS Securities Joint Stock Company announces the opening and use of a dedicated payment account at the Joint Stock Commercial Bank for Investment and Development of Vietnam (BIDV) – Nam Ky Khoi Nghia Branch​.\n\nChi tiết/Details: Tại đây/Here",
+   "files": [
+    {
+     "label": "Tại đây/Here",
+     "url": "https://www.lpbs.com.vn/upload/files/2026_12_21%20-%20Thong%20bao%20KH%20LPS%20-%20BIDV%20178%20ky%20hop%20dong%20TK%20chuyen%20dung%20NDTNN%20Song%20ngu_docx_signed.pdf",
+     "etag": "W/\"f2776-663211cc7b04a\"",
+     "lm": "Mon, 21 Dec 2026 09:02:08 GMT",
+     "size": 993142,
+     "sha256": "11873e74742c906e43814d1d58e44e4fb5a7471113f1dcc57b09bd7537972fed",
+     "hashed_at": "2026-12-21T16:30+07:00",
+     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/11873e74742c_2026_12_21_-_Thong_bao_KH_LPS_-_BIDV_178_ky_hop_dong_TK_chuyen_dung_NDTNN_Song_ngu_docx_signed.pdf"
+    }
+   ],
+   "section": "cbtt",
+   "first_seen": "2026-12-21T16:30+07:00",
+   "date_guess": true,
+   "checked": "2026-12-21T16:30+07:00",
+   "fp": {
+    "title": "11401cbee633ea6f",
+    "body": "2ddd626b4b9f83ce",
+    "files": "3732ce54b1317864",
     "date": "2026-12-21"
    },
    "status": "active"
@@ -41947,7 +41998,7 @@
    "party": "LPB",
    "kind": "news",
    "title": "LPBank Chi nhánh Sơn La trao tặng sổ tiết kiệm tri ân thương binh có tỷ lệ tổn thương cơ thể từ 81% trở lên tại xã Phù Yên",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOHRXbUtDZHFESXBnMnZhbmdYMHhnXzdSVFh4cExMUWZUN1IxUGgwY2h4WlRMQ0ExV0Rka1RWUXNoek5pYmR4ZXpGTjZCN1EwV0JPMDJ0bmxpWWtRSEw0R1JPbzNKLXd6X1R5TVBLejhuVm9PcFFOb2dHX0laV0NuMFpaVU5zUXdIY05DYmp1UDZaRXJkdE0zUTN6XzZKbHRPODRWZDlhNTZCY0V0TmdKU0M4anNxckFSRDAwY3c0Vk9adnV6LTlWTVBQRTlxTUtkR1FoS2VrNks1R2U4OUZieG0xQQ?oc=5",
+   "url": "https://mattran.sonla.gov.vn/tin-tuc-su-kien/lpbank-chi-nhanh-son-la-trao-tang-so-tiet-kiem-tri-an-thuong-binh-co-ty-le-ton-thuong-co-the-tu--1077780",
    "source": "mattran.sonla.gov.vn",
    "source_name": "Cổng thông tin điện tử Tỉnh Sơn La",
    "published": "2026-12-21T15:31+07:00",
@@ -41955,7 +42006,9 @@
    "excerpt": "",
    "excerpt_origin": "",
    "via": "google",
-   "decode_failed": 1
+   "decode_failed": 1,
+   "google_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOHRXbUtDZHFESXBnMnZhbmdYMHhnXzdSVFh4cExMUWZUN1IxUGgwY2h4WlRMQ0ExV0Rka1RWUXNoek5pYmR4ZXpGTjZCN1EwV0JPMDJ0bmxpWWtRSEw0R1JPbzNKLXd6X1R5TVBLejhuVm9PcFFOb2dHX0laV0NuMFpaVU5zUXdIY05DYmp1UDZaRXJkdE0zUTN6XzZKbHRPODRWZDlhNTZCY0V0TmdKU0M4anNxckFSRDAwY3c0Vk9adnV6LTlWTVBQRTlxTUtkR1FoS2VrNks1R2U4OUZieG0xQQ?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-4dc9f72882ec",
