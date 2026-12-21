@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-21T21:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-21T22:02+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1740,7 +1740,12 @@
    "https://vneconomy.vn/nam-2026-tien-mat-la-vua-quy-dau-tu-khoe-thang-vn-index-nho-mang-tien-di-gui-tiet-kiem.htm": "2026-12-21",
    "https://cafef.vn/vietmap-20-nam-tu-ban-do-so-viet-nam-den-he-sinh-thai-cong-nghe-giao-thong-thong-minh-188261221193455338.chn": "2026-12-21",
    "http://vietstock.vn/2026/12/vlb-co-lich-nop-gan-516-ty-dong-tien-cap-quyen-khai-thac-da-den-nam-2041-737-1526107.htm": "2026-12-21",
-   "http://vietstock.vn/2026/12/dong-tien-phan-hoa-o-nhom-chung-khoan-bat-dong-san-830-1525901.htm": "2026-12-21"
+   "http://vietstock.vn/2026/12/dong-tien-phan-hoa-o-nhom-chung-khoan-bat-dong-san-830-1525901.htm": "2026-12-21",
+   "https://cafef.vn/uprize-x-shopee-chien-thang-best-brand-ambassador-tai-weyoung-awards-2026-188261221210512767.chn": "2026-12-21",
+   "http://vietstock.vn/2026/12/fpt-hop-tac-pasqal-trien-khai-may-tinh-luong-tu-140-qubit-tai-viet-nam-737-1526115.htm": "2026-12-21",
+   "http://vietstock.vn/2026/12/aqua-one-do-shark-lien-lam-chu-tich-bao-lo-31-ty-dong-nua-dau-nam-2026-737-1525798.htm": "2026-12-21",
+   "https://vneconomy.vn/cong-ty-chung-khoan-nhan-dinh-gi-ve-day-1600-diem.htm": "2026-12-21",
+   "https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm": "2026-12-21"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12173,6 +12178,18 @@
    "published": "2026-12-21T16:08+07:00",
    "date_precision": "minute",
    "excerpt": "Đến ngày 18/8, CTCP Chứng khoán LPBank (LPS) tiếp tục đưa hơn 1,4 tỷ cổ phiếu lên sàn. … Thực tế, tính theo giá điều chỉnh từ phiên giao dịch đầu tiên trên HOSE đến ngày 18/12/2026, các cổ phiếu IPO và niêm yết trong năm như LPS, CTCP Hạ tầng Gelex (mã GEL), DMX, CTCP Phát triển Nông nghiệp Hòa Phát (mã HPA), DatViet VAC Group Holdings (mã DVV)… đều ghi nhận hiệu suất âm hậu IPO.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-e5eebf537d6d",
+   "title": "Công ty chứng khoán nhận định gì về đáy 1600 điểm?",
+   "url": "https://vneconomy.vn/cong-ty-chung-khoan-nhan-dinh-gi-ve-day-1600-diem.htm",
+   "source": "vneconomy.vn",
+   "published": "2026-12-21T21:39+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ưu tiên theo dõi các cổ phiếu có sức mạnh tương đối, nền giá tích lũy tốt và triển vọng kêt quả kinh doanh khả quan như Bán lẻ (FRT), Điện (NT2, POW) cùng các mã riêng lẻ TLG, LPS, NVB, NTP”.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -39887,7 +39904,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39909,7 +39926,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 470
+   "miss404": 471
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39954,7 +39971,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39988,7 +40005,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 470
+   "miss404": 471
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -40022,7 +40039,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40082,7 +40099,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 470
+   "miss404": 471
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40105,7 +40122,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40154,7 +40171,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 470
+   "miss404": 471
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40188,7 +40205,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40216,7 +40233,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 470
+   "miss404": 471
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40239,7 +40256,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40261,7 +40278,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 470
+   "miss404": 471
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40284,7 +40301,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40306,7 +40323,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 470
+   "miss404": 471
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40328,7 +40345,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40369,7 +40386,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40738,7 +40755,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40785,7 +40802,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40822,7 +40839,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40851,7 +40868,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40880,7 +40897,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41028,7 +41045,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41124,7 +41141,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41187,7 +41204,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41316,7 +41333,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41324,7 +41341,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 124,
+   "miss404": 125,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41354,7 +41371,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41384,7 +41401,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41414,7 +41431,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-21T21:30+07:00",
+   "checked": "2026-12-21T22:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -42034,6 +42051,22 @@
    "via": "google",
    "decode_failed": 1,
    "google_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOHRXbUtDZHFESXBnMnZhbmdYMHhnXzdSVFh4cExMUWZUN1IxUGgwY2h4WlRMQ0ExV0Rka1RWUXNoek5pYmR4ZXpGTjZCN1EwV0JPMDJ0bmxpWWtRSEw0R1JPbzNKLXd6X1R5TVBLejhuVm9PcFFOb2dHX0laV0NuMFpaVU5zUXdIY05DYmp1UDZaRXJkdE0zUTN6XzZKbHRPODRWZDlhNTZCY0V0TmdKU0M4anNxckFSRDAwY3c0Vk9adnV6LTlWTVBQRTlxTUtkR1FoS2VrNks1R2U4OUZieG0xQQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-452b32f22624",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank Chi nhánh Sơn La đồng hành cùng Quỹ Thiện Tâm trao sổ tiết kiệm tri ân thương binh trên địa bàn xã Phù Yên",
+   "url": "https://mattran.sonla.gov.vn/tin-tuc-su-kien/lpbank-chi-nhanh-son-la-dong-hanh-cung-quy-thien-tam-trao-so-tiet-kiem-tri-an-thuong-binh-tren-d-1077780",
+   "source": "mattran.sonla.gov.vn",
+   "source_name": "Cổng thông tin điện tử Tỉnh Sơn La",
+   "published": "2026-12-21T15:31+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX3g1bm91eDBiSjR4TEdueXRXaWRQRUxuQXhiaWNDcHNaNUpRb1JnMUlJWTM2bVVFa0pUZGduWEpZSE5XLVlkSzdmQUhfa2ZuS3YtSnlvSkgzZTJha1dwallrM1pURlpPdW1zWmdiMFh6TXljQ3hVN0hBc3ZZSi1RTVZQMGlzTmltTnNTV3pfd0JKbExtSDh1cVdObFNvUWNtM3B1ZVZpQVkxTTFPVzBWY29BWThOYzF2dEhWMzJ2WVU1YlU4emVxNWh2Nkt6YllIaHFMUDNIOGk1aFFuVFJsalJzOA?oc=5",
    "meta_tried": true
   },
   {
@@ -45976,22 +46009,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLWFhZlNqUFhwU1plaHZzWjdtQWR4OG84NDZYdG5pNEoyaWY1Q2h0eXRremNNdGpncHFrV3ZBb3NMU0cxNEVXdllROU1HOUZHVzhMSnlJckJadVBIQXh1TGxJQ0M3UUVKZDByblNINnpQVHhCQ1NabDc1ZFE0N18xSUI0OU9TcXFaZnRJZjhvN3BHMkJGdEsxdUlmTEoyZw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-f5d3b05fa6d3",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank triển khai gói giải pháp tài chính toàn diện dành cho khách hàng hưu trí",
-   "url": "https://vietnamfinance.vn/lpbank-trien-khai-goi-giai-phap-tai-chinh-toan-dien-danh-cho-khach-hang-huu-tri-d153678.html",
-   "source": "vietnamfinance.vn",
-   "source_name": "VietnamFinance",
-   "published": "2026-11-14T08:44+07:00",
-   "date_precision": "minute",
-   "excerpt": "(VNF) - Với tài khoản nhận lương hưu được miễn nhiều loại phí, chính sách tiết kiệm ưu đãi, khoản vay lên tới 500 triệu đồng và quyền lợi bảo hiểm có thể đạt 1 tỷ đồng, gói “An tâm hưu trí – Lộc Phát đồng hành” của LPBank hướng tới đáp ứng toàn diện nhu cầu quản lý dòng tiền, tích lũy, vay vốn và bảo vệ tài chính của khách hàng sau nghỉ hưu.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1FqS1lOUVJReWdYa3ZfTlFXd242cmhxZXZLLXc3VmtpWmRBdEEtaDYwSllkN09BUENjb1hhTUxfMER2a2Z4UGp6OUVuSEpXdDVFMnYwWlY3QXVxZVpPdk9MR0QzTFlsdXRTU254TnVodHU0MUxnZzl3TVZBbTM4S2JIdjV2QlRQNjVXbjEtU2hxWjkyTFJ5QU51aTZtZ095c3NLdHFZQTFqZmI5WVdCV2t2cUVoczBSZmc?oc=5",
    "meta_tried": true
   },
   {
