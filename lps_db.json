@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-21T15:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-21T15:30+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1693,7 +1693,10 @@
    "https://cafef.vn/hagl-gom-them-co-phan-cong-ty-con-tu-nguoi-lien-quan-188261221142753802.chn": "2026-12-21",
    "https://cafef.vn/vua-tieu-chi-1200-ty-dong-mua-lai-nha-may-cua-nha-dau-tu-dai-loan-trung-quoc-lap-cong-nghe-dan-mach-chi-can-10-nguoi-van-hanh-188261221134553955.chn": "2026-12-21",
    "https://cafef.vn/acb-bo-nhiem-lai-ba-pho-tong-giam-doc-188261221145214454.chn": "2026-12-21",
-   "https://cafef.vn/ngan-hang-thu-giu-nhieu-xe-sang-biet-thu-188261221143550719.chn": "2026-12-21"
+   "https://cafef.vn/ngan-hang-thu-giu-nhieu-xe-sang-biet-thu-188261221143550719.chn": "2026-12-21",
+   "https://cafef.vn/pnj-lai-gap-bien-188261221152347852.chn": "2026-12-21",
+   "https://cafef.vn/shb-chot-ngay-thanh-toan-gan-3200-ty-dong-co-tuc-tien-mat-ty-le-6-188261221152323487.chn": "2026-12-21",
+   "https://vneconomy.vn/ap-luc-ban-thao-tang-vot-vn-index-tim-ve-day-1600-diem.htm": "2026-12-21"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39828,7 +39831,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39850,7 +39853,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 457
+   "miss404": 458
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39895,7 +39898,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39929,7 +39932,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 457
+   "miss404": 458
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39963,7 +39966,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40023,7 +40026,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 457
+   "miss404": 458
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40046,7 +40049,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40095,7 +40098,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 457
+   "miss404": 458
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40129,7 +40132,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40157,7 +40160,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 457
+   "miss404": 458
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40180,7 +40183,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40202,7 +40205,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 457
+   "miss404": 458
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40225,7 +40228,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40247,7 +40250,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 457
+   "miss404": 458
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40269,7 +40272,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40310,7 +40313,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40679,7 +40682,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40726,7 +40729,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40763,7 +40766,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40792,7 +40795,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40821,7 +40824,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40969,7 +40972,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41065,7 +41068,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41128,7 +41131,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41257,7 +41260,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41265,7 +41268,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 111,
+   "miss404": 112,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41295,7 +41298,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41325,7 +41328,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-21T15:00+07:00",
+   "checked": "2026-12-21T15:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41935,15 +41938,17 @@
    "party": "LPB",
    "kind": "news",
    "title": "LPBank chuẩn bị đấu giá bất động sản của Mai Linh",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ2U1VmRBbW0xU3pxanZHNF9oVDJwcm1XZjdLc2Z5TWc5aWlJcFpDWk5QTkZRbnE3cXp1V0VFRERZWkNXcW9WZTczNUZsSl9UR0xoZDBxS0tjOUlGY1VxcUlUZ3JFZEV4NjhaUmVNYUxwaWlGMHBROTY3MnVRaEtoU2h1S04xU1d0T1RPUWJR?oc=5",
+   "url": "https://nguoiquansat.vn/lpbank-chuan-bi-dau-gia-bat-dong-san-cua-mai-linh-334474.html",
    "source": "nguoiquansat.vn",
    "source_name": "Người Quan Sát",
    "published": "2026-12-21T14:52+07:00",
    "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
+   "excerpt": "LPBank thông báo lựa chọn đơn vị đấu giá tài sản liên quan Tập đoàn Mai Linh tại Đồng Tháp với giá khởi điểm hơn 3,6 tỷ đồng.",
+   "excerpt_origin": "meta",
    "via": "google",
-   "decode_failed": 1
+   "decode_failed": 1,
+   "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ2U1VmRBbW0xU3pxanZHNF9oVDJwcm1XZjdLc2Z5TWc5aWlJcFpDWk5QTkZRbnE3cXp1V0VFRERZWkNXcW9WZTczNUZsSl9UR0xoZDBxS0tjOUlGY1VxcUlUZ3JFZEV4NjhaUmVNYUxwaWlGMHBROTY3MnVRaEtoU2h1S04xU1d0T1RPUWJR?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-8b189fbc03ce",
