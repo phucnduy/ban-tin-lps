@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-22T10:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-22T11:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1627,7 +1627,10 @@
    "http://vietstock.vn/2026/12/ngay-22122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1525934.htm": "2026-12-22",
    "http://vietstock.vn/2026/12/vnm-du-dia-tang-truong-giua-ap-luc-chi-phi-va-canh-tranh-ky-1-582-1524319.htm": "2026-12-22",
    "https://vneconomy.vn/du-bao-2027-loi-nhuan-doanh-nghiep-tang-131-vn-index-co-the-quay-lai-1900-diem-trong-nua-cuoi-nam.htm": "2026-12-22",
-   "https://vneconomy.vn/viet-nam-dung-thu-14-trong-nhung-nen-kinh-te-dau-tu-vang-nhieu-nhat-theo-dau-nguoi.htm": "2026-12-22"
+   "https://vneconomy.vn/viet-nam-dung-thu-14-trong-nhung-nen-kinh-te-dau-tu-vang-nhieu-nhat-theo-dau-nguoi.htm": "2026-12-22",
+   "https://cafef.vn/tphcm-dau-gia-phong-cong-chung-tren-dat-vang-pasteur-gia-khoi-diem-hon-34-ty-dong-188261222104511802.chn": "2026-12-22",
+   "http://vietstock.vn/2026/12/hdbank-du-kien-lap-ngan-hang-con-tai-trung-tam-tai-chinh-quoc-te-viet-nam-737-1526139.htm": "2026-12-22",
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-2212-thi-truong-giang-co-dong-tien-van-de-dat-post403605.html": "2026-12-22"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39798,7 +39801,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39820,7 +39823,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 486
+   "miss404": 487
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39865,7 +39868,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39899,7 +39902,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 486
+   "miss404": 487
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39933,7 +39936,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -39993,7 +39996,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 486
+   "miss404": 487
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40016,7 +40019,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40065,7 +40068,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 486
+   "miss404": 487
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40099,7 +40102,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40127,7 +40130,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 486
+   "miss404": 487
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40150,7 +40153,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40172,7 +40175,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 486
+   "miss404": 487
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40195,7 +40198,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40217,7 +40220,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 486
+   "miss404": 487
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40239,7 +40242,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40280,7 +40283,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40649,7 +40652,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40696,7 +40699,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40733,7 +40736,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40762,7 +40765,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40791,7 +40794,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40939,7 +40942,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41035,7 +41038,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41097,7 +41100,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41226,7 +41229,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41234,7 +41237,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 140,
+   "miss404": 141,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41264,7 +41267,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41293,7 +41296,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41323,7 +41326,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-22T10:31+07:00",
+   "checked": "2026-12-22T11:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -41951,6 +41954,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-0c2fa7e0626c",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank V.League 2026/27: Nam Định vô địch lượt đi, nhưng hãy dè chừng Công an Hà Nội!",
+   "url": "https://daidoanket.vn/lpbank-v-league-2026-27-nam-dinh-vo-dich-luot-di-nhung-hay-de-chung-cong-an-ha-noi.html",
+   "source": "daidoanket.vn",
+   "source_name": "Báo Đại Đoàn Kết",
+   "published": "2026-12-22T10:12+07:00",
+   "date_precision": "minute",
+   "excerpt": "Nam Định đã khép lại lượt đi LPBank V.League 2026-2027 bằng ngôi đầu bảng, đồng thời tạo dấu ấn mạnh mẽ bằng những con số thống kê đầy thuyết phục. Tuy nhiên, chức vô địch lượt đi chưa đồng nghĩa với việc Nam Định có thể yên tâm hướng đến ngôi vương cuối mùa, bởi Công an Hà Nội vẫn đang hiện diện như một đối thủ có đủ tiềm lực để tạo ra cuộc đua song mã hấp dẫn.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTm1NRnlOOWFNYjdabDlQTlZzbF9jNUFaY1J3NzJWaFpYam9BR21CQ01qTFVqQy1hOEpQSWM0d2d0R1o2ek5LYlBpbU5BNy1tLXNDZVhNSXpuZzdRQTNacF96ZkJORTl0a004aHh0djY0c1UyWUNGcjBJam8zYmtoQlVscl81LXlwUnRVS25odzdYdEJSYmlJa0tsWi1nNVVNYnRheE1NeE90MFdaOXc?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-633acdcfdbb5",
    "party": "LPB",
@@ -45911,19 +45930,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-48a192830d37",
-   "party": "LPB",
+   "id": "rel-1a8e99820140",
+   "party": "STB",
    "kind": "news",
-   "title": "Hơn 10% cổ phiếu LPBank được sang tay",
-   "url": "https://znews.vn/hon-10-co-phieu-lpbank-duoc-sang-tay-post1696317.html",
-   "source": "znews.vn",
-   "source_name": "Znews",
-   "published": "2026-11-14T10:17+07:00",
+   "title": "Giá bạc sáng ngày 22/12 đi xuống tại Ancarat, DOJI, Bảo Tín Mạnh Hải, Sacombank",
+   "url": "https://cafef.vn/gia-bac-sang-ngay-22-12-di-xuong-tai-ancarat-doji-bao-tin-manh-hai-sacombank-188261222105135361.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-22T10:51+07:00",
    "date_precision": "minute",
-   "excerpt": "Hơn 306 triệu cổ phiếu LPB được giao dịch thỏa thuận từ đầu tháng 11, với tổng giá trị hơn 10.285 tỷ đồng.",
+   "excerpt": "Giá bạc trong nước giảm nhẹ so với kết phiên hôm qua.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUQnFCV0lIMWNDVkdOTUZ4MnJYaG5CX3otQURSaDdMX2szZXpHa1dGdkRhTndSeExVLUZZZVllRDA5TW1TbnJaLWczS3hrMERhNkxja1ZPY1M2OWJ3REp1QllfTWhzSk11ZzJ2RTZ4Sm51RzhDSzJ1X3h3?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdDJmclkyTG85Z0FiN3hCdWNqeml4NFgzV1JVY2E4b3JObVNUYjB4dnRwbWxiZGhsd1N6cTg3TTUwNGFHdUZROHh2ZWh2LTNFZ3NyOEtWdFRPQXh1YXlQTGdpcXI1TXNOUjRGVWdJUEVFNmN2WkdrMnhWTlBwa1dHTFYybFlYTU1wTXN1UEQwdFVCbXFHNEZBd0FvTFJob29HSkg5bzNLbzRDUGxTdndLTFZpazNWZk0?oc=5",
    "meta_tried": true
   },
   {
@@ -49867,22 +49886,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNUs0SFBCOXdFbjU4bzAxNkZGZ0s5aXVhbHpUTjZYWUtXQ2FVVGFUaTFYOWs2NnVTT1R5MnFXVkFiUjU2UkhxQU9pbFhiSUlaaUJoQVBVOEQweklkRHZ3MmhfUWJlcUJiQW5IMlU0aG83blNsLXhuYzZjQUIwRFJQZElYLVE1ZGpYRWMtd3JQUWVzRHA1b3lxRXFOZnpWRlJsYzF0MHk5NC02aG1xU2hpWl91Y29QbFNSS29YR19EcU9aMmVwTm9MemsyRExENDNCMlhiRmZwV3IwRExkdGk1ZnZFWVdlNjZjLUMwSVBtNzEwZzBwekM1M2ZsbE5QdUM1?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-dce3845d4e73",
-   "party": "STB",
-   "kind": "news",
-   "title": "Ngày 10/11, gửi dưới 1 tỷ đồng kỳ hạn 15 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-   "url": "https://cafef.vn/ngay-10-11-gui-duoi-1-ty-dong-ky-han-15-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261109224318997.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-10T01:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Lãi suất tiết kiệm kỳ hạn 15 tháng tại 7 ngân hàng đang có sự chênh lệch đáng kể, với mức cao nhất lên tới 7,4%/năm khi gửi online. Với cùng khoản tiền gửi 500 triệu đồng, số tiền lãi nhận được sau 15 tháng có thể chênh lệch hơn 12 triệu đồng tùy ngân hàng lựa chọn.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcTd6SGRkSndJWnlJVWhzc2JzX0xxWnJ6NWN0UENFUjlweldwLS1zdXh5QVZaZXNNWW5CVEZGTmJuMGllT3FpcDQ1eVdqQmdyQ1lVYXpXREhBU2ExNFhaREJNa0wyelJmVnA5cC1PRjRINEpqM1k5ZVU0TTY3SnZ4V1BOS0gxNnhieW03d3hiMjd4ZzJTSkZhNHpjbUJEcjd4OEhObzNXb1MxNVpfaExSMFN3ek1acjdGZl8xZVlMQ0Z5MWt1UEtLSVlzY2Mzc2JzeG8yTWVWSmpPVFAwQXYwem92RFZ4b0JTVE5pdy00RHRzeEVfak5DOUtYYnI?oc=5",
    "meta_tried": true
   },
   {
