@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-22T17:01+07:00",
+  "last_updated": "2026-12-22T17:31+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -1688,7 +1688,10 @@
    "http://vietstock.vn/2026/12/bidiphar-noi-dai-thanh-tich-khoa-hoc-cong-nghe-don-dau-co-hoi-tu-nha-may-dat-chuan-gmp-eu-737-1526295.htm": "2026-12-22",
    "https://vneconomy.vn/tong-tai-san-cua-cac-quy-etf-giam-manh-gan-36-sau-mot-nam-rut-rong-o-at.htm": "2026-12-22",
    "https://vneconomy.vn/blog-chung-khoan-co-cau-bat-day-quay-1600-diem.htm": "2026-12-22",
-   "https://www.tinnhanhchungkhoan.vn/dcbf-tang-ty-trong-trai-phieu-doanh-nghiep-trong-boi-canh-dong-von-tiep-tuc-rut-rong-post403624.html": "2026-12-22"
+   "https://www.tinnhanhchungkhoan.vn/dcbf-tang-ty-trong-trai-phieu-doanh-nghiep-trong-boi-canh-dong-von-tiep-tuc-rut-rong-post403624.html": "2026-12-22",
+   "https://cafef.vn/ngay-22-12-gui-duoi-100-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261222170043498.chn": "2026-12-22",
+   "http://vietstock.vn/2026/12/tien-mat-119-ty-dong-sunshine-group-lay-nguon-nao-cho-sky-villa-vay-35-ngan-ty-737-1526176.htm": "2026-12-22",
+   "http://vietstock.vn/2026/12/f88-tiep-tuc-duoc-xep-hang-tin-nhiem-bbb-trong-boi-canh-du-no-tin-dung-da-tiem-can-cac-cong-ty-tai-chinh-tieu-dung-737-1526318.htm": "2026-12-22"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39883,7 +39886,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39905,7 +39908,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 499
+   "miss404": 500
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39950,7 +39953,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39984,7 +39987,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 499
+   "miss404": 500
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -40018,7 +40021,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40078,7 +40081,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 499
+   "miss404": 500
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40101,7 +40104,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40150,7 +40153,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 499
+   "miss404": 500
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40184,7 +40187,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40212,7 +40215,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 499
+   "miss404": 500
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40235,7 +40238,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40257,7 +40260,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 499
+   "miss404": 500
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40280,7 +40283,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40302,7 +40305,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 499
+   "miss404": 500
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40324,7 +40327,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40365,7 +40368,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40734,7 +40737,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40781,7 +40784,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40818,7 +40821,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40847,7 +40850,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40876,7 +40879,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41024,7 +41027,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41120,7 +41123,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41182,7 +41185,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41311,7 +41314,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41319,7 +41322,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 153,
+   "miss404": 154,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41349,7 +41352,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41378,7 +41381,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41408,7 +41411,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-22T17:00+07:00",
+   "checked": "2026-12-22T17:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -42041,15 +42044,17 @@
    "party": "LPB",
    "kind": "news",
    "title": "LPBank chốt ngày đăng ký cuối cùng lấy ý kiến cổ đông về phương án tăng vốn",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXpncUxoa0lQSjI0OEZQR1R0VEJYMTRpRUx3NEpuOUZwaEZ3MG40MDMtLVo0TGp6TjhGbERCYXd2VTZvT0gtaDNzVHZKOFR1RlZ1U0hKMkg1cjYwc081OFBtRm85R2dHdkI4UTNfMnJwSWNDMmJ2ZW1uTWQtNW9WaFA0OUVpQXBYWDdiOVZteURKd2RyazEtMHNUYmZvT1g0MlNXUDg2eVhOdzBLWFoyWWhB?oc=5",
+   "url": "https://tienphong.vn/lpbank-chot-ngay-dang-ky-cuoi-cung-lay-y-kien-co-dong-ve-phuong-an-tang-von-post1905350.tpo",
    "source": "tienphong.vn",
    "source_name": "Báo Tiền Phong",
    "published": "2026-12-22T16:32+07:00",
    "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
+   "excerpt": "Ngày 21/12/2026, Hội đồng Quản trị Ngân hàng TMCP Lộc Phát Việt Nam (LPBank, mã HOSE: LPB) thông qua Nghị quyết về việc tổ chức lấy ý kiến cổ đông bằng văn bản, trong đó có nội dung quan trọng liên quan đến phương án tăng vốn điều lệ của Ngân hàng.",
+   "excerpt_origin": "meta",
    "via": "google",
-   "decode_failed": 1
+   "decode_failed": 1,
+   "google_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLXpncUxoa0lQSjI0OEZQR1R0VEJYMTRpRUx3NEpuOUZwaEZ3MG40MDMtLVo0TGp6TjhGbERCYXd2VTZvT0gtaDNzVHZKOFR1RlZ1U0hKMkg1cjYwc081OFBtRm85R2dHdkI4UTNfMnJwSWNDMmJ2ZW1uTWQtNW9WaFA0OUVpQXBYWDdiOVZteURKd2RyazEtMHNUYmZvT1g0MlNXUDg2eVhOdzBLWFoyWWhB?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-c9562fc5021a",
@@ -46011,6 +46016,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-5ac909b3eba5",
+   "party": "STB",
+   "kind": "news",
+   "title": "Ngày 22/12, gửi dưới 100 triệu đồng kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+   "url": "https://cafef.vn/ngay-22-12-gui-duoi-100-trieu-dong-ky-han-3-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261222170043498.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-22T16:59+07:00",
+   "date_precision": "minute",
+   "excerpt": "Lãi suất tiết kiệm kỳ hạn 3 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB dao động từ 3,6% đến 4,65%/năm. Với khoản tiền gửi 50 triệu đồng, khách hàng có thể nhận được từ 450.000 đồng đến hơn 581.000 đồng tiền lãi khi đáo hạn.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObnBMRVZsVG15a0ZBMXAwOHRrVVZjclJ2WlppRzAxWDVnR1F6cGNhNTFIT2ZRVEFvMEFWT0ZYRUxOSlEwZm9zd282VXZySmRzSWY2MF80X1g3SGIwa1F0NGVFYmVvZ1JYMXB2ZGdNMW5PV1BaSHZ6cXVpdmJaaVpVMHItUkRTeWYwTXJaRVN1Tm5OUGlCRl9uSjBkV2VXby0tcHJSMmhrVmk1clM2SVhkdzZoSUZ6NXdXRU5yOEhiX0N6WElTR1BhODJrR01DakoyUU9VZmVCUGFObldHUlN6U0VINWxjeWJWOWNHWlRqTTBBNjVCLVdHb0JkdGFjdXVnTVE?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-1a8e99820140",
    "party": "STB",
    "kind": "news",
@@ -49951,22 +49972,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT21zZXdDS0JjZ2Z6M3ZjajNfYmF2U2NYeHhHRWVUR2YzWDNSald3V0I0dTZ1c1g3VWhXX1loMktKOFZqNEZQREkzTmkxLUtYdjUxRnJ5cnhmSklxZkhsMzFlaUNOMTk2V1I2ZDhkMEZ6SGtwYjMyQVJINS1ORWdZWGxaOEdDVXVheVlKc3JLemdXdWlzRVV6RnE2NWtRTDd2UXJNVkZER1VWSEJfOUpScGxzVW52LWs5T1dELVVoZ0xGUVBheDQxTXpaVkxRWXBnT3otYlNKOG8?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-94fc0c2ccca4",
-   "party": "STB",
-   "kind": "news",
-   "title": "Bất ngờ tỷ phú Trần Đình Long, Shark Phú, Chủ tịch Sacombank và loạt CEO lớn cùng học tại ngôi trường được ví như 'Stanford Việt Nam'",
-   "url": "https://cafebiz.vn/bat-ngo-ty-phu-tran-dinh-long-shark-phu-chu-tich-sacombank-va-loat-ceo-lon-cung-hoc-tai-ngoi-truong-duoc-vi-nhu-stanford-viet-nam-176261109203726649.chn",
-   "source": "cafebiz.vn",
-   "source_name": "CafeBiz",
-   "published": "2026-11-10T07:42+07:00",
-   "date_precision": "minute",
-   "excerpt": "Trên fanpage chính thức, Đại học Kinh tế Quốc dân (NEU) vừa công bố danh sách các cựu sinh viên, học viên hiện giữ vị trí lãnh đạo tại nhiều ngân hàng, tập đoàn và doanh nghiệp lớn trong các lĩnh vực kinh tế.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQNUs0SFBCOXdFbjU4bzAxNkZGZ0s5aXVhbHpUTjZYWUtXQ2FVVGFUaTFYOWs2NnVTT1R5MnFXVkFiUjU2UkhxQU9pbFhiSUlaaUJoQVBVOEQweklkRHZ3MmhfUWJlcUJiQW5IMlU0aG83blNsLXhuYzZjQUIwRFJQZElYLVE1ZGpYRWMtd3JQUWVzRHA1b3lxRXFOZnpWRlJsYzF0MHk5NC02aG1xU2hpWl91Y29QbFNSS29YR19EcU9aMmVwTm9MemsyRExENDNCMlhiRmZwV3IwRExkdGk1ZnZFWVdlNjZjLUMwSVBtNzEwZzBwekM1M2ZsbE5QdUM1?oc=5",
    "meta_tried": true
   },
   {
