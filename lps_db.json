@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-23T11:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-23T12:01+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -25,7 +25,9 @@
    "LPB": 2955,
    "STB": 2271
   },
-  "last_errors": [],
+  "last_errors": [
+   "[2026-12-23 12:01:13] Google News lỗi (\"Sacom Life\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Sacom%20Life%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
+  ],
   "last_full_verify": "2026-12-23",
   "rss_body_checked": {
    "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-tang-boc-hon-70-chi-sau-10-phien-giao-dich-188261208221602815.chn": "2026-12-09",
@@ -1642,7 +1644,10 @@
    "https://cafef.vn/mot-nha-may-tai-viet-nam-dang-tu-che-tao-sieu-cau-nang-3100-tan-cao-bang-toa-nha-25-tang-suc-nang-len-toi-1200-tan-188261223100914063.chn": "2026-12-23",
    "https://cafef.vn/niem-tin-nen-tang-cua-mot-nguoi-ban-dong-hanh-ai-dich-thuc-188261223105732946.chn": "2026-12-23",
    "https://cafef.vn/bsr-duoc-vinh-danh-trong-top-10-noi-lam-viec-tot-nhat-viet-nam-nam-2026-theo-nganh-188261223105652761.chn": "2026-12-23",
-   "https://cafef.vn/heineken-viet-nam-35-nam-tien-phong-doi-moi-tu-su-thau-hieu-188261223105103522.chn": "2026-12-23"
+   "https://cafef.vn/heineken-viet-nam-35-nam-tien-phong-doi-moi-tu-su-thau-hieu-188261223105103522.chn": "2026-12-23",
+   "http://vietstock.vn/2026/12/khang-dien-muon-nang-von-du-an-binh-hung-len-hon-20-ngan-ty-lam-nha-o-xa-hoi-hon-384-ngan-ty-737-1526556.htm": "2026-12-23",
+   "http://vietstock.vn/2026/12/gia-ve-duoi-menh-ong-luong-tri-thin-muon-mua-them-20-trieu-co-phieu-dxg-739-1526576.htm": "2026-12-23",
+   "https://vneconomy.vn/sac-do-tiep-tuc-lan-rong-thanh-khoan-thap-giat-minh.htm": "2026-12-23"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12135,6 +12140,18 @@
    "published": "2026-12-22T23:24+07:00",
    "date_precision": "minute",
    "excerpt": "Ưu tiên theo dõi các cổ phiếu có sức mạnh tương đối, nền giá tích lũy tốt và triển vọng kết quả kinh doanh khả quan như Bán lẻ (FRT), Điện (NT2, POW) cùng các mã riêng lẻ TLG, LPS, NVB, NTP”.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-1731284d90d5",
+   "title": "Sắc đỏ tiếp tục lan rộng, thanh khoản thấp “giật mình”",
+   "url": "https://vneconomy.vn/sac-do-tiep-tuc-lan-rong-thanh-khoan-thap-giat-minh.htm",
+   "source": "vneconomy.vn",
+   "published": "2026-12-23T11:57+07:00",
+   "date_precision": "minute",
+   "excerpt": "Dẫn đầu là DXG khớp\n73,2 tỷ, giá tăng 1,48%; KLB khớp 12,2 tỷ, giá tăng 1,54%; PET khớp 10,6 tỷ, giá\ntăng 2,75%: LPS khớp 9,7 tỷ, giá tăng 1,14%.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -39849,7 +39866,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39871,7 +39888,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 526
+   "miss404": 527
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39916,7 +39933,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39950,7 +39967,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 526
+   "miss404": 527
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39984,7 +40001,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40044,7 +40061,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 526
+   "miss404": 527
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40067,7 +40084,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40116,7 +40133,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 526
+   "miss404": 527
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40150,7 +40167,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40178,7 +40195,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 526
+   "miss404": 527
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40201,7 +40218,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40223,7 +40240,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 526
+   "miss404": 527
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40246,7 +40263,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40268,7 +40285,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 526
+   "miss404": 527
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40290,7 +40307,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40331,7 +40348,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40700,7 +40717,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40747,7 +40764,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40784,7 +40801,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40813,7 +40830,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40842,7 +40859,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40990,7 +41007,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41086,7 +41103,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41148,7 +41165,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41277,7 +41294,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41285,7 +41302,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 180,
+   "miss404": 181,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41315,7 +41332,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41344,7 +41361,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41374,7 +41391,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-23T11:30+07:00",
+   "checked": "2026-12-23T12:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -42022,6 +42039,22 @@
  ],
  "related": [
   {
+   "id": "rel-3de4d365fadd",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Nhìn lại vòng 13 LPBank V.League 2026/27: Ấn tượng Nam Định!",
+   "url": "https://bongdaplus.vn/v-league/nhin-lai-vong-13-lpbank-v-league-2026-27-an-tuong-nam-dinh-5335612612.html",
+   "source": "bongdaplus.vn",
+   "source_name": "Tạp chí Bóng đá",
+   "published": "2026-12-23T11:11+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau vòng 13 LPBank V.League 2026/27, Nam Định chính thức vô địch lượt đi sau chiến thắng ấn tượng trước Hà Nội. Trong khi đó, Thể Công tiếp tục kéo dài chuỗi trận không thắng lên con số 18, trong đó có 12 trận tại đấu trường V.League.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTVZiYndvNmFxTzBHRTJqMUN0OEVvWUh5WE9kd1hPUEt3LWs4bHRBSGtSZmd5Y0dHb3E1azVSRFBzUDNqajcxa2N6QXJucFdxbXBMYWQ3emlseUxvWW5vektqa2pLTEMzdXBNd1JLdi1fRzc5dGFtTnppM1FObFVmU0Q0WnNzNVZCZ1Q3b0dYMVVscDFBbVBzQ2lyRzhKNG5HLWxMWmhLcFI?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-hose-2523609",
    "party": "LPB",
    "kind": "hose",
@@ -42063,6 +42096,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSEtDYjZibTlfXy1UajVnTW5vZXlLZzFkZ0VzMTF6QW1DSnduOG4wZVFDaE1Td2VaeW9QaWRreURUWDN4dVpJVkxEaUl6eWQ4aktxUi1NRUZBRmthNWFXaExSVGhXYjRvMTJ3SFRtRmZQMjg0OTdiTnJobGNtLWh5elhmZVVYT3doTENoblowXzJ5UTJ1UVFCcnUwUEVhcGFNbGNXd0VEdGRpZ1pkcVNmVDVzb1NWZw?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-03f900b9b79a",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank lên kế hoạch tăng vốn điều lệ trước thềm năm 2027",
+   "url": "https://doanhnghiepkinhtexanh.vn/lpbank-len-ke-hoach-tang-von-dieu-le-truoc-them-nam-2027-a57978.html",
+   "source": "doanhnghiepkinhtexanh.vn",
+   "source_name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+   "published": "2026-12-23T07:33+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank chốt danh sách cổ đông vào ngày 7/1/2027 để lấy ý kiến về phương án tăng vốn điều lệ trong quý I/2027. Hiện vốn điều lệ của ngân hàng đạt gần 29.873 tỷ đồng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOci1mS2wyZkxqand3SVZIV055d2gzT3hkNE9VMnp1TGM2VG9ERDhiMmxOZXMyNEhLUWRrUTlmQ2g0MS1aUFZrNTFaLVNNbkhwdVFqYVlneFc2OHk0ci0wN19XWGZIdjlDTDlLcWotS1BqRlh2elR5ZTVpMDRIdjNxT2djSWFULS1wVVotUUpIQ2ZtUGdTUzhJa09ReWVWODJFOUxV?oc=5",
    "meta_tried": true
   },
   {
@@ -45960,38 +46009,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN3pTWTBuUm12OVMyMkhqeGRtOWdIV3dKNkJzUWFqWnpJdWNYTTR4ZUstVVpHYjhSUk8xeENWTGZRM0d4dVJGS3FwMmlSc092djdHRW5vMG05TTdPb2ttMDBTYjZyUDNwQXdWZEZEOWh6czlBVm5WX0lPRm5zQ3JxSmlxS2pDaVRaTlBwTGVIWWNmcVVRb21RSHY4RmQ0d3YzSy1xLWFoWFo1WFExSjM5UldhWXJVbUpCRzViTVJZQzVyT25pQXh5cw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-b4cfe91fe1b4",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank có nữ tướng mới",
-   "url": "https://doanhnhantrevietnam.vn/lpbank-co-nu-tuong-moi-d29930.html",
-   "source": "doanhnhantrevietnam.vn",
-   "source_name": "Tạp chí Doanh nhân trẻ",
-   "published": "2026-11-17T10:17+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sau hai năm rưỡi gia nhập LPBank, bà Nguyễn Hoài Thương vừa được bổ nhiệm làm Giám đốc Khối Thị trường và Quản trị Tài chính – một trong những mảng nghiệp vụ quan trọng của ngân hàng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NTE1kRFpvTW5LbDBPODdJeVl0a1BMTlAwZHJUS2FfdDdmMkhtUjlpUlVuUVQxWlVfVWZidDdzS1EzSExfbUlOeFdZQVlyNVdUM3BXWWVBWkI3eHd1VVY2Z1BPSkxqOUM2SkNodkhzVnZBc0U?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-f1b1817b1b8c",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank: Tân Giám đốc Khối Thị trường và Quản trị Tài chính bà Nguyễn Hoài Thương",
-   "url": "https://doanhnghiepkinhtexanh.vn/lpbank-tan-giam-doc-khoi-thi-truong-va-quan-tri-tai-chinh-ba-nguyen-hoai-thuong-a56039.html",
-   "source": "doanhnghiepkinhtexanh.vn",
-   "source_name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
-   "published": "2026-11-17T09:30+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sau khoảng hai năm rưỡi gia nhập LPBank, bà Nguyễn Hoài Thương vừa được bổ nhiệm làm Giám đốc Khối Thị trường và Quản trị Tài chính, đảm nhận vị trí lãnh đạo một trong những mảng nghiệp vụ quan trọng của ngân hàng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWGdDMVB4bFhNeGZhSzd0NnJFQWQ2Y0hSSkZRc1Z5cUNZNjJBVDc1YzdiR2hfV1VsbkNJazk0MnNMSmFLdnlpTFhSVTNMc1FHc1M0cnkyUUx2b2dkRy1jMVdPY3U0MUxzakE3bEtxR2xrZExHSlZXbHM0dWtXaVBlYkFpYWIyb3ZxdVVRQUtKUk96OWpLWDMtY3RGem5wRmNjRU9tUFdnRGJGOXhuSDQwOGRyVUVGd3VwMzhvV3I3OEt1Zw?oc=5",
    "meta_tried": true
   },
   {
