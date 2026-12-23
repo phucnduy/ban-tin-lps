@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-23T09:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-23T09:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 44 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1616,7 +1616,9 @@
    "https://cafef.vn/chung-khoan-kis-to-chuc-cuoc-thi-sang-tao-noi-dung-tai-chinh-cho-sinh-vien-188261222143949105.chn": "2026-12-23",
    "https://cafef.vn/siberian-wellness-tiep-noi-hanh-trinh-phu-xanh-voi-800-cay-tai-ca-mau-188261222172111972.chn": "2026-12-23",
    "https://vneconomy.vn/chung-khoan-my-mat-diem-vi-co-phieu-chip-lai-bi-xa-gia-dau-leo-thang-manh.htm": "2026-12-23",
-   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2312-830-1526508.htm": "2026-12-23"
+   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2312-830-1526508.htm": "2026-12-23",
+   "https://cafef.vn/he-lo-chi-tiet-11-khoan-no-gan-8783-ty-dong-cua-bamboo-airways-rieng-sacombank-va-acv-chiem-hon-74-18826122309241649.chn": "2026-12-23",
+   "https://cafef.vn/gia-vang-mieng-vang-nhan-sang-23-12-tai-sjc-pnj-doji-bao-tin-minh-chau-phu-quy-va-bao-tin-manh-hai-188261223073944884.chn": "2026-12-23"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39823,7 +39825,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39845,7 +39847,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 521
+   "miss404": 522
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39890,7 +39892,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39924,7 +39926,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 521
+   "miss404": 522
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39958,7 +39960,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40018,7 +40020,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 521
+   "miss404": 522
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40041,7 +40043,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40090,7 +40092,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 521
+   "miss404": 522
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40124,7 +40126,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40152,7 +40154,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 521
+   "miss404": 522
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40175,7 +40177,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40197,7 +40199,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 521
+   "miss404": 522
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40220,7 +40222,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40242,7 +40244,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 521
+   "miss404": 522
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40264,7 +40266,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40305,7 +40307,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40674,7 +40676,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40721,7 +40723,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40758,7 +40760,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40787,7 +40789,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40816,7 +40818,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40964,7 +40966,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41060,7 +41062,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41122,7 +41124,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41251,7 +41253,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41259,7 +41261,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 175,
+   "miss404": 176,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41289,7 +41291,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41318,7 +41320,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41348,7 +41350,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-23T09:00+07:00",
+   "checked": "2026-12-23T09:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -41995,6 +41997,50 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-hose-2523609",
+   "party": "LPB",
+   "kind": "hose",
+   "title": "LPB: Thông báo công văn của NHNN về chấp thuận cho LPB thay đổi địa điểm Phòng GD Tủa Chùa",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2523609",
+   "source": "hsx.vn",
+   "published": "2026-12-23T09:29",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam thông báo công văn của NHNN về chấp thuận cho LPB thay đổi địa điểm Phòng GD Tủa Chùa như sau:",
+   "excerpt_origin": "hose"
+  },
+  {
+   "id": "rel-85637cf3b71f",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
+   "url": "https://24hmoney.vn/news/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-c1a2873480.html?from_source=social",
+   "source": "24hmoney.vn",
+   "source_name": "24HMoney",
+   "published": "2026-12-23T09:16+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank dự kiến lấy ý kiến cổ đông bằng văn bản trong quý I/2027 về phương án tăng vốn điều lệ, hướng đến củng cố năng lực tài chính và mở rộng hoạt động kinh doanh.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeGlncGxaT2FGZzVxMWZNcWJ5XzVfWjhoTnI0MldKbENIVHNkNTdpMk1GR0RUUjNQenRJZGU4S0NUT2dkNVRLU1BHTXNkSHVhMlZRbkVLQTVFRmlzMlZ0MHlSZFRuTGFYbmRCOURwU05hTkpQNUs1WnlQX1pjQk5tM01UVTNOaV9HSGEyUVhJcWdaQ21wZDFaQnd0VDduTERKSlVaLUNwa24?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-efed7bf77079",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank chuẩn bị phương án tăng vốn điều lệ, củng cố năng lực tài chính",
+   "url": "https://thitruongtaichinhtiente.vn/lpbank-chuan-bi-phuong-an-tang-von-dieu-le-cung-co-nang-luc-tai-chinh-87922.html",
+   "source": "thitruongtaichinhtiente.vn",
+   "source_name": "thitruongtaichinhtiente.vn",
+   "published": "2026-12-23T08:09+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank dự kiến lấy ý kiến cổ đông bằng văn bản trong quý I/2027 về phương án tăng vốn điều lệ. Động thái này diễn ra trong bối cảnh ngân hàng tiếp tục mở rộng quy mô tài sản, tín dụng và huy động vốn.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSEtDYjZibTlfXy1UajVnTW5vZXlLZzFkZ0VzMTF6QW1DSnduOG4wZVFDaE1Td2VaeW9QaWRreURUWDN4dVpJVkxEaUl6eWQ4aktxUi1NRUZBRmthNWFXaExSVGhXYjRvMTJ3SFRtRmZQMjg0OTdiTnJobGNtLWh5elhmZVVYT3doTENoblowXzJ5UTJ1UVFCcnUwUEVhcGFNbGNXd0VEdGRpZ1pkcVNmVDVzb1NWZw?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-baab323af0c6",
    "party": "LPB",
@@ -45925,51 +45971,35 @@
    "meta_tried": true
   },
   {
-   "id": "rel-73b2e63b8444",
-   "party": "LPB",
+   "id": "rel-447507d43297",
+   "party": "STB",
    "kind": "news",
-   "title": "CLB Hà Nội thắng trận đầu tiên tại LPBank V.League 2026/27",
-   "url": "https://www.vtvgo.vn/watch/55eH",
-   "source": "vtvgo.vn",
-   "source_name": "VTVgo",
-   "published": "2026-11-17T07:00+07:00",
+   "title": "Hé lộ chi tiết 11 khoản nợ gần 8.783 tỷ đồng của Bamboo Airways: Riêng Sacombank và ACV chiếm hơn 74%",
+   "url": "https://cafef.vn/he-lo-chi-tiet-11-khoan-no-gan-8783-ty-dong-cua-bamboo-airways-rieng-sacombank-va-acv-chiem-hon-74-18826122309241649.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-23T09:24+07:00",
    "date_precision": "minute",
-   "excerpt": "Tối 11/10 trên sân Mỹ Đình, bàn thắng của Jung Patrick ở phút 78 giúp CLB Hà Nội vượt qua tân binh Bắc Ninh với tỷ số 1-0 trong trận đấu thuộc vòng 3 Giải bóng đá vô địch quốc gia V.League 2026/27. Chiến thắng đầu tiên của mùa giải giúp thầy trò huấn luyện viên Harry Kewell giải tỏa phần nào áp lực sau hai thất bại liên tiếp.",
+   "excerpt": "Ngoài hàng nghìn tỷ đồng công nợ tại các ngân hàng và doanh nghiệp cung cấp dịch vụ hàng không, Bamboo Airways còn nợ tiền thuế, bảo hiểm xã hội, tiền lương và tiền hoàn vé của khách hàng. Hãng đang đề xuất dành 90% lợi nhuận hợp tác kinh doanh cho nhà đầu tư mới để khôi phục hoạt động.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00NW1ZNGFQREExU1RCU2NId2E0VWtJaG43ak9lOEV6bzJYWUJKUndRelZTdFVJNVNSZFlSSnQ5Q25KcGlVb2c?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcmlJTzlhb1NZODJOVTZidE1RRHlWTnN2R3dEdkozS2o0RVlvM1JWNE1odHptRkJEaDBzOVpWSWRuZ19WUDFkd1BsMTBZWVBGRUZveFBKRGE0QXByNXpWeFVDcWk3ZnlISVhSX2NkNTlTR2tNNGs0d0Q4NTNsRklBQ0VmcUsxQUdUUXN2anFMeXhYaGlVeXc5N1hLZkxZVmFuYUJTNnlleGQwdkZMT2k4VnI0YXlKY0swaHlZQmlxamdHWGNEcmxJYVVKdC1aWGZSM3NZ?oc=5",
    "meta_tried": true
   },
   {
-   "id": "rel-d9c738c6d98e",
-   "party": "LPB",
+   "id": "rel-e62343a0c043",
+   "party": "STB",
    "kind": "news",
-   "title": "LPBank bổ nhiệm nữ tướng mới giữa lúc nợ xấu vượt 9.000 tỷ đồng",
-   "url": "https://nhaquanly.vn/lpbank-bo-nhiem-nu-tuong-moi-giua-luc-no-xau-vuot-9000-ty-dong-a19948.html",
-   "source": "nhaquanly.vn",
-   "source_name": "Nhaquanly",
-   "published": "2026-11-16T16:00+07:00",
+   "title": "SACOMBANK tuổi 35: Vững vàng nội lực, bứt phá vươn xa, phát triển cùng đất nước",
+   "url": "https://daibieunhandan.vn/sacombank-tuoi-35-vung-vang-noi-luc-but-pha-vuon-xa-phat-trien-cung-dat-nuoc-10448861.html",
+   "source": "daibieunhandan.vn",
+   "source_name": "Báo Đại biểu Nhân dân",
+   "published": "2026-12-23T09:08+07:00",
    "date_precision": "minute",
-   "excerpt": "Ngày 16/11, LPBank công bố quyết định bổ nhiệm bà Nguyễn Hoài Thương giữ chức Giám đốc Khối Thị trường và Quản trị Tài chính. Động thái nhân sự này diễn ra khi ngân hàng ghi nhận tổng nợ xấu nội bảng vượt 9.000 tỷ đồng, tăng 36,5% so với cuối năm 2025, trong khi chi phí dự phòng rủi ro tín dụng sau 9 tháng tăng hơn 214%.",
+   "excerpt": "35 năm hình thành và phát triển đã tạo dựng cho SACOMBANK nền tảng vững chắc về thương hiệu, mạng lưới, con người và niềm tin của khách hàng. Bước sang tuổi 35, Ngân hàng tiếp tục củng cố nội lực, nâng cao năng lực quản trị rủi ro, lấy an toàn, hiệu quả và bền vững làm định hướng xuyên suốt cho chặng đường phát triển mới. Kế thừa những giá trị được vun đắp qua hơn ba thập kỷ cùng khát vọng vươn xa, SACOMBANK đồng hành cùng khách hàng, hòa mình vào dòng chảy phát triển của đất nước.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUtyOGFBdV9wVmV4WkZ0bnZnMlBjWU45dWZmdUtpWnI1TURSYUdDd2szalpaWDE4Z3I0ckFYZmM0YXRac3RXQlc5aWRyUUtrRUE5b3hoLVNLbkRaeExkRmhVN3B6MUhCV25iTVFpT0RrZ3M4alRvWkxZYzRQQ042MG9KRHZwSF9WREl6d2dUcDAyRkRsc0czQWJ4QQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-e7a4e2ad33c1",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank bổ nhiệm nữ tướng mới",
-   "url": "https://nhaquanly.vn/lpbank-bo-nhiem-nu-tuong-a19948.html",
-   "source": "nhaquanly.vn",
-   "source_name": "Nhaquanly",
-   "published": "2026-11-16T16:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ngày 16/11, LPBank công bố quyết định bổ nhiệm bà Nguyễn Hoài Thương giữ chức Giám đốc Khối Thị trường và Quản trị Tài chính.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56YWx5eGR5TnlpRFZoNElhcDZhcHlmUzcyMEFjdUNnTWtrZDJXS01wNnJoa2VXdm1JUnlyVG8xT2NvNU0yYkctb0hobTVLTE1mYUpPODVlc0JvSGdpVVc4c1FZV2hUUWNB?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNDZTNjRRMlhFZXVXU3lUekFENkxsbVdzaTJmYlRqb0lwYUxrTm12d1hMTHVNektfaHEwMHRKSDdIa3k1T0c5OEJNVnhMdm9ORkFFekxqd25yQnNXLXpFcWhSU0dHUmRQTE1ZNi04bk9ONUVXdUE2Q25DQTdtd3lneE9Ea2FQVHAtV0ZRLTE0a0hwMDVxM3ROczA2TFFiVXZZbnJYaVFsdW5IWnV2ZS1GY1NEbi1ZdGM?oc=5",
    "meta_tried": true
   },
   {
@@ -47132,6 +47162,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNlRIMkZSZWo4MUlUZ3RzclotQ3NFdUJvNE5rVW1VRW82cTZreXQ5OEZsaEQ0SnB4aTBRNDROeDhHYW1neG5meHhLbG9DUmZSUHFsa2lxYUdfSUx4SmR3bEJhWVE1ZXZ3X0ZOWi1BMC1NYjQ3VUIzeXVLa295cUE0dGo2V29pUU1SeFBKLUhfQTdpbUpUSjlqOXphSXJMQUpnT2FtOUxid1BCQi1xUEQyWmZKVWxlVFFxUGZfOXJVczdkWnBEbXRNd0xzQW5XZ29IclRUTS1LQQ?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-f67bd5d3df54",
+   "party": "STB",
+   "kind": "news",
+   "title": "Chốt ngày ứng cử, đề cử nhân sự vào HĐQT Sacombank",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUpHWks1dlZxSWFOMm1TQjhhU0xhWFhGQ2xzZUxsUEZmd0ZJbm1zNE8tOVZVdkxBNm42UDJVS3Z6T3JvakJhZFpsN0E5ZDk5SF9QYlpNZkl1NjZnbm1DZWgwTHNxaFhEaHpzcmJPR3djZVpDMlhkZG9TUEJZX0pGRmhxN2UzWEZjdXZuOGZfWQ?oc=5",
+   "source": "viettimes.vn",
+   "source_name": "VIETTIMES",
+   "published": "2026-12-10T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-69af8a8de90a",
@@ -49897,38 +49942,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNk1oYXRxdGJuRnh3MmpyRG9nd193RXhhUk0wYm1pcUhDNTA5NXFtQVhLYm1KTGdLOUE4NWowSFBrenZuM3RXRXVHelRyTE05UUFBaUJfR0dqeUJwZjRhV0tBQU4zQlhnSWJ6X1gxaG5FeHI4ZVVkckVuWUtoMGhPUktRZFluYkhYc2Q4bUtrSlowTXU2blMzeDRPdUNvVXl5OGtNM0dnWExQV0VvQU4xeDlxUFVMOUt1MDA2Vlg3Z0tUNERqdmc?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-92beb8cd0dc5",
-   "party": "STB",
-   "kind": "news",
-   "title": "NHNN có động thái mới với 32,5% cổ phần Sacombank liên quan ông Trầm Bê",
-   "url": "https://cafef.vn/nhnn-co-dong-thai-moi-voi-325-co-phan-sacombank-lien-quan-ong-tram-be-188261110105749137.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-10T10:59+07:00",
-   "date_precision": "minute",
-   "excerpt": "Công ty Chứng khoán Vietcap vừa cập nhật báo cáo sau buổi gặp nhà đầu tư của Ngân hàng TMCP Sài Gòn Tài Lộc (Sacombank, mã STB).",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnVUaG9IMTgzRk0xMWpUQVVjVjl2YzJLMWgwTXRYX0hkYzY1UXl6Qk9sSzBKeXVWempITDU4cnBGcmxLdWN6eExtX3pzSkFCa21pNklTOUxmWlhnN0RmWFAtdHpkdXJud3F0TWFYNUJnTmZOS01EbFhGWWNzZmZURXRqVlhLYXFWNkxqb1N5aVhCSVhqeEUxblQ4Z1NudVZWQ1FlNWNnQjdYcEtsS1E?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-6d039a8db366",
-   "party": "STB",
-   "kind": "news",
-   "title": "Về thấp hơn thế giới, giá bạc sáng ngày 10/11 tại Ancarat, Sacombank, DOJI, Bảo Tín Mạnh Hải là bao nhiêu?",
-   "url": "https://cafef.vn/ve-thap-hon-the-gioi-gia-bac-sang-ngay-10-11-tai-ancarat-sacombank-doji-bao-tin-manh-hai-la-bao-nhieu-188261110104956369.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-10T10:49+07:00",
-   "date_precision": "minute",
-   "excerpt": "Giá bạc trong nước tiếp tục thấp hơn giá bạc thế giới.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT21zZXdDS0JjZ2Z6M3ZjajNfYmF2U2NYeHhHRWVUR2YzWDNSald3V0I0dTZ1c1g3VWhXX1loMktKOFZqNEZQREkzTmkxLUtYdjUxRnJ5cnhmSklxZkhsMzFlaUNOMTk2V1I2ZDhkMEZ6SGtwYjMyQVJINS1ORWdZWGxaOEdDVXVheVlKc3JLemdXdWlzRVV6RnE2NWtRTDd2UXJNVkZER1VWSEJfOUpScGxzVW52LWs5T1dELVVoZ0xGUVBheDQxTXpaVkxRWXBnT3otYlNKOG8?oc=5",
    "meta_tried": true
   },
   {
