@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-23T16:02+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-23T16:32+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1682,7 +1682,15 @@
    "https://cafef.vn/tuyen-40000-lao-dong-trong-mot-nam-nhung-39000-nguoi-nghi-viec-canon-viet-nam-de-xuat-noi-tran-lam-them-gio-188261223143656131.chn": "2026-12-23",
    "http://vietstock.vn/2026/12/bce-ha-55-muc-tieu-lai-va-giam-co-tuc-du-kien-nam-2026-737-1526640.htm": "2026-12-23",
    "http://vietstock.vn/2026/12/co-phieu-ve-day-lss-sap-co-man-doi-cho-co-dong-lon-739-1526633.htm": "2026-12-23",
-   "https://vneconomy.vn/vn-index-lai-duoc-vot-tu-day-1600-diem.htm": "2026-12-23"
+   "https://vneconomy.vn/vn-index-lai-duoc-vot-tu-day-1600-diem.htm": "2026-12-23",
+   "https://cafef.vn/pnj-lai-gap-bien-phut-chot-188261223162330174.chn": "2026-12-23",
+   "https://cafef.vn/chung-khoan-ruc-lua-phien-23-12-vn-index-mat-14-diem-thanh-khoan-xuong-day-188261223155818837.chn": "2026-12-23",
+   "https://cafef.vn/ong-dang-le-nguyen-vu-ke-chuyen-4-sinh-vien-nguong-mo-minh-bo-hoc-de-kinh-doanh-roi-thua-lo-phai-di-boc-vac-thue-toi-chi-lo-cam-hung-cua-minh-se-lam-hong-nhieu-ban-tre-trong-khoi-nghiep-18826122316250867.chn": "2026-12-23",
+   "https://cafef.vn/du-bao-lai-suat-nam-2027-kho-giam-khong-loai-tru-kha-nang-tang-188261223161801202.chn": "2026-12-23",
+   "https://cafef.vn/gia-vang-mieng-vang-nhan-chieu-23-12-tai-sjc-pnj-doji-bao-tin-minh-chau-phu-quy-va-bao-tin-manh-hai-188261223073944884.chn": "2026-12-23",
+   "http://vietstock.vn/2026/12/tong-giam-doc-le-manh-hung-dang-ky-thuc-hien-quyen-mua-hon-121-trieu-cp-abb-739-1526669.htm": "2026-12-23",
+   "https://vneconomy.vn/tro-thanh-ham-tru-an-truoc-rui-ro-ai-chung-khoan-an-do-phuc-hoi-ngoan-muc.htm": "2026-12-23",
+   "https://vneconomy.vn/blog-chung-khoan-dong-tien-qua-yeu.htm": "2026-12-23"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12199,6 +12207,18 @@
    "published": "2026-12-23T15:30+07:00",
    "date_precision": "minute",
    "excerpt": "Ngoài ra NVL tăng 1,02%, KLB tăng 1,74%, PET tăng\n2,35%, LPS tăng 2%, DHC tăng 2,48% là những cổ phiếu duy nhất khớp trên 10 tỷ đồng.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-41d6dcd909b5",
+   "title": "Chứng khoán “rực lửa” phiên 23/12: VN-Index mất 14 điểm, thanh khoản xuống đáy",
+   "url": "https://cafef.vn/chung-khoan-ruc-lua-phien-23-12-vn-index-mat-14-diem-thanh-khoan-xuong-day-188261223155818837.chn",
+   "source": "cafef.vn",
+   "published": "2026-12-23T16:19+07:00",
+   "date_precision": "minute",
+   "excerpt": "Một số cổ phiếu vẫn giữ được sắc xanh như TVS tăng 5,38%, LPS tăng 2% và HCM tăng nhẹ 0,23%.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -39913,7 +39933,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39935,7 +39955,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 535
+   "miss404": 536
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39980,7 +40000,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -40014,7 +40034,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 535
+   "miss404": 536
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -40048,7 +40068,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40108,7 +40128,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 535
+   "miss404": 536
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40131,7 +40151,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40180,7 +40200,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 535
+   "miss404": 536
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40214,7 +40234,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40242,7 +40262,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 535
+   "miss404": 536
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40265,7 +40285,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40287,7 +40307,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 535
+   "miss404": 536
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40310,7 +40330,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40332,7 +40352,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 535
+   "miss404": 536
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40354,7 +40374,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40395,7 +40415,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40764,7 +40784,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40811,7 +40831,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40848,7 +40868,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40877,7 +40897,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40906,7 +40926,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41054,7 +41074,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41150,7 +41170,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41212,7 +41232,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41341,7 +41361,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41349,7 +41369,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 189,
+   "miss404": 190,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41379,7 +41399,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41408,7 +41428,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41438,7 +41458,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-23T16:00+07:00",
+   "checked": "2026-12-23T16:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -42085,6 +42105,34 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-hose-2523779",
+   "party": "LPB",
+   "kind": "hose",
+   "title": "LPB: Thông báo ngày ĐKCC để thực hiện quyền lấy ý kiến cổ đông",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2523779",
+   "source": "hsx.vn",
+   "published": "2026-12-23T16:01",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam thông báo ngày ĐKCC để thực hiện quyền lấy ý kiến cổ đông như sau:",
+   "excerpt_origin": "hose"
+  },
+  {
+   "id": "rel-efedfb9f9f8d",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank Chi nhánh Sơn La đồng hành cùng Quỹ Thiện Tâm trao sổ tiết kiệm tri ân thương binh tại phường Chiềng An",
+   "url": "https://mattran.sonla.gov.vn/tin-tuc-su-kien/lpbank-chi-nhanh-son-la-dong-hanh-cung-quy-thien-tam-trao-so-tiet-kiem-tri-an-thuong-binh-tai-ph-1078541",
+   "source": "mattran.sonla.gov.vn",
+   "source_name": "Cổng thông tin điện tử Tỉnh Sơn La",
+   "published": "2026-12-23T15:51+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMk9fQW56M1FHV25wX3ludGU5SXpNV3Fsdl9iS2Y3Y2FlQVRHOWNpY2tpNVdaZGU2b2RBTVFicHdYOVRFNG1QVVVWSXRRc2xwU0o4Vm5sa1lhWk1LVFZ0SDUyT0lNRzZfS3Zja1AyU1RxOF9IRVE2aGhWU3hyNzk0UlNDMFFOZjVkNi1TcS1Dc3haN1VZUUEybGJtdlNWTXN0TDdhNnVtSmJDR2lJaG5DbUtLOWNhZzhQUm54c2hmd1JJamVPaWZ6a1VSZnBsYXZfdEdub2EzNW0zdnlnNmZpZWFqaw?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-5d189c299553",
    "party": "LPB",
@@ -46024,38 +46072,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2VxY2VrYWgyYlFBanh6dUJPcXU5MFQxMXFaTGdOZWxocnFCLW82T0tnb1M3MjdZSjVIaE1XcFRkUkJrMGZnWV9ab01kSDRMS0RsRXgxS09tVFZiYVVZR2k5QWloN29ITGpfTWlxaktpeG1OWEpDMFQxQ0JtTTNacU1xLVFfcEc5cFJYRl9DQnJMZXJtSG5jVjNDZmFWUXQ2SWNsWHRiWkE?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-ffd93b592fc4",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Đội nữ LPBank Ninh Bình vô địch cúp bóng chuyền Hoa Lư 2024",
-   "url": "https://vtvgo.vn/watch/4fLZ",
-   "source": "vtvgo.vn",
-   "source_name": "VTVgo",
-   "published": "2026-11-18T07:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Đội nữ LPBank Ninh Bình đã xuất sắc giành chức vô địch cúp bóng chuyền Hoa Lư 2024",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9SZl9DYUtESTZ2NW5rZEpJdFdfcTV4SThCSmxkbFl3d1pvOWp4VThxX2djajZPLWpXLVh4bzgyR2M?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-3d73296d2c0e",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Thông tin trước vòng 7 LPBank V.League",
-   "url": "https://vtvgo.vn/watch/572Q",
-   "source": "vtvgo.vn",
-   "source_name": "VTVgo",
-   "published": "2026-11-18T07:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Cuối tuần này, vòng 7 Giải vô địch quốc gia LPBank V.League sẽ tiếp tục diễn ra với nhiều cuộc so tài hấp dẫn. Tâm điểm của vòng đấu hướng về màn chạm trán giữa câu lạc bộ Công An Hà Nội và cầu lạc bộ Công An Thành phố Hồ Chí Minh, khi cả hai đội bóng đều quyết tâm giành trọn 3 điểm để củng cố vị trí trong nhóm dẫn đầu.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1oN1Q3bGdTbjhLTjJjMHFFZlBSalBld1RkaHlMV1E2VU12YjVZRUNPaUZMbVBIYUdzb01KWTBzeFA?oc=5",
    "meta_tried": true
   },
   {
@@ -50080,6 +50096,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1ZPYXh6bTBsQWtiSU5GbjJCbVFacTBVM1dyajBsVUlBT21wSjZINDF0X1RLYW55UWhLMGYySGJnQWNxaURGYTBLb2F6V19YaklrS1gweDBjZVBGdGZwT3hMc1RnYll6a0tBMHY2c2U5R2J6ZzRjRklhRHJEOGszd3Jsc053UzZEMEJ2QnVQQUJsTXhKZmg3UA?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-2816311e35c5",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sacombank hợp tác với SCEX để đưa dịch vụ tài sản mã hóa lên ứng dụng ngân hàng",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3RDSFRNc205T1JDdUFiZDdZWklXMEk4UkZ1UExuOVdQRTktZG9WbGhwUGZoSFBtUmFPbGxoemVSSDQzb1RsRTdIWS16aUdBSEdHcjhLX0pYV05nS1FWRGFkT0wyZlJtU0RxY2w0c0JKbUhMRHdEd0tMdmgyc0dHNWI5ZjdGdzFvdURwNmxnUXE4cTZORDY5OWE0Q3N3NnhKMmQ0dWtFR0s?oc=5",
+   "source": "bbw.vn",
+   "source_name": "Bloomberg Businessweek Vietnam",
+   "published": "2026-12-04T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-d3998632458b",
