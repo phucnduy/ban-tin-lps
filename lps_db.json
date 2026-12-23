@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-23T12:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-23T13:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1650,7 +1650,8 @@
    "https://cafef.vn/vi-ngan-luong-cua-shark-binh-bat-ngo-dung-dich-vu-thanh-toan-mpos-tu-ngay-22-1-2027-188261223101050162.chn": "2026-12-23",
    "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2312-ap-luc-tu-nhom-vingroup-keo-vn-index-lui-gan-9-diem-thanh-khoan-phien-sang-de-dat-1636-1526558.htm": "2026-12-23",
    "http://vietstock.vn/2026/12/tuong-lai-song-hong-cung-3-dai-gia-lap-cong-ty-nhiet-dien-de-xuat-nha-may-than-3000-mw-737-1526603.htm": "2026-12-23",
-   "https://www.tinnhanhchungkhoan.vn/phien-giao-dich-sang-2312-vn-index-mat-moc-1610-diem-co-phieu-dcl-tiep-tuc-giam-san-post403675.html": "2026-12-23"
+   "https://www.tinnhanhchungkhoan.vn/phien-giao-dich-sang-2312-vn-index-mat-moc-1610-diem-co-phieu-dcl-tiep-tuc-giam-san-post403675.html": "2026-12-23",
+   "http://vietstock.vn/2026/12/chu-tich-dig-nguyen-hung-cuong-da-mua-10-trieu-cp-sau-dot-giai-chap-nang-so-huu-len-459-739-1526605.htm": "2026-12-23"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39869,7 +39870,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39891,7 +39892,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 528
+   "miss404": 529
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39936,7 +39937,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39970,7 +39971,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 528
+   "miss404": 529
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -40004,7 +40005,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40064,7 +40065,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 528
+   "miss404": 529
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40087,7 +40088,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40136,7 +40137,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 528
+   "miss404": 529
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40170,7 +40171,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40198,7 +40199,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 528
+   "miss404": 529
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40221,7 +40222,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40243,7 +40244,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 528
+   "miss404": 529
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40266,7 +40267,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40288,7 +40289,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 528
+   "miss404": 529
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40310,7 +40311,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40351,7 +40352,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40720,7 +40721,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40767,7 +40768,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40804,7 +40805,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40833,7 +40834,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40862,7 +40863,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41010,7 +41011,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41106,7 +41107,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41168,7 +41169,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41297,7 +41298,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41305,7 +41306,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 182,
+   "miss404": 183,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41335,7 +41336,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41364,7 +41365,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41394,7 +41395,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-23T12:30+07:00",
+   "checked": "2026-12-23T13:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -42041,6 +42042,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-08412b132547",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank chốt quyền lấy ý kiến cổ đông bằng văn bản về phương án tăng vốn điều lệ",
+   "url": "https://fili.vn/2026/12/lpbank-chot-quyen-lay-y-kien-co-dong-bang-van-ban-ve-phuong-an-tang-von-dieu-le-757-1526621.htm",
+   "source": "fili.vn",
+   "source_name": "Fili.vn",
+   "published": "2026-12-23T11:29+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 22/12, Ngân hàng TMCP Lộc Phát Việt Nam (LPBank, HOSE: LPB) công bố nghị quyết lấy ý kiến cổ đông bằng văn bản về phương án tăng vốn điều lệ. Ngày giao dịch không hưởng quyền là 06/01/2027.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYURLSXFPV2p0aWg3bWxldUVxRl9DUjIyb2h2VVR6THNYQmVuV3NJX3pKWVhrVkNiejZSNUhjNGp2bFhpVUZHSWQ1N2hRQzlib2NpRUZCTUx2bFZvSm5RXzNRNl9qU0U2U0dpaUJ0RjFHRlc4b0pRd3FhTko5RDRydHdjNEoxRTZlN01YQTVUb3pLWXI0UDlack90VC0zQmc1MVNsZlg1N240cmZHTGRTc1lyUU50eVVWVk00?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-3de4d365fadd",
    "party": "LPB",
@@ -45999,19 +46016,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-4e09572b6e4b",
-   "party": "LPB",
+   "id": "rel-c7110c6294e9",
+   "party": "STB",
    "kind": "news",
-   "title": "Cổ phiếu LPBank liên tiếp có giao dịch thỏa thuận lớn, tổng giá trị vượt 14.600 tỷ đồng",
-   "url": "https://vietnambiz.vn/co-phieu-lpbank-lien-tiep-co-giao-dich-thoa-thuan-lon-tong-gia-tri-vuot-14600-ty-dong-20261117151931728.htm",
-   "source": "vietnambiz.vn",
-   "source_name": "VietnamBiz",
-   "published": "2026-11-17T15:23+07:00",
+   "title": "Bamboo Airways gánh gần 8.783 tỷ đồng nợ: Sacombank và ACV đang chờ hơn 6.500 tỷ",
+   "url": "https://vietnambusinessinsider.vn/bamboo-airways-ganh-gan-8783-ty-dong-no-sacombank-va-acv-dang-cho-hon-6500-ty-a57558.html",
+   "source": "vietnambusinessinsider.vn",
+   "source_name": "Cộng đồng Kinh doanh Việt Nam",
+   "published": "2026-12-23T12:45+07:00",
    "date_precision": "minute",
-   "excerpt": "Riêng phiên 17/11, gần 74,4 triệu cổ phiếu LPB được giao dịch thỏa thuận với giá trị 2.574 tỷ đồng. Giá sang tay bình quân thấp hơn 5,7% so với thị giá đóng cửa.",
+   "excerpt": "Bamboo Airways đang đối mặt với một bài toán không hề nhỏ nếu muốn trở lại bầu trời: gần 8.783 tỷ đồng công nợ, trải dài từ ngân hàng, sân bay, nhà cung cấp nhiên liệu cho đến chính người lao động và hành khách.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN3pTWTBuUm12OVMyMkhqeGRtOWdIV3dKNkJzUWFqWnpJdWNYTTR4ZUstVVpHYjhSUk8xeENWTGZRM0d4dVJGS3FwMmlSc092djdHRW5vMG05TTdPb2ttMDBTYjZyUDNwQXdWZEZEOWh6czlBVm5WX0lPRm5zQ3JxSmlxS2pDaVRaTlBwTGVIWWNmcVVRb21RSHY4RmQ0d3YzSy1xLWFoWFo1WFExSjM5UldhWXJVbUpCRzViTVJZQzVyT25pQXh5cw?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUTFYYUtkc01TTXhQQzk2eDFYaHhZNzJiaWYyczRUZUJGVTFrT0N5SlFXV0YxUTBsTENfdlhlTWlOYXMxanpYNHAzY1dBX1BEb0Z4c0VPTjk3TmloVDdLMVhsTEhVTlRuSzJJX0F0STZ5QThtelJTdDhOR09XMHVRZnFSLW00RDY2S0xPY2lIbzlPZnNFb1pDZkJwRDZ1ckgwdjZvUzR3VEdCUks1Y2oxRTJvb1ZFWG9JeHhlby1yMk8?oc=5",
    "meta_tried": true
   },
   {
@@ -49955,22 +49972,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSjF1QUJsWTNWTXRsYkZhUTdRNklVRGJkS3lFWEQ1ZnhjWXJPQ1d6b1VvZVhXeTRFb3ZXc3ZLMmY3cHo1T3R4czF4ZWJjcXYyZnpWXzhVTWtNSGlUQWtJZDhpLW9qcTBNOVQ1VjN6c1FUeUxWWVprVlZnMWR0UWdmT1owbUE0TVVkWk1pWFpxVQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-61742bb69eb4",
-   "party": "STB",
-   "kind": "news",
-   "title": "Dòng vốn tín dụng SACOMBANK hướng về doanh nghiệp lớn",
-   "url": "https://nguoiquansat.vn/dong-von-tin-dung-sacombank-huong-ve-doanh-nghiep-lon-327252.html",
-   "source": "nguoiquansat.vn",
-   "source_name": "nguoiquansat.vn",
-   "published": "2026-11-10T14:20+07:00",
-   "date_precision": "minute",
-   "excerpt": "Không chỉ mở rộng tín dụng với hệ sinh thái Vingroup, SACOMBANK còn cập nhật diễn biến mới về lô cổ phần 32,5% liên quan ông Trầm Bê.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHFrWWJBWFkzd2hRYmUxSU96bm04b3huMHRNcUY4RU9oM1doVWhpU29tM1NVclIxazhBaS1rakNnbmU4VDdsZWcxbHJWZmpiTGpRaGVWUXEtQkQtMXRrdHBCN0lBV1lnQlhRV1ptdXlHQVg3R19TRUFUMVFYQ1NlMHkxV2dBUzJDRV92Z1ZTZEpkRzQ?oc=5",
    "meta_tried": true
   },
   {
