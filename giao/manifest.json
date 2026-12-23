@@ -1,36 +1,18 @@
 {
- "generated": "2026-12-23T23:30+07:00",
- "since": "2026-12-21",
- "documents": 2,
- "files": 4,
+ "generated": "2026-12-24T00:09+07:00",
+ "since": "2026-12-22",
+ "documents": 0,
+ "files": 1,
  "batches": [
   [
    {
     "rel": "ban-tin-lps.html",
-    "size": 2920270,
+    "size": 2896974,
     "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/ban-tin-lps.html",
-    "sha256": null
-   },
-   {
-    "rel": "Công bố thông tin\\2026-12-21\\2026_12_21 - Thong bao KH LPS - BIDV 178 ky hop dong TK chuyen dung NDTNN Song ngu_docx_signed.pdf",
-    "size": 993142,
-    "url": "https://www.lpbs.com.vn/upload/files/2026_12_21%20-%20Thong%20bao%20KH%20LPS%20-%20BIDV%20178%20ky%20hop%20dong%20TK%20chuyen%20dung%20NDTNN%20Song%20ngu_docx_signed.pdf",
-    "sha256": "11873e74742c906e43814d1d58e44e4fb5a7471113f1dcc57b09bd7537972fed"
-   },
-   {
-    "rel": "Công bố thông tin\\2026-12-21\\2026_12_21 - Thong bao KH LPS - VCB 888 ky hop dong TK chuyen dung NDTNN Song ngu_docx_signed.pdf",
-    "size": 991356,
-    "url": "https://www.lpbs.com.vn/upload/files/2026_12_21%20-%20Thong%20bao%20KH%20LPS%20-%20VCB%20888%20ky%20hop%20dong%20TK%20chuyen%20dung%20NDTNN%20Song%20ngu_docx_signed.pdf",
-    "sha256": "3bc96b7ded4dc98f675b5bc51c2645c7cf3e9827c0f34f2c950eee19f861730a"
-   },
-   {
-    "rel": "Công bố thông tin\\2026-12-21\\_Danh sách văn bản.html",
-    "size": 3446,
-    "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/giao/C%C3%B4ng%20b%E1%BB%91%20th%C3%B4ng%20tin/2026-12-21/_Danh%20s%C3%A1ch%20v%C4%83n%20b%E1%BA%A3n.html",
     "sha256": null
    }
   ]
  ],
  "notes": [],
- "db_last_updated": "2026-12-23T23:30+07:00"
+ "db_last_updated": "2026-12-24T00:09+07:00"
 }
