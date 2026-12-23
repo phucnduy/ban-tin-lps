@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-23T23:01+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-23T23:30+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 37 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1720,7 +1720,9 @@
    "https://cafef.vn/goi-120000-ty-dong-da-giai-ngan-duoc-bao-nhieu-188261223151739982.chn": "2026-12-23",
    "https://cafef.vn/ngan-hang-de-nghi-xoa-no-cho-vo-chong-tu-vong-khi-danh-ca-de-lai-4-con-tho-188261223205639844.chn": "2026-12-23",
    "https://cafef.vn/dat-xanh-services-muon-rot-them-276-ty-dong-cho-mot-cong-ty-con-188261223225116181.chn": "2026-12-23",
-   "https://vneconomy.vn/khoi-ngoai-quay-lai-ban-rong.htm": "2026-12-23"
+   "https://vneconomy.vn/khoi-ngoai-quay-lai-ban-rong.htm": "2026-12-23",
+   "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-sai-pham-trong-quan-ly-dat-thoai-von-tai-lilama-188261223223050909.chn": "2026-12-23",
+   "https://vneconomy.vn/vung-1600-diem-van-dung-vung-thanh-khoan-thap-la-rui-ro.htm": "2026-12-23"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12275,6 +12277,18 @@
    "published": "2026-12-23T22:35+07:00",
    "date_precision": "minute",
    "excerpt": "VNM, MBB, VJC, LPS và DMX cũng góp phần hạn chế đà giảm. Ngược lại, VIC lấy đi tới 5,27 điểm, VHM lấy đi 2,87 điểm.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-950ee3b03a07",
+   "title": "Vùng 1600 điểm vẫn đứng vững, thanh khoản thấp là rủi ro",
+   "url": "https://vneconomy.vn/vung-1600-diem-van-dung-vung-thanh-khoan-thap-la-rui-ro.htm",
+   "source": "vneconomy.vn",
+   "published": "2026-12-23T23:01+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ưu tiên theo dõi các cổ phiếu có sức mạnh tương đối, nền giá tích lũy tốt và triển vọng KQKD khả quan như Bán lẻ (FRT), Điện (NT2, POW) cùng các mã riêng lẻ TLG, LPS, NVB, NTP”.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -39989,7 +40003,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -40011,7 +40025,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 549
+   "miss404": 550
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -40056,7 +40070,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -40090,7 +40104,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 549
+   "miss404": 550
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -40124,7 +40138,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40184,7 +40198,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 549
+   "miss404": 550
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40207,7 +40221,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40256,7 +40270,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 549
+   "miss404": 550
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40290,7 +40304,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40318,7 +40332,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 549
+   "miss404": 550
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40341,7 +40355,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40363,7 +40377,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 549
+   "miss404": 550
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40386,7 +40400,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40408,7 +40422,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 549
+   "miss404": 550
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40430,7 +40444,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40471,7 +40485,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40840,7 +40854,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40887,7 +40901,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40924,7 +40938,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40953,7 +40967,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40982,7 +40996,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41130,7 +41144,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41226,7 +41240,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41288,7 +41302,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41417,7 +41431,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41425,7 +41439,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 203,
+   "miss404": 204,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41455,7 +41469,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41484,7 +41498,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41514,7 +41528,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-23T23:00+07:00",
+   "checked": "2026-12-23T23:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -48771,21 +48785,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-022fffc3c34e",
-   "party": "STB",
-   "kind": "news",
-   "title": "Từ SCB, LPBank đến SACOMBANK: Những cuộc dịch chuyển trên ghế nóng ngân hàng",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbFZxeE02eEtlSGltbjgzYUVFQm13SXJLMVBBU291Uk92b1B5NDd5c2RHZVQyQ3A2aWxBT1dzdXpiUVU2aU1hLXh6cHp5SFltb3o5TjdpbGhQNFhGcVVPVVdpNVNMU29FRVlqQjUyeDBvaXdmOFJtdlE5NGpRU2d0T3FfUTREaEJjdEdzbkF1SWY1QmhhaHpKWHlrdm5lSk5Vb0NWajNIZ2NiVnBvNUNV?oc=5",
-   "source": "nguoiquansat.vn",
-   "source_name": "Người Quan Sát",
-   "published": "2026-11-25T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
-  },
-  {
    "id": "rel-767bdc56007d",
    "party": "STB",
    "kind": "news",
@@ -50168,21 +50167,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1ZPYXh6bTBsQWtiSU5GbjJCbVFacTBVM1dyajBsVUlBT21wSjZINDF0X1RLYW55UWhLMGYySGJnQWNxaURGYTBLb2F6V19YaklrS1gweDBjZVBGdGZwT3hMc1RnYll6a0tBMHY2c2U5R2J6ZzRjRklhRHJEOGszd3Jsc053UzZEMEJ2QnVQQUJsTXhKZmg3UA?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-2816311e35c5",
-   "party": "SCEX",
-   "kind": "news",
-   "title": "Sacombank hợp tác với SCEX để đưa dịch vụ tài sản mã hóa lên ứng dụng ngân hàng",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3RDSFRNc205T1JDdUFiZDdZWklXMEk4UkZ1UExuOVdQRTktZG9WbGhwUGZoSFBtUmFPbGxoemVSSDQzb1RsRTdIWS16aUdBSEdHcjhLX0pYV05nS1FWRGFkT0wyZlJtU0RxY2w0c0JKbUhMRHdEd0tMdmgyc0dHNWI5ZjdGdzFvdURwNmxnUXE4cTZORDY5OWE0Q3N3NnhKMmQ0dWtFR0s?oc=5",
-   "source": "bbw.vn",
-   "source_name": "Bloomberg Businessweek Vietnam",
-   "published": "2026-12-04T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
   },
   {
    "id": "rel-d3998632458b",
