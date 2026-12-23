@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-23T07:01+07:00",
+  "last_updated": "2026-12-23T07:31+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -1602,7 +1602,13 @@
    "https://cafef.vn/duoc-hoi-lam-the-nao-de-thanh-cong-nhu-minh-ong-dang-le-nguyen-vu-dua-ra-mot-loi-khuyen-bat-ngo-18826122222181225.chn": "2026-12-23",
    "https://cafef.vn/khong-duoc-cap-margin-khoi-ngoai-ban-rong-19-20-phien-mot-co-phieu-ngan-hang-van-tang-154-trong-chua-day-mot-thang-188261222232759076.chn": "2026-12-23",
    "https://cafef.vn/so-gang-vpbank-techcombank-va-mb-ngan-hang-nao-dung-dau-nhieu-chi-tieu-nhat-188261222223119029.chn": "2026-12-23",
-   "http://vietstock.vn/2026/12/2312-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1526494.htm": "2026-12-23"
+   "http://vietstock.vn/2026/12/2312-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1526494.htm": "2026-12-23",
+   "https://cafef.vn/ba-niem-tin-nguoc-dong-tao-nen-cuoc-cach-mang-tai-vietcredit-188261218095108405.chn": "2026-12-23",
+   "https://cafef.vn/ngan-hang-ha-gia-manh-khoan-no-tram-ty-cua-vinata-188261223072042844.chn": "2026-12-23",
+   "https://cafef.vn/chu-dong-dieu-tiet-thanh-khoan-ngan-hang-bao-dam-dong-von-tin-dung-188261223071319681.chn": "2026-12-23",
+   "https://cafef.vn/4-cach-tu-bao-ve-ca-nhan-truoc-lan-song-tan-cong-mang-thoi-ai-188261223070423649.chn": "2026-12-23",
+   "https://www.tinnhanhchungkhoan.vn/dau-tu-cong-2027-nhung-nhom-co-phieu-huong-loi-post403506.html": "2026-12-23",
+   "https://www.tinnhanhchungkhoan.vn/them-la-chan-bao-ve-nha-dau-tu-trai-phieu-post403505.html": "2026-12-23"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39809,7 +39815,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39831,7 +39837,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 517
+   "miss404": 518
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39876,7 +39882,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39910,7 +39916,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 517
+   "miss404": 518
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -39944,7 +39950,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40004,7 +40010,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 517
+   "miss404": 518
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40027,7 +40033,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40076,7 +40082,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 517
+   "miss404": 518
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40110,7 +40116,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40138,7 +40144,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 517
+   "miss404": 518
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40161,7 +40167,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40183,7 +40189,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 517
+   "miss404": 518
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40206,7 +40212,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40228,7 +40234,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 517
+   "miss404": 518
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40250,7 +40256,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40291,7 +40297,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40660,7 +40666,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40707,7 +40713,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40744,7 +40750,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40773,7 +40779,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40802,7 +40808,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -40950,7 +40956,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41046,7 +41052,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41108,7 +41114,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41237,7 +41243,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41245,7 +41251,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 171,
+   "miss404": 172,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41275,7 +41281,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41304,7 +41310,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41334,7 +41340,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-23T07:00+07:00",
+   "checked": "2026-12-23T07:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -41982,19 +41988,37 @@
  ],
  "related": [
   {
+   "id": "rel-baab323af0c6",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank chốt ngày lấy ý kiến cổ đông về phương án tăng vốn",
+   "url": "https://moneyf.vn/lpbank-chot-ngay-lay-y-kien-co-dong-ve-phuong-an-t-5stcf43a",
+   "source": "moneyf.vn",
+   "source_name": "MoneyF",
+   "published": "2026-12-23T07:16+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank sẽ chốt danh sách cổ đông vào ngày 07/01/2027, dự kiến tổ chức lấy ý kiến bằng văn bản trong quý I/2027 về phương án tăng vốn điều lệ.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY0lObEVidV9SVFBBc3ZsRmkyRmNFd1BIT0c3Tjh5Wk1uWF9hQWEwa3AyWkx1ZjRZblRYempMZ2trWUNKWXZtUDZQSjZxZTJfQTlhRk9kb09UUVNCb3o5WmtlUFJJMDhVLVNodkxobXhRb0ZTeUZYeEFQRk1hYU1TaS1NZw?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-04b06827cccd",
    "party": "LPB",
    "kind": "news",
    "title": "Những dấu ấn nổi bật nhất sau khi kết thúc lượt đi LPBank V.League 1",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbU1WNF9DZDBSQUZjSkxMa0VWc0l6QVlQOE95THRObjNIZkc3Y0I0ZkF2WVBjZXQya0J0TjNqQkRGUUN5YTA2Z1dVUHFQU2EzME8wZmd0YkNSdW9rMVVta3lKUWNldXgtdEU4OEpodUxPZ0htUEJoT3REaTJrTjgtWTlFSU5VRUZSQ3huT3VPYXdBWVVYSlJjQUZnX01vTXZqVzNMUjNzaw?oc=5",
+   "url": "https://tienphong.vn/nhung-dau-an-noi-bat-nhat-sau-khi-ket-thuc-luot-di-lpbank-vleague-1-post1905461.tpo",
    "source": "tienphong.vn",
    "source_name": "Báo Tiền Phong",
    "published": "2026-12-23T06:22+07:00",
    "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
+   "excerpt": "LPBank V.League 1 mùa giải 2026/27 coi như đã kết thúc lượt đi. Những gì đang diễn ra mang đến nhiều nét tích cực về tính cạnh tranh của giải đấu khi có tới 4 ứng viên đang thể hiện rõ năng lực đua tranh ngai vàng. Nhưng ngược lại, NHM cũng có nhiều lý do để lo lắng.",
+   "excerpt_origin": "meta",
    "via": "google",
-   "decode_failed": 1
+   "decode_failed": 1,
+   "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbU1WNF9DZDBSQUZjSkxMa0VWc0l6QVlQOE95THRObjNIZkc3Y0I0ZkF2WVBjZXQya0J0TjNqQkRGUUN5YTA2Z1dVUHFQU2EzME8wZmd0YkNSdW9rMVVta3lKUWNldXgtdEU4OEpodUxPZ0htUEJoT3REaTJrTjgtWTlFSU5VRUZSQ3huT3VPYXdBWVVYSlJjQUZnX01vTXZqVzNMUjNzaw?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-c4ec2e80fe80",
@@ -45939,18 +45963,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56YWx5eGR5TnlpRFZoNElhcDZhcHlmUzcyMEFjdUNnTWtrZDJXS01wNnJoa2VXdm1JUnlyVG8xT2NvNU0yYkctb0hobTVLTE1mYUpPODVlc0JvSGdpVVc4c1FZV2hUUWNB?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2514508",
-   "party": "LPB",
-   "kind": "hose",
-   "title": "LPB: Nghị quyết HĐQT về việc thay đổi địa điểm trụ sở, chi nhánh quản lý và tên gọi của các PGD Tủa Chùa và Sìn Hồ",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2514508",
-   "source": "hsx.vn",
-   "published": "2026-11-16T14:10",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam công bố Nghị quyết HĐQT về việc thay đổi địa điểm trụ sở, chi nhánh quản lý và tên gọi của các PGD Tủa Chùa và Sìn Hồ như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-5ac909b3eba5",
