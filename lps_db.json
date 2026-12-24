@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-24T15:01+07:00",
+  "last_updated": "2026-12-24T15:31+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 43 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -1663,7 +1663,13 @@
    "http://vietstock.vn/2026/12/sunshine-homes-bi-phat-va-truy-thu-thue-gan-211-ty-dong-737-1527065.htm": "2026-12-24",
    "https://cafef.vn/can-tho-khoi-cong-nha-may-dien-gio-hon-910-ty-dong-188261224140013896.chn": "2026-12-24",
    "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-chieu-ngay-24-12-dong-loat-tang-188261224001806745.chn": "2026-12-24",
-   "https://www.tinnhanhchungkhoan.vn/vndcf-tang-manh-ty-trong-trai-phieu-trong-boi-canh-lai-suat-neo-cao-post403744.html": "2026-12-24"
+   "https://www.tinnhanhchungkhoan.vn/vndcf-tang-manh-ty-trong-trai-phieu-trong-boi-canh-lai-suat-neo-cao-post403744.html": "2026-12-24",
+   "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn": "2026-12-24",
+   "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn": "2026-12-24",
+   "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn": "2026-12-24",
+   "https://cafef.vn/chieu-24-12-thong-bao-moi-nhat-tu-timo-sau-hon-mot-ngay-gian-doan-khong-the-dang-nhap-ung-dung-18826122414595254.chn": "2026-12-24",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2412-thanh-khoan-cai-thien-dong-tien-bat-day-duoc-kich-hoat-1636-1527009.htm": "2026-12-24",
+   "https://vneconomy.vn/ban-thao-o-at-vn-index-xuong-thap-nhat-17-thang.htm": "2026-12-24"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39956,7 +39962,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39978,7 +39984,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 571
+   "miss404": 572
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -40023,7 +40029,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -40057,7 +40063,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 571
+   "miss404": 572
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -40091,7 +40097,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40151,7 +40157,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 571
+   "miss404": 572
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40174,7 +40180,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40223,7 +40229,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 571
+   "miss404": 572
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40257,7 +40263,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40285,7 +40291,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 571
+   "miss404": 572
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40308,7 +40314,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40330,7 +40336,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 571
+   "miss404": 572
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40353,7 +40359,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40375,7 +40381,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 571
+   "miss404": 572
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40397,7 +40403,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40438,7 +40444,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40807,7 +40813,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40854,7 +40860,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40891,7 +40897,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40920,7 +40926,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40949,7 +40955,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41097,7 +41103,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41193,7 +41199,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41255,7 +41261,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41384,7 +41390,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41392,7 +41398,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 225,
+   "miss404": 226,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41422,7 +41428,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41451,7 +41457,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41481,7 +41487,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-24T15:00+07:00",
+   "checked": "2026-12-24T15:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -42147,6 +42153,70 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-2b4f43a1d55a",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank bất ngờ đổi Chủ tịch, hai nữ lãnh đạo 8X nắm giữ vị trí cao nhất",
+   "url": "https://etime.danviet.vn/lpbank-bat-ngo-doi-chu-tich-hai-nu-lanh-dao-8x-nam-giu-vi-tri-cao-nhat-d1485197.html",
+   "source": "etime.danviet.vn",
+   "source_name": "Báo Dân Việt",
+   "published": "2026-12-24T15:15+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bà Dương Hoài Liên, sinh năm 1981, được bầu làm Chủ tịch HĐQT LPBank thay ông Hồ Nam Tiến. Chỉ trong vòng một tháng, ngân hàng này đã thay đổi nhân sự tại hai vị trí lãnh đạo cao nhất, đồng thời chuẩn bị phương án tăng vốn điều lệ.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnM1dXRVQ3hXdUx2Y01KN2QyZTZXN0pwN1hYMGo5MUMwQ19rNjVJNkNEOHdEYkw0a0hFTV9vRTNQZ25uZ29BMUJkdFY2X2FubVpFWjhtTS1QQ0swODl0ZEdtdlBBYXYzeFlQX3lPX1RQYkN6empYRUJqaHBIUnBOWEZFLU9MTm84Njlpb3RBT0dhM29nalVBeVZSdTlmMGRqTk9PVXpCNkExclpSNkE?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-0834650b009a",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
+   "url": "https://vietnamfinance.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-d155622.html",
+   "source": "vietnamfinance.vn",
+   "source_name": "VietnamFinance",
+   "published": "2026-12-24T15:08+07:00",
+   "date_precision": "minute",
+   "excerpt": "(VNF) - Bà Dương Hoài Liên (sinh năm 1981) được bầu giữ chức Chủ tịch HĐQT Ngân hàng TMCP Lộc Phát Việt Nam (LPBank, LPB) kể từ ngày 24/12/2026.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWVpfZERlZjN2QlIzWDRlNGVNZVdPcks5VUlqLU9QMXV4MmtBQXNGbGlQclJNWThaYW0tWWt2TGxXYzlscU1pQmswa216aDdXSTUtOXhZRlZUUUNJdnhWdWFoa01QQ3NmeGZUd1hJTzJHanhGRU92a0Y4Nl9rTFRHOXZTRU4?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-f163657fc3a8",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Chân dung nữ lãnh đạo 8X vừa ngồi ghế Chủ tịch LPBank",
+   "url": "https://viettimes.vn/chan-dung-nu-lanh-dao-8x-vua-ngoi-ghe-chu-tich-lpbank-post209988.html",
+   "source": "viettimes.vn",
+   "source_name": "VIETTIMES",
+   "published": "2026-12-24T15:07+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ông Hồ Nam Tiến rời vị trí chủ tịch LPBank sau một năm, chuyển sang làm Phó chủ tịch thường trực. Người kế nhiệm là bà Dương Hoài Liên, sinh năm 1981.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQTZrSFpQSE40Q2ZlNjBHS24teElSMFJZckRZemtpT0lFQi1CRlpTSHZYTUNxSUtJYmlBcDVWMnhwdzh2MFZYYWI0UlR4QnVkSnpJcTcxSEZwalZnR1QwTDc1ZHU3WTA0N2hIajI2dDFDSVliU2t6QlRHUDJWV2JMa3U2U21jckhUUW5tRk15a3RQalV2?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-dbe6a4567290",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Bà Dương Hoài Liên làm Chủ tịch Hội đồng quản trị LPBank",
+   "url": "https://www.sggp.org.vn/ba-duong-hoai-lien-lam-chu-tich-hoi-dong-quan-tri-lpbank-post888345.html",
+   "source": "sggp.org.vn",
+   "source_name": "BÁO SÀI GÒN GIẢI PHÓNG",
+   "published": "2026-12-24T14:44+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 24-12, HĐQT Ngân hàng TMCP Lộc Phát Việt Nam (LPBank) tổ chức cuộc họp và thống nhất bầu nhân sự đảm nhiệm các chức danh lãnh đạo HĐQT.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmwzaTBkRlhXSmJMcWdQbzZZd09RU084Z2V3VW1SNXpMd0Vfa0V1bUJLU2p5U090RTM3TVlPbkJuSWhNUFV0ZW5oSnNFQjBESmFiclJxTmh2RUpiSURESnNucXVJQi1pOWJaS2xSdDdSejFIQ2ltVEJkanFBejZNTkVMbEc4UWM1R3pqRU5QTm9XaG5YS3RlV2VvdDE?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-e9ff8baefefb",
    "party": "LPB",
@@ -46050,70 +46120,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS1ByakxmMHl0QVEzUzhtNzNXV2U3eEI1eGxVelUwYTUwbU5Dd2NCRFlPZHEzS2p1czFIUVNQU085RjctaDNLTmRmdGtuV0RWRnN6T2ZIay1UTi1RdmM0blptZVVXVjhlYWZKaWg3REQxUlRzN2l2eTZLRzBTd3ZDcmU5SDgxSVdsUG5PaHhNYzJuSzdvdlFieUxxVklYWk9fVG1ZZEFnM2JHQ2FTZENsQVY0NDAtMnRLVXZ3dVJRcHhGdWFjNlQydEN2elVSamQzbUtzbTZmdUZaRkhyYkJCTUxKeEt6Sm5LMWUtWA?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-224b7c582389",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Liên tục xuất hiện giao dịch thỏa thuận “khủng”, gần 23% vốn LPBank đã đổi chủ?",
-   "url": "https://www.vietnam.vn/lien-tuc-xuat-hien-giao-dich-thoa-thuan-khung-gan-23-von-lpbank-da-doi-chu",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-20T19:25+07:00",
-   "date_precision": "minute",
-   "excerpt": "ANTD.VN - Liên tục 14 phiên trở lại đây, cổ phiếu LPB của Ngân hàng TMCP Lộc Phát (LPBank) xuất hiện giao dịch thỏa thuận lớn với tổng khối lượng lên đến khoảng 658 triệu đơn vị, tương đương gần 23% lượng cổ phiếu đang lưu hành.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcnQ0bmJmLXM2Q0NNam9xMTdzdXZkYTR6cWdNSHZMcHhZTUo3OVZ5bjZVSEtQcElVQnBHZVd5Q2Zwd1ZhSmJiUkZoSGFjUUgwRWhBY0g4UGRmckJpZW5qUHpvbDdSUVc5OFJwampjYkdpYWNBVlI5dVpyd3VVTG1LM3QwcEJhd0hPRU9fLTR4QzJoM0I5czF1dWpSYml0UQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-fec7faf4e438",
-   "party": "LPB",
-   "kind": "news",
-   "title": "With a series of massive block trades, nearly 23% of LPBank's capital has changed hands?",
-   "url": "https://www.vietnam.vn/en/lien-tuc-xuat-hien-giao-dich-thoa-thuan-khung-gan-23-von-lpbank-da-doi-chu",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-20T16:57+07:00",
-   "date_precision": "minute",
-   "excerpt": "ANTD.VN - For the past 14 consecutive trading sessions, LPB shares of Loc Phat Commercial Joint Stock Bank (LPBank) have seen large block trades totaling approximately 658 million units, equivalent to nearly 23% of the outstanding shares.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0ZuazVpLXczMlBPR0dRck9hY25LYXc0TWZDQ0pNTS1aQk96OGpSc211QnBwOGlnMTh4ZDRQZXJwdzMyOVUyWG1VTXdxSWNSaWRNT3o5cERpdkZ5bld2bGZkRXkwbDVmMVZYZlV1SzNISWVBQWRiVk5EQWJ6NHJNenE0TjBkWEJjRDEwblRqRlY2bi1hWkVya2cxX3lyRHZFR3c?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-2af5d727ed94",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Gần 21% cổ phiếu LPB giao dịch thỏa thuận, chủ mới vẫn là ẩn số",
-   "url": "https://viettimes.vn/gan-21-co-phieu-lpb-giao-dich-thoa-thuan-chu-moi-van-la-an-so-post208646.html",
-   "source": "viettimes.vn",
-   "source_name": "VIETTIMES",
-   "published": "2026-11-20T07:45+07:00",
-   "date_precision": "minute",
-   "excerpt": "Gần 620 triệu cổ phiếu LPB được giao dịch thỏa thuận trong các phiên từ ngày 3/11 đến 19/11, với tổng giá trị hơn 20.852 tỷ đồng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONkp1OWZwTWc1Wl94d2d5WnJ0cVdXQ1RVb09CSmFIYkM4WTBsV01YTHJfM3VVOTV6NW5EcF9RRUl2Mm1hdnM0TUxzUXQxOXlud0gxSldjd1R3ejMtRkVSQmVtdDNZeXFKQ25KTzcwVmtMcTM4ZDdVeU9ORnhqTUtmT1M5YWgzMlFVS1Vhc0I4clFmQkswYnBOeTJxT2tmWUk?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-df8dedc23048",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Gần 620 triệu cổ phiếu LPBank được giao dịch thỏa thuận trong tháng 11",
-   "url": "https://mekongasean.vn/gan-620-trieu-co-phieu-lpbank-duoc-giao-dich-thoa-thuan-trong-thang-11-62031.html",
-   "source": "mekongasean.vn",
-   "source_name": "Mekong ASEAN",
-   "published": "2026-11-19T17:26+07:00",
-   "date_precision": "minute",
-   "excerpt": "Từ đầu tháng 11 đến ngày 19/11, lượng cổ phiếu LPB được giao dịch thỏa thuận tương đương khoảng 20,75% vốn điều lệ LPBank, với tổng giá trị hơn 20.852 tỷ đồng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGU5X0d5cExWNGdKblpzU2s0YmtQNjVNMXlLdHZDM3p0Ni15ZFFrQXZYTEQ3OUk5bDJxN1pHc1Npa2wyWTR6V3Z2elgzZk90dWhIMEhhS21pR1hWT0prTk5fU2RYLVBRRXMtem5HT2ZyRWtLeHBKeFZvcFRNekZMeGE5RkZHLUoycW1qWWttYnNHcGZGTi0zV29GaE4tRkd2YURlNnFDcw?oc=5",
    "meta_tried": true
   },
   {
