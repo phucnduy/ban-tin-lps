@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-24T17:30+07:00",
+  "last_updated": "2026-12-24T18:01+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -1688,7 +1688,11 @@
    "https://cafef.vn/thuong-tuong-nguyen-quang-ngoc-du-le-khoi-cong-sieu-cang-container-gan-14800-ty-dong-don-tau-trong-tai-200000-tan-tai-hai-phong-188261224153744413.chn": "2026-12-24",
    "https://cafef.vn/ngay-24-12-gui-duoi-1-ty-dong-ky-han-12-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261224165651999.chn": "2026-12-24",
    "https://www.tinnhanhchungkhoan.vn/co-phieu-can-quan-tam-ngay-2512-post403778.html": "2026-12-24",
-   "https://www.tinnhanhchungkhoan.vn/khoi-ngoai-mua-rong-190-ty-dong-trong-phien-giam-sau-ngay-2412-post403774.html": "2026-12-24"
+   "https://www.tinnhanhchungkhoan.vn/khoi-ngoai-mua-rong-190-ty-dong-trong-phien-giam-sau-ngay-2412-post403774.html": "2026-12-24",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2412-hon-443-ma-giam-gia-vn-index-giam-gan-35-diem-1636-1527009.htm": "2026-12-24",
+   "http://vietstock.vn/2026/12/gas-uoc-dat-226-ngan-ty-dong-loi-nhuan-truoc-thue-gap-2-lan-muc-tieu-ca-nam-737-1527146.htm": "2026-12-24",
+   "http://vietstock.vn/2026/12/vietjet-du-kien-ra-mat-hang-hang-khong-noi-dia-tai-australia-vao-nam-2027-737-1527148.htm": "2026-12-24",
+   "http://vietstock.vn/2026/12/tnt-thoai-het-von-tai-tai-nguyen-va-bat-dong-san-quang-ninh-cho-ben-lien-quan-em-trai-chu-tich-737-1527147.htm": "2026-12-24"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39981,7 +39985,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -40003,7 +40007,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 576
+   "miss404": 577
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -40048,7 +40052,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -40082,7 +40086,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 576
+   "miss404": 577
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -40116,7 +40120,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40176,7 +40180,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 576
+   "miss404": 577
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40199,7 +40203,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40248,7 +40252,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 576
+   "miss404": 577
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40282,7 +40286,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40310,7 +40314,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 576
+   "miss404": 577
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40333,7 +40337,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40355,7 +40359,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 576
+   "miss404": 577
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40378,7 +40382,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40400,7 +40404,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 576
+   "miss404": 577
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40422,7 +40426,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40463,7 +40467,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40832,7 +40836,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40879,7 +40883,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40916,7 +40920,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40945,7 +40949,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40974,7 +40978,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41122,7 +41126,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41218,7 +41222,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41280,7 +41284,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41409,7 +41413,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41417,7 +41421,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 230,
+   "miss404": 231,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41447,7 +41451,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41476,7 +41480,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41506,7 +41510,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-24T17:30+07:00",
+   "checked": "2026-12-24T18:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -45520,6 +45524,21 @@
    "meta_tried": true
   },
   {
+   "id": "rel-1c7523ff2e4e",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank bổ nhiệm bà Vũ Nam Hương làm Quyền Tổng Giám đốc",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdUhLdUJWaGFLVGNlTEhrZFZuNmNBa01rc0s4UE5LMG1XVGttVnhfTUdkVlg5NHZrWVRXR2lFWDNNSHVlc3R2bzlOOWFDY0hLa2pmUklQUVdxMFVIak05VUN2bDhQNmE5U0ZWelFmN2ZlbTBWeENIbDh4SlF6ckZ3aVVpVUZ2VEE?oc=5",
+   "source": "vneconomy.vn",
+   "source_name": "VnEconomy",
+   "published": "2026-11-25T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
+  },
+  {
    "id": "rel-022fffc3c34e",
    "party": "LPB",
    "kind": "news",
@@ -46118,22 +46137,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbFVpY28tbUU2MXpkSW94VDctOXZ0OUtmM0JoWG4wNGhEbklXLWdBUktvM09FV2VJYVJBVnNiUjNSOHBYalN2U1hCMWRZbko0ODNGWEVMeGNPVjFXOXo4RW51N0IxelV5SzUzcE5pYzQ2Z0pjZ3MyRVZTRUJFS0o4MHJMUlFYV2RYZW5nY0xlRXFkamFmYWx6UEdJNE9zYWc?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-f74abac56a22",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank bổ nhiệm bà Vũ Nam Hương giữ chức Quyền Tổng Giám đốc",
-   "url": "https://nhipcaudautu.vn/su-kien-doanh-nghiep/lpbank-bo-nhiem-ba-vu-nam-huong-giu-chuc-quyen-tong-giam-doc-3366200/",
-   "source": "nhipcaudautu.vn",
-   "source_name": "m.nhipcaudautu.vn",
-   "published": "2026-11-23T13:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank công bố quyết định bổ nhiệm bà Vũ Nam Hương giữ chức Quyền Tổng Giám đốc từ ngày 23/11/2026.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3pIOWpPclFkYXpEcjlqMlhyWGwxMDNxS055TXdLeDRBV3A2Zi0xdWxzaU5wd3BqdUticUMzWGtIeUF1V2tFTGN1NzRQMk42VFlscnotSTYwZURaWmpjUlZYRWo0Z3NQRVNCYm9LX1lzWXozUDNLdWNhOGpENzY2Nmc3aFVlTmxWM2FtQVZ6TjA5Y2pmZXltMGFteE1zc3dNUHB1ekVnUlN1bUgwUzhrem1OVjc?oc=5",
    "meta_tried": true
   },
   {
