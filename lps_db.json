@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-24T16:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 44 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-24T16:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 43 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1676,7 +1676,15 @@
    "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn": "2026-12-24",
    "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn": "2026-12-24",
    "https://cafef.vn/ngan-hang-huy-dong-tien-gui-lai-suat-toi-89-nam-khach-hang-duoc-cam-lai-truoc-188261224154928115.chn": "2026-12-24",
-   "http://vietstock.vn/2026/12/hai-to-chuc-lien-quan-lanh-dao-vdp-muon-ban-sach-135-trieu-cp-truoc-dai-hoi-thay-doi-nhan-su-739-1527076.htm": "2026-12-24"
+   "http://vietstock.vn/2026/12/hai-to-chuc-lien-quan-lanh-dao-vdp-muon-ban-sach-135-trieu-cp-truoc-dai-hoi-thay-doi-nhan-su-739-1527076.htm": "2026-12-24",
+   "https://cafef.vn/vu-chu-tiem-spa-dang-anh-o-hoi-truong-dien-hong-lam-ro-o-nhom-lam-lo-bi-mat-nha-nuoc-188261224153836467.chn": "2026-12-24",
+   "https://cafef.vn/de-nghi-truy-to-nu-chu-spa-trong-vu-mua-ban-the-dai-bieu-vao-hoi-truong-dien-hong-188261224153504285.chn": "2026-12-24",
+   "https://cafef.vn/vietcombank-chinh-thuc-khoi-cong-tru-so-chinh-moi-cao-35-tang-lay-y-tuong-tu-ruong-bac-thang-vi-tri-ba-mat-tien-tai-cau-giay-188261224161322629.chn": "2026-12-24",
+   "https://cafef.vn/thong-doc-pham-duc-an-ket-qua-nganh-ngan-hang-2026-dat-co-ban-toan-dien-188261224161604318.chn": "2026-12-24",
+   "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm": "2026-12-24",
+   "https://vneconomy.vn/blog-chung-khoan-bang-dien-do-loe-noel-qua-buot.htm": "2026-12-24",
+   "https://www.tinnhanhchungkhoan.vn/nhieu-ma-bi-ban-manh-vn-index-giam-gan-35-diem-post403767.html": "2026-12-24",
+   "https://www.tinnhanhchungkhoan.vn/loi-nhuan-doanh-nghiep-dien-phan-hoa-manh-trong-quy-iv2026-post403755.html": "2026-12-24"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39969,7 +39977,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39991,7 +39999,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 573
+   "miss404": 574
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -40036,7 +40044,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -40070,7 +40078,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 573
+   "miss404": 574
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -40104,7 +40112,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40164,7 +40172,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 573
+   "miss404": 574
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40187,7 +40195,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40236,7 +40244,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 573
+   "miss404": 574
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40270,7 +40278,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40298,7 +40306,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 573
+   "miss404": 574
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40321,7 +40329,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40343,7 +40351,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 573
+   "miss404": 574
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40366,7 +40374,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40388,7 +40396,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 573
+   "miss404": 574
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40410,7 +40418,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40451,7 +40459,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40820,7 +40828,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40867,7 +40875,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40904,7 +40912,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40933,7 +40941,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40962,7 +40970,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41110,7 +41118,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41206,7 +41214,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41268,7 +41276,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41397,7 +41405,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41405,7 +41413,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 227,
+   "miss404": 228,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41435,7 +41443,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41464,7 +41472,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41494,7 +41502,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-24T16:00+07:00",
+   "checked": "2026-12-24T16:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -42160,6 +42168,70 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-5109aaccc982",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank có Chủ tịch Hội đồng quản trị mới, hướng tới giai đoạn phát triển 2027",
+   "url": "https://vietnamnet.vn/lpbank-co-chu-tich-hoi-dong-quan-tri-moi-huong-toi-giai-doan-phat-trien-2027-2588261.html",
+   "source": "vietnamnet.vn",
+   "source_name": "Báo VietNamNet",
+   "published": "2026-12-24T16:15+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bà Dương Hoài Liên được Hội đồng quản trị (HĐQT) LPBank tín nhiệm bầu giữ chức Chủ tịch HĐQT từ ngày 24/12/2026.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORTkwMk5pVVpfTTNmb1dIQVRTVHdHQ1Z3QWZNdEdvMEpLU2tBWWpmZ0FJZ2J6NHhNT1FNeWNhU1NMR1Y3MjJ6c0ZLYjExZzlucE1wVFZ0ZWp0RFVKalVfU3ZEVDMwb3MwMWFEYmdLb0VuVWRmMnZpd3Y5M3VLeHFmOGZtbDZ1U0tHdmJfQmRfNmg4bjBJS2VFZTBTenVXVEozSmRkaUUxa3YzVmFURjZIMQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-11c6ef96d180",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
+   "url": "https://cafebiz.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-176261224161137208.chn",
+   "source": "cafebiz.vn",
+   "source_name": "CafeBiz",
+   "published": "2026-12-24T16:11+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bắt đầu sự nghiệp ngân hàng ở tuổi 23, bà Dương Hoài Liên đã trải qua 2 ngân hàng gồm VIB, Sacombank từ vị trí nhân viên đến quản lý cấp trung trước khi gia nhập LPBank.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM0xCRGNVR0pkZVRsQldtUEZwM0RuQzV2UGV6SnA5OFd3TkpManViWTFCY1dWNXFVbzFrU09TV1loRnY2d0FOTjRTYVlFelJ1QVY0aWN5OXBJd0Vla085VS15MnI1RC1hUXkwVndXVFE4OERXLTJFdHVGRTVUNHpEVzRxdTRUa2ZyUDJuV21Rb1lrMjI4c3Y1ZURxZnA2RjI3WnZkZzB4c25ibjVEaV9IS29ETFBKME9mNkh1QmhEWjdjV1ROUlFqRXVzbG9WaW4ta1NicDNR?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-1228bd1537e5",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank bất ngờ thay Chủ tịch Hội đồng quản trị",
+   "url": "https://vietnamnet.vn/lpbank-bat-ngo-thay-chu-tich-hoi-dong-quan-tri-2588258.html",
+   "source": "vietnamnet.vn",
+   "source_name": "Báo VietNamNet",
+   "published": "2026-12-24T16:07+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Lộc Phát Việt Nam (LPBank) vừa công bố thông tin về thay đổi nhân sự cấp cao.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONEhnMzA1VmxxNHREWVRiUGkybXpYT3g0azJVZ1J3WGZNcHkyRVZTNkZtdlFORHQzcjF0STRQWm5xWUdsX18zNmhWenJGVDJTbWoyQ21QaE8zU25wUkpKUlBkY0RCUlRLb2pLaXpqRTRmeUdHNmZORU10MHkzZ1RGd0M1THNEbm0z?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-0a5c68c5efe0",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Bà Dương Hoài Liên làm Chủ tịch HĐQT LPBank",
+   "url": "https://nhadautu.vn/ba-duong-hoai-lien-lam-chu-tich-hdqt-lpbank-d109587.html",
+   "source": "nhadautu.vn",
+   "source_name": "Nhadautu.vn",
+   "published": "2026-12-24T16:03+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaGJzWFdWYVBlZUdMb29idmtNc3FMZHJwOFU2emNIeTlaZWZCcXRPLS1Zc1BkQ2s2NlFfZmNseURuMHBUeG9wRElPYkNCaUFkNXFoSG5RVzRiMmpyTHJJYTR4RWlNc0NkVDNZX1hpS2x1VGJWYk5HNVNiS0FFWC1ldm5R?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-c8e6c4c90d4d",
    "party": "LPB",
@@ -46062,71 +46134,6 @@
    "excerpt_origin": "",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXdqSzBQRndEY2NoeUp2akIzYkNRenBKVVNDTTQtenk3SHNpM0FFZFB2UDZqSkd0NWt5SzZMSy0ta0xYNnhDc0JXbW45dDNZT010b3RHcnBqYWVHdWxJMmJlMFdwVDQwOHFoY2dPZ3hWeC0wX0ViVDl1MExRRkt6ZGYzcE5TMHBDRnNZLWpabkUtOHpHMWc5ek11TDE?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-28c8879e9f24",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Nhìn lại vòng 8 LPBank V.League 2026/27: Thể Công vẫn chưa biết thắng!",
-   "url": "https://bongdaplus.vn/v-league/nhin-lai-vong-8-lpbank-v-league-2026-27-the-cong-van-chua-biet-thang-5298202611.html",
-   "source": "bongdaplus.vn",
-   "source_name": "Tạp chí Bóng đá",
-   "published": "2026-11-23T09:01+07:00",
-   "date_precision": "minute",
-   "excerpt": "Vòng 8 LPBank V.League 2026/27 khép lại với những kết quả không quá bất ngờ. Tuy nhiên, bên cạnh hai màn ra mắt chưa trọn vẹn của các nhà cầm quân mới, sự sa sút kéo dài của Thể Công vẫn là câu chuyện đáng chú ý nhất.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "decode_failed": 1,
-   "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUHFMWmdNdFNneUhuTThob2w3Tm9Jd1pzU3VfU2hQeUttT1Jyc0JVa21hZ2NsVGtEZjdZcExraGlNY3V4NkpEWm1lQlRyRnFZbEwwVFRsenhTZmdhd3RGSXNMbUZMTTNtTEFiOUNMcFVldWNhVUtDTmxIM0FMdDc1d3JjOGl2R2IxVzYyODI3Mi1mZTRqVFJtXzB1UVNqRUtqOTZZYzhuY1lQSmhvanNzUGE0Y3huZw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-e33b69bf9bd0",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Ngày 23/11, gửi dưới 100 triệu đồng kỳ hạn 1 tháng tại LPBank, MSB, Nam A Bank, VIB và OCB nhận được bao nhiêu tiền lãi?",
-   "url": "https://cafef.vn/ngay-23-11-gui-duoi-100-trieu-dong-ky-han-1-thang-tai-lpbank-msb-nam-a-bank-vib-va-ocb-nhan-duoc-bao-nhieu-tien-lai-188261122223854439.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-23T01:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Lãi suất tiết kiệm kỳ hạn 1 tháng tại LPBank, MSB, Nam A Bank, VIB và OCB có sự chênh lệch giữa hình thức gửi tại quầy và trực tuyến. Với khoản tiền gửi dưới 100 triệu đồng, số tiền lãi khách hàng nhận được phụ thuộc vào ngân hàng, số tiền gửi và hình thức gửi tiết kiệm.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdWYteEtybmVQZmFpMmozbGpMNjB0X2kwTTU2MDVBdUFJNk1GN01tS2o3dFdsZVlfcHhzYzBhYjBRUjNQX0Mxd1FVSTBoeGpRVkhHdk1faGVwUmpzZzJ0cDJTelg4TEpVWjlEYUlLRjRuU2dkYVhoSUliVlFYZmNWY1hQd1ppRnl2eWd1V1haTXpXTndYRmZFcTRBNmR6QzRzLUM3Z0VLUlJaamVCMEZuZGFmQXd6WXZsTWUtU21oQXVGSUJabzREWjlGdFZaaURSNFE2UGdRck9qbmtORE1UMkphajJBY0N3SExZ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-85a09efa60e2",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Trực tiếp bóng đá Hà Tĩnh vs CATPHCM 18h00 ngày 22/11 (LPBank V.League 1-2026/27)",
-   "url": "https://bongda24h.vn/truc-tiep/tran-dau/ha-tinh-vs-catphcm-hom-nay-372-465353.html",
-   "source": "bongda24h.vn",
-   "source_name": "Bongda24h",
-   "published": "2026-11-22T15:55+07:00",
-   "date_precision": "minute",
-   "excerpt": "Trực tiếp Hà Tĩnh vs CATPHCM giải VĐQG Việt Nam. Tường thuật trực tiếp, tổng hợp kết quả bóng đá, cập nhập video bàn thắng clip trận đấu Hà Tĩnh vs CATPHCM",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRWptaW82Rk1yMFZnc0F6RjZ5RjBTS3hOV0YzT25wdmNFdlY5a21TV29taXZkdTVjclE1TFQ1TDdoTFNFYjZCdWZfcVB5b19QeFRTOElma2NsVTNNbVAycWZJU2JRMGlXQkJmREJXdzJYZ3R6aWNJZDVnalExNlFURzBoc1BDMDd1WXc?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-d3be2f5418c3",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Cổ phiếu Vietcombank không còn được định giá cao nhất ngành ngân hàng, 8 mã bank đang giao dịch dưới giá trị sổ sách, LPBank và Sacombank bỏ xa phần còn lại",
-   "url": "https://cafef.vn/co-phieu-vietcombank-khong-con-duoc-dinh-gia-cao-nhat-nganh-ngan-hang-8-ma-bank-dang-giao-dich-duoi-gia-tri-so-sach-lpbank-va-sacombank-bo-xa-phan-con-lai-188261122091658111.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-22T09:12+07:00",
-   "date_precision": "minute",
-   "excerpt": "Định giá cổ phiếu ngân hàng đang có sự phân hóa đáng kể khi P/B của 28 nhà băng dao động từ 0,62 đến 2,26 lần. Trong khi LPBank và Sacombank được thị trường định giá cao hơn gấp đôi giá trị sổ sách, 8 ngân hàng khác đang có P/B dưới 1 lần.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNHJyLXRxVUx1Y0UtaEJWNTBHXzQwaUtfdV9uaFRMRWdiRVFLTWRCVHFveGFiQ3ZBT1ZyRkFnSmNLWENJcTZCenhKRG41cmJaQ0twdmNMMkk3a3lUd2g2VEF2azlDYkJmaWl2LVl6bHU1T2xxbG0zdUVlNzN6c0hNOWppbEpQUFVwR1RUM09UbU1PbDFSWkxwREVBa21Da2gyYlhpSDI2bjJsNXQ3OXN5OVFHZ1g1V20xUkw3U1ByelRQYWU2RU1yWHd0TVJ4MUwwVEFBWTdVWkZra3VOazVaRV96bnNyYVA0cERYaEZTRGk0d0xUSUtWS2hRQUJDTHFqSGNDbkVQZXN3LTNJNDhUOHg3LXZnZXNOTFJJck03dw?oc=5",
    "meta_tried": true
   },
   {
