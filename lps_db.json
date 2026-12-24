@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-24T15:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 43 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-24T16:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 44 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1669,7 +1669,14 @@
    "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn": "2026-12-24",
    "https://cafef.vn/chieu-24-12-thong-bao-moi-nhat-tu-timo-sau-hon-mot-ngay-gian-doan-khong-the-dang-nhap-ung-dung-18826122414595254.chn": "2026-12-24",
    "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2412-thanh-khoan-cai-thien-dong-tien-bat-day-duoc-kich-hoat-1636-1527009.htm": "2026-12-24",
-   "https://vneconomy.vn/ban-thao-o-at-vn-index-xuong-thap-nhat-17-thang.htm": "2026-12-24"
+   "https://vneconomy.vn/ban-thao-o-at-vn-index-xuong-thap-nhat-17-thang.htm": "2026-12-24",
+   "https://cafef.vn/lua-dao-chiem-doat-tai-san-dua-hoi-lo-shark-thuy-bi-tuyen-an-chung-than-188261224155438821.chn": "2026-12-24",
+   "https://cafef.vn/chuyen-gia-nha-dau-tu-co-the-phai-cho-den-nam-2028-moi-ve-bo-co-co-phieu-nam-giu-1020-nam-van-kho-188261224154919341.chn": "2026-12-24",
+   "https://cafef.vn/vi-sao-chung-khoan-viet-nam-bat-ngo-boc-hoi-34-diem-188261224151157989.chn": "2026-12-24",
+   "https://cafef.vn/dai-gia-vu-van-tien-xuong-tien-mua-hang-trieu-co-phieu-ngan-hang-voi-gia-chi-10000-dong-188261224154811118.chn": "2026-12-24",
+   "https://cafef.vn/khoi-ngoai-tro-lai-mua-rong-phien-vn-index-roi-34-diem-gom-manh-mot-co-phieu-quoc-dan-188261224154227915.chn": "2026-12-24",
+   "https://cafef.vn/ngan-hang-huy-dong-tien-gui-lai-suat-toi-89-nam-khach-hang-duoc-cam-lai-truoc-188261224154928115.chn": "2026-12-24",
+   "http://vietstock.vn/2026/12/hai-to-chuc-lien-quan-lanh-dao-vdp-muon-ban-sach-135-trieu-cp-truoc-dai-hoi-thay-doi-nhan-su-739-1527076.htm": "2026-12-24"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39962,7 +39969,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39984,7 +39991,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 572
+   "miss404": 573
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -40029,7 +40036,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -40063,7 +40070,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 572
+   "miss404": 573
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -40097,7 +40104,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40157,7 +40164,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 572
+   "miss404": 573
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40180,7 +40187,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40229,7 +40236,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 572
+   "miss404": 573
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40263,7 +40270,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40291,7 +40298,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 572
+   "miss404": 573
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40314,7 +40321,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40336,7 +40343,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 572
+   "miss404": 573
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40359,7 +40366,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40381,7 +40388,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 572
+   "miss404": 573
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40403,7 +40410,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40444,7 +40451,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40813,7 +40820,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40860,7 +40867,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40897,7 +40904,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40926,7 +40933,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40955,7 +40962,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41103,7 +41110,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41199,7 +41206,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41261,7 +41268,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41390,7 +41397,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41398,7 +41405,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 226,
+   "miss404": 227,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41428,7 +41435,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41457,7 +41464,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41487,7 +41494,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-24T15:30+07:00",
+   "checked": "2026-12-24T16:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -42154,6 +42161,54 @@
  ],
  "related": [
   {
+   "id": "rel-c8e6c4c90d4d",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank bổ nhiệm bà Dương Hoàng Liên làm Chủ tịch HĐQT",
+   "url": "https://nhipsongkinhdoanh.vn/lpbank-bo-nhiem-ba-duong-hoang-lien-lam-chu-tich-hdqt-36463.htm",
+   "source": "nhipsongkinhdoanh.vn",
+   "source_name": "Nhịp sống kinh doanh",
+   "published": "2026-12-24T15:57+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 24/12/2026, Hội đồng Quản trị (HĐQT) Ngân hàng TMCP Lộc Phát Việt",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaHhyWFAyQkMzLVdqdktkdDA3cllsQWxzYVhERUdrMm56WE01aktzemxSVlNYSTkzRjk4QzNIVVdnQjRQcm05amY5dFlNaE1ZZEtyRE9TN0VySVhyeFBoUFhNdUlIY0I4ZEFXOVozc09VTm1tVVFwaDRyRjZfcDZyblhFSG5vT1NMNGF3dGRCMjBMLWZ5MF9v?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-37cf77d9eb64",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Bà Dương Hoài Liên trở thành tân Chủ tịch LPBank",
+   "url": "https://bnews.vn/ba-duong-hoai-lien-tro-thanh-tan-chu-tich-lpbank/468505.html",
+   "source": "bnews.vn",
+   "source_name": "Bnews.vn",
+   "published": "2026-12-24T15:40+07:00",
+   "date_precision": "minute",
+   "excerpt": "HĐQT Ngân hàng TMCP Lộc Phát Việt Nam (LPBank) đã thống nhất bầu bà Dương Hoài Liên giữ chức Chủ tịch HĐQT và ông Hồ Nam Tiến giữ chức Phó Chủ tịch Thường trực HĐQT.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMG5ZcUMwb3dBRWN6RGhkamFRNnRKOTRRdU4yUmRQaWVyYlRKMVotQ2VTZ01VbUZqbWlvWXdXbDhfdzhMWXdkR01wN1ppOHMwbDBVelg0Z0NjQTA4RHFzSWc0ejdwZllxb3l5cXh2SDExd21kdTJGOVJ6TjJmNVFNOXVLUQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-f154b9d9c340",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank bất ngờ thay Chủ tịch: Nữ lãnh đạo mới sinh năm 1981",
+   "url": "https://anninhthudo.vn/lpbank-bat-ngo-thay-chu-tich-post681468.antd",
+   "source": "anninhthudo.vn",
+   "source_name": "Báo Điện tử An ninh Thủ đô",
+   "published": "2026-12-24T15:40+07:00",
+   "date_precision": "minute",
+   "excerpt": "ANTD.VN - Bà Dương Hoài Liên, Thành viên HĐQT được bầu giữ chức Chủ tịch HĐQT kiêm người đại diện theo pháp luật của LPBank thay cho ông Hồ Nam Tiến.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zdUFnS0V5N1ZSSzMwaHQzb2djNWVWanNVOW5iZnJCWk4tLU44cWlydFpzUFJ6NzdLWlV4Q0J1bnV5SnRtTTNjV3RWcm1tc0F1U3EzbmhaZ1cyXzlhOV9pNUdkczFob0dSYWR0Y1dFUW01TGxDM1E?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-2b4f43a1d55a",
    "party": "LPB",
    "kind": "news",
@@ -42167,6 +42222,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnM1dXRVQ3hXdUx2Y01KN2QyZTZXN0pwN1hYMGo5MUMwQ19rNjVJNkNEOHdEYkw0a0hFTV9vRTNQZ25uZ29BMUJkdFY2X2FubVpFWjhtTS1QQ0swODl0ZEdtdlBBYXYzeFlQX3lPX1RQYkN6empYRUJqaHBIUnBOWEZFLU9MTm84Njlpb3RBT0dhM29nalVBeVZSdTlmMGRqTk9PVXpCNkExclpSNkE?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-bebe27a2cef3",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Ngân hàng LPBank có chủ tịch mới",
+   "url": "https://vnexpress.net/ngan-hang-lpbank-co-chu-tich-moi-5159781.html",
+   "source": "vnexpress.net",
+   "source_name": "VnExpress",
+   "published": "2026-12-24T15:15+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank bầu bà Dương Hoài Liên giữ chức Chủ tịch HĐQT, phân công ông Hồ Nam Tiến làm Phó chủ tịch thường trực, hướng đến củng cố năng lực quản trị, triển khai các mục tiêu phát triển.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iNEdQcERQLWJpUDA0N3UyclFnYmpCcGZTS3d4WnRrbG5TNFJWcFNuNDIxUzR6REpkNnpZdUZEdmRvbXJ2VFZQLXlNakxVXy1uWkw4eERLUW5TbVBHVWVuTmJTQThJekRNSDBxMEplT1gzTE5JX0E?oc=5",
    "meta_tried": true
   },
   {
@@ -42199,6 +42270,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQTZrSFpQSE40Q2ZlNjBHS24teElSMFJZckRZemtpT0lFQi1CRlpTSHZYTUNxSUtJYmlBcDVWMnhwdzh2MFZYYWI0UlR4QnVkSnpJcTcxSEZwalZnR1QwTDc1ZHU3WTA0N2hIajI2dDFDSVliU2t6QlRHUDJWV2JMa3U2U21jckhUUW5tRk15a3RQalV2?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-1f5f89774523",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Bà Dương Hoài Liên được bổ nhiệm làm Chủ tịch HĐQT LPBank",
+   "url": "https://fili.vn/2026/12/ba-duong-hoai-lien-duoc-bo-nhiem-lam-chu-tichhdqt-lpbank-214-1527108.htm",
+   "source": "fili.vn",
+   "source_name": "Fili.vn",
+   "published": "2026-12-24T14:54+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 24/12, HĐQT Ngân hàng TMCP Lộc Phát Việt Nam (LPBank, HOSE: LPB) họp và thống nhất phân công nhân sự đảm nhiệm các chức danh lãnh đạo HĐQT. Theo đó, bà Dương Hoài Liên - Thành viên HĐQT được phân công đảm nhiệm chức danh Chủ tịch HĐQT; ông Hồ Nam Tiến được phân công đảm nhiệm chức Phó Chủ tịch Thường trực HĐQT.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNlBlWEdFNTluWXNhXzdieXItUVlzQ3l3a2NDZzRaZ3hjTnQ3bGU3eTh6eWJ4YjNEak9sTjV3WE5CS2JOYVc0ZU9EcUhRWTZnelBqbEJ3alY5ZmozVHdwTDFzaDJNWS1rRnlhQk5zSnNfNHJfOXUtVjk1eWdaUFlRR054VXVWLVJSQy1UNXJrNTk4cFdBYXBuMEwxX2U?oc=5",
    "meta_tried": true
   },
   {
@@ -46040,86 +46127,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNHJyLXRxVUx1Y0UtaEJWNTBHXzQwaUtfdV9uaFRMRWdiRVFLTWRCVHFveGFiQ3ZBT1ZyRkFnSmNLWENJcTZCenhKRG41cmJaQ0twdmNMMkk3a3lUd2g2VEF2azlDYkJmaWl2LVl6bHU1T2xxbG0zdUVlNzN6c0hNOWppbEpQUFVwR1RUM09UbU1PbDFSWkxwREVBa21Da2gyYlhpSDI2bjJsNXQ3OXN5OVFHZ1g1V20xUkw3U1ByelRQYWU2RU1yWHd0TVJ4MUwwVEFBWTdVWkZra3VOazVaRV96bnNyYVA0cERYaEZTRGk0d0xUSUtWS2hRQUJDTHFqSGNDbkVQZXN3LTNJNDhUOHg3LXZnZXNOTFJJck03dw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-f7f49b61abff",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Sải bước thăng hoa - Qua miền di sản cùng VTV LPBank International Marathon 2026",
-   "url": "https://vtvgo.vn/watch/BUbPfuKmRk",
-   "source": "vtvgo.vn",
-   "source_name": "VTVgo",
-   "published": "2026-11-22T07:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Giải Marathon quốc tế VTV LPBank 2026 sẽ chính thức diễn ra tại Ninh Bình với chủ đề: “Sải bước thăng hoa - qua miền di sản”.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE00UXJMSDcySF80M0FWZnZOVWlIdXgxQ1I3c1hOUmdMd3NfMlVNWFhOVmR0MGZNcXliZmhwUlNwM2J6Mll1MUV1dA?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-2f3ee6ba38e2",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank Ninh Bình giành chiến thắng trước Xi măng Long Sơn Thanh Hóa",
-   "url": "https://vtvgo.vn/watch/55os",
-   "source": "vtvgo.vn",
-   "source_name": "VTVgo",
-   "published": "2026-11-22T07:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Cuộc đua giành vé vào bán kết giải bóng chuyền nữ vô địch quốc gia tiếp tục nóng lên với màn so tài giữa LPBank Ninh Bình và Xi măng Long Sơn Thanh Hóa. Khi cả hai đội đều cần điểm số để cải thiện vị trí.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5yV0VCOHRQRExmVUc1cmVyT08xRlVoNmJ6NXNIMnZmYi1nWGcwSFpidWhSa3BWYkN2ZWhDbEZCVy0?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-06ab30c3947e",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Ngày 22/11, gửi dưới 100 triệu đồng kỳ hạn 6 tháng tại LPBank, MSB, Nam A Bank, VIB và OCB nhận được bao nhiêu tiền lãi?",
-   "url": "https://cafef.vn/ngay-22-11-gui-duoi-100-trieu-dong-ky-han-6-thang-tai-lpbank-msb-nam-a-bank-vib-va-ocb-nhan-duoc-bao-nhieu-tien-lai-188261121212422552.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-22T01:19+07:00",
-   "date_precision": "minute",
-   "excerpt": "Lãi suất tiết kiệm kỳ hạn 6 tháng tại LPBank, MSB, Nam A Bank, VIB và OCB có sự chênh lệch giữa hình thức gửi tại quầy và trực tuyến. Với khoản tiền gửi dưới 100 triệu đồng, số tiền lãi khách hàng nhận được phụ thuộc vào ngân hàng, số tiền gửi và hình thức gửi tiết kiệm.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbHRwc00wYlB0VVJQYXp0UG41RE1GTEpqN05vYkduTERxaVFKUXlWWlQyLVU2UGdfbmZCMFVYWk1oT3E1OGRyOXdJRTlzQjlUYmxhMEFDdk5UUGZyUjJzLXJIbEI2ZlVBMnJWYnI3N3NEeDRtTlJEVWxaNWluYU50U1NXbGpna09lbjRMS3ZzQmpjb2drakZrNk5zMmFEYWdTLTRTLVpLWHIxWkM0eWo2R1RRVTBCcEdhbmxaMnh6TmRxdHRzWmVaa203Y3IzWThqdzRpcXNmOXdQMnEydjZTWlBKQnJhRF9yOWt3?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-7308b658ef99",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Trực tiếp bóng đá Đồng Nai vs Hà Nội 18h00 ngày 21/11 (LPBank V.League 1-2026/27)",
-   "url": "https://bongda24h.vn/truc-tiep/tran-dau/dong-nai-vs-ha-noi-hom-nay-372-465283.html",
-   "source": "bongda24h.vn",
-   "source_name": "Bongda24h",
-   "published": "2026-11-21T14:56+07:00",
-   "date_precision": "minute",
-   "excerpt": "Trực tiếp Đồng Nai vs Hà Nội giải VĐQG Việt Nam. Tường thuật trực tiếp, tổng hợp kết quả bóng đá, cập nhập video bàn thắng clip trận đấu Đồng Nai vs Hà Nội",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYWtlSHFtTEdJYm9xSWZMWUl2eVhSV2M4UzJZZGpETERPU0VfMmtQeEZ5c0xyTUJtN21KVVF4MzVWV1lVSUtMTHZ6ekZfVm14MnZubmxrZUx2WHFCQ1RYNUNwWXpHdWM4eU9rNjhza3BzTHZYa29VZDMydUk1dGdKWXBhYnhxWF90S2c?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-c47e281eb897",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Ngày 21/11, gửi dưới 100 triệu đồng kỳ hạn 12 tháng tại LPBank, MSB, Nam A Bank, VIB và OCB nhận được bao nhiêu tiền lãi?",
-   "url": "https://cafef.vn/ngay-21-11-gui-duoi-100-trieu-dong-ky-han-12-thang-tai-lpbank-msb-nam-a-bank-vib-va-ocb-nhan-duoc-bao-nhieu-tien-lai-188261120222928672.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-21T05:27+07:00",
-   "date_precision": "minute",
-   "excerpt": "Lãi suất tiết kiệm kỳ hạn 12 tháng tại LPBank, MSB, Nam A Bank, VIB và OCB có sự chênh lệch giữa hình thức gửi tại quầy và trực tuyến. Với khoản tiền gửi dưới 100 triệu đồng, số tiền lãi khách hàng nhận được phụ thuộc vào ngân hàng, số tiền gửi và hình thức gửi tiết kiệm.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS1ByakxmMHl0QVEzUzhtNzNXV2U3eEI1eGxVelUwYTUwbU5Dd2NCRFlPZHEzS2p1czFIUVNQU085RjctaDNLTmRmdGtuV0RWRnN6T2ZIay1UTi1RdmM0blptZVVXVjhlYWZKaWg3REQxUlRzN2l2eTZLRzBTd3ZDcmU5SDgxSVdsUG5PaHhNYzJuSzdvdlFieUxxVklYWk9fVG1ZZEFnM2JHQ2FTZENsQVY0NDAtMnRLVXZ3dVJRcHhGdWFjNlQydEN2elVSamQzbUtzbTZmdUZaRkhyYkJCTUxKeEt6Sm5LMWUtWA?oc=5",
    "meta_tried": true
   },
   {
