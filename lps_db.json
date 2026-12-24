@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-24T08:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-24T09:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1587,7 +1587,13 @@
    "https://cafef.vn/suc-khoe-do-thi-can-nhieu-hon-nhung-loi-giai-tu-kien-truc-1882612240811323.chn": "2026-12-24",
    "https://cafef.vn/cii-huy-dong-500-ty-dong-tu-kenh-trai-phieu-de-lam-gi-188261224070002053.chn": "2026-12-24",
    "https://cafef.vn/ubnd-tp-ha-noi-trao-bang-khen-cho-shb-va-lanh-dao-ngan-hang-188261223223109949.chn": "2026-12-24",
-   "https://cafef.vn/vcbneo-dong-hanh-cung-khach-hang-toi-uu-tai-chinh-dip-cuoi-nam-188261223215258369.chn": "2026-12-24"
+   "https://cafef.vn/vcbneo-dong-hanh-cung-khach-hang-toi-uu-tai-chinh-dip-cuoi-nam-188261223215258369.chn": "2026-12-24",
+   "https://cafef.vn/ty-phu-tung-la-cong-nhan-may-dung-sau-de-che-cung-ung-cho-nike-adidas-uniqlo-vua-co-de-xuat-moi-tai-viet-nam-188261224081745494.chn": "2026-12-24",
+   "https://cafef.vn/mot-chi-nhanh-bidv-bao-lai-hon-2200-ty-188261223214111459.chn": "2026-12-24",
+   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2412-830-1526792.htm": "2026-12-24",
+   "http://vietstock.vn/2026/12/ubnd-tp-ha-noi-trao-bang-khen-cho-shs-ghi-nhan-nhung-no-luc-chuyen-doi-va-phat-trien-737-1526892.htm": "2026-12-24",
+   "https://vneconomy.vn/dong-von-cho-ai-doi-mat-phep-thu-lon-trong-nam-2027.htm": "2026-12-24",
+   "https://vneconomy.vn/chung-khoan-my-lay-lai-da-tang-nho-co-phieu-nvidia-gia-dau-giam-manh-sau-tin-ve-iran.htm": "2026-12-24"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -39880,7 +39886,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39902,7 +39908,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 558
+   "miss404": 559
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39947,7 +39953,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -39981,7 +39987,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 558
+   "miss404": 559
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -40015,7 +40021,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40075,7 +40081,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 558
+   "miss404": 559
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40098,7 +40104,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40147,7 +40153,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 558
+   "miss404": 559
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40181,7 +40187,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40209,7 +40215,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 558
+   "miss404": 559
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40232,7 +40238,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40254,7 +40260,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 558
+   "miss404": 559
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40277,7 +40283,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40299,7 +40305,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 558
+   "miss404": 559
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40321,7 +40327,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40362,7 +40368,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40731,7 +40737,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40778,7 +40784,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40815,7 +40821,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40844,7 +40850,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40873,7 +40879,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41021,7 +41027,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41117,7 +41123,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41179,7 +41185,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41308,7 +41314,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41316,7 +41322,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 212,
+   "miss404": 213,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41346,7 +41352,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41375,7 +41381,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41405,7 +41411,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-24T08:30+07:00",
+   "checked": "2026-12-24T09:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -42071,6 +42077,22 @@
   }
  ],
  "related": [
+  {
+   "id": "rel-6d7b70f4bcc5",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ trong 2027",
+   "url": "https://vneconomy.vn/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-trong-2027.htm",
+   "source": "vneconomy.vn",
+   "source_name": "VnEconomy",
+   "published": "2026-12-24T08:52+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBank chưa công bố cụ thể quy mô vốn dự kiến tăng thêm, hình thức cũng như thời gian triển khai phương án tăng vốn. Tính đến ngày 30/9/2026, vốn điều lệ của LPBank đạt gần 29.873 tỷ đồng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGFXUWlPVHNJQ2stWE9id0F6WFR3SFQ5d2x3S2lyM3l1ZUZpdDNTMWtOLVcyMjlpLTI5SFZERktRZFNvNXpNRlZVeTk3cVhKdllOSE5vQTlKUVpTM1p0aVdCN3hCY2JqdFdUWktuQ0hZZjh0eENxTE9oRzRWT3VEOFIwQi1YMnct?oc=5",
+   "meta_tried": true
+  },
   {
    "id": "rel-8976f068bc88",
    "party": "LPB",
@@ -46023,22 +46045,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUmRNMGg4UzdvRmszSC0xWENLYm1VdVY5X3ZFRk9rbVpZOWMzbGY3ajBXa3NzTlRqdUZiem1LZmUwTXFWYTY5MmowbnVVUy1tYzBoMU96NmM1Yk1MMkVadUNNQWlpZ3BOWVNXUVNtRWpyYk9uRnRpZmxKTlh3RXlMNVZKUFZNWnA3ZHY4M3oybTZna3ZXN0R6UHRUVXctc2hWeVlOT0NNQnY1MFo3dXVBT1JmeTd3c0x1QWNOQzE1VjVXOEZvd3A5ZEJzSWtkU3cxRk4xSWhzamVtMGhlekFBckxBc25LLTFSYzFNY01EdDA3czY4MFlzV3Fqb29SNUpKejVRNDROMWlDcEtu?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-15481d4490f1",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank giải bài toán tài chính tuổi hưu, tạo điểm tựa an tâm cho khách hàng hưu trí",
-   "url": "https://thoibaotaichinhvietnam.vn/lpbank-giai-bai-toan-tai-chinh-tuoi-huu-tao-diem-tua-an-tam-cho-khach-hang-huu-tri-207127.html",
-   "source": "thoibaotaichinhvietnam.vn",
-   "source_name": "Thời báo Tài chính Việt Nam",
-   "published": "2026-11-18T22:24+07:00",
-   "date_precision": "minute",
-   "excerpt": "Với tài khoản nhận lương hưu được miễn nhiều loại phí, chính sách tiết kiệm ưu đãi, khoản vay lên tới 500 triệu đồng và quyền lợi bảo hiểm có thể đạt 1 tỷ đồng, gói “An tâm hưu trí - Lộc Phát đồng hành” của LPBank hướng tới đáp ứng toàn diện nhu cầu quản lý dòng tiền, tích lũy, vay vốn và bảo vệ tài chính của khách hàng sau nghỉ hưu.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdklrWWpKU0tTSGwxa3FWcGozeEdLcnVlbWRCX1htWHJPRmJoLWJhOU15TXRaU0tEZ3J6OWs0aDZKR1ZEUG13QktIRHJibUR0YmZzRW9CVjFSdWxaTTNlcFFFQU5EdVNRd1NJc201RlBCSzZwUXlUZHdhanh4bjBmOTZDNWhHTkZINHFMQzJOUnVmZkpBU1BlSHBoRGxqWXVrMXVsdVhYYXl6aXlOSWNYV2NZSjkya3FEZkFGWEZSVTBtZ1RmZmY4?oc=5",
    "meta_tried": true
   },
   {
