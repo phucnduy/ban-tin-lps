@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-26T21:00+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-26T21:30+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1616,7 +1616,8 @@
    "https://cafef.vn/doanh-nghiep-co-the-dung-tai-san-tri-tue-de-vay-von-ngan-hang-188261226182125446.chn": "2026-12-26",
    "https://cafef.vn/mot-cong-ty-o-tay-ninh-choi-lon-thuong-85-o-to-vinfast-va-15-xe-jaecoo-cho-nhan-vien-188261226191148607.chn": "2026-12-26",
    "https://cafef.vn/tong-cong-ty-song-thu-ha-thuy-tau-buom-khong-lo-cho-phap-cao-bang-nha-20-tang-dung-suc-gio-cho-hon-1200-tan-hang-vuot-dai-tay-duong-188261226111143092.chn": "2026-12-26",
-   "https://cafef.vn/truy-to-hai-cuu-lanh-dao-truong-dai-hoc-kinh-bac-vi-chiem-doat-con-dau-188261226201429148.chn": "2026-12-26"
+   "https://cafef.vn/truy-to-hai-cuu-lanh-dao-truong-dai-hoc-kinh-bac-vi-chiem-doat-con-dau-188261226201429148.chn": "2026-12-26",
+   "http://vietstock.vn/2026/12/vn-index-mat-moc-1600-duoi-suc-ep-lan-rong-thd-bab-keo-hnx-index-truoc-khi-chuyen-san-830-1528079.htm": "2026-12-26"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12207,6 +12208,18 @@
    "published": "2026-12-25T07:37+07:00",
    "date_precision": "minute",
    "excerpt": "Ưu tiên theo dõi các cổ phiếu có sức mạnh tương đối, nền giá tích lũy tốt và triển vọng KQKD khả quan như Bán lẻ (FRT), Điện (NT2, POW) cùng các mã riêng lẻ TLG, LPS, NVB, NTP, VPL”.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-cff08839238f",
+   "title": "VN-Index mất mốc 1,600 dưới sức ép lan rộng, THD, BAB kéo HNX-Index trước khi chuyển sàn",
+   "url": "http://vietstock.vn/2026/12/vn-index-mat-moc-1600-duoi-suc-ep-lan-rong-thd-bab-keo-hnx-index-truoc-khi-chuyen-san-830-1528079.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-26T20:30+07:00",
+   "date_precision": "minute",
+   "excerpt": "Các vị trí tiếp theo lần lượt là VJC (gần 1.2 điểm), KLB (hơn 0.6 điểm), VNM (gần 0.6 điểm), hay sự xuất hiện của hai cổ phiếu đi ngược dòng ngành chứng khoán tuần qua là LPS và FTS.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -39921,7 +39934,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "a432fbbfcc22d8bc",
     "body": "007757f5dc9abcb1",
@@ -39943,7 +39956,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 659
+   "miss404": 660
   },
   {
    "id": "cbtt-56a11ed532a1",
@@ -39988,7 +40001,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-11T15:00+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "d41867ff45c75fd0",
     "body": "5f087a4b20d92673",
@@ -40022,7 +40035,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 659
+   "miss404": 660
   },
   {
    "id": "cbtt-93b97fcb0468",
@@ -40056,7 +40069,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40116,7 +40129,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 659
+   "miss404": 660
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40139,7 +40152,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40188,7 +40201,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 659
+   "miss404": 660
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40222,7 +40235,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40250,7 +40263,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 659
+   "miss404": 660
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40273,7 +40286,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40295,7 +40308,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 659
+   "miss404": 660
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40318,7 +40331,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40340,7 +40353,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 659
+   "miss404": 660
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40362,7 +40375,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40403,7 +40416,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40772,7 +40785,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40819,7 +40832,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40856,7 +40869,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40885,7 +40898,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40914,7 +40927,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41068,7 +41081,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41164,7 +41177,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41226,7 +41239,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41355,7 +41368,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41363,7 +41376,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 313,
+   "miss404": 314,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41393,7 +41406,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41422,7 +41435,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41452,7 +41465,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-26T21:00+07:00",
+   "checked": "2026-12-26T21:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -46118,6 +46131,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-07890cf8d87f",
+   "party": "STB",
+   "kind": "news",
+   "title": "Lãi suất ngân hàng 26/12 tại MB, VPBank,Techcombank, Sacombank",
+   "url": "https://kenh14.vn/lai-suat-ngan-hang-26-12-tai-mb-vpbanktechcombank-sacombank-hdbank-agribank-vietcombank-bidv-vietinbank-215261226210253335.chn",
+   "source": "kenh14.vn",
+   "source_name": "Kenh14.vn",
+   "published": "2026-12-26T21:08+07:00",
+   "date_precision": "minute",
+   "excerpt": "Khảo sát tại 34 ngân hàng cho thấy lãi suất tiết kiệm trực tuyến cao nhất hiện đạt 7,1%/năm. Trong khi nhiều ngân hàng niêm yết lãi suất từ 6,5%/năm trở lên ở",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTlJrZ1hReEZUejNjUWRCZXNBTERENlBLNEdSdDFmcl82VU9ZaHZpU2JKQ1hFNTBGT3N4UC1sWkdXWWlyZnh0LUQtOFhWcm1KSXdJV1M5dUtpTDBGTTZKU1RyUGRKZkxWbE5waGtmRklkcWJEc3dvZVF6OVN0SFJUNWhtdkY1MGZ2MXlXVWNIcWkwWlNqaWRSaFlmeTVMeFNlMFZqLWNfWGE0Q3RQV1hfT1F5eHhjc2Myc3RQa3NnalprTF9mS25SelF2TDY1NGFvYUtOakg2TTlFbWZJ?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-5306f59127e7",
    "party": "STB",
    "kind": "news",
@@ -50074,22 +50103,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV2pISW4xZlk2VmFoNWFTQzJSMVZFWi1rd2x5ZmtNWTdMUEVfZHZhdU9CbWFrcFhuOEJpOTFJY2k4emRaY2hLTmE2TnJIdFVOXzZOb0V6cnZrQkpJVzlIa1d2QS1wY1ZkaFppazhqZ0JuYjdySk9PbVlUN0p6MEo0SEJudHZpcFFhS1RqTVdqUk9ac3JQeVVZWWVDUlZCYWJsVkJyVXZSSDB0UQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-bc3d3053973c",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK chuyển trục cho vay sang doanh nghiệp lớn, phương án xử lý 32,5% cổ phần có tín hiệu mới",
-   "url": "https://thoibaotaichinhvietnam.vn/sacombank-chuyen-truc-cho-vay-sang-doanh-nghiep-lon-phuong-an-xu-ly-32-5-co-phan-co-tin-hieu-moi-206710.html",
-   "source": "thoibaotaichinhvietnam.vn",
-   "source_name": "Thời báo Tài chính Việt Nam",
-   "published": "2026-11-11T09:16+07:00",
-   "date_precision": "minute",
-   "excerpt": "Theo Chứng khoán Vietcap, dư nợ cho vay doanh nghiệp tại SACOMBANK tăng lên 59,2% quý III/2026, với nhiều tích cực khi chuyển dịch chiến lược sang phục vụ doanh nghiệp lớn và hệ sinh thái nhóm này, giúp tăng trưởng tín dụng có thể đạt 20%. Đáng chú ý, phương án bán 32,5% cổ phần liên quan đến ông Trầm Bê có diễn biến mới.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUjV3NWplczRjbTl0R0p6VlJZZmFrTGJ0LUZZT2l4cW40elJTaFYwR1I5S0FxZmJkWEFjZXIybEJOa29BUmtiWWJZQ09zekQ1NERGWTcydks1RzctWDBOaktuaGU0VjJlU3hueFdRX2poMVhXWWFMWmFyNDRCMXA2Q3VXRE84NmxVTXJNT184RzJhLXFud05seTBsLWhzZVF4T0c1MUNZUF9BMjRuTWY5WTJNbHlsUlBRSEtKb3ZZYU9lYmNrdVRYZEpPS0FUY2h1bUFpaEh1LTRkQQ?oc=5",
    "meta_tried": true
   },
   {
