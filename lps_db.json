@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-27T12:01+07:00",
+  "last_updated": "2026-12-27T12:31+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -1592,7 +1592,10 @@
    "https://vneconomy.vn/thi-truong-thieu-dong-luc-dan-dat-thanh-khoan-van-eo-uot-khoi-ngoai-tiep-tuc-ban-rong-tuan-qua.htm": "2026-12-27",
    "https://cafef.vn/ban-ngay-chi-la-mat-ho-dem-xuong-dan-piano-quat-khong-lo-moc-len-tu-day-nuoc-bi-mat-san-khau-ngam-15000-m-cua-ty-phu-pham-nhat-vuong-tren-dao-ngoc-188261227114956411.chn": "2026-12-27",
    "https://cafef.vn/lai-suat-ngan-hang-27-12-tai-agribank-vietcombank-bidv-vietinbank-mb-vpbanktechcombank-sacombank-hdbank-188261227114258874.chn": "2026-12-27",
-   "http://vietstock.vn/2026/12/chan-dung-sbi-holdings-tap-doan-nhat-xem-xet-cung-fpt-dau-tu-49-vao-san-tai-san-ma-hoa-vixex-737-1528115.htm": "2026-12-27"
+   "http://vietstock.vn/2026/12/chan-dung-sbi-holdings-tap-doan-nhat-xem-xet-cung-fpt-dau-tu-49-vao-san-tai-san-ma-hoa-vixex-737-1528115.htm": "2026-12-27",
+   "https://vneconomy.vn/xu-the-dong-tien-pha-day-1600-diem-thi-truong-se-ve-dau.htm": "2026-12-27",
+   "https://vneconomy.vn/vn-index-hoi-phuc-nhe-nha-dau-tu-than-trong-truoc-ap-luc-giam.htm": "2026-12-27",
+   "https://vneconomy.vn/mot-nam-dau-tu-day-song-gio-103-quy-co-phieu-dong-loat-thua-lo-trong-thang-112026-ca-nam-boc-hoi-hon-13.htm": "2026-12-27"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40044,7 +40047,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40104,7 +40107,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 679
+   "miss404": 680
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40127,7 +40130,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40176,7 +40179,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 679
+   "miss404": 680
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40210,7 +40213,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40238,7 +40241,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 679
+   "miss404": 680
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40261,7 +40264,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40283,7 +40286,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 679
+   "miss404": 680
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40306,7 +40309,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40328,7 +40331,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 679
+   "miss404": 680
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40350,7 +40353,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40391,7 +40394,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40760,7 +40763,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40807,7 +40810,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40844,7 +40847,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40873,7 +40876,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40902,7 +40905,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41056,7 +41059,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41152,7 +41155,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41214,7 +41217,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41343,7 +41346,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41351,7 +41354,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 333,
+   "miss404": 334,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41381,7 +41384,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41410,7 +41413,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41440,7 +41443,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-27T12:00+07:00",
+   "checked": "2026-12-27T12:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -46141,6 +46144,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-09a7e3acf504",
+   "party": "STB",
+   "kind": "news",
+   "title": "Lãi suất ngân hàng 27/12 tại Agribank, Vietcombank, BIDV, VietinBank, MB, VPBank,Techcombank, Sacombank, HDBank,...",
+   "url": "https://cafef.vn/lai-suat-ngan-hang-27-12-tai-agribank-vietcombank-bidv-vietinbank-mb-vpbanktechcombank-sacombank-hdbank-188261227114258874.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-27T11:40+07:00",
+   "date_precision": "minute",
+   "excerpt": "Khảo sát biểu lãi suất huy động trực tuyến tại 34 ngân hàng ngày 27/12 cho thấy mức lãi suất cao nhất đạt 7,1%/năm. Đáng chú ý, chênh lệch lãi suất giữa Agribank và ba ngân hàng còn lại trong nhóm Big4 lên tới 3,1 điểm % tại một số kỳ hạn.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSk1PbjJ1aVZxSnVKZG8ySG10ZHN1MEh6Z2U4cDhTN1JJNTdmLTNFNkdhekx3OEhCVUs3S1RGakhxZWtWeXdkUnRDczV1RTJ3T0VFenZjLXhub0diWHNfM1RqSjF0aXk5MjBUaHNzYVcybGNUZ0d0SVpnTjZ4cWZuTktpUklRNWFoV2VqSXk5eHU5QnoxNGw0dnJKc1Y4Z1k5OXl0Ti1oNmlveVdCMnhlNlgyd3JXdF8wVl9EZm14WUJDNjRUbU52MFFCbnJTRExhWWpocFdlcC05M0E?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-07890cf8d87f",
    "party": "STB",
    "kind": "news",
@@ -50081,22 +50100,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUXdxNDFjeVA0RUFmdzRUNldqTGstOHlTQU9JOS1ua0NlRW5SUGt5SFRrU29yZE8wb0hoTFdBa25GTFVGLVpZX1ctaERvVk5oejZUSWxMTzNoSHZNMVlsdkRXX2dXTGZHTkdlVk1SbXF6UUhWV2FkV0pST255eWdUWHdqS3pCOXNoTE9XOVNmNnBlTjJ1TzFrTDB4OXQ3Y0hhQl9LOE9CN0lHbjI5NWd0UU41UThLQQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-3d6be61d301a",
-   "party": "STB",
-   "kind": "news",
-   "title": "Lô cổ phần SACOMBANK của ông Trầm Bê và kỳ vọng mới dưới thời bầu Thụy",
-   "url": "https://nguoiquansat.vn/lo-co-phan-sacombank-cua-ong-tram-be-va-ky-vong-moi-duoi-thoi-bau-thuy-327420.html",
-   "source": "nguoiquansat.vn",
-   "source_name": "nguoiquansat.vn",
-   "published": "2026-11-11T09:52+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sau hơn một thập kỷ tồn đọng, lô cổ phần 32,5% tại SACOMBANK được kỳ vọng sớm tháo gỡ khi NHNN nối lại trao đổi về phương án xử lý.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVkZHLVdLaEpnUFRRT2ZRRTlMZXNZZVJXcFRVejZRUnU4elZvNWE2eTdtZ19Zb2MtNlBzLVVSTXl3M2I1SHREbFllV0tmQ0xZSTAxSGlzRE9OWXJ1bHRzXzZYelQ5STV0V2Mxb2pZN2RyVndPelUwN1ZqcGd6Wm8tc3RieTdESThzYzZaaThjTk9ONFBTUEhJSFpBRWtoMHNJbDB1T3dGcld0Zw?oc=5",
    "meta_tried": true
   },
   {
