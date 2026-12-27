@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-27T11:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-27T12:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1589,7 +1589,10 @@
    "https://cafef.vn/vifc-hcmc-trao-giay-phep-thanh-lap-va-hoat-dong-ngan-hang-thanh-vien-mo-duong-cho-nhung-giao-dich-dau-tien-2027-188261227112256655.chn": "2026-12-27",
    "http://vietstock.vn/2026/12/tap-doan-masan-ky-niem-30-nam-va-don-nhan-huan-chuong-lao-dong-hang-nhat-737-1528116.htm": "2026-12-27",
    "https://vneconomy.vn/chuyen-gia-ai-ung-dung-ai-tren-the-gioi-dang-rat-soi-dong-viet-nam-khong-the-cham-tre-trong-cuoc-dua.htm": "2026-12-27",
-   "https://vneconomy.vn/thi-truong-thieu-dong-luc-dan-dat-thanh-khoan-van-eo-uot-khoi-ngoai-tiep-tuc-ban-rong-tuan-qua.htm": "2026-12-27"
+   "https://vneconomy.vn/thi-truong-thieu-dong-luc-dan-dat-thanh-khoan-van-eo-uot-khoi-ngoai-tiep-tuc-ban-rong-tuan-qua.htm": "2026-12-27",
+   "https://cafef.vn/ban-ngay-chi-la-mat-ho-dem-xuong-dan-piano-quat-khong-lo-moc-len-tu-day-nuoc-bi-mat-san-khau-ngam-15000-m-cua-ty-phu-pham-nhat-vuong-tren-dao-ngoc-188261227114956411.chn": "2026-12-27",
+   "https://cafef.vn/lai-suat-ngan-hang-27-12-tai-agribank-vietcombank-bidv-vietinbank-mb-vpbanktechcombank-sacombank-hdbank-188261227114258874.chn": "2026-12-27",
+   "http://vietstock.vn/2026/12/chan-dung-sbi-holdings-tap-doan-nhat-xem-xet-cung-fpt-dau-tu-49-vao-san-tai-san-ma-hoa-vixex-737-1528115.htm": "2026-12-27"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40041,7 +40044,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40101,7 +40104,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 678
+   "miss404": 679
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40124,7 +40127,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40173,7 +40176,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 678
+   "miss404": 679
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40207,7 +40210,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40235,7 +40238,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 678
+   "miss404": 679
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40258,7 +40261,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40280,7 +40283,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 678
+   "miss404": 679
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40303,7 +40306,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40325,7 +40328,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 678
+   "miss404": 679
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40347,7 +40350,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40388,7 +40391,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40757,7 +40760,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40804,7 +40807,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40841,7 +40844,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40870,7 +40873,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40899,7 +40902,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41053,7 +41056,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41149,7 +41152,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41211,7 +41214,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41340,7 +41343,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41348,7 +41351,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 332,
+   "miss404": 333,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41378,7 +41381,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41407,7 +41410,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41437,7 +41440,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-27T11:30+07:00",
+   "checked": "2026-12-27T12:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -46122,6 +46125,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-c9f08976d60e",
+   "party": "STB",
+   "kind": "news",
+   "title": "Nhìn lại giải hạng Nhất Sacombank 2026/27: Cuộc đua thăng hạng ngày càng nóng!",
+   "url": "https://bongdaplus.vn/hang-nhat-quoc-gia/nhin-lai-giai-hang-nhat-sacombank-2026-27-cuoc-dua-thang-hang-ngay-cang-nong-5358672612.html",
+   "source": "bongdaplus.vn",
+   "source_name": "Tạp chí Bóng đá",
+   "published": "2026-12-27T11:49+07:00",
+   "date_precision": "minute",
+   "excerpt": "Khép lại lượt đi giải hạng Nhất Sacombank 2026/27, cuộc đua giành 2 chiếc vé thăng hạng V.League đang trở nên khó lường khi những ứng viên ban đầu không chiếm được ưu thế tuyệt đối, trong khi nhiều cái tên bất ngờ nổi lên.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX2FnUUh3WmVhNThRRUI0UGNSZldiWkdKZENjZ2x6QWt2X1pfOGRobi1tTk1SZ1ZDRDVwQmZTN2htUUYwNnM5bWZPWGJNTXFkX2xwWnZnS29mX0dKWUhOdkF2MGZkT1daWjNzd09nLTY3TTZudnE4SGpQY3RDeHpxcWRmRGJiQ1h0Q20xd2NHSU9HNnI5VVhDcWhzSEhSTEZjSVB2cEZ3eUFBWXAyN2x5T3VKU0dtM0Y2XzBodHlfcnNjNjA3X3IzWW5ZQjFoZw?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-07890cf8d87f",
    "party": "STB",
    "kind": "news",
@@ -50078,22 +50097,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVkZHLVdLaEpnUFRRT2ZRRTlMZXNZZVJXcFRVejZRUnU4elZvNWE2eTdtZ19Zb2MtNlBzLVVSTXl3M2I1SHREbFllV0tmQ0xZSTAxSGlzRE9OWXJ1bHRzXzZYelQ5STV0V2Mxb2pZN2RyVndPelUwN1ZqcGd6Wm8tc3RieTdESThzYzZaaThjTk9ONFBTUEhJSFpBRWtoMHNJbDB1T3dGcld0Zw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-0c4ae3d43da9",
-   "party": "STB",
-   "kind": "news",
-   "title": "Tìm phương án xử lý 32,5% cổ phần liên quan ông Trầm Bê tại Sacombank",
-   "url": "https://vietnamfinance.vn/tim-phuong-an-xu-ly-325-co-phan-lien-quan-ong-tram-be-tai-sacombank-d153525.html",
-   "source": "vietnamfinance.vn",
-   "source_name": "VietnamFinance",
-   "published": "2026-11-11T09:30+07:00",
-   "date_precision": "minute",
-   "excerpt": "(VNF) - Ngân hàng Sacombank cho biết, phía Ngân hàng Nhà nước đã khởi động lại các cuộc trao đổi về phương án xử lý với 32,5% cổ phần liên quan đến ông Trầm Bê.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV2pISW4xZlk2VmFoNWFTQzJSMVZFWi1rd2x5ZmtNWTdMUEVfZHZhdU9CbWFrcFhuOEJpOTFJY2k4emRaY2hLTmE2TnJIdFVOXzZOb0V6cnZrQkpJVzlIa1d2QS1wY1ZkaFppazhqZ0JuYjdySk9PbVlUN0p6MEo0SEJudHZpcFFhS1RqTVdqUk9ac3JQeVVZWWVDUlZCYWJsVkJyVXZSSDB0UQ?oc=5",
    "meta_tried": true
   },
   {
