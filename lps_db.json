@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-28T17:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-28T18:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1667,7 +1667,11 @@
    "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn": "2026-12-28",
    "https://cafef.vn/mot-hang-hang-khong-gia-re-noi-tieng-dong-nam-a-thong-bao-cat-giam-250-nhan-su-trong-do-co-96-phi-cong-188261228171910873.chn": "2026-12-28",
    "https://cafef.vn/vietinbank-rao-ban-khoan-no-gan-439-ty-dong-cua-ba-huan-long-an-tai-san-the-chap-co-ca-trang-trai-gan-43-ha-va-dan-ga-188261228165949441.chn": "2026-12-28",
-   "http://vietstock.vn/2026/12/hai-an-du-chi-71-trieu-usd-dong-them-2-tau-container-737-1528412.htm": "2026-12-28"
+   "http://vietstock.vn/2026/12/hai-an-du-chi-71-trieu-usd-dong-them-2-tau-container-737-1528412.htm": "2026-12-28",
+   "https://cafef.vn/san-bay-long-thanh-giai-doan-2-co-the-doi-chu-dau-tu-lanh-dao-acv-noi-gi-188261228174854152.chn": "2026-12-28",
+   "https://cafef.vn/vietjet-dua-may-bay-den-australia-lieu-co-the-canh-tranh-voi-qantas-va-virgin-188261228174929946.chn": "2026-12-28",
+   "https://www.tinnhanhchungkhoan.vn/co-phieu-can-quan-tam-ngay-2912-post403961.html": "2026-12-28",
+   "https://www.tinnhanhchungkhoan.vn/khoi-ngoai-mua-rong-gan-190-ty-dong-trong-phien-hop-nhat-san-hose-ngay-2812-post403956.html": "2026-12-28"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40167,7 +40171,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40227,7 +40231,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 728
+   "miss404": 729
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40250,7 +40254,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40299,7 +40303,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 728
+   "miss404": 729
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40333,7 +40337,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40361,7 +40365,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 728
+   "miss404": 729
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40384,7 +40388,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40406,7 +40410,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 728
+   "miss404": 729
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40429,7 +40433,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40451,7 +40455,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 728
+   "miss404": 729
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40473,7 +40477,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40514,7 +40518,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40883,7 +40887,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40930,7 +40934,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40967,7 +40971,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40996,7 +41000,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -41025,7 +41029,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41179,7 +41183,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41275,7 +41279,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41337,7 +41341,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41466,7 +41470,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41474,7 +41478,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 382,
+   "miss404": 383,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41504,7 +41508,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41533,7 +41537,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41563,7 +41567,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T17:31+07:00",
+   "checked": "2026-12-28T18:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -46251,6 +46255,38 @@
    "meta_tried": true
   },
   {
+   "id": "rel-d59f65cb86e4",
+   "party": "STB",
+   "kind": "news",
+   "title": "Bà Nguyễn Thị Kiều Anh chính thức ngồi ghế Tổng giám đốc Sacombank",
+   "url": "https://mekongasean.vn/ba-nguyen-thi-kieu-anh-chinh-thuc-ngoi-ghe-tong-giam-doc-sacombank-63351.html",
+   "source": "mekongasean.vn",
+   "source_name": "Mekong ASEAN",
+   "published": "2026-12-28T17:37+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bà Nguyễn Thị Kiều Anh được bổ nhiệm làm Tổng giám đốc Sacombank kể từ 28/12/2026, sau gần 2 tháng giữ chức quyền tổng giám đốc.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGJvR3NqUXo1UDg1VmI2b29LQ2ZGX1E5ekpMdW9Jb21MYWhLemRCbHlBdWpqN3VqaE5LWTU2djRteU1XWlM4Qzh4R1QxMG9sbVA4cFBOWjlINm5KWHRuMzFsYVNJRlJDSm5SQmVQVVFYZFY1dVU1REpSZlAwN2cyS3V4ajVyNjlaWEFrd09PQk9lT05abjVEM0p4SkQ4dE82ZVE?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-30a98bcda634",
+   "party": "STB",
+   "kind": "news",
+   "title": "Sacombank có tổng giám đốc mới",
+   "url": "https://vnexpress.net/sacombank-co-tong-giam-doc-moi-5161177.html",
+   "source": "vnexpress.net",
+   "source_name": "VnExpress",
+   "published": "2026-12-28T17:30+07:00",
+   "date_precision": "minute",
+   "excerpt": "Một năm sau khi gia nhập Sacombank, bà Nguyễn Thị Kiều Anh được bổ nhiệm làm tổng giám đốc nhà băng, thời hạn 5 năm.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WczVmY0hOUER0bmFXN3hMNW9Nc1dlN2NYbmhpdEdydWR6OWEwRGFOdTkzMlpiX2pRYVNLWEtQX0hZQWgtTmpTRjZtWWE2YkxKTXNWRGhLTHlhekZZS2NTMGZzdUtYeXFPZjlHcG1FdTZ0LTg?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-c197bcc562de",
    "party": "STB",
    "kind": "news",
@@ -50210,35 +50246,35 @@
    "meta_tried": true
   },
   {
-   "id": "rel-131870e081ee",
-   "party": "STB",
+   "id": "rel-9d281fb12ba8",
+   "party": "SCEX",
    "kind": "news",
-   "title": "Sacombank sau gần một năm tái cấu trúc",
-   "url": "https://nhadautu.vn/sacombank-sau-gan-mot-nam-tai-cau-truc-d108823.html",
-   "source": "nhadautu.vn",
-   "source_name": "Nhadautu.vn",
-   "published": "2026-11-13T07:00+07:00",
+   "title": "SCEX trở thành sàn tài sản mã hóa đầu tiên được cấp phép tại Việt Nam Theo Vietstock",
+   "url": "https://vn.investing.com/news/economy-news/scex-tro-thanh-san-tai-san-ma-hoa-dau-tien-duoc-cap-phep-tai-viet-nam-2792817",
+   "source": "vn.investing.com",
+   "source_name": "Investing.com Việt Nam",
+   "published": "2026-12-28T17:46+07:00",
    "date_precision": "minute",
    "excerpt": "",
    "excerpt_origin": "",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iVUdRNHg3SlkzamNrcEk3YVhJeUFNNFBDZTJjTGJlTnNKNTNWOXJZVHl2dHpqMlN4b3VwSy11YV9ic2NlZmk3NVJHVVVnU21fb2h1Znk0TmRSbWFfRDF3b3RHT3ozWVVlWEpMazZtSF9QY0k0bkpXbmc0Yw?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkcwSG1IVnBZMllRbFJXenBkTXYxR1JhUERRaWtSNXFsVUFIYjdfRnpuci13MFpJa2NZLTk4V2ZiTTUzZ1hPTWNWUGUyMTFyc01Ra2hKQ2RwcjRpdmNVRjJ0VXY5VHp0MGR2bzVTTjBGNDRaSGZCZ1BxUkpaSkpNUFJtVG9xSW9fVVZkdGFiekdzZEE4eXJjSVFQY21wcDREU2toNW9ocmMyNHZ5c2lFV1YtLUtpMld5bUtMaw?oc=5",
    "meta_tried": true
   },
   {
-   "id": "rel-0bca65cffb49",
-   "party": "STB",
+   "id": "rel-76cdb1753563",
+   "party": "SCEX",
    "kind": "news",
-   "title": "Ngày 13/11, gửi dưới 1 tỷ đồng kỳ hạn 6 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-   "url": "https://cafef.vn/ngay-13-11-gui-duoi-1-ty-dong-ky-han-6-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261112234438454.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-13T01:31+07:00",
+   "title": "SCEX nhận giấy phép đầu tiên để làm sàn tài sản mã hóa tại Việt Nam",
+   "url": "https://bbw.vn/scex-nhan-giay-phep-dau-tien-de-lam-san-tai-san-ma-hoa-tai-viet-nam-62570.html",
+   "source": "bbw.vn",
+   "source_name": "Bloomberg Businessweek Vietnam",
+   "published": "2026-12-28T17:30+07:00",
    "date_precision": "minute",
-   "excerpt": "Lãi suất tiết kiệm kỳ hạn 6 tháng tại các ngân hàng đang có sự chênh lệch đáng kể giữa các nhà băng và giữa hai hình thức gửi tại quầy, gửi online. Với khoản tiền gửi dưới 1 tỷ đồng, số tiền lãi khách hàng nhận được sẽ phụ thuộc vào ngân hàng, số tiền gửi và sản phẩm tiết kiệm lựa chọn.",
+   "excerpt": "SCEX của hệ sinh thái Sacombank đã trở thành đơn vị đầu tiên về đích trong cuộc đua giành giấy phép để vận hành sàn mã hóa tại Việt Nam.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWWtfSHBzN1VpZkZxT1lFRVN3RDdDVXhNUlN1SlhEaFRZMDhmVTVNUnhHWGFERFR1bzFMU3JEQmhkLUo1c2hJRDhkakp4dGlTMkt6Qk53VGxGekdqMWhKSEJ5NnVvQjJKSmJ0SmUwcDRSZWc0dV9yWjVvU2NiaV9yd2dsMERFZFM3OE4zSHc5Ui1Ua1dBMUNwYS1kaXRWdDdMMmNKSFVkVzR2ZnhFeDVNelNRT291ZzdMeEl4cm5ISUFpMzc4a19hbVVnMDVBdUFHQTJhemRuZVE1N2tIRnBYdjhhcDFjMDFNQS1ZMFAwdldaVUpQX01UUFNoWQ?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQazBVa2dySmwzM0RTY01kV0ZVWHdsUTJXLVlydEZSc3l6RkJQSXdiMVZZN0l1QVgwaURvamlBZkJ5Si1BNGNnRWs2TG5WWXJZdDZvb0c2QUM4Qkw0WlJZcDBGUTJyMjJyYWh1WlUxUEh1TEF1ZldkbVcyeXdXb0hJOVB6d25zaEhFTG1FZkNDRXRwelhjdjNqNg?oc=5",
    "meta_tried": true
   },
   {
