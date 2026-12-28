@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-28T20:00+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-28T20:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 43 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1684,7 +1684,11 @@
    "https://www.tinnhanhchungkhoan.vn/nhan-dinh-thi-truong-phien-giao-dich-ngay-2912-giam-ty-trong-co-phieu-co-dien-bien-kem-post403959.html": "2026-12-28",
    "https://www.tinnhanhchungkhoan.vn/su-kien-chung-khoan-dang-chu-y-ngay-2912-post403960.html": "2026-12-28",
    "https://www.tinnhanhchungkhoan.vn/thi-truong-tai-chinh-24h-chung-khoan-dieu-chinh-gia-vang-suy-yeu-post403946.html": "2026-12-28",
-   "https://www.tinnhanhchungkhoan.vn/goc-nhin-ky-thuat-phien-giao-dich-chung-khoan-ngay-2912-nhieu-kha-nang-tiep-tuc-dieu-chinh-post403958.html": "2026-12-28"
+   "https://www.tinnhanhchungkhoan.vn/goc-nhin-ky-thuat-phien-giao-dich-chung-khoan-ngay-2912-nhieu-kha-nang-tiep-tuc-dieu-chinh-post403958.html": "2026-12-28",
+   "https://cafef.vn/tap-doan-cang-vu-hang-dau-trung-quoc-coi-viet-nam-la-trong-diem-cua-trong-diem-18826122820070718.chn": "2026-12-28",
+   "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2812-khoi-ngoai-va-tu-doanh-cung-mua-rong-ngay-vn-index-mat-16-diem-830-1528632.htm": "2026-12-28",
+   "http://vietstock.vn/2026/12/ba-thanh-vien-hdqt-kienlongbank-xin-tu-nhiem-ngan-hang-buoc-vao-giai-doan-chuyen-doi-mo-hinh-to-chuc-737-1528669.htm": "2026-12-28",
+   "http://vietstock.vn/2026/12/them-thanh-vien-hdqt-nam-long-dang-ky-mua-co-phieu-nlg-739-1528666.htm": "2026-12-28"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40184,7 +40188,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40244,7 +40248,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 733
+   "miss404": 734
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40267,7 +40271,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40316,7 +40320,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 733
+   "miss404": 734
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40350,7 +40354,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40378,7 +40382,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 733
+   "miss404": 734
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40401,7 +40405,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40423,7 +40427,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 733
+   "miss404": 734
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40446,7 +40450,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40468,7 +40472,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 733
+   "miss404": 734
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40490,7 +40494,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40531,7 +40535,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40900,7 +40904,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40947,7 +40951,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40984,7 +40988,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -41013,7 +41017,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -41042,7 +41046,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41196,7 +41200,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41292,7 +41296,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41354,7 +41358,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41483,7 +41487,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41491,7 +41495,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 387,
+   "miss404": 388,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41521,7 +41525,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41550,7 +41554,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41580,7 +41584,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T20:00+07:00",
+   "checked": "2026-12-28T20:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -46268,6 +46272,38 @@
    "meta_tried": true
   },
   {
+   "id": "rel-7dbee8800253",
+   "party": "STB",
+   "kind": "news",
+   "title": "Bà Nguyễn Thị Kiều Anh làm Tổng Giám đốc SACOMBANK",
+   "url": "https://www.sggp.org.vn/ba-nguyen-thi-kieu-anh-lam-tong-giam-doc-sacombank-post888964.html",
+   "source": "sggp.org.vn",
+   "source_name": "BÁO SÀI GÒN GIẢI PHÓNG",
+   "published": "2026-12-28T20:15+07:00",
+   "date_precision": "minute",
+   "excerpt": "Chiều 28-12, Ngân hàng Nhà nước (NHNN) có Công văn số 12168/NHNN-QLGS chấp thuận bổ nhiệm bà Nguyễn Thị Kiều Anh giữ chức vụ Tổng Giám đốc Ngân hàng TMCP Sài Gòn Thương Tín (SACOMBANK).",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamhGcnU4OEc1dXhBeDFqZm9fMDAwNHlFTzQzVEw0bWliYVJzeGUwaHZSQjVJdHB1OTVJMjZNNjN2RTZMMTBhN0RJT3dfUjVSLVhpR3RzNTRjbnZuaVY2NUpwUW5lamRPYmoyOVRWbTRQYjhYQ3ZsdWdYMy10cTNJQWRxN3ZpSFB0SngzbUxqejZVMWpj?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-585589a154f1",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK kiện toàn nhân sự cấp cao, bà Nguyễn Thị Kiều Anh được bổ nhiệm làm Tổng Giám đốc",
+   "url": "https://thoibaotaichinhvietnam.vn/sacombank-kien-toan-nhan-su-cap-cao-ba-nguyen-thi-kieu-anh-duoc-bo-nhiem-lam-tong-giam-doc-209191.html",
+   "source": "thoibaotaichinhvietnam.vn",
+   "source_name": "Thời báo Tài chính Việt Nam",
+   "published": "2026-12-28T19:57+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 28/12, Ngân hàng Nhà nước chấp thuận bổ nhiệm bà Nguyễn Thị Kiều Anh làm Tổng Giám đốc SACOMBANK, sau khi bà ở vị trí Quyền Tổng Giám đốc từ ngày 2/11. Với tổng tài sản vượt 1 triệu tỷ đồng, nhiều chỉ tiêu kinh doanh đã cán đích, việc kiện toàn nhân sự cấp cao được kỳ vọng góp phần đẩy nhanh tiến độ hoàn tất Đề án tái cơ cấu.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcnE3SVhGU1QzeDVIcVdnVmJuSUxnLVduMVV4a3Zsc0RLWWExMlZ1OEx0SUJNUTRUU204TDdiTEpZOXlHT24xOUlSc2RPYWl3cExJS3dldl9tTmFfRUtBVzdKV0pQeDVEcF9CWFlvV0Jidll6TU5mQkpxR2ZiOHJUY2dodk5leEhPY1pZblRmeXJtRDFLbWE4NVRhYXlVeFhiYkkybXhiSjQyQWN2VVhYTmJyeFJhbXhieFBYTGZfVmdlcGN0T2dFekczZTZTZ1FMVGc?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-4d586f00deb8",
    "party": "STB",
    "kind": "news",
@@ -46281,6 +46317,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRnd3TXRmME1mLWQwaEUzYTVhc2JDRmNxdXlQZ1dfVU5BOGJINmVoX3h5SENVTFZ1UlRseXg1dWRKbzdxWGNDQWlIVjF0MmJBeFpBZ3lwN1A1RkwxdG5zbGRpa0JvbHotVXZrLWJCM1k0ZnRxYWsyMmlaMnNmZW5keFVBTUM2VEF0RFdSLV8tMnpqTzUwczBDcTZ2OHc3VjAzel96YnN0ZmdPQjA4OHJaNg?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-324d9314d167",
+   "party": "STB",
+   "kind": "news",
+   "title": "Lãi suất ngân hàng 28 / 12 / 2026 tại MB , VPBank , Techcombank , SACOMBANK và nhiều ngân hàng khác",
+   "url": "https://cafebiz.vn/lai-suat-ngan-hang-28-12-tai-mb-vpbanktechcombank-sacombank-hdbank-agribank-vietcombank-bidv-vietinbank-176261228192642306.chn",
+   "source": "cafebiz.vn",
+   "source_name": "CafeBiz",
+   "published": "2026-12-28T19:26+07:00",
+   "date_precision": "minute",
+   "excerpt": "Mặt bằng lãi suất huy động trực tuyến tại các ngân hàng duy trì ổn định trong những ngày cuối năm 2026. Có 20 ngân hàng niêm yết lãi suất từ 6%/năm trở lên ở kỳ hạn 12 tháng, trong khi mức cao nhất ở kỳ hạn 18 tháng đạt 7,1%/năm.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU1VxNVk4MXRud2R6cW9GOWRibHo4R3BHZWZqelZDcjNfVHJlTjVLWHpJak9NdHFxZ1Z0SFNuLVo4R0V5ZlpqNlU0djJwTkNkcVQ5ZDV2SzFHN1d5bEJYVzg1T0ZTR0ZVSkxpX284dnFIaURmd2Q0SVRabzJBd2pWMVhIb3FGeXF5bS1IYVVwNzkxc3dkcm1FWEJ2SEtKLVhXbFBCUjdaUUpwclU0UE1QYnNPUVNEYmhFdng0S1BpRGtLV3JSREZHQ1UtWnNkUW1NZU1zS25EQXpLS1JZbnc?oc=5",
    "meta_tried": true
   },
   {
@@ -46357,6 +46409,22 @@
    "excerpt_origin": "",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOTBZbUlZd2NFMDNwbXU2RjNNZThDc0lCVWo4Z0N1aEQ0azJWT1dYUG85TjNpenBpaGk2SDR3Z0ZFQktRdGpYVHZRQUpIdjFtWGsxMnV4WVRFVUVWb0w3czA5S1EyUGJlSjhLbm1ZX0J4ekRWRE14R0lCMWg2cGNwZkdNemJvRnc?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-c9476756ea55",
+   "party": "STB",
+   "kind": "news",
+   "title": "Bà Nguyễn Thị Kiều Anh được bổ nhiệm làm Tổng giám đốc Sacombank",
+   "url": "https://dantri.com.vn/kinh-doanh/ba-nguyen-thi-kieu-anh-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-20261228170505847.htm",
+   "source": "dantri.com.vn",
+   "source_name": "Báo Dân trí",
+   "published": "2026-12-28T17:11+07:00",
+   "date_precision": "minute",
+   "excerpt": "(Dân trí) - Ngày 28/12, Ngân hàng Nhà nước có công văn chấp thuận bổ nhiệm chức danh Tổng giám đốc Ngân hàng TMCP Sài Gòn Tài Lộc (Sacombank) đối với bà Nguyễn Thị Kiều Anh.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQW1kQjlQVkxYaVNEMlpnTzJ0SjNJQ2EyTEtxcmc3RUtpTmtfdnhvN2lmZkNUTHV6ZFpZQ1JncVBsamVUdkdLT1NXVGhqYjdXaXkxV2ZrcGphUW5Ic2VLLUd1M2E0MDYtOF9MWGczVmNzVlFDaTZ3dko0YUwwZEFNRzNSS2pnd2ZyanN0Sk16ODJlZVRsNmI2MC1rVkRWRjZCVkdxMjZacjNsYmd6Yk1hWUdabDRMNmJOUm1R?oc=5",
    "meta_tried": true
   },
   {
@@ -50195,66 +50263,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-e6b7d5ad8305",
-   "party": "STB",
-   "kind": "news",
-   "title": "Lãi suất ngân hàng ngày 14/11 tại Agribank, Vietcombank, BIDV, VietinBank, MB, VPBank, Techcombank, Sacombank, HDBank,...",
-   "url": "https://cafef.vn/lai-suat-ngan-hang-ngay-14-11-tai-agribank-vietcombank-bidv-vietinbank-mb-vpbank-techcombank-sacombank-hdbank-18826111420353606.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-14T20:33+07:00",
-   "date_precision": "minute",
-   "excerpt": "Lãi suất huy động trực tuyến ngày 14/11 ghi nhận nhiều ngân hàng niêm yết mức 7%/năm ở các kỳ hạn từ 6 đến 18 tháng. Đáng chú ý, nhóm Big4 cùng áp dụng lãi suất 6,8%/năm ở kỳ hạn 12 tháng, trong khi VPBank niêm yết mức 7,1%/năm ở kỳ hạn 18 tháng, cao nhất trong bảng khảo sát 35 ngân hàng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUzgwNTVjdjJVdTh6Mmw4YXZJb2Y0SXpFaXRlRTBpVE9rSTJ3dUdteXhKMVhZTF9XZ0oxLWZGSzVTNXIzaEVlOHRmN0p3b0JrbWZsZDNtSk40TXpBOGhwZ1ZMYmEtc3BkenE2X2tSdnlyMjduRWVvcFV1ODllVVBLM29mc3Z5M0JGYzVId3dab0dYUUhUX1RvMmtJb0lBY1I3N3dkVE81VjU3YXllZXFtWUZRZ2FKMU5Vak1acDNQVGtNYWdUZmJCd0xrTDlKRGNoQkhvdFNPQWNSRHdpdXQyQWhB?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-7ebb392cce1f",
-   "party": "STB",
-   "kind": "news",
-   "title": "Ngôi trường đại học 70 năm tuổi ở Hà Nội có dàn cựu sinh viên toàn Chủ tịch tập đoàn lớn: Từ Hòa Phát, Sunhouse, Sacombank đến cả Vietlott, đó là trường nào?",
-   "url": "https://ngoisao.vn/theo-dong-su-kien/tin-nong-trong-ngay/ngoi-truong-dai-hoc-70-nam-tuoi-o-ha-noi-co-dan-cuu-sinh-vien-toan-chu-tich-tap-doan-lon-tu-hoa-phat-sunhouse-sacombank-den-ca-vietlott-do-la-truong-nao-d495551.html",
-   "source": "ngoisao.vn",
-   "source_name": "Ngôi Sao VN",
-   "published": "2026-11-14T15:28+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQbEhjdk1WVkdmNVpkR2dhdXJOT3RWSlJkbVNqT0c4ZFg5STdpblNuTy00a2FwY2RuY2J0Zy15bmhTd1EyaU5LTThmcnhVUkhmM20yNHJBUDFfLUZ3dzZ6dV9zdHA5djVpT1RuRzllRTJfVWJjbDd2WnZ1MERiSWd4UDcwc25DeVVPRk9WMjJfUWNhYnc2YVdURGJYNjBwUGhud1l5c3dOUXZJUUlLVzN3S2VTVUh2MTBPZHFGVnFYcm5JVXJfeGNWZ1pQVjZPeE9ReERSZ2dDU3FoMHZXUmgzTWMwcGJIOWJmT1hkd0tEQnVGWnJOdnpyMkxIU3lXRExiakc2Rl9zakFJM3N4Tm0zNVRqT3ZkREVRbnNpUkFHY3JSWkl1WkczdGJ2ZTlZWlFldTVMQVZFREhKbUx3YjExMFBCb1A?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-191ba26b7ec6",
-   "party": "STB",
-   "kind": "news",
-   "title": "Ngày 14/11, gửi dưới 1 tỷ đồng kỳ hạn 18 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
-   "url": "https://cafef.vn/ngay-14-11-gui-duoi-1-ty-dong-ky-han-18-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261113224114723.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-14T02:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Với kỳ hạn 18 tháng, lãi suất huy động tại 7 ngân hàng được khảo sát có sự chênh lệch đáng kể giữa hình thức gửi tại quầy và gửi trực tuyến. Trong đó, lãi suất online cao nhất trong nhóm lên tới 7,4%/năm, trong khi một số ngân hàng niêm yết dưới 5,5%/năm.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYkhqbHhKazVSY242bndzdVF4RUZ5OHp1cV9WaDk5eEJOR29lRXRfSG5xNHBoSUR4RC1vVGIxRnhYbWNyYjRiT1c0VU9YSmhlNGhoVUt0ZlFONFJGeU9id1poV0phYnozZ3BJRGxKa0s3VjNNUWNjSTFyUlQydHZWdU51bkNmekxodXBIQVd1TmQtOTl0aEhBbXp5TGZGb0liaXRfdFR3cXFBZkxISnRhVkp2ZFlYWkdMbVVXNjZDM29ZLWZ4eDlBMGppQWstMUVoYi1RVlZwaUNhVUswRVBkbFRpRFg5X282M0RUbDB4TXFVOTd3ZmJteV9kVUM?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2514234",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Nghị quyết HĐQT thông qua hồ sơ đăng ký chào bán trái phiếu ra công chúng năm 2026",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2514234",
-   "source": "hsx.vn",
-   "published": "2026-11-13T17:52",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc công bố Nghị quyết HĐQT thông qua hồ sơ đăng ký chào bán trái phiếu ra công chúng năm 2026 như sau:",
-   "excerpt_origin": "hose"
-  },
-  {
    "id": "rel-75da01f53669",
    "party": "SCEX",
    "kind": "news",
@@ -50316,6 +50324,22 @@
    "excerpt_origin": "",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkcwSG1IVnBZMllRbFJXenBkTXYxR1JhUERRaWtSNXFsVUFIYjdfRnpuci13MFpJa2NZLTk4V2ZiTTUzZ1hPTWNWUGUyMTFyc01Ra2hKQ2RwcjRpdmNVRjJ0VXY5VHp0MGR2bzVTTjBGNDRaSGZCZ1BxUkpaSkpNUFJtVG9xSW9fVVZkdGFiekdzZEE4eXJjSVFQY21wcDREU2toNW9ocmMyNHZ5c2lFV1YtLUtpMld5bUtMaw?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-f5c2e6dbed12",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX becomes the first cryptocurrency exchange to be licensed.",
+   "url": "https://www.vietnam.vn/en/scex-tro-thanh-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-28T17:46+07:00",
+   "date_precision": "minute",
+   "excerpt": "According to license number 01/GP-BTC issued on December 24, 2026, SCEX became the first entity licensed to organize a cryptocurrency trading market in Vietnam.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzhTMVRJdjdfM09MRV9vdUhTSGR3ZVE2X2ZGeUpDd2tnWFdQNXdKNWhjQklkRmJGQjZvNzZna2JQQUxWaEk0UGQ2cHphQzN0X0U1MUNHTG5TeG5uQXg3NU1xcW9uSDAyYW5hZ1FNYk04dlJiQWIxTVNHNlpLV0ZXSmR5WUVOWUFaby1lRlB5SHJvNEZrZ0lN?oc=5",
    "meta_tried": true
   },
   {
