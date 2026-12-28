@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-28T10:00+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-28T10:30+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1606,7 +1606,10 @@
    "http://vietstock.vn/2026/12/doanh-nghiep-thuoc-bo-xay-dung-uoc-loi-nhuan-truoc-thue-tren-77-ngan-ty-vuot-37-ke-hoach-737-1528160.htm": "2026-12-28",
    "https://vneconomy.vn/gan-38600-ty-dong-bi-rut-khoi-cac-quy-dau-tu-trong-11-thang-etf-tro-thanh-tam-diem-thao-von.htm": "2026-12-28",
    "https://cafef.vn/co-phieu-novaland-roi-xuong-duoi-menh-gia-dot-chao-ban-8000-ty-dong-them-kho-188261228093825385.chn": "2026-12-28",
-   "https://cafef.vn/chi-can-chup-anh-cay-trong-nong-dan-co-the-nho-ai-cua-phan-bon-ca-mau-nhan-dien-sau-benh-18826122808475332.chn": "2026-12-28"
+   "https://cafef.vn/chi-can-chup-anh-cay-trong-nong-dan-co-the-nho-ai-cua-phan-bon-ca-mau-nhan-dien-sau-benh-18826122808475332.chn": "2026-12-28",
+   "https://cafef.vn/nui-tien-khong-lo-dang-cho-thoi-diem-do-bo-thi-truong-chung-khoan-188261228101716131.chn": "2026-12-28",
+   "https://cafef.vn/gia-vang-hom-nay-28-12-giam-ngay-trong-phien-dau-tuan-188261228100753052.chn": "2026-12-28",
+   "https://www.tinnhanhchungkhoan.vn/hose-tiep-nhan-299-co-phieu-tu-hnx-quy-mo-von-hoa-ca-san-dat-806-trieu-ty-dong-post403916.html": "2026-12-28"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40106,7 +40109,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40166,7 +40169,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 713
+   "miss404": 714
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40189,7 +40192,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40238,7 +40241,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 713
+   "miss404": 714
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40272,7 +40275,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40300,7 +40303,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 713
+   "miss404": 714
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40323,7 +40326,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40345,7 +40348,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 713
+   "miss404": 714
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40368,7 +40371,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40390,7 +40393,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 713
+   "miss404": 714
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40412,7 +40415,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40453,7 +40456,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40822,7 +40825,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40869,7 +40872,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40906,7 +40909,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40935,7 +40938,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40964,7 +40967,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41118,7 +41121,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41214,7 +41217,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41276,7 +41279,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41405,7 +41408,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41413,7 +41416,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 367,
+   "miss404": 368,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41443,7 +41446,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41472,7 +41475,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41502,7 +41505,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T10:00+07:00",
+   "checked": "2026-12-28T10:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -46190,6 +46193,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-85b66aa5633d",
+   "party": "STB",
+   "kind": "news",
+   "title": "Giá bạc sáng ngày 28/12 tại Phú Quý, Sacombank, DOJI, Bảo Tín Mạnh Hải",
+   "url": "https://cafef.vn/gia-bac-sang-ngay-28-12-tai-phu-quy-sacombank-doji-bao-tin-manh-hai-188261228102111405.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2026-12-28T10:20+07:00",
+   "date_precision": "minute",
+   "excerpt": "Giá bạc trong nước giảm nhẹ trong phiên đầu tuần.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd3Z5ZWtPRUVLNEpCdF9SWWhwNmI4UnRVbGZxNjg1NUl3bEFoNWhFZkdsN3UzRDNhVUhNSEhYZThVUFcxb3RpM25CTGVfZmtUWGxCMnVJRjA4c3I1RTBYT2ZTRF9FcnBaeThEUm4ya0MzQXk3enVzMHE0NG01cmswcXZlc2ZiRUNJUmVCTXJrTjNGYUt1d29wbFFSMEN2TFkzVUxFRHdYMU5aMkE?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-c9f08976d60e",
    "party": "STB",
    "kind": "news",
@@ -50162,22 +50181,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS2NsaU5LaVRvbkFsckprMG1WNklwMWRuTXdLdGNUaUdIeGhkWTMxeWlPNWlJcnRzb2h0cU03TURUTGhTNGlNeWwtRmpfOU9hVDFsZEhsTm5taHFTSFZqcGlBTmk1MjZPbkdmWkVDTmQxWHRBRFBDWDFFWDJDRUpjck1ObjVkVVRlbDdiSHB5YjBxaTl1cGd5NWVQcUFkTlZqeURRbA?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-6636039fce05",
-   "party": "STB",
-   "kind": "news",
-   "title": "Nơi đào tạo dàn lãnh đạo quyền lực của Sacombank, Geleximco, Hòa Phát, DOJI",
-   "url": "https://viettimes.vn/noi-dao-tao-dan-lanh-dao-quyen-luc-cua-sacombank-geleximco-hoa-phat-doji-post208269.html",
-   "source": "viettimes.vn",
-   "source_name": "VIETTIMES",
-   "published": "2026-11-11T16:09+07:00",
-   "date_precision": "minute",
-   "excerpt": "Dàn doanh nhân đình đám như ông Trần Đình Long, Dương Công Minh, Vũ Văn Tiền, Lê Hồng Hà… từng theo học tại Đại học Kinh tế Quốc dân (NEU).",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGtpY2FhTm9CQmpWZjY0a1FndXV4X1h3VlNnTVRjRWhsQm9TMy1rdEwzRzYtQk9CTlRDU3ZiZFBLdFBlVy00YVZBYUFYcUJMZS1PLVZ5VndfYmJJUjdqT0c5RktqQzN0eUhLQ3l5MmRrMVdWY2t5eEY3TnJlajdVWHQzOF9MWkVuUkEwZ3hYYU1BMnQ5dmlwcldEdWpTaGZOM19hRVdvNll5OGZuTlE?oc=5",
    "meta_tried": true
   },
   {
