@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-28T15:31+07:00",
+  "last_updated": "2026-12-28T16:01+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -1640,7 +1640,15 @@
    "https://vneconomy.vn/dragon-capital-co-nhung-co-hoi-hiem-khi-xuat-hien-chung-toi-dang-tap-trung-giai-ngan.htm": "2026-12-28",
    "https://vneconomy.vn/102-trieu-ty-tien-gui-truoc-nga-re-quy-12027-tiep-tuc-gui-voi-lai-suat-ha-nhiet-hay-mua-co-phieu-gia-re.htm": "2026-12-28",
    "https://cafef.vn/bong-ban-cand-tt-khep-lai-nam-2026-voi-vi-the-so-mot-quoc-noi-188261228152302187.chn": "2026-12-28",
-   "https://cafef.vn/dai-bang-san-xuat-may-bay-lon-nhat-the-gioi-gui-thong-diep-toi-vietjet-cua-ty-phu-nguyen-thi-phuong-thao-188261228145726596.chn": "2026-12-28"
+   "https://cafef.vn/dai-bang-san-xuat-may-bay-lon-nhat-the-gioi-gui-thong-diep-toi-vietjet-cua-ty-phu-nguyen-thi-phuong-thao-188261228145726596.chn": "2026-12-28",
+   "https://cafef.vn/pnj-giam-san-188261228153144191.chn": "2026-12-28",
+   "https://cafef.vn/khoi-ngoai-bat-ngo-mua-rong-phien-vn-index-giam-16-diem-gom-manh-mot-co-phieu-bluechip-188261228152852265.chn": "2026-12-28",
+   "https://cafef.vn/bamboo-airways-xin-mien-2000-ty-dong-no-chu-tich-acv-noi-muon-hai-ben-ngoi-lai-188261228154018151.chn": "2026-12-28",
+   "https://cafef.vn/woori-bank-viet-nam-dung-vinh-vien-internet-banking-ca-nhan-sau-su-co-giao-dich-chuyen-tien-bat-thuong-19-ty-dong-188261228153036178.chn": "2026-12-28",
+   "http://vietstock.vn/2026/12/bsr-lap-ba-ky-luc-trong-nam-2026-kien-tao-dong-luc-tang-truong-dai-han-737-1528331.htm": "2026-12-28",
+   "http://vietstock.vn/2026/12/sam-muon-thoai-khoan-dau-tu-tai-vinapharm-sau-9-nam-du-thu-gan-200-ty-739-1528318.htm": "2026-12-28",
+   "http://vietstock.vn/2026/12/lanh-dao-mua-ban-co-phieu-nhon-nhip-chieu-dang-ky-739-1528329.htm": "2026-12-28",
+   "https://vneconomy.vn/nhu-cau-thoat-hang-tang-manh-co-phieu-giam-la-liet-70-ma-kich-san.htm": "2026-12-28"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40140,7 +40148,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40200,7 +40208,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 724
+   "miss404": 725
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40223,7 +40231,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40272,7 +40280,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 724
+   "miss404": 725
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40306,7 +40314,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40334,7 +40342,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 724
+   "miss404": 725
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40357,7 +40365,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40379,7 +40387,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 724
+   "miss404": 725
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40402,7 +40410,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40424,7 +40432,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 724
+   "miss404": 725
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40446,7 +40454,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40487,7 +40495,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40856,7 +40864,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40903,7 +40911,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40940,7 +40948,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40969,7 +40977,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40998,7 +41006,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41152,7 +41160,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41248,7 +41256,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41310,7 +41318,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41439,7 +41447,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41447,7 +41455,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 378,
+   "miss404": 379,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41477,7 +41485,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41506,7 +41514,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41536,7 +41544,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T15:31+07:00",
+   "checked": "2026-12-28T16:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -50212,6 +50220,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTDhZX1g2YW54R0pja05TZW5vaEl0cTJ6c2VIN1pPSkV4YnF6bXgzaXozS2dQM3Y3NEtEVnEwVE9Ob2RWRk9ZM1k3SnpnX1RLTHJuUFJDZ1hicS1pOWQ4bi1UNkl0Q1RhOENWME1hQzRNVDVNcndlVnlRajZ0aXJ0M0JQZ2NlNTBzUG9XY0NFX0lQZw?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-fe0f3e024a0e",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam",
+   "url": "https://daibieunhandan.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-10449469.html",
+   "source": "daibieunhandan.vn",
+   "source_name": "Báo Đại biểu Nhân dân",
+   "published": "2026-12-28T15:50+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 24/12/2026, Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) chính thức được cấp Giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam theo Nghị quyết 05/2025/NQ-CP (Giấy phép số 01/GP-BTC ngày 24/12/2026) Cột mốc này mở ra giai đoạn mới sau khi SCEX được chính thức cấp phép với định hướng tiếp tục tiên phong cung cấp các sản phẩm, dịch vụ cho nhà đầu tư và đối tác. Ngày chính thức cung cấp dịch vụ và danh mục tài sản mã hóa đưa vào giao dịch sẽ được SCEX công bố riêng theo quy định.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdjNzOWJobUxiM3c4X2JFeDlWTWhNUW0zWkktVGE0UUlIRWZWRGNXQ0FBX0RGVVB6RHozdjJtWk1zZGZ0VlN0aEEwOTlwdGJidVVTVDJ4dzBOdzh2SWJ4Nm53N2h0TWZ6V3FXb2pkUVFHQmQxMW9tU1NOR3RmVXZqRzRsRXJnZF9QR1lud2UzeG9WbDFZWTVLaEJTYW04YmlNZ2hpSUZFQUdsWXpfYk9NY1QwQXFsenpQbWZMWnBPMTVFM1lHUm41NA?oc=5",
    "meta_tried": true
   },
   {
