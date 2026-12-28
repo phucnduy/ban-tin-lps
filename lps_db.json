@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-28T22:00+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-28T22:31+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1695,7 +1695,11 @@
    "https://cafef.vn/gia-vang-chung-khoan-the-gioi-bien-dong-du-doi-188261228210000948.chn": "2026-12-28",
    "https://cafef.vn/thu-tuong-le-minh-hung-hoan-nghenh-tap-doan-yuchai-mo-rong-san-xuat-che-tao-nghien-cuu-phat-trien-tai-viet-nam-188261228200907716.chn": "2026-12-28",
    "http://vietstock.vn/2026/12/co-phieu-chung-khoan-hut-tien-bat-dong-san-nguoc-chieu-830-1528459.htm": "2026-12-28",
-   "https://cafef.vn/nam-2026-kiem-toan-nha-nuoc-kien-nghi-xu-ly-gan-117-nghin-ty-dong-chuyen-co-quan-dieu-tra-22-vu-viec-co-dau-hieu-hinh-su-188261228214753409.chn": "2026-12-28"
+   "https://cafef.vn/nam-2026-kiem-toan-nha-nuoc-kien-nghi-xu-ly-gan-117-nghin-ty-dong-chuyen-co-quan-dieu-tra-22-vu-viec-co-dau-hieu-hinh-su-188261228214753409.chn": "2026-12-28",
+   "https://cafef.vn/pv-gas-khoi-cong-kho-cang-khi-hoa-long-lon-nhat-ca-nuoc-hon-30000-ty-dong-dap-15-km-de-chan-song-don-duoc-tau-123000-tan-188261228221542606.chn": "2026-12-28",
+   "https://vneconomy.vn/sunshine-group-vao-bang-prime-board-cua-hose-von-hoa-gan-23-ty-usd-don-chu-ky-ban-giao-hang-chuc-ngan-san-pham-trong-3-nam-toi.htm": "2026-12-28",
+   "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong.htm": "2026-12-28",
+   "https://vneconomy.vn/vn-index-giam-manh-rui-ro-dieu-chinh-ve-1500-diem.htm": "2026-12-28"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12349,6 +12353,18 @@
     }
    ],
    "via": "lpbs"
+  },
+  {
+   "id": "news-4fda9a0a2eff",
+   "title": "VN-Index giảm mạnh, rủi ro điều chỉnh về 1500 điểm",
+   "url": "https://vneconomy.vn/vn-index-giam-manh-rui-ro-dieu-chinh-ve-1500-diem.htm",
+   "source": "vneconomy.vn",
+   "published": "2026-12-28T22:09+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ưu tiên các nhóm ngành như Bán lẻ (FRT), Điện (NT2, POW) cùng các mã riêng lẻ TLG, LPS, NVB, NTP, VPL”.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
   }
  ],
  "cbtt": [
@@ -40195,7 +40211,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40255,7 +40271,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 737
+   "miss404": 738
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40278,7 +40294,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40327,7 +40343,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 737
+   "miss404": 738
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40361,7 +40377,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40389,7 +40405,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 737
+   "miss404": 738
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40412,7 +40428,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40434,7 +40450,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 737
+   "miss404": 738
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40457,7 +40473,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40479,7 +40495,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 737
+   "miss404": 738
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40501,7 +40517,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40542,7 +40558,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40911,7 +40927,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40958,7 +40974,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40995,7 +41011,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -41024,7 +41040,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -41053,7 +41069,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41207,7 +41223,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41303,7 +41319,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41365,7 +41381,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41494,7 +41510,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41502,7 +41518,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 391,
+   "miss404": 392,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41532,7 +41548,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41561,7 +41577,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41591,7 +41607,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T22:00+07:00",
+   "checked": "2026-12-28T22:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
