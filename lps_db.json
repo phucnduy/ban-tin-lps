@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-28T16:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-28T16:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1648,7 +1648,13 @@
    "http://vietstock.vn/2026/12/bsr-lap-ba-ky-luc-trong-nam-2026-kien-tao-dong-luc-tang-truong-dai-han-737-1528331.htm": "2026-12-28",
    "http://vietstock.vn/2026/12/sam-muon-thoai-khoan-dau-tu-tai-vinapharm-sau-9-nam-du-thu-gan-200-ty-739-1528318.htm": "2026-12-28",
    "http://vietstock.vn/2026/12/lanh-dao-mua-ban-co-phieu-nhon-nhip-chieu-dang-ky-739-1528329.htm": "2026-12-28",
-   "https://vneconomy.vn/nhu-cau-thoat-hang-tang-manh-co-phieu-giam-la-liet-70-ma-kich-san.htm": "2026-12-28"
+   "https://vneconomy.vn/nhu-cau-thoat-hang-tang-manh-co-phieu-giam-la-liet-70-ma-kich-san.htm": "2026-12-28",
+   "https://cafef.vn/nong-mot-san-thuong-mai-dien-tu-vua-chinh-thuc-tuyen-bo-dung-hoat-dong-sau-gan-20-nam-188261228141455616.chn": "2026-12-28",
+   "https://cafef.vn/hon-1600-km-coc-be-tong-gan-245000-tan-thep-sap-dung-thanh-pho-kho-hang-canh-cang-nuoc-sau-lon-nhat-mien-nam-18826122815283316.chn": "2026-12-28",
+   "https://cafef.vn/vinachem-doi-ten-va-nhung-con-so-bat-ngo-bot-01-mm-lam-loi-gan-8-ty-dong-cai-tien-lo-tiet-kiem-gan-2800-tan-than-va-gan-1-trieu-kwh-dien-188261228161807965.chn": "2026-12-28",
+   "https://cafef.vn/samsung-mini-app-chinh-thuc-ra-mat-tren-ung-dung-mb-bank-188261228152022406.chn": "2026-12-28",
+   "https://cafef.vn/ocb-bo-nhiem-va-tai-bo-nhiem-pho-tong-giam-doc-188261228161007937.chn": "2026-12-28",
+   "https://cafef.vn/nhieu-co-phieu-ngan-hang-giao-dich-duoi-gia-tri-so-sach-mot-nha-bang-tu-nhan-lon-co-p-b-thap-nhat-nganh-188261228114926626.chn": "2026-12-28"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40148,7 +40154,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40208,7 +40214,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 725
+   "miss404": 726
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40231,7 +40237,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40280,7 +40286,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 725
+   "miss404": 726
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40314,7 +40320,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40342,7 +40348,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 725
+   "miss404": 726
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40365,7 +40371,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40387,7 +40393,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 725
+   "miss404": 726
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40410,7 +40416,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40432,7 +40438,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 725
+   "miss404": 726
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40454,7 +40460,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40495,7 +40501,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40864,7 +40870,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40911,7 +40917,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40948,7 +40954,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40977,7 +40983,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -41006,7 +41012,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41160,7 +41166,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41256,7 +41262,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41318,7 +41324,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41447,7 +41453,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41455,7 +41461,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 379,
+   "miss404": 380,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41485,7 +41491,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41514,7 +41520,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41544,7 +41550,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T16:00+07:00",
+   "checked": "2026-12-28T16:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -46232,6 +46238,38 @@
    "meta_tried": true
   },
   {
+   "id": "rel-5f2f33563543",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK chính thức bổ nhiệm bà Nguyễn Thị Kiều Anh làm Tổng giám đốc",
+   "url": "https://doanhnghiepkinhtexanh.vn/sacombank-chinh-thuc-bo-nhiem-ba-nguyen-thi-kieu-anh-lam-tong-giam-doc-a58299.html",
+   "source": "doanhnghiepkinhtexanh.vn",
+   "source_name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+   "published": "2026-12-28T16:27+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 28/12/2026, Ngân hàng Nhà nước có văn bản chấp thuận bổ nhiệm bà Nguyễn Thị Kiều Anh giữ chức Tổng giám đốc Ngân hàng TMCP Sài Gòn Thương Tín (SACOMBANK). Quyết định được đưa ra sau gần hai tháng bà đảm nhiệm vai trò Quyền Tổng giám đốc, trong giai đoạn ngân hàng đẩy mạnh tái cơ cấu và củng cố hoạt động.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd1FTTHN6T1BzUkp6UXNjWDBXMUdmZzlHMi1jRXJOMUxRQVRZbUpiQm1rOEZnMlRha25TNW5SWndSSlFHcVlyS1huUVdvbm16QS1oVGhoQnJTdXNDQlM3bGcwaDR6LXNxd1hwNXc0YjEwVEctbDNmdHhOUUFwZUhNaFIyYkFydTJTbWhyZzBwZXp5THljQi1xVG5yZ1dMRi1tVEtxY0huU3AwM0l3TTJqdFR3U21Udw?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-4bd88036cad3",
+   "party": "STB",
+   "kind": "news",
+   "title": "Bà Nguyễn Thị Kiều Anh chính thức được bổ nhiệm làm Tổng giám đốc SACOMBANK",
+   "url": "https://vietnambusinessinsider.vn/ba-nguyen-thi-kieu-anh-chinh-thuc-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-a57638.html",
+   "source": "vietnambusinessinsider.vn",
+   "source_name": "Cộng đồng Kinh doanh Việt Nam",
+   "published": "2026-12-28T16:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 28/12/2026, Ngân hàng Nhà nước có Công văn số 12168/NHNN-QLGS về việc chấp thuận bổ nhiệm chức danh Tổng giám đốc Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) đối với bà Nguyễn Thị Kiều Anh.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMUl3ak4weEdhUUtwWGd6Z3J5QkxGUWkwODVHTy00QnpBUWlXdW9GVlBCMzhydXkyZVV5LTktSDJSRWFJNHlfcTdGZEdGeklsaDdIb25EdEJSeVBqUmZ2dzZna29kWFAwUjd4d0VXX1VZdGRBR0RwUFVxQ24zV0Iyd0kyZUlqTEN5Uk5sVGxIWGgzTS1OU0JjWG5SaTF2bzBfZ1pkcC1tZm1Hc3h4cGhZWkJDWVhQMGdLMTREOWZR?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-2b6d855c1a1c",
    "party": "STB",
    "kind": "news",
@@ -50191,35 +50229,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-8e6609b78eff",
-   "party": "STB",
+   "id": "rel-8f1103c10ad1",
+   "party": "SCEX",
    "kind": "news",
-   "title": "Sacombank vào top 50 công ty niêm yết kinh doanh hiệu quả nhất",
-   "url": "https://www.vietnam.vn/sacombank-vao-top-50-cong-ty-niem-yet-kinh-doanh-hieu-qua-nhat",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-12T12:02+07:00",
+   "title": "SCEX trở thành sàn tài sản mã hóa đầu tiên được cấp phép tại Việt Nam",
+   "url": "https://fili.vn/2026/12/scex-tro-thanh-san-tai-san-ma-hoa-dau-tien-duoc-cap-phep-tai-viet-nam-16312-1528310.htm",
+   "source": "fili.vn",
+   "source_name": "Fili.vn",
+   "published": "2026-12-28T16:18+07:00",
    "date_precision": "minute",
-   "excerpt": "(ĐTTCO) - NHTMCP Sài Gòn Tài Lộc (Sacombank) vừa được vinh danh trong bảng xếp hạng “Top 50 Công ty Niêm yết Kinh doanh Hiệu quả nhất Việt Nam 2026” do Tạp chí Nhịp Cầu Đầu Tư phối hợp cùng CTCP Chứng khoán Thiên Việt (TVS) thực hiện.",
+   "excerpt": "CTCP Sàn giao dịch Tài sản mã hóa Sacom (SCEX) đã chính thức được cấp giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa, trở thành sàn đầu tiên trong 5 doanh nghiệp tham gia thí điểm được cấp phép chính thức.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONmduZ3R4VDZDV2Z3STY3Vl90eF96aldmRTVBOVJ0R0Z1TGgzem5DU2R1YnJHU2lxWVB2eTJ3bjdSeGlZUGtFRTBBajQxUlBlWC1rXzFDVlN0RXFlUnB2bVhmdEtFczBEVkVsdmRNOHBMZnRTUV9HUW9qcm9iZUFfUXNfWmpoNmhWMUVGYmVR?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-72ced3b87684",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank ranks among the top 50 most efficient listed companies.",
-   "url": "https://www.vietnam.vn/en/sacombank-vao-top-50-cong-ty-niem-yet-kinh-doanh-hieu-qua-nhat",
-   "source": "vietnam.vn",
-   "source_name": "Vietnam.vn",
-   "published": "2026-11-12T11:28+07:00",
-   "date_precision": "minute",
-   "excerpt": "(DTTC) - Saigon Tai Loc Commercial Joint Stock Bank (Sacombank) has just been honored in the ranking of \"Top 50 Most Efficient Listed Companies in Vietnam 2026\" compiled by Nhip Cau Dau Tu Magazine in collaboration with Thien Viet Securities Joint Stock Company (TVS).",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTDhZX1g2YW54R0pja05TZW5vaEl0cTJ6c2VIN1pPSkV4YnF6bXgzaXozS2dQM3Y3NEtEVnEwVE9Ob2RWRk9ZM1k3SnpnX1RLTHJuUFJDZ1hicS1pOWQ4bi1UNkl0Q1RhOENWME1hQzRNVDVNcndlVnlRajZ0aXJ0M0JQZ2NlNTBzUG9XY0NFX0lQZw?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMDRyNTllM0k4UzNCemVTWXRiN0lIdmI1eEl2VmZDU3QyUzZlRDEtWUwtMnItR0FnZEJrWERpdFdRTE5FNFYtV1hzT2VoWGpPcVpWaGtNVTNDMVp4dnhXNEdhaTg3N2JiMHZvX3FLSEFYaTJnZDRxWHROWTNydUUtT3ptdXFZSlR2aEZhbkdoeG1SbFRlTlFReWs0dUs4blc3OTloZnNSVEdQUGZtaTdFSQ?oc=5",
    "meta_tried": true
   },
   {
