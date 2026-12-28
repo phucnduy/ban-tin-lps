@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-28T17:00+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-28T17:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1660,7 +1660,14 @@
    "https://www.tinnhanhchungkhoan.vn/4-phien-cuoi-nam-chung-khoan-se-dien-bien-nhu-the-nao-post403912.html": "2026-12-28",
    "https://www.tinnhanhchungkhoan.vn/lai-suat-trai-phieu-doanh-nghiep-neo-cao-post403927.html": "2026-12-28",
    "https://www.tinnhanhchungkhoan.vn/gioi-sieu-giau-dau-tu-vao-dau-trong-nam-2027-post403934.html": "2026-12-28",
-   "https://www.tinnhanhchungkhoan.vn/luc-ban-tang-manh-nhieu-co-phieu-bat-dong-san-giam-san-trong-phien-hop-nhat-san-hose-post403955.html": "2026-12-28"
+   "https://www.tinnhanhchungkhoan.vn/luc-ban-tang-manh-nhieu-co-phieu-bat-dong-san-giam-san-trong-phien-hop-nhat-san-hose-post403955.html": "2026-12-28",
+   "https://cafef.vn/loi-khuyen-cho-nha-dau-tu-sau-cu-lao-doc-cua-thi-truong-chung-khoan-1882612281717442.chn": "2026-12-28",
+   "https://cafef.vn/bat-dong-san-tung-tang-3-4-lan-vang-dan-dau-mot-thap-ky-qua-nhung-day-la-kenh-duoc-chuyen-gia-chon-cho-10-nam-toi-18826122817024204.chn": "2026-12-28",
+   "https://cafef.vn/nha-dau-tu-thao-chay-cuoi-phien-hang-loat-co-phieu-nam-san-phien-dau-tuan-188261228170154043.chn": "2026-12-28",
+   "https://cafef.vn/maybank-singapore-bi-hack-1160-khach-hang-bi-anh-huong-175000-usd-bi-chuyen-trai-phep-188261228170051904.chn": "2026-12-28",
+   "https://cafef.vn/mot-hang-hang-khong-gia-re-noi-tieng-dong-nam-a-thong-bao-cat-giam-250-nhan-su-trong-do-co-96-phi-cong-188261228171910873.chn": "2026-12-28",
+   "https://cafef.vn/vietinbank-rao-ban-khoan-no-gan-439-ty-dong-cua-ba-huan-long-an-tai-san-the-chap-co-ca-trang-trai-gan-43-ha-va-dan-ga-188261228165949441.chn": "2026-12-28",
+   "http://vietstock.vn/2026/12/hai-an-du-chi-71-trieu-usd-dong-them-2-tau-container-737-1528412.htm": "2026-12-28"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40160,7 +40167,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40220,7 +40227,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 727
+   "miss404": 728
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40243,7 +40250,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40292,7 +40299,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 727
+   "miss404": 728
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40326,7 +40333,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40354,7 +40361,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 727
+   "miss404": 728
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40377,7 +40384,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40399,7 +40406,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 727
+   "miss404": 728
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40422,7 +40429,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40444,7 +40451,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 727
+   "miss404": 728
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40466,7 +40473,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40507,7 +40514,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40876,7 +40883,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40923,7 +40930,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40960,7 +40967,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40989,7 +40996,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -41018,7 +41025,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41172,7 +41179,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41268,7 +41275,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41330,7 +41337,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41459,7 +41466,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41467,7 +41474,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 381,
+   "miss404": 382,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41497,7 +41504,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41526,7 +41533,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41556,7 +41563,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T17:00+07:00",
+   "checked": "2026-12-28T17:31+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -46244,6 +46251,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-c197bcc562de",
+   "party": "STB",
+   "kind": "news",
+   "title": "Nữ CEO 8X trước bài toán triệu tỉ của SACOMBANK",
+   "url": "https://danviet.vn/nu-ceo-8x-truoc-bai-toan-trieu-ti-cua-sacombank-d1486146.html",
+   "source": "danviet.vn",
+   "source_name": "Báo Dân Việt",
+   "published": "2026-12-28T17:18+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOTBZbUlZd2NFMDNwbXU2RjNNZThDc0lCVWo4Z0N1aEQ0azJWT1dYUG85TjNpenBpaGk2SDR3Z0ZFQktRdGpYVHZRQUpIdjFtWGsxMnV4WVRFVUVWb0w3czA5S1EyUGJlSjhLbm1ZX0J4ekRWRE14R0lCMWg2cGNwZkdNemJvRnc?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-0b5fc5aec095",
    "party": "STB",
    "kind": "news",
@@ -50219,19 +50242,35 @@
    "meta_tried": true
   },
   {
-   "id": "rel-99fb0dc9ae1a",
-   "party": "STB",
+   "id": "rel-ac6b9cdb81c3",
+   "party": "SCEX",
    "kind": "news",
-   "title": "Lãi suất ngân hàng ngày 12/11 tại Agribank, Vietcombank, BIDV, VietinBank, MB, VPBank, Techcombank, Sacombank, HDBank,...",
-   "url": "https://cafef.vn/lai-suat-ngan-hang-ngay-12-11-tai-agribank-vietcombank-bidv-vietinbank-mb-vpbank-techcombank-sacombank-hdbank-188261112222237844.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-12T22:21+07:00",
+   "title": "SCEX trở thành sàn giao dịch tài sản mã hoá đầu tiên được cấp phép",
+   "url": "https://vietnamnet.vn/scex-tro-thanh-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-2589314.html",
+   "source": "vietnamnet.vn",
+   "source_name": "Báo VietNamNet",
+   "published": "2026-12-28T17:17+07:00",
    "date_precision": "minute",
-   "excerpt": "Lãi suất tiết kiệm trực tuyến ngày 12/11 tiếp tục có sự chênh lệch đáng kể giữa các ngân hàng. Trong khi 5 nhà băng cùng niêm yết 7%/năm ở kỳ hạn 12 tháng, VPBank áp dụng mức 7,4%/năm ở kỳ hạn 18 tháng. Bên cạnh lãi suất công khai, các chương trình cộng thêm lãi suất có thể đưa mức sinh lời thực tế lên trên 8%/năm.",
+   "excerpt": "Theo giấy phép số 01/GP-BTC cấp ngày 24/12/2026, SCEX trở thành đơn vị đầu tiên được cấp phép tổ chức thị trường giao dịch tài sản mã hoá tại Việt Nam.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbzFFS0EyZkd0ZkxTRWtyaXFHR05aT2Vvd1FjekY5QWxJVXR4djhJRmc3aXFmWjRYR2l0b2c3NEI5Z0NYOHA4MkdTRDlpRHlxVHNJbzl0ejI5Nzl0U3lQUFN5RkNOd2hLVFp4SFVkNm5EdnRoeWd5dk4tS1lpUWkyV2FHdnBGVjZDVmRuRmZPQ01mQ2o3Q1d5SkR4UGJSbUtRLVhqMUktcFU0NnVXTmkyN0NRMlF5a2Y2M2hSMVQ0aWkxeWZZczJ0SE81bllBX1VBMW9hX05JdnNxSkpWdDBDQTNCVQ?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa3pwMlc5OFZRakVIamZGY3pCOWdILU1mM291QWZ2VGwtdkhLVXpaQlV0ZkkyWFNsdGdkMXU0Skthd1JoTnZPU1lqRlhTUWl4VkpKaWZ3VnIzTGhRalBCak5FTHUxUnV6NUtCVFdYOXNMMlRhTWpZQXlZUm5rMFJpZlM1eWFqYVVYcTRSRXhBMEpBbEtjaXp3OV93ODBQU1FRaElB?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-03b9c8e128ae",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam Theo Vietstock",
+   "url": "https://vn.investing.com/news/economy-news/scex--san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-2792813",
+   "source": "vn.investing.com",
+   "source_name": "Investing.com Việt Nam",
+   "published": "2026-12-28T17:16+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUzhMdXRLT1l2LWtVWFZnaldtVThDRDhrVWdZNVJ6cmplNTRVcEtJS2dad284SE13emhMT0VBRDZ5TERBYlN2SUVuV0t1WFVsd2dlaWxuXzZoQ21mRnhJbWJ4TDZDeFJTTzBZYUVOR21rU0ZtamNxNy1BMDJfRm11V0w0N3J4elZzRk9tM2JXMGZ4Ty1nMGpPR2k4TC1ZM2Zkb2VHaGVoU29pZnFTcmNjbVlBTzJhT1dnRzR4VXpTZy1ZN0JETG5oMzRnQ0xvbkRaT2NDaERwN24?oc=5",
    "meta_tried": true
   },
   {
