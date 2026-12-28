@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-28T19:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-28T20:00+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -40184,7 +40184,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40244,7 +40244,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 732
+   "miss404": 733
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40267,7 +40267,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40316,7 +40316,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 732
+   "miss404": 733
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40350,7 +40350,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40378,7 +40378,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 732
+   "miss404": 733
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40401,7 +40401,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40423,7 +40423,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 732
+   "miss404": 733
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40446,7 +40446,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40468,7 +40468,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 732
+   "miss404": 733
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40490,7 +40490,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40531,7 +40531,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40900,7 +40900,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40947,7 +40947,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40984,7 +40984,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -41013,7 +41013,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -41042,7 +41042,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41196,7 +41196,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41292,7 +41292,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41354,7 +41354,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41483,7 +41483,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41491,7 +41491,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 386,
+   "miss404": 387,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41521,7 +41521,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41550,7 +41550,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41580,7 +41580,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T19:30+07:00",
+   "checked": "2026-12-28T20:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -46268,6 +46268,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-4d586f00deb8",
+   "party": "STB",
+   "kind": "news",
+   "title": "Ngân hàng Sacombank chính thức bổ nhiệm nữ Tổng Giám đốc sinh năm 1983",
+   "url": "https://cafebiz.vn/ngan-hang-sacombank-chinh-thuc-bo-nhiem-nu-tong-giam-doc-sinh-nam-1983-17626122819331284.chn",
+   "source": "cafebiz.vn",
+   "source_name": "CafeBiz",
+   "published": "2026-12-28T19:32+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bà Nguyễn Thị Kiều Anh chính thức giữ chức Tổng giám đốc Ngân hàng Sacombank.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRnd3TXRmME1mLWQwaEUzYTVhc2JDRmNxdXlQZ1dfVU5BOGJINmVoX3h5SENVTFZ1UlRseXg1dWRKbzdxWGNDQWlIVjF0MmJBeFpBZ3lwN1A1RkwxdG5zbGRpa0JvbHotVXZrLWJCM1k0ZnRxYWsyMmlaMnNmZW5keFVBTUM2VEF0RFdSLV8tMnpqTzUwczBDcTZ2OHc3VjAzel96YnN0ZmdPQjA4OHJaNg?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-30cbb151e9c9",
    "party": "STB",
    "kind": "news",
@@ -50237,22 +50253,6 @@
    "date_precision": "minute",
    "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc công bố Nghị quyết HĐQT thông qua hồ sơ đăng ký chào bán trái phiếu ra công chúng năm 2026 như sau:",
    "excerpt_origin": "hose"
-  },
-  {
-   "id": "rel-6a5a08e4ee29",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank HeadStart 2026 mở lối thực tập, nghề nghiệp cho sinh viên HUTECH vào 26/11 tới",
-   "url": "https://www.hutech.edu.vn/homepage/hoat-dong-sinh-vien/14636615-sacombank-headstart-2026-mo-loi-thuc-tap-nghe-nghiep-cho-sinh-vien-hutech-vao-2611-toi",
-   "source": "hutech.edu.vn",
-   "source_name": "hutech.edu.vn",
-   "published": "2026-11-13T15:40+07:00",
-   "date_precision": "minute",
-   "excerpt": "Muốn trải nghiệm công việc thực tế trong lĩnh vực Tài chính - Ngân hàng và mở rộng cơ hội trở thành nhân viên chính thức? Sacombank HeadStart 2026 sẽ có mặt tại HUTECH vào ngày 26/11, mang tới nhiều thông tin nghề nghiệp giá trị dành cho sinh viên.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRUV6SjFuVk83X3E3VDVlclNaNWtZVUlWMVMtWWhMN05PRTZnbTFzbjVLcXVQSGhNMWJLUFRVaHlVMklmQnFsdWFaQU1rN2dwTEVfNnRnX01zUXdRcGRoQUpzZHB1bDVoZ0VUTmV0SHJTdlNVN0lyeHRTSDlCaVJZWGM4X0xDNTJEa3pReE1MUEkzVDd4QmVCSWdKTlhXbzRpTmNjY042UVBFb1c5SUZfTEU4T21PalY1cWhtZlB3ZEgwdGFoVkR6cThsVURxQWJTbUt3U2xlUlptSWFwLUNMME1zSmE?oc=5",
-   "meta_tried": true
   },
   {
    "id": "rel-75da01f53669",
