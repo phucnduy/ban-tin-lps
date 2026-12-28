@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-28T16:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-28T17:00+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1654,7 +1654,13 @@
    "https://cafef.vn/vinachem-doi-ten-va-nhung-con-so-bat-ngo-bot-01-mm-lam-loi-gan-8-ty-dong-cai-tien-lo-tiet-kiem-gan-2800-tan-than-va-gan-1-trieu-kwh-dien-188261228161807965.chn": "2026-12-28",
    "https://cafef.vn/samsung-mini-app-chinh-thuc-ra-mat-tren-ung-dung-mb-bank-188261228152022406.chn": "2026-12-28",
    "https://cafef.vn/ocb-bo-nhiem-va-tai-bo-nhiem-pho-tong-giam-doc-188261228161007937.chn": "2026-12-28",
-   "https://cafef.vn/nhieu-co-phieu-ngan-hang-giao-dich-duoi-gia-tri-so-sach-mot-nha-bang-tu-nhan-lon-co-p-b-thap-nhat-nganh-188261228114926626.chn": "2026-12-28"
+   "https://cafef.vn/nhieu-co-phieu-ngan-hang-giao-dich-duoi-gia-tri-so-sach-mot-nha-bang-tu-nhan-lon-co-p-b-thap-nhat-nganh-188261228114926626.chn": "2026-12-28",
+   "https://cafef.vn/ba-nguyen-thi-kieu-anh-chinh-thuc-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-188261228164914269.chn": "2026-12-28",
+   "https://vneconomy.vn/blog-chung-khoan-phai-sinh-tiep-tuc-hut-tien.htm": "2026-12-28",
+   "https://www.tinnhanhchungkhoan.vn/4-phien-cuoi-nam-chung-khoan-se-dien-bien-nhu-the-nao-post403912.html": "2026-12-28",
+   "https://www.tinnhanhchungkhoan.vn/lai-suat-trai-phieu-doanh-nghiep-neo-cao-post403927.html": "2026-12-28",
+   "https://www.tinnhanhchungkhoan.vn/gioi-sieu-giau-dau-tu-vao-dau-trong-nam-2027-post403934.html": "2026-12-28",
+   "https://www.tinnhanhchungkhoan.vn/luc-ban-tang-manh-nhieu-co-phieu-bat-dong-san-giam-san-trong-phien-hop-nhat-san-hose-post403955.html": "2026-12-28"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40154,7 +40160,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "2cf9d6302e27ec3e",
     "body": "310a32a51281effe",
@@ -40214,7 +40220,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 726
+   "miss404": 727
   },
   {
    "id": "cbtt-abc3c5b64e05",
@@ -40237,7 +40243,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T08:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "9784f87d1e01c3a8",
     "body": "d1ccd291f1195a14",
@@ -40286,7 +40292,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 726
+   "miss404": 727
   },
   {
    "id": "cbtt-c9bfeb4c85a0",
@@ -40320,7 +40326,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "2dc2dac1892d4990",
     "body": "310a32a51281effe",
@@ -40348,7 +40354,7 @@
      "detail": "Đường dẫn này nay là bài viết khác (mã bài đã được dùng lại)"
     }
    ],
-   "miss404": 726
+   "miss404": 727
   },
   {
    "id": "cbtt-607a9b0a591f",
@@ -40371,7 +40377,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-16T09:00+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "4cd5840b630c5e7b",
     "body": "d1ccd291f1195a14",
@@ -40393,7 +40399,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 726
+   "miss404": 727
   },
   {
    "id": "cbtt-e49fa519b4b3",
@@ -40416,7 +40422,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40438,7 +40444,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 726
+   "miss404": 727
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40460,7 +40466,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40501,7 +40507,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40870,7 +40876,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40917,7 +40923,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40954,7 +40960,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40983,7 +40989,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -41012,7 +41018,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41166,7 +41172,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41262,7 +41268,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41324,7 +41330,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41453,7 +41459,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41461,7 +41467,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 380,
+   "miss404": 381,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41491,7 +41497,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41520,7 +41526,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41550,7 +41556,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-28T16:30+07:00",
+   "checked": "2026-12-28T17:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -46238,6 +46244,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-0b5fc5aec095",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK đưa thanh toán chạm thẻ lên metro và hơn 2.400 xe buýt",
+   "url": "https://tapchikinhtetaichinh.vn/sacombank-dua-thanh-toan-cham-the-len-metro-va-hon-2-400-xe-buyt-176689.html",
+   "source": "tapchikinhtetaichinh.vn",
+   "source_name": "Tạp chí Kinh tế - Tài chính Online",
+   "published": "2026-12-28T16:39+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau 2 năm đồng hành cùng Metro số 1, SACOMBANK giúp hành khách TP. Hồ Chí Minh đi tàu, xe buýt bằng thẻ ngân hàng, góp phần tạo thói quen di chuyển xanh.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLXdvVE92MGV3U21nQ0xsUDFwQU81V3c2UlhfYTRaaXZMdktGZ2VjUjltMVdFU2ZQdkN1alpXWnRXcG5WUFVaVnhxMk5oZ181bVhsMVlPSmIycXg1WGVEWHNReWNVVjdzM1VGcHh5WkNIVE43bVo1Z1VzcVJ3VFMtbGRrei1KSm5pTHRwN0wxZTE5X2Z6N3lpWlBCcXNMRUhRZWxBdGFkdTJ4NmVa?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-5f2f33563543",
    "party": "STB",
    "kind": "news",
@@ -50210,22 +50232,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbzFFS0EyZkd0ZkxTRWtyaXFHR05aT2Vvd1FjekY5QWxJVXR4djhJRmc3aXFmWjRYR2l0b2c3NEI5Z0NYOHA4MkdTRDlpRHlxVHNJbzl0ejI5Nzl0U3lQUFN5RkNOd2hLVFp4SFVkNm5EdnRoeWd5dk4tS1lpUWkyV2FHdnBGVjZDVmRuRmZPQ01mQ2o3Q1d5SkR4UGJSbUtRLVhqMUktcFU0NnVXTmkyN0NRMlF5a2Y2M2hSMVQ0aWkxeWZZczJ0SE81bllBX1VBMW9hX05JdnNxSkpWdDBDQTNCVQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-1b46688d7f1a",
-   "party": "STB",
-   "kind": "news",
-   "title": "Xử lý lô cổ phần 32,5% liên quan ông Trầm Bê sẽ tác động thế nào đến Sacombank?",
-   "url": "https://viettimes.vn/xu-ly-lo-co-phan-325-lien-quan-ong-tram-be-se-tac-dong-the-nao-den-sacombank-post208282.html",
-   "source": "viettimes.vn",
-   "source_name": "VIETTIMES",
-   "published": "2026-11-12T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Phương án xử lý lô cổ phiếu tương đương 32,5% vốn Sacombank liên quan nhóm ông Trầm Bê đang có chuyển động mới. Theo VNDIRECT, tổng dư nợ gốc và lãi dự thu gắn với các khoản vay được bảo đảm bằng lô cổ phần này ước tính khoảng 63.250 tỷ đồng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNHhBWTZEQlp4NVkzMlhRNmF6T3VhUWpuVnBCb2pZZGRGbVc3Y0YyWFowNkxBVDlCa0l5QnBoQnlMMzV2dU1kd1Zud1BqbC0zNUJGN2RJSTNpTHRWb2t2Zl9VV0h0SmhaT0JSNnBleXQyTnpBWUNkT1NGTXRuOU5fUEtUcFczd2hxLVA2QXNLM0M1MjU3VEZ0Q2JUQzhiV0IwQ0IwNjdlWmhVU0xRNDFpbHVWSQ?oc=5",
    "meta_tried": true
   },
   {
