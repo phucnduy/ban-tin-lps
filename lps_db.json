@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T11:33+07:00",
-  "last_result": "3 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T12:01+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 44 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1606,7 +1606,8 @@
    "https://vneconomy.vn/xuat-hien-du-bao-vn-index-se-cham-day-1490-diem-trong-quy-12027.htm": "2026-12-29",
    "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm": "2026-12-29",
    "https://vneconomy.vn/quy-etf-nuoc-ngoai-bat-ngo-vao-rong-co-phieu-viet-nam-bat-chap-thua-lo-nam-2026.htm": "2026-12-29",
-   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-2912-sac-do-lan-at-thi-truong-tiep-tuc-giam-post403991.html": "2026-12-29"
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-2912-sac-do-lan-at-thi-truong-tiep-tuc-giam-post403991.html": "2026-12-29",
+   "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12281,6 +12282,18 @@
    "published": "2026-12-29T09:20+07:00",
    "date_precision": "minute",
    "excerpt": "Các thương vụ IPO nổi bật\nlà Công ty cổ phần Đầu tư Điện Máy Xanh, niêm yết ngày 30/6/2026, với giá trị\nhuy động 508 triệu USD và vốn hóa tại thời điểm IPO đạt 3,867 tỷ USD; Công ty cổ\nphần Chứng khoán LPBank, huy động 162 triệu USD, vốn hóa tại thời điểm IPO đạt\n1,611 tỷ USD; Công ty cổ phần Hạ tầng GELEX huy động 111 triệu USD, vốn hóa 990\ntriệu USD…",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-3459179d2a91",
+   "title": "Chân dung Tổng Giám đốc SN 1983 của Sacombank: Từng là trợ lý ông Nguyễn Đức Thụy",
+   "url": "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn",
+   "source": "cafef.vn",
+   "published": "2026-12-29T11:43+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngoài các chức vụ tại LPBank, bà Kiều Anh còn tham gia HĐQT Công ty Chứng khoán LPBank và Công ty Quản lý Quỹ LPB.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -40392,7 +40405,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40414,7 +40427,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 754
+   "miss404": 755
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40436,7 +40449,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40477,7 +40490,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40846,7 +40859,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40893,7 +40906,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40930,7 +40943,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40959,7 +40972,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40988,7 +41001,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41142,7 +41155,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41238,7 +41251,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41300,7 +41313,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41429,7 +41442,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41437,7 +41450,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 408,
+   "miss404": 409,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41467,7 +41480,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41496,7 +41509,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41526,7 +41539,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -41769,7 +41782,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-29T11:32+07:00",
-   "checked": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T12:00+07:00",
    "fp": {
     "title": "eb35e69e956e2227",
     "body": "c6274db488ea54f7",
@@ -46374,6 +46387,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-df3aae1d76f0",
+   "party": "STB",
+   "kind": "news",
+   "title": "Bà Nguyễn Thị Kiều Anh chính thức làm Tổng giám đốc Sacombank",
+   "url": "https://thuonghieusanpham.vn/ba-nguyen-thi-kieu-anh-chinh-thuc-lam-tong-giam-doc-sacombank",
+   "source": "thuonghieusanpham.vn",
+   "source_name": "https://thuonghieusanpham.vn/",
+   "published": "2026-12-29T11:40+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau gần 2 tháng đảm nhiệm vị trí quyền Tổng giám đốc, bà Nguyễn Thị Kiều Anh chính thức được bổ nhiệm làm Tổng giám đốc Sacombank với nhiệm kỳ 5 năm. Đây là lần thứ ba ngân hàng này bổ nhiệm Tổng giám đốc trong vòng một năm qua.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTFNjNTZ3YXU4Vnh2MEFlUWVRU3J2NE1uZ3RxXzRWcnpDMFpPYkNYcGc3UXotalg0UHlRRXdhSC1sdGZoa1BkbUx1WTllbENQYVBwbHd5cENKbGtmY2hRZ0xZV28xa2tCTmI2T0luWUNnTzZxNE93aHdlSWoyUUNZU2U5UHhKbHNZVXdNbkpoV2YtRjNo?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-hose-2525126",
    "party": "STB",
    "kind": "hose",
@@ -50336,19 +50365,35 @@
    "meta_tried": true
   },
   {
-   "id": "rel-bc4b2c27c57a",
-   "party": "STB",
+   "id": "rel-9f47f8f0d2b3",
+   "party": "SCEX",
    "kind": "news",
-   "title": "Sacombank muốn phát hành 10.000 tỷ đồng trái phiếu",
-   "url": "https://doanhnhantrevietnam.vn/sacombank-muon-phat-hanh-10000-ty-dong-trai-phieu-d29940.html",
-   "source": "doanhnhantrevietnam.vn",
-   "source_name": "Tạp chí Doanh nhân trẻ",
-   "published": "2026-11-17T12:08+07:00",
+   "title": "Việt Nam cấp giấy phép đầu tiên cho sàn giao dịch tài sản mã hóa SCEX",
+   "url": "https://www.idnfinancials.com/vi/digital-asset/73852/vi%E1%BB%87t-nam-c%E1%BA%A5p-gi%E1%BA%A5y-ph%C3%A9p-%C4%91%E1%BA%A7u-ti%C3%AAn-cho-s%C3%A0n-giao-d%E1%BB%8Bch-t%C3%A0i-s%E1%BA%A3n-m%C3%A3-h%C3%B3a-scex",
+   "source": "idnfinancials.com",
+   "source_name": "IDNFinancials",
+   "published": "2026-12-29T11:40+07:00",
    "date_precision": "minute",
-   "excerpt": "Hội đồng Quản trị Ngân hàng TMCP Tài Lộc (Sacombank, mã chứng khoán: STB) vừa ban hành Nghị quyết thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 với tổng giá trị phát hành tối đa là 10.000 tỷ đồng.",
+   "excerpt": "SCEX nhận giấy phép sàn giao dịch tài sản mã hóa đầu tiên của Việt Nam trong khuôn khổ thí điểm quy định thị trường tài sản kỹ thuật số.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM013Rk82ZVVtV1BLUU52N2tkRFJXa3UzdEFxaTltVHRORF96aFVSUFVURk9yY3U0ZXlodkpfdUx2bFV6cURtYkZRSm9PR3pBdlA3a2ZVX2kxZXp0bmJjY3d3am4wRUpFNkJhOHVsTkxuX1JkZ3BWXy1GNzk2Wi13bjFMZDI4cUJPVkNRcjhLQU1ZRDRrRGJr?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNOU5xd2xXalVpUWthVGwtWmtUcTMwby1Ic0NEbUZTQTRRMkpmVkdrVF9UbTJ3UDVLalhUZVNLS09aRURycEdzaC1CdFdjTDFZc1U5NlE2bTN2OWZZZDJKOGJVc3hwalpQU1NtejVCUVM3aHZsSk4tS1pmTW9LYkxrNnZQNzNyM2U4ZU1VYmRiOE03SFhlbG1tRmFZZWg0SnJScl80WlhEeU00R1B6SXlMc3EwMFJHcWRqbDlMU3B5STRHSFkzSk5TdXVxcUxwNG5ta29DTTcxeU5BaEpQQzRnNW9vT3pxUW1HWVp6b0Rlb2htX1Bwak9Ra21oUDdXZ2RpTi1ibkZNajQ4XzZXNF9hWXpfcUlHREEwY0tJNE45d0hoU29fWDdPLVNhblpYZw?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-1c663da911d2",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Bitcoin và hai token vàng góp mặt trong danh mục giao dịch của SCEX",
+   "url": "https://mekongasean.vn/bitcoin-va-hai-token-vang-gop-mat-trong-danh-muc-giao-dich-cua-scex-63375.html",
+   "source": "mekongasean.vn",
+   "source_name": "Mekong ASEAN",
+   "published": "2026-12-29T11:36+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bitcoin, Ethereum, USDT cùng hai token gắn với vàng góp mặt trong danh mục tài sản mã hóa được SCEX lựa chọn cho giai đoạn đầu, trước thềm chính thức cung cấp dịch vụ từ ngày 5/1/2027.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZll4ci1mOEMxZTBLb3VXZnJ6LWVqTExIZUJoa2p6dWR4ZFRvckhtZm4yVFY1MjRpU3hPTXJyTFRqQkQ5M05TRGdoQ1ZFMVpwMGJfY1d3LVNsQkJuNFMwUDdhQlNDZmNScjlrZkZlXzNDNU1VY1h1UHIwd3dFOURSNjBhVnNzZmExMmJhd1NlLThhOFY4b1paeElpNGd4X1ZGUFJr?oc=5",
    "meta_tried": true
   },
   {
@@ -50381,6 +50426,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaVJySmhEWlhmaG15eHF4MGNkaUtjNWxZbW5NelZ6ek9TX0piaDg3clJ4ZXRYb19JVE4yMHRaQ1JselRvZUdnUVE0REw1eC1rbUNvcWtnTHNockZSLTIxZVd3UmxqYWttUkZ1YTFEOEtMM1FPTGpCSDFvdHVCV1ZmWEJ4UXg5bkZ1RUxvOHh4MEFGYXlpbVlqUGVMWElQd2VMWG5sZGJPbm4xRkhKOGJ6YjNSUQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-663aa4b77027",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX công bố ngày chính thức cung cấp dịch vụ tài sản mã hóa cho nhà đầu tư",
+   "url": "https://vietstock.vn/2026/12/scex-cong-bo-ngay-chinh-thuc-cung-cap-dich-vu-tai-san-ma-hoa-cho-nha-dau-tu-4511-1528748.htm",
+   "source": "vietstock.vn",
+   "source_name": "Vietstock",
+   "published": "2026-12-29T10:41+07:00",
+   "date_precision": "minute",
+   "excerpt": "Căn cứ khoản 5 Điều 10 Nghị quyết số 05/2025/NQ-CP ngày 09/9/2025 của Chính phủ, Công ty Cổ phần Sàn giao dịch Tài sản mã hóa Sacom (“SCEX”), mã số doanh nghiệp 0111235712, trụ sở chính tại Tầng 3, Cao ốc Văn phòng số 257 Điện Biên Phủ, Phường Xuân Hòa, Thành phố Hồ Chí Minh, thông báo:",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd3YxUTBqTWZkeDlMYTF2Q3BrcktKM1BvQ0Y1enNJMW95TTNFR1IyT0VXWW5XM205aThWSmZrRER3UXdSd2p0Z1RBVHBmMThNRGp1b1hKYk1zNUNSYktnT1ZmNlYwTEpSeDQxMDg5VTNoYmNsOExtcG5Sc0Nzbi1yczdISkpVYzlNb2lONUJUdVhtejZPTHZETjdsaE1BMkVEbS1xNFlnQmhIX3A1WlBDcHpreGltYVU0MHhpM3V3?oc=5",
    "meta_tried": true
   },
   {
