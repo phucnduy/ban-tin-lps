@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T19:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T19:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-29 19:00:23] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-29 19:00:29] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-29 19:00:35] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-29 19:00:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-29 19:00:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-29 19:30:23] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-29 19:30:29] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-29 19:30:35] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-29 19:30:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-29 19:30:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-29",
   "rss_body_checked": {
@@ -1675,7 +1675,14 @@
    "https://cafef.vn/ngay-29-12-gui-duoi-100-trieu-dong-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261229175821465.chn": "2026-12-29",
    "https://cafef.vn/nam-2027-ktnn-len-ke-hoach-trien-khai-170-doan-kiem-toan-voi-tinh-than-khong-ne-tranh-khong-ngai-va-cham-18826122918222574.chn": "2026-12-29",
    "http://vietstock.vn/2026/12/vietstock-daily-30122026-no-luc-tim-lai-sac-xanh-1636-1529037.htm": "2026-12-29",
-   "http://vietstock.vn/2026/12/hodeco-duoc-duyet-gia-dat-gan-28-ha-tai-the-light-city-dat-o-hon-16-trieu-dongm2-4222-1529098.htm": "2026-12-29"
+   "http://vietstock.vn/2026/12/hodeco-duoc-duyet-gia-dat-gan-28-ha-tai-the-light-city-dat-o-hon-16-trieu-dongm2-4222-1529098.htm": "2026-12-29",
+   "https://cafef.vn/chu-tich-dang-hong-anh-de-xuat-tong-cong-ty-scic-mua-lai-co-phan-cac-thuong-hieu-di-san-viet-tren-50-nam-tranh-roi-vao-tay-khoi-ngoai-188261229185142328.chn": "2026-12-29",
+   "https://cafef.vn/dai-dung-muon-doanh-nghiep-viet-lam-chu-cong-nghe-duong-sat-san-bay-dien-hat-nhan-dung-de-cac-sieu-du-an-tro-thanh-san-choi-cua-nha-thau-ngoai-188261229171320846.chn": "2026-12-29",
+   "https://cafef.vn/aeon-phat-trien-nhan-hang-rieng-mo-rong-co-hoi-cho-nha-cung-cap-viet-188261229184022571.chn": "2026-12-29",
+   "https://www.tinnhanhchungkhoan.vn/nhan-dinh-thi-truong-phien-giao-dich-ngay-3012-nam-giu-co-phieu-co-nen-tang-tot-post404025.html": "2026-12-29",
+   "https://www.tinnhanhchungkhoan.vn/su-kien-chung-khoan-dang-chu-y-ngay-3012-post404026.html": "2026-12-29",
+   "https://www.tinnhanhchungkhoan.vn/goc-nhin-ky-thuat-phien-giao-dich-chung-khoan-ngay-3012-ky-vong-duy-tri-nhip-hoi-phuc-post404024.html": "2026-12-29",
+   "https://www.tinnhanhchungkhoan.vn/thi-truong-tai-chinh-24h-song-thoai-von-nam-2027-se-la-bien-so-dang-chu-y-post404008.html": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50478,6 +50485,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY1FpalRSYjdCeVI0cnFRR01fSGE0d1JGZ3dWMVVxZG01bkt5S1dIQmtBWXVKZFhNRUpVUmVHNDFhb1U4NGFqX1poT2t2MWE4VXhaZnQwcWVTeTNRaWNNOThBZHB6QzRCNjBPZ0w1UHB4eTV0cGExcWhOUjJkTmc5ci1sVjFIcktYVmhMbDdLLXdEZFhVdFF2THloa1NXS1RfVHVWT2V5ZndJVmg1dXJPNXBKTFZxbXpwREZMbGt2ODZ3YlZjOHc0MmtDeDRnN1FBMlo5R0xaTXEtelduRDdiQWpTU3BLZkpIbGNlSjFZcw?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-d409d5b201cc",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Ai đang sở hữu SCEX, sàn giao dịch tài sản số đầu tiên được cấp phép?",
+   "url": "https://vietnambiz.vn/ai-dang-so-huu-scex-san-giao-dich-tai-san-so-dau-tien-duoc-cap-phep-2026122918172548.htm",
+   "source": "vietnambiz.vn",
+   "source_name": "VietnamBiz",
+   "published": "2026-12-29T19:02+07:00",
+   "date_precision": "minute",
+   "excerpt": "Từ ba cổ đông ban đầu với vốn góp 6,8 tỷ đồng đến nay, vốn điều lệ của SCEX đã đạt 10.000 tỷ đồng. Theo danh sách chốt ngày 2/10, có 6 cổ đông sở hữu này gồm ba cá nhân và ba tổ chức, hai trong số đó là Chứng khoán LPS và ThaiGroup.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc3dXT3BQUGlVczhMcVQ2eHVjdDMwV1ZKTVp0SGxvaFVONnczV1pFUi1kbm00blFkdHhJZk82LWFRMzdVbFFsempxeUVESXh0MFlibl9ZTm02LXhtMUoxNFc3SnNleTZpekRoUTExNzFHRTk0UGpJWWo4ak5DRUlyWW43aTdyYVBuNlJlcWxQRDdIX3dtNWkzRWxUVWtUVDMtNmtHb2VlYmZ0aHJBWHhR?oc=5",
    "meta_tried": true
   },
   {
