@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T05:47+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T06:02+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 05:45:36] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 05:45:42] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 05:45:48] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 05:45:54] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 05:46:00] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 06:00:20] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 06:00:26] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 06:00:32] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 06:00:38] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 06:00:44] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -50661,6 +50661,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2p4bXRoTUR4SDVuOUNUVS10WGY1QlVSZHc1cENxWnY3VEpxcXlmTUp2QWFDNnpaYkw1VUZqSnpoaVRGN2p1SXl1ZjdoMDJ4cS1STHNlc2ZIcnplcm54bzRXT3VGZzRQdlBLZmJkckxtNVRTb3pUTXhnaFJIb2lLUnhzMA?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-a879f898ffa2",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Những điểm đáng chú ý về Điều khoản Sử dụng của SCEX",
+   "url": "https://coin68.com/nhung-diem-dang-chu-y-ve-dieu-khoan-su-dung-cua-scex/",
+   "source": "coin68.com",
+   "source_name": "Coin68",
+   "published": "2026-12-29T13:16+07:00",
+   "date_precision": "minute",
+   "excerpt": "Với việc công bố nhận được giấy phép, SCEX đã cung cấp những thông tin đầu tiên về quy trình hoạt động và trách nhiệm đối với khách hàng đăng ký sử dụng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6djc3QVotX2lLR3NJTWJKeENXTTVVYjVORy1DOHlDWU1rSWduTHdFRjE1a3BaZm01UE9jVmowd3kyd0hrakdSTjVCRExxLTVCdTVzcndiSFhpOWdDRFFjV2dtS3JFVVAxNnVQYXNZbWVGMlp5cThLNlhKeDg?oc=5",
    "meta_tried": true
   },
   {
