@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T11:01+07:00",
-  "last_result": "2 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T11:33+07:00",
+  "last_result": "3 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1599,7 +1599,14 @@
    "https://cafef.vn/vi-sao-nhieu-ngan-hang-van-de-khach-va-giao-dich-vien-cung-dung-giao-dich-tai-quay-18826122910335177.chn": "2026-12-29",
    "https://cafef.vn/gustav-klimt-by-gpbank-cuoc-doi-thoai-xuyen-the-ky-voi-nha-gia-kim-cua-nghe-thuat-188261229102024455.chn": "2026-12-29",
    "http://vietstock.vn/2026/12/vnm-du-dia-tang-truong-giua-ap-luc-chi-phi-va-canh-tranh-ky-2-582-1526511.htm": "2026-12-29",
-   "http://vietstock.vn/2026/12/ngay-29122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1528493.htm": "2026-12-29"
+   "http://vietstock.vn/2026/12/ngay-29122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1528493.htm": "2026-12-29",
+   "https://cafef.vn/lo-thi-truong-qua-phu-thuoc-vao-von-ngan-hang-chu-tich-horea-kien-nghi-som-xay-dung-kenh-dan-von-trung-dai-han-khac-188261229102428828.chn": "2026-12-29",
+   "https://cafef.vn/dunlopillo-hop-tac-king-luxury-phat-trien-phan-khuc-giac-ngu-cao-cap-tai-viet-nam-188261229105114068.chn": "2026-12-29",
+   "https://cafef.vn/aeon-viet-nam-mo-rong-co-hoi-viec-lam-dip-tet-va-nam-2027-188261229105031825.chn": "2026-12-29",
+   "https://vneconomy.vn/xuat-hien-du-bao-vn-index-se-cham-day-1490-diem-trong-quy-12027.htm": "2026-12-29",
+   "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm": "2026-12-29",
+   "https://vneconomy.vn/quy-etf-nuoc-ngoai-bat-ngo-vao-rong-co-phieu-viet-nam-bat-chap-thua-lo-nam-2026.htm": "2026-12-29",
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-2912-sac-do-lan-at-thi-truong-tiep-tuc-giam-post403991.html": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40385,7 +40392,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40407,7 +40414,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 753
+   "miss404": 754
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40429,7 +40436,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40470,7 +40477,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40839,7 +40846,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40886,7 +40893,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40923,7 +40930,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40952,7 +40959,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40981,7 +40988,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41135,7 +41142,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41231,7 +41238,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41293,7 +41300,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41422,7 +41429,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41430,7 +41437,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 407,
+   "miss404": 408,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41460,7 +41467,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41489,7 +41496,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41519,7 +41526,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:32+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -41739,6 +41746,93 @@
     "body": "7ac25962f9e8e2d0",
     "files": "f618fdfae3ea3f4d",
     "date": "2026-10-29"
+   },
+   "status": "active"
+  },
+  {
+   "id": "cbtt-7c1ae87f77ea",
+   "title": "LPS ban hành Trích Nghị Quyết Phê duyệt việc ký kết và thực hiện hợp đồng giao dịch giữa Công ty Cổ phần Chứng khoán LPS với Công ty Cổ phần Quản lý Quỹ LPB.",
+   "url": "https://www.lpbs.com.vn/lps-ban-hanh-trich-nghi-quyet-phe-duyet-viec-ky-ket-va-thuc-hien-hop-dong-giao-dich-giua-cong-ty-co-phan-chung-khoan-lps-voi-cong-ty-co-phan-quan-ly-quy-lpb--post814",
+   "date": "2026-11-18",
+   "body": "Ngày 17/11/2026, Hội đồng quản trị Công ty Cổ phần Chứng khoán LPS đã ban hành Trích Nghị quyết số 127A/2026/NQ-HĐQT về việc Phê duyệt việc ký kết và thực hiện hợp đồng giao dịch giữa Công ty Cổ phần Chứng khoán LPS với Công ty Cổ phần Quản lý Quỹ LPB.\n\nOn November 17, 2026, the Board of Directors of LPS Securities Joint Stock Company issued an extract of Resolution No. 127A/2026/NQ-HĐQT approving the execution and performance of transaction contracts between LPS Securities Joint Stock Company and LPB Asset Management Joint Stock Company.\n\nChi tiết/Details: Tại đây/Here",
+   "files": [
+    {
+     "label": "Tại đây/Here",
+     "url": "https://www.lpbs.com.vn/upload/files/20261118%20-%20LPS%20-%20NQ%20ky%20hop%20dong%20voi%20CTCP%20quan%20ly%20quy%20LPB_signed.pdf",
+     "etag": "W/\"1a3282-663be0717c8b5\"",
+     "lm": "Tue, 29 Dec 2026 04:14:34 GMT",
+     "size": 1716866,
+     "sha256": "71cbc85449971b4f6d6565c2786d663da6f127e82421664671e38f0d615ec14b",
+     "hashed_at": "2026-12-29T11:32+07:00",
+     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/71cbc8544997_20261118_-_LPS_-_NQ_ky_hop_dong_voi_CTCP_quan_ly_quy_LPB_signed.pdf"
+    }
+   ],
+   "section": "cbtt",
+   "first_seen": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T11:32+07:00",
+   "fp": {
+    "title": "eb35e69e956e2227",
+    "body": "c6274db488ea54f7",
+    "files": "0afa57a91d934b0e",
+    "date": "2026-11-18"
+   },
+   "status": "active"
+  },
+  {
+   "id": "cbtt-83021cb0e1a4",
+   "title": "LPS ban hành Nghị quyết số 125A/2026/NQ-HĐQT về việc Phê duyệt phương án phát hành Trái phiếu riêng lẻ năm 2026 - Lần 3.",
+   "url": "https://www.lpbs.com.vn/lps-ban-hanh-nghi-quyet-so-125a-2026-nq-hdqt-ve-viec-phe-duyet-phuong-an-phat-hanh-trai-phieu-rieng-le-nam-2026---lan-3--post812",
+   "date": "2026-11-11",
+   "body": "Ngày 10/11/2026, Hội đồng quản trị Công ty Cổ phần Chứng khoán LPS đã ban hành Nghị quyết số 125A/2026/NQ-HĐQT về việc Phê duyệt phương án phát hành Trái phiếu riêng lẻ năm 2026 - Lần 3.\n\nOn November 10, 2026, the Board of Directors of LPS Securities Joint Stock Company issued Resolution No. 125A/2026/NQ-HĐQT on the Approval of the Issuance Plan for Privately Placed Bonds in 2026 – Third Issuance.\n\nChi tiết/Details: Tại đây/Here",
+   "files": [
+    {
+     "label": "Tại đây/Here",
+     "url": "https://www.lpbs.com.vn/upload/files/20261111%20-%20LPS%20-%20CBTT%20Nghi%20quyet%20phat%20hanh%20trai%20phieu%20rieng%20le%20-%20lan%203_signed.pdf",
+     "etag": "W/\"2c7dfa-663bdf22d40d7\"",
+     "lm": "Tue, 29 Dec 2026 04:08:43 GMT",
+     "size": 2915834,
+     "sha256": "4a297866b8341d26390f6fa655a5d1db1965b9543b65b3dc0b782e2ea4c9d509",
+     "hashed_at": "2026-12-29T11:32+07:00",
+     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/4a297866b834_20261111_-_LPS_-_CBTT_Nghi_quyet_phat_hanh_trai_phieu_rieng_le_-_lan_3_signed.pdf"
+    }
+   ],
+   "section": "cbtt",
+   "first_seen": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T11:32+07:00",
+   "fp": {
+    "title": "651c7f95c66ff563",
+    "body": "007757f5dc9abcb1",
+    "files": "760925be21e7ee82",
+    "date": "2026-11-11"
+   },
+   "status": "active"
+  },
+  {
+   "id": "cbtt-edfea42d55e9",
+   "title": "LPS ban hành Nghị quyết số 124/2026/NQ-HĐQT về việc Phê duyệt tái bổ nhiệm đối với Kế toán trưởng",
+   "url": "https://www.lpbs.com.vn/lps-ban-hanh-nghi-quyet-so-124-2026-nq-hdqt-ve-viec-phe-duyet-tai-bo-nhiem-doi-voi-ke-toan-truong-post811",
+   "date": "2026-11-04",
+   "body": "Ngày 03/11/2026, Hội đồng quản trị Công ty Cổ phần Chứng khoán LPS đã ban hành Nghị quyết số 124/2026/NQ-HĐQT về việc Phê duyệt tái bổ nhiệm đối với Kế toán trưởng.\n\nOn November 03, 2026, the Board of Directors of LPS Securities Joint Stock Company issued Resolution No. 124/2026/NQ-HĐQT on the Approval of the Reappointment of the Chief Accountant.\n\nChi tiết/Details: Tại đây/Here",
+   "files": [
+    {
+     "label": "Tại đây/Here",
+     "url": "https://www.lpbs.com.vn/upload/files/20261104%20-%20LPS%20-%20NQ%20HQDT%20bo%20nhiem%20ke%20toan%20truong%20(VNX)_signed%201.pdf",
+     "etag": "W/\"17ffd2-663bde6a4a7ba\"",
+     "lm": "Tue, 29 Dec 2026 04:05:29 GMT",
+     "size": 1572818,
+     "sha256": "ba472fbce81ab1803c9703f7cda22f6af29c05544af06b6f04ec7103a99dc9f8",
+     "hashed_at": "2026-12-29T11:32+07:00",
+     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/ba472fbce81a_20261104_-_LPS_-_NQ_HQDT_bo_nhiem_ke_toan_truong_VNX__signed_1.pdf"
+    }
+   ],
+   "section": "cbtt",
+   "first_seen": "2026-12-29T11:32+07:00",
+   "checked": "2026-12-29T11:32+07:00",
+   "fp": {
+    "title": "7fdd40964cf85964",
+    "body": "c209ebb5cb55b1c0",
+    "files": "a97a4072e72ce5c5",
+    "date": "2026-11-04"
    },
    "status": "active"
   }
@@ -50527,6 +50621,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTXF5SmtIM3c1Z1FxZ1VwVnBickxQcnZJQlBxZGktMmFmZndQLWFRcTNvS3VDdTJ6UjZCQ1NnQzVvdjNZZFA5MlVRX2tEdWxZRUR2TEZlcXhaWVJPTmc4QVhJZnVYRW5HVWZKcHBtdVBicXBBTUp1SzJTZjRwdGlGR1NmelZFVWZ6M2JB?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-19e37337552f",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Việt Nam cấp giấy phép sàn giao dịch tài sản mã hóa đầu tiên, SCEX được phê duyệt",
+   "url": "https://www.weex.com/vi/news/detail/vietnam-issues-first-crypto-asset-exchange-license-approving-scex-jshvt3k5ufoc34ev4t3unl3i",
+   "source": "weex.com",
+   "source_name": "WEEX",
+   "published": "2026-12-28T03:06+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 24/12/2026, Bộ Tài chính Việt Nam đã cấp giấy phép số 01/GP-BTC cho sàn giao dịch tài sản mã hó",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVXV2YnVFVU9JMXFtVDRIdHBDVzZaeTZNQ0VJY21tcGlIclFRUlVPWEp3SktJcVp1RDdFZm5tc2Fiako2ajVVcGd6aEUtVks5YkluYnFnTno2aUlsYl8yRUxmVWpHY1pHbFV1dmlnMHpQVWYwLWlVUWNnYjg3Z2tyTmFnS1k5aGVzQW4tSXl5Y0tYWkNTblRUcVQ3ZktCN3Z6a0hiZDBpRmZ6U0s2ZDVRbkUtUTJMMVFVQnNwRWx6MG9Sc09y?oc=5",
    "meta_tried": true
   },
   {
