@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T17:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T17:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-29 17:00:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-29 17:00:25] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-29 17:00:31] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-29 17:00:37] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-29 17:00:43] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-29 17:30:21] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-29 17:30:27] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-29 17:30:33] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-29 17:30:40] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-29 17:30:46] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-29",
   "rss_body_checked": {
@@ -1657,7 +1657,12 @@
    "https://cafef.vn/vo-chu-tich-mot-tap-doan-lon-cung-em-gai-vua-co-them-gan-6000-ty-dong-chi-sau-mot-ngay-188261229164931302.chn": "2026-12-29",
    "https://cafef.vn/co-phieu-pnj-bat-ngo-chay-hang-du-mua-tran-gan-21-trieu-don-vi-188261229154250777.chn": "2026-12-29",
    "https://cafef.vn/pho-thu-tuong-pham-gia-tuc-dai-dung-lam-duoc-nhung-cong-trinh-ma-the-gioi-khong-nhieu-doanh-nghiep-co-the-thuc-hien-188261229165032181.chn": "2026-12-29",
-   "https://cafef.vn/vpbanks-tiep-tuc-mien-phi-giao-dich-cung-nha-dau-tu-nam-co-hoi-188261229160239204.chn": "2026-12-29"
+   "https://cafef.vn/vpbanks-tiep-tuc-mien-phi-giao-dich-cung-nha-dau-tu-nam-co-hoi-188261229160239204.chn": "2026-12-29",
+   "https://cafef.vn/san-van-dong-lon-nhat-the-gioi-cua-ty-phu-pham-nhat-vuong-vua-cat-noc-khan-dai-cao-ngang-toa-nha-20-tang-sap-nang-mai-thep-16500-tan-188261229171138966.chn": "2026-12-29",
+   "https://cafef.vn/thi-truong-vang-nam-2027-kho-lap-lai-chu-ky-tang-nong-188261229164419085.chn": "2026-12-29",
+   "https://cafef.vn/chi-con-3-ngay-de-san-giai-dac-biet-10-luong-vang-sjc-tai-vikki-digital-bank-188261229162403943.chn": "2026-12-29",
+   "http://vietstock.vn/2026/12/noi-bo-pvi-sang-tay-co-phieu-chu-du-an-hanoi-time-tower-739-1528844.htm": "2026-12-29",
+   "https://www.tinnhanhchungkhoan.vn/day-manh-gom-bluechip-khoi-ngoai-tiep-tuc-mua-rong-554-ty-dong-trong-phien-2912-post404023.html": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50439,6 +50444,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-e43fc787385f",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Hé lộ các tổ chức đứng sau đợt tăng vốn từ 6.8 tỷ lên 10,000 tỷ đồng trong một năm của SCEX Theo Vietstock",
+   "url": "https://vn.investing.com/news/economy-news/he-lo-cac-to-chuc-dung-sau-dot-tang-von-tu-68-ty-len-10000-ty-dong-trong-mot-nam-cua-scex-2793288",
+   "source": "vn.investing.com",
+   "source_name": "Investing.com Việt Nam",
+   "published": "2026-12-29T17:02+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMWhRd1JnUEpfN2VMR1lObWhWN0JGdS1Fb2QtYzhEZmZmRndhenRjc3dDN04tdFRFd05rbWxPYlNFaGVFYkdxeGt3Y1VSUkxBaVpielZ2R0tCajZIbGhWRjJNWmxqMHBvLTV2MHRTdGZ3NE9uYWZ0N2R0MGVWdG1UeUlWS1BBOUlYUm54M1c3RDh4Vm00Ti1UUExkdmF3S3EtVzY0aTEzWXNsWkEzeGsxWDh1dlRYSlRYT0pQYkMtUXVNNDhPa0g3WEdWNEFYQng0cEFTamxHMA?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-79b4e3098d7a",
    "party": "SCEX",
    "kind": "news",
@@ -50516,6 +50537,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV1l3ZmFDMkd5ck1pSHdxYU5JMTlpdld2bm5KQ09GUFk3aFV6ZEVwMy13dk1mRTNheUtYRXA4UEVmNEVzOFBsUEZ6OElCc2g2YTREakprVnlpWFRzdFR3cHV6UlNqYWpmamprQ0NpWnZUdDJzSFgzS1JuX2twWFViMjRNTWVrMWlKTEQ4cmltNHd6YlZaUUUyQnJQTUFzaG5QY1hIVi1rLV9ISFBuVFJXZzNoWXlwNzdEb3c?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-79d92564c22e",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Công bố 16 loại tài sản mã hóa dự kiến giao dịch trên sàn SCEX",
+   "url": "https://baotintuc.vn/cong-bo-16-loai-tai-san-ma-hoa-du-kien-giao-dich-tren-san-scex-post1414797.html",
+   "source": "baotintuc.vn",
+   "source_name": "Báo Tin tức và Dân tộc - TTXVN",
+   "published": "2026-12-29T14:20+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau khi được Bộ Tài chính cấp phép hoạt động trong khuôn khổ thí điểm thị trường tài sản mã hóa, sàn giao dịch SCEX công bố danh mục 16 tài sản mã hóa đầu tiên được lựa chọn đưa vào giao dịch, đánh dấu bước tiếp theo trong quá trình chuẩn bị vận hành sàn.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMlUxMEUtZElVMmcwZzFlX0VsVEJfRnByUThRSVVGZFNkemZxWXlGU0JBVTRCUnNVVlZFbW92ekN1QjZNN0Z2Z3c3bC11T2NFQ0JYTU5vdTZLY3Z1S3NPdkxYeEhsS2haZVJ5VkpyRnMyemtjQ09Cb1ZSX1FFRXBwT3VxT0g5UzlmYndDNTgxdFRtQnQtcXdtNjN5UWxGa19Vdmc?oc=5",
    "meta_tried": true
   },
   {
