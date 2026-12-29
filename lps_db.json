@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T15:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T16:02+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-29 15:30:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-29 15:30:25] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-29 15:30:31] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-29 15:30:37] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-29 15:30:43] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-29 16:00:21] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-29 16:00:27] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-29 16:00:33] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-29 16:00:39] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-29 16:00:45] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-29",
   "rss_body_checked": {
@@ -1640,7 +1640,18 @@
    "https://cafef.vn/pnj-quay-ngoat-180-do-188261229151707089.chn": "2026-12-29",
    "https://cafef.vn/san-crypto-dau-tien-cua-viet-nam-chot-16-tai-san-giao-dich-uu-tien-coin-lon-stablecoin-va-vang-so-hoa-188261229151000439.chn": "2026-12-29",
    "https://cafef.vn/agribank-cong-bo-ty-le-no-xau-thap-nhat-trong-lich-su-188261229152410495.chn": "2026-12-29",
-   "http://vietstock.vn/2026/12/tap-doan-deo-ca-muon-gom-them-25-trieu-co-phieu-hhv-khi-gia-ve-day-gan-4-nam-739-1528865.htm": "2026-12-29"
+   "http://vietstock.vn/2026/12/tap-doan-deo-ca-muon-gom-them-25-trieu-co-phieu-hhv-khi-gia-ve-day-gan-4-nam-739-1528865.htm": "2026-12-29",
+   "https://cafef.vn/khoi-ngoai-xuong-tien-mua-manh-trong-ngay-vn-index-hoi-phuc-tam-diem-bo-doi-co-phieu-ngan-hang-188261229153828308.chn": "2026-12-29",
+   "https://cafef.vn/gia-vang-dau-mo-dong-loat-tang-188261229154349843.chn": "2026-12-29",
+   "https://cafef.vn/ong-lon-dien-mat-troi-trung-quoc-dung-thu-3-the-gioi-cong-bo-giai-the-cong-ty-tai-viet-nam-sau-chua-day-4-nam-188261229153945449.chn": "2026-12-29",
+   "https://cafef.vn/ngoi-o-viet-nam-dieu-khien-robot-hinh-nguoi-tai-my-cong-ty-chua-day-2-tuoi-cua-ty-phu-pham-nhat-vuong-vua-cong-bo-giai-thuong-tai-my-188261229143317297.chn": "2026-12-29",
+   "https://cafef.vn/karofi-mang-nang-luc-chuyen-sau-ve-nuoc-va-cac-giai-phap-dot-pha-den-ces-2027-188261229150328775.chn": "2026-12-29",
+   "http://vietstock.vn/2026/12/nhieu-doanh-nghiep-som-uoc-lai-ky-luc-nam-2026-737-1528893.htm": "2026-12-29",
+   "https://vneconomy.vn/nhung-du-bao-trai-nguoc-ve-dinh-va-day-cua-vn-index-nam-2027.htm": "2026-12-29",
+   "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm": "2026-12-29",
+   "https://vneconomy.vn/nha-dau-tu-chung-khoan-my-doi-mat-3-cau-hoi-lon-trong-nam-2027.htm": "2026-12-29",
+   "https://vneconomy.vn/co-phieu-ngan-hang-phuc-hoi-an-tuong-khoi-ngoai-mua-rong-gan-560-ty.htm": "2026-12-29",
+   "https://www.tinnhanhchungkhoan.vn/nhieu-bluechip-dao-chieu-tang-vn-index-phuc-hoi-gan-15-diem-trong-phien-ngay-2912-post404014.html": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12339,6 +12350,18 @@
    "published": "2026-12-29T14:07+07:00",
    "date_precision": "minute",
    "excerpt": "Với chứng khoán, sự dẫn dắt đến từ SSI tăng 3.1%, VIX tăng 2.88%, VCI tăng 4.38%, LPS tăng 1.75%, VND tăng 3.56%, TCX tăng 3.4%, hay FTS tăng 6.36% và KAI tăng 2.26% để tiếp nối các diễn biến tích cực gần đây.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-051571ddc5a1",
+   "title": "Nhiều bluechip đảo chiều tăng, VN-Index phục hồi gần 15 điểm trong phiên ngày 29/12",
+   "url": "https://www.tinnhanhchungkhoan.vn/nhieu-bluechip-dao-chieu-tang-vn-index-phuc-hoi-gan-15-diem-trong-phien-ngay-2912-post404014.html",
+   "source": "tinnhanhchungkhoan.vn",
+   "published": "2026-12-29T15:36+07:00",
+   "date_precision": "minute",
+   "excerpt": "Có mức tăng tốt khác còn tại nhóm chứng khoán là VIX, VDS, LPS, VCI, VND, cùng các mã bất động sản, xây dựng như HHV, DXS, FCN, CII, NLG, TAL, KDH, DXG khi tăng từ gần 3% đến hơn 6%.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -50407,6 +50430,38 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY1FpalRSYjdCeVI0cnFRR01fSGE0d1JGZ3dWMVVxZG01bkt5S1dIQmtBWXVKZFhNRUpVUmVHNDFhb1U4NGFqX1poT2t2MWE4VXhaZnQwcWVTeTNRaWNNOThBZHB6QzRCNjBPZ0w1UHB4eTV0cGExcWhOUjJkTmc5ci1sVjFIcktYVmhMbDdLLXdEZFhVdFF2THloa1NXS1RfVHVWT2V5ZndJVmg1dXJPNXBKTFZxbXpwREZMbGt2ODZ3YlZjOHc0MmtDeDRnN1FBMlo5R0xaTXEtelduRDdiQWpTU3BLZkpIbGNlSjFZcw?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-b766b7ca6ba2",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX công bố 16 tài sản mã hóa đầu tiên: nước cờ chiến lược với token vàng 4,4 tỷ USD",
+   "url": "https://doanhnghiephoinhap.vn/scex-cong-bo-16-tai-san-ma-hoa-dau-tien-nuoc-co-chien-luoc-voi-token-vang-44-ty-usd-157929.html",
+   "source": "doanhnghiephoinhap.vn",
+   "source_name": "Tạp chí Doanh nghiệp và Hội nhập",
+   "published": "2026-12-29T15:40+07:00",
+   "date_precision": "minute",
+   "excerpt": "SCEX công bố 16 tài sản mã hóa đầu tiên, Bước ngoặt pháp lý và nước cờ chiến lược với token vàng 4,4 tỷ USD",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOE96SjV5S2l6eTl4a0Y2b1lzSGhoMEx4Ri04RGVLWFQwYjIzYWdXRmNON0NPU3lfTkoyM1hzcGtITDl3c3NwS09UcENQQzlMekFVbk5ZUHMtUG9ubC1RUmgxbEQ5ZlI5VEF4Z3BfdFdsWVlFQXUxMWUxZXF4QTNKdF9KUlJJbmxEYTJWaXVaN3labjItMVljdURBRU1pcTJnR0hwTHJGanRvVzl4cER2QXM3SG9yYnAxNWFIRnhHR3V0UW8?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-e2e28835d86e",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX công bố 16 tài sản mã hóa đầu tiên đưa vào giao dịch",
+   "url": "https://bbw.vn/scex-cong-bo-16-tai-san-ma-hoa-dau-tien-dua-vao-giao-dich-62596.html",
+   "source": "bbw.vn",
+   "source_name": "Bloomberg Businessweek Vietnam",
+   "published": "2026-12-29T15:30+07:00",
+   "date_precision": "minute",
+   "excerpt": "SCEX chọn 16 tài sản mã hóa đầu tiên đưa vào giao dịch, từ Bitcoin, stablecoin đến token gắn với vàng, nhưng chưa công bố thời điểm chính thức mở dịch vụ.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU2p5elFWTy1NSG1BcFdaTHpjb3A2eEs3UGxVbWNGYXRmR1ZqYW0wdG9OWW1Ubkd3cVVFU1FfLUJZNHVUTExPc1RFcERYVzVxOHg3YXZQVnV5bEhEdXRDcld5ckthSEREUGJxaGlIMmttODdveTdVdTk0UXQySG9KWUR3dlhzRU56SEI0?oc=5",
    "meta_tried": true
   },
   {
