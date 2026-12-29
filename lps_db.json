@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T10:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T11:01+07:00",
+  "last_result": "2 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1594,7 +1594,12 @@
    "http://vietstock.vn/2026/12/mot-nam-day-bien-co-cua-nhom-doanh-nghiep-blue-chip-737-1528274.htm": "2026-12-29",
    "https://vneconomy.vn/gioi-ty-phu-toan-cau-he-lo-y-tuong-dau-tu-trong-nam-2027.htm": "2026-12-29",
    "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn": "2026-12-29",
-   "https://cafef.vn/ty-phu-nguyen-thi-phuong-thao-da-bien-139-diem-giao-dich-thanh-vnpt-thanh-cay-atm-de-nguoi-dan-nap-rut-tien-188261229085819553.chn": "2026-12-29"
+   "https://cafef.vn/ty-phu-nguyen-thi-phuong-thao-da-bien-139-diem-giao-dich-thanh-vnpt-thanh-cay-atm-de-nguoi-dan-nap-rut-tien-188261229085819553.chn": "2026-12-29",
+   "https://cafef.vn/tung-bi-xep-vao-dien-yeu-kem-3-nha-may-nay-lai-khoang-2400-ty-dong-mot-nam-chay-toi-90-100-cong-suat-lam-ra-bao-nhieu-ban-het-bay-nhieu-188261229104653127.chn": "2026-12-29",
+   "https://cafef.vn/vi-sao-nhieu-ngan-hang-van-de-khach-va-giao-dich-vien-cung-dung-giao-dich-tai-quay-18826122910335177.chn": "2026-12-29",
+   "https://cafef.vn/gustav-klimt-by-gpbank-cuoc-doi-thoai-xuyen-the-ky-voi-nha-gia-kim-cua-nghe-thuat-188261229102024455.chn": "2026-12-29",
+   "http://vietstock.vn/2026/12/vnm-du-dia-tang-truong-giua-ap-luc-chi-phi-va-canh-tranh-ky-2-582-1526511.htm": "2026-12-29",
+   "http://vietstock.vn/2026/12/ngay-29122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1528493.htm": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40380,7 +40385,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40402,7 +40407,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 752
+   "miss404": 753
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40424,7 +40429,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40465,7 +40470,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40834,7 +40839,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40881,7 +40886,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40918,7 +40923,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40947,7 +40952,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40976,7 +40981,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41130,7 +41135,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41226,7 +41231,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41288,7 +41293,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41417,7 +41422,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41425,7 +41430,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 406,
+   "miss404": 407,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41455,7 +41460,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41484,7 +41489,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41514,7 +41519,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T10:30+07:00",
+   "checked": "2026-12-29T11:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -41678,6 +41683,64 @@
      "detail": "Trước:  → nay: 2026-12-21"
     }
    ]
+  },
+  {
+   "id": "cbtt-2661e273c05f",
+   "title": "LPS nhận được Giấy chứng nhận Đủ điều kiện kinh doanh chứng khoán phái sinh",
+   "url": "https://www.lpbs.com.vn/lps-nhan-duoc-giay-chung-nhan-du-dieu-kien-kinh-doanh-chung-khoan-phai-sinh-post810",
+   "date": "2026-11-02",
+   "body": "Ngày 02/11/2026, Công ty Cổ phần Chứng khoán LPS nhận được Giấy chứng nhận Đủ điều kiện kinh doanh chứng khoán phái sinh số 660/GCN-UBCK do Ủy ban Chứng khoán Nhà nước cấp ngày 02/11/2026.\n\nOn November 02, 2026, LPS Securities Joint Stock Company received Certificate of Eligibility for Derivatives Securities Business No. 660/GCN-UBCK issued by the State Securities Commission of Vietnam on November 2, 2026.\n\nChi tiết/Details: Tại đây/Here",
+   "files": [
+    {
+     "label": "Tại đây/Here",
+     "url": "https://www.lpbs.com.vn/upload/files/20261102%20-%20LPS%20-%20CBTT%20GCN%20du%20dkkd%20chung%20khoan%20phai%20sinh_signed.pdf",
+     "etag": "W/\"1c08ec-663bdb376bf03\"",
+     "lm": "Tue, 29 Dec 2026 03:51:11 GMT",
+     "size": 1837292,
+     "sha256": "1f9ade5c379e37b82b8c54ff29ff45e8432a0fcd25c1cac850cc4dd46089d60d",
+     "hashed_at": "2026-12-29T11:00+07:00",
+     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/1f9ade5c379e_20261102_-_LPS_-_CBTT_GCN_du_dkkd_chung_khoan_phai_sinh_signed.pdf"
+    }
+   ],
+   "section": "cbtt",
+   "first_seen": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:00+07:00",
+   "fp": {
+    "title": "a7825b638dddf733",
+    "body": "9725ee13c943d13f",
+    "files": "ba1347115728cc35",
+    "date": "2026-11-02"
+   },
+   "status": "active"
+  },
+  {
+   "id": "cbtt-1777f5d3106f",
+   "title": "LPS nhận được Giấy chứng nhận đủ điều kiện cung cấp dịch vụ bù trừ, thanh toán giao dịch chứng khoán",
+   "url": "https://www.lpbs.com.vn/lps-nhan-duoc-giay-chung-nhan-du-dieu-kien-cung-cap-dich-vu-bu-tru--thanh-toan-giao-dich-chung-khoan-post809",
+   "date": "2026-10-29",
+   "body": "Ngày 29/10/2026, Công ty Cổ phần Chứng khoán LPS nhận được Giấy chứng nhận đủ điều kiện cung cấp dịch vụ bù trừ, thanh toán giao dịch chứng khoán số 637/GCN-UBCK do Ủy ban Chứng khoán Nhà nước cấp ngày 28/10/2026, với tư cách thành viên bù trừ chung.\n\nOn October 29, 2026, LPS Securities Joint Stock Company received the Certificate of eligibility for the provision of securities transaction clearing and settlement services No. 637/GCN-UBCK issued by the State Securities Commission on October 28, 2026, as a general clearing member.\n\nChi tiết/Details: Tại đây/Here",
+   "files": [
+    {
+     "label": "Tại đây/Here",
+     "url": "https://www.lpbs.com.vn/upload/files/20261030%20-%20LPS%20-%20NQ%20sua%20doi%2C%20bo%20sung%20Phuong%20an%20phat%20hanh%20trai%20phieu%20ra%20cong%20chung%20nam%202026_signed.pdf",
+     "etag": "W/\"4d061b-663bd9b272eab\"",
+     "lm": "Tue, 29 Dec 2026 03:44:23 GMT",
+     "size": 5047835,
+     "sha256": "a91a12970baa25a595f410627929284f1b61c7d12c0b7ec11c2c10cb918c5641",
+     "hashed_at": "2026-12-29T11:00+07:00",
+     "archive": "https://github.com/phucnduy/ban-tin-lps/releases/download/luu-tru-2026/a91a12970baa_20261030_-_LPS_-_NQ_sua_doi_bo_sung_Phuong_an_phat_hanh_trai_phieu_ra_cong_chung_nam_2026_signed.pdf"
+    }
+   ],
+   "section": "cbtt",
+   "first_seen": "2026-12-29T11:00+07:00",
+   "checked": "2026-12-29T11:00+07:00",
+   "fp": {
+    "title": "bc0a71fdd70460c6",
+    "body": "7ac25962f9e8e2d0",
+    "files": "f618fdfae3ea3f4d",
+    "date": "2026-10-29"
+   },
+   "status": "active"
   }
  ],
  "hose": [
@@ -50192,6 +50255,38 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM013Rk82ZVVtV1BLUU52N2tkRFJXa3UzdEFxaTltVHRORF96aFVSUFVURk9yY3U0ZXlodkpfdUx2bFV6cURtYkZRSm9PR3pBdlA3a2ZVX2kxZXp0bmJjY3d3am4wRUpFNkJhOHVsTkxuX1JkZ3BWXy1GNzk2Wi13bjFMZDI4cUJPVkNRcjhLQU1ZRDRrRGJr?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-f4a99a26d8d4",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX chọn 16 tài sản mã hóa giao dịch giai đoạn đầu, có Bitcoin, USDT và 2 token vàng",
+   "url": "https://24hmoney.vn/news/scex-chon-16-tai-san-ma-hoa-giao-dich-giai-doan-dau-co-bitcoin-usdt-va-2-token-vang-c80a2875889.html?from_source=social",
+   "source": "24hmoney.vn",
+   "source_name": "24HMoney",
+   "published": "2026-12-29T10:53+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 28/12, SCEX công bố danh sách 16 tài sản mã hóa được chọn gồm nhiều đồng phổ biến như Bitcoin, Ethereum, BNB, XRP, USDT, USDC; đáng chú ý còn có Tether Gold và PAX Gold - 2 tài sản mã hóa gắn với vàng. USDT được hỗ trợ trên 3 mạng blockchain, trong khi USDC có mặt trên 2 mạng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORGpXWlRaWGtaQWVSUFByaUZNY292WmJnQ0Q0YUx4TUdIOVpINTAwMEJoci1xcS1wUG41bFJyRERiaVpnZU93aUl5WmFqVkpnQlUxZ3l6dmw0dXl1eVdnRkxzeVFlSkxmQUxYU0RKaTczT3Nqd21OdnhSX3dyN3RkZnpGaFVadWd3cUZUaDFGajRrYlhzanZhRlNaQWtCWmtoTS02akxKZGtBQXI1S0F2cG1DalZpV0VvdkJiazBIcHU4cFJreWFqdXRkOXFHSWxXaWpDRlFfbWJxcDE0?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-f8a1d84260c7",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX công bố 16 tài sản mã hóa đầu tiên: Có hai token vàng quy mô 4,4 tỷ USD",
+   "url": "https://vietnamfinance.vn/scex-cong-bo-16-tai-san-ma-hoa-dau-tien-co-hai-token-vang-quy-mo-44-ty-usd-d155793.html",
+   "source": "vietnamfinance.vn",
+   "source_name": "VietnamFinance",
+   "published": "2026-12-29T10:51+07:00",
+   "date_precision": "minute",
+   "excerpt": "(VNF) - Bên cạnh Bitcoin, Ethereum và các đồng tiền mã hóa phổ biến trên thế giới, SCEX lựa chọn cả hai đại diện lớn nhất của thị trường vàng token hóa là Tether Gold và PAX Gold.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaVJySmhEWlhmaG15eHF4MGNkaUtjNWxZbW5NelZ6ek9TX0piaDg3clJ4ZXRYb19JVE4yMHRaQ1JselRvZUdnUVE0REw1eC1rbUNvcWtnTHNockZSLTIxZVd3UmxqYWttUkZ1YTFEOEtMM1FPTGpCSDFvdHVCV1ZmWEJ4UXg5bkZ1RUxvOHh4MEFGYXlpbVlqUGVMWElQd2VMWG5sZGJPbm4xRkhKOGJ6YjNSUQ?oc=5",
    "meta_tried": true
   },
   {
