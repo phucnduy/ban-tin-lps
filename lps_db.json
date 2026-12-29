@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T12:01+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 44 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T12:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 43 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1607,7 +1607,14 @@
    "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm": "2026-12-29",
    "https://vneconomy.vn/quy-etf-nuoc-ngoai-bat-ngo-vao-rong-co-phieu-viet-nam-bat-chap-thua-lo-nam-2026.htm": "2026-12-29",
    "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-2912-sac-do-lan-at-thi-truong-tiep-tuc-giam-post403991.html": "2026-12-29",
-   "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn": "2026-12-29"
+   "https://cafef.vn/chan-dung-tong-giam-doc-sn-1983-cua-sacombank-tung-la-tro-ly-ong-nguyen-duc-thuy-188261229102500241.chn": "2026-12-29",
+   "https://cafef.vn/lo-dien-16-cai-ten-duoc-san-tai-san-ma-hoa-dau-tien-cua-viet-nam-lua-chon-188261229122129246.chn": "2026-12-29",
+   "https://cafef.vn/ai-da-mua-vang-trang-suc-tai-pnj-trong-thang-12-can-chu-y-thong-tin-nay-truoc-ngay-31-12-188261229121110416.chn": "2026-12-29",
+   "https://cafef.vn/tong-giam-doc-vietcombank-da-mua-khop-lenh-co-phieu-vcb-o-vung-gia-thap-nhat-4-nam-qua-188261229120120862.chn": "2026-12-29",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2912-no-luc-vuot-tham-chieu-bat-thanh-1636-1528757.htm": "2026-12-29",
+   "http://vietstock.vn/2026/12/cung-nha-dau-tu-toi-uu-chi-phi-khi-thi-truong-than-trong-vpbanks-mo-rong-chuong-trinh-mien-phi-giao-dich-830-1528830.htm": "2026-12-29",
+   "https://vneconomy.vn/thanh-khoan-cai-thien-co-phieu-chung-khoan-bat-ngo-dao-chieu-ca-loat.htm": "2026-12-29",
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-phien-sang-2912-thi-truong-dao-chieu-tang-nhe-post403991.html": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40405,7 +40412,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40427,7 +40434,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 755
+   "miss404": 756
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40449,7 +40456,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40490,7 +40497,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40859,7 +40866,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40906,7 +40913,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40943,7 +40950,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40972,7 +40979,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -41001,7 +41008,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41155,7 +41162,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41251,7 +41258,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41313,7 +41320,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41442,7 +41449,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41450,7 +41457,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 409,
+   "miss404": 410,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41480,7 +41487,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41509,7 +41516,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41539,7 +41546,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -41782,7 +41789,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-29T11:32+07:00",
-   "checked": "2026-12-29T12:00+07:00",
+   "checked": "2026-12-29T12:30+07:00",
    "fp": {
     "title": "eb35e69e956e2227",
     "body": "c6274db488ea54f7",
@@ -50362,6 +50369,54 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGV6eEZCbGVhalA5S1JfdDZ6UHAtYWJFdTBmODBlTk1DV2d6UWQxT3RJbW1na0lFUnowRWNlbm91QXBrNjI0WVoyUEJ5LWo4OWJEQzgxTkZySjgtdy1qZmxrSjZaZzAyZUdvOGtZVWx5WEdpbzBvQTNrNzJid3RvNGRVRXBObDFXQmZ6Tm5qRUNBM0dWQ08yQ0RTNV9VQk0yMnkzcno5cUdfRlFCd2dVb3R5cVRhRHJZVnBrdGV2emNPQQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-22fa1cff7424",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX công bố danh sách 16 tài sản mã hoá được đưa vào giao dịch tại Việt Nam",
+   "url": "https://vietnambiz.vn/scex-cong-bo-danh-sach-16-tai-san-ma-hoa-duoc-dua-vao-giao-dich-tai-viet-nam-20261229114125101.htm",
+   "source": "vietnambiz.vn",
+   "source_name": "VietnamBiz",
+   "published": "2026-12-29T12:13+07:00",
+   "date_precision": "minute",
+   "excerpt": "SCEX vừa công bố danh sách 16 tài sản mã hóa được giao dịch trên sàn SCEX gồm nhiều cái tên quen thuộc với cộng đồng nhà đầu tư như: BTC, ETH, SOL, BNB, XRP, TRX, USDT, USDC, XAUT, UNI, LINK, ONDO, PAXG, ENA, AAVE, WLD",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVVsaFdWazNmWklkNDk5d1JpSDlRWF9BWlJsek1DY1hoall5VGdJdHctVk5iT014UVlhdlVTQWtHWkFhZDZnRjNraGxmS3hXUWlUU1BrTDlmNEZYNVZhMjhsS3ZTbnlGWGMtWmdyTWtWcGZtak10QS1nbmJ4T1BVaFlGUXRSRThEdEJ6ek1CX0NhWkxfdDRkSTJoZVBuaXV4OGxhMHJKY2diRmVrY2xxNWZleGZ5T3lUV2paUQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-241f56cde409",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX chọn 16 tài sản mã hóa giao dịch giai đoạn đầu, có Bitcoin, USDT và 2 token vàng Theo Vietstock",
+   "url": "https://vn.investing.com/news/economy-news/scex-chon-16-tai-san-ma-hoa-giao-dich-giai-doan-dau-co-bitcoin-usdt-va-2-token-vang-2793222",
+   "source": "vn.investing.com",
+   "source_name": "Investing.com Việt Nam",
+   "published": "2026-12-29T12:02+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLVVySktqRS1RdlFuaERpLXlLTF9TUzNfcEU1SDBNVDZCUld6aHBQTDF5UUdEWjdpS1ZUaXVtUnBLMG5kRlpfaEh1b01zSEd4WUhEaTdaXzJ0UDVrZ1BtcXR2N0trUzZMYjYzc0FnMnhfQ2dGN3NkbFhZTDZfT2pFZVU1RDRtcTAzQ3RpYzBfVDEzYUJZWWZfeUJaSXhNOFJhbTFES0FJVHRCTUIyb0Y0T2NUYTdCa3RzYXpEd2RTSXFGNjBMZVJCTmlhamU0QTg?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-fc49672e0b28",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Nhà đầu tư tài sản mã hoá tại Việt Nam cần chú ý gì khi sàn SCEX được cấp phép",
+   "url": "https://www.vietnam.vn/nha-dau-tu-tai-san-ma-hoa-tai-viet-nam-can-chu-y-gi-khi-san-scex-duoc-cap-phep",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-29T11:59+07:00",
+   "date_precision": "minute",
+   "excerpt": "Với việc SCEX trở thành sàn giao dịch tài sản mã hoá đầu tiên được cấp phép, Nghị định 284 sẽ đi vào thực tiễn trong 6 tháng tới và nhà đầu tư giao dịch qua sàn không phép sẽ bị xử phạt.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYk5reC1UNFZyY1l2YzFsejFhbVg2UzcxSGotaThvUVJ6Vm9ScHNxT2NsUU1GdVlaUXFJUkVxOEI3SFlfY3pqSndjN3lSbXBpeGhSUWw2bThrZzlWQkptYUhHdkZZOHpmcHFfcFhfb2xDcTRuWTg4ZFNzYktERG5Ldi1hSVVuQWREMTA0YlJlc0ZpUVlhSFNIMm5FTXBJX0FXU1Fj?oc=5",
    "meta_tried": true
   },
   {
