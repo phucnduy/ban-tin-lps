@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T10:01+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 44 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T10:31+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1592,7 +1592,9 @@
    "https://vneconomy.vn/10-su-kien-chung-khoan-noi-bat-2026-buoc-ngoat-nang-hang-va-nhung-nghich-ly-thi-truong.htm": "2026-12-29",
    "https://cafef.vn/gia-vang-hom-nay-29-12-lao-doc-xuong-muc-thap-nhat-3-tuan-188261229094801302.chn": "2026-12-29",
    "http://vietstock.vn/2026/12/mot-nam-day-bien-co-cua-nhom-doanh-nghiep-blue-chip-737-1528274.htm": "2026-12-29",
-   "https://vneconomy.vn/gioi-ty-phu-toan-cau-he-lo-y-tuong-dau-tu-trong-nam-2027.htm": "2026-12-29"
+   "https://vneconomy.vn/gioi-ty-phu-toan-cau-he-lo-y-tuong-dau-tu-trong-nam-2027.htm": "2026-12-29",
+   "https://cafef.vn/tap-doan-deo-ca-dang-ky-mua-them-25-trieu-co-phieu-hhv-188261229102736749.chn": "2026-12-29",
+   "https://cafef.vn/ty-phu-nguyen-thi-phuong-thao-da-bien-139-diem-giao-dich-thanh-vnpt-thanh-cay-atm-de-nguoi-dan-nap-rut-tien-188261229085819553.chn": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40378,7 +40380,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40400,7 +40402,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 751
+   "miss404": 752
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40422,7 +40424,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40463,7 +40465,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40832,7 +40834,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40879,7 +40881,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40916,7 +40918,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40945,7 +40947,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40974,7 +40976,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41128,7 +41130,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41224,7 +41226,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41286,7 +41288,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41415,7 +41417,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41423,7 +41425,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 405,
+   "miss404": 406,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41453,7 +41455,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41482,7 +41484,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41512,7 +41514,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T10:00+07:00",
+   "checked": "2026-12-29T10:30+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -42274,6 +42276,18 @@
  ],
  "related": [
   {
+   "id": "rel-hose-2525133",
+   "party": "LPB",
+   "kind": "hose",
+   "title": "LPB: Thông báo ngày ĐKCC lấy ý kiến cổ đông bằng văn bản",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2525133",
+   "source": "hsx.vn",
+   "published": "2026-12-29T10:09",
+   "date_precision": "minute",
+   "excerpt": "Sở Giao dịch Chứng khoán Thành phố Hồ Chí Minh thông báo ngày ĐKCC lấy ý kiến cổ đông bằng văn bản của Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam như sau:",
+   "excerpt_origin": "hose"
+  },
+  {
    "id": "rel-d1c5f0c1d903",
    "party": "LPB",
    "kind": "news",
@@ -42600,21 +42614,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zdUFnS0V5N1ZSSzMwaHQzb2djNWVWanNVOW5iZnJCWk4tLU44cWlydFpzUFJ6NzdLWlV4Q0J1bnV5SnRtTTNjV3RWcm1tc0F1U3EzbmhaZ1cyXzlhOV9pNUdkczFob0dSYWR0Y1dFUW01TGxDM1E?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-f154b9d9c340",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank bất ngờ thay Chủ tịch",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zdUFnS0V5N1ZSSzMwaHQzb2djNWVWanNVOW5iZnJCWk4tLU44cWlydFpzUFJ6NzdLWlV4Q0J1bnV5SnRtTTNjV3RWcm1tc0F1U3EzbmhaZ1cyXzlhOV9pNUdkczFob0dSYWR0Y1dFUW01TGxDM1E?oc=5",
-   "source": "anninhthudo.vn",
-   "source_name": "Báo Điện tử An ninh Thủ đô",
-   "published": "2026-12-24T15:40+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
   },
   {
    "id": "rel-2b4f43a1d55a",
@@ -46218,20 +46217,28 @@
    "meta_tried": true
   },
   {
-   "id": "rel-f93eb08cf39a",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Nữ tướng sinh năm 1983 vừa được giao điều hành LPBank là ai?",
-   "url": "https://etime.danviet.vn/nu-tuong-sinh-nam-1983-vua-duoc-giao-dieu-hanh-lpbank-la-ai-d1477171.html",
-   "source": "etime.danviet.vn",
-   "source_name": "Báo Dân Việt",
-   "published": "2026-11-23T15:04+07:00",
+   "id": "rel-hose-2525126",
+   "party": "STB",
+   "kind": "hose",
+   "title": "STB: Thông báo công văn của NHNN về chấp thuận cho STBthay đổi địa điểm Chi nhánh Thủ Đô",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2525126",
+   "source": "hsx.vn",
+   "published": "2026-12-29T10:02",
    "date_precision": "minute",
-   "excerpt": "Bà Vũ Nam Hương, người từng đảm nhiệm nhiều vị trí lãnh đạo tại VNDirect, IPA và PTI, vừa được bổ nhiệm làm Quyền Tổng Giám đốc LPBank. Nữ lãnh đạo sinh năm 1983 có hơn 20 năm kinh nghiệm trong lĩnh vực tài chính - ngân hàng và thị trường vốn.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmMtS3h5SjZjbU5kSFJnZWlZTkJHZU9COXRMVzU1VnVPYkFZcURkT3JtVFhpd2JoVkxIMldSTDFFY3hhOXJTaFAwS0lHMWd0cU9Ld2ZaWl9sS3pXWlVSeVZqblRfNHBTcGNycnMwcXh4UU5KQ1F1bVM2MzdOM3FMN1dQWHVHMk5ReWtqU19Od2ZsSnVzRmh0Unl2a1A3T0E?oc=5",
-   "meta_tried": true
+   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo công văn của NHNN về chấp thuận cho STBthay đổi địa điểm Chi nhánh Thủ Đô như sau:",
+   "excerpt_origin": "hose"
+  },
+  {
+   "id": "rel-hose-2525099",
+   "party": "STB",
+   "kind": "hose",
+   "title": "STB: Nghị quyết HĐQT về việc thay thế Nghị quyết số 0172.2026.NQ.BOD và thông qua phương án phát hành trái phiếu ra công chúng năm 2026",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2525099",
+   "source": "hsx.vn",
+   "published": "2026-12-29T10:01",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc thông báo Nghị quyết HĐQT về việc thay thế Nghị quyết số 0172.2026.NQ.BOD và thông qua phương án phát hành trái phiếu ra công chúng năm 2026 như sau:",
+   "excerpt_origin": "hose"
   },
   {
    "id": "rel-hose-2525119",
@@ -50185,39 +50192,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM013Rk82ZVVtV1BLUU52N2tkRFJXa3UzdEFxaTltVHRORF96aFVSUFVURk9yY3U0ZXlodkpfdUx2bFV6cURtYkZRSm9PR3pBdlA3a2ZVX2kxZXp0bmJjY3d3am4wRUpFNkJhOHVsTkxuX1JkZ3BWXy1GNzk2Wi13bjFMZDI4cUJPVkNRcjhLQU1ZRDRrRGJr?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-f9cb7dffdc1a",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK phát hành trái phiếu quy mô 10.000 tỷ đồng, 35% cho vay vào lĩnh vực ưu tiên",
-   "url": "https://baodautu.vn/sacombank-phat-hanh-trai-phieu-quy-mo-10000-ty-dong-35-cho-vay-vao-linh-vuc-uu-tien-d744990.html",
-   "source": "baodautu.vn",
-   "source_name": "baodautu",
-   "published": "2026-11-17T11:11+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sacombank vừa có Nghị quyết thông qua phương án phát hành, sử dụng số tiền thu được từ đợt chào bán Trái phiếu riêng lẻ tăng vốn cấp 2 với tổng giá trị phát hành tối đa 10.000 tỷ đồng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "decode_failed": 1,
-   "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZmhGUkhpNWJrSUYyZHI3VjZmWGtuekwtaFdidVI4RFdBTmZqYlZGOHBic2dBNk1oQ2NkT0RKdF9LUmNVQ2FCZ0tJeDE4UHRnQjIwcXZrMUUyOUFtM3lxdU5EYlczZ1p6UldiajRyS1VoZ2cwbENQN1NMaENYMFB6SFBLU09zWFc3NEdVeXNSTWF3a1cwZ1B3d0U1Vmp4TmU1MDQxdWtIUFFkdHpDN2t2OWlpZ2NkZVk?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-6a3271685cc0",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK:Từ nội lực công nghệ đến bứt phá thanh toán số Theo Vietstock",
-   "url": "https://vn.investing.com/news/economy-news/sacombanktu-noi-luc-cong-nghe-den-but-pha-thanh-toan-so-2766116",
-   "source": "vn.investing.com",
-   "source_name": "Investing.com Việt Nam",
-   "published": "2026-11-17T10:01+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbkZTZ2prUnFUWVdXOTdhXzloSktaUkJUc1pBTjV4bWZXYjZOaVlvaGJtdUdWSndZTW1paExhWXVFQ1RtQU1Bc3V0aGNYTG1KV3BndzNlYW9GVnI1ODJCMVRhdUtfWmhTcjZyQ3lMQkdCdlZ3T3FoVW44RFVuOFF2OW4zcFpER3laRG9zcFRkVFZITXExY2tCT09Xc3I3MVdGVmlzamdfQlBldw?oc=5",
    "meta_tried": true
   },
   {
