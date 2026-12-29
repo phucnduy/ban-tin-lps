@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T14:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 43 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T15:02+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 43 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-29 14:30:40] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-29 14:30:46] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-29 14:30:52] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-29 14:30:58] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-29 14:31:04] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-29 15:00:25] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-29 15:00:31] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-29 15:00:37] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-29 15:00:43] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-29 15:00:49] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-29",
   "rss_body_checked": {
@@ -1631,7 +1631,11 @@
    "https://cafef.vn/man-hinh-spatial-signage-3d-samsung-tao-diem-nhan-cho-nha-ga-t3-san-bay-tan-son-nhat-188261229125214778.chn": "2026-12-29",
    "https://cafef.vn/shb-ghi-dau-voi-cu-dup-giai-thuong-tu-mastercard-cho-the-tin-dung-ca-nhan-va-doanh-nghiep-2026-188261229115400515.chn": "2026-12-29",
    "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-2912-thi-truong-phan-hoa-manh-585-1528851.htm": "2026-12-29",
-   "https://cafef.vn/tung-cong-bo-ke-hoach-huy-dong-tong-cong-85-trieu-usd-doanh-nghiep-xe-dap-in-3d-gan-voi-vo-chong-le-diep-kieu-trang-bat-ngo-xin-mo-thu-tuc-pha-san-188261229135853862.chn": "2026-12-29"
+   "https://cafef.vn/tung-cong-bo-ke-hoach-huy-dong-tong-cong-85-trieu-usd-doanh-nghiep-xe-dap-in-3d-gan-voi-vo-chong-le-diep-kieu-trang-bat-ngo-xin-mo-thu-tuc-pha-san-188261229135853862.chn": "2026-12-29",
+   "https://cafef.vn/bat-ngo-gia-vang-pnj-188261229145724294.chn": "2026-12-29",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2912-sac-xanh-tro-lai-1636-1528757.htm": "2026-12-29",
+   "https://vneconomy.vn/lai-suat-cao-diem-ten-loat-co-phieu-phong-thu-co-tuc-hai-chu-so-tien-mat-nhieu.htm": "2026-12-29",
+   "https://www.tinnhanhchungkhoan.vn/guotai-haitong-co-hoi-dau-tu-co-phieu-bat-dong-san-nam-2027-se-mang-tinh-chon-loc-post403992.html": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12318,6 +12322,18 @@
    "published": "2026-12-29T11:43+07:00",
    "date_precision": "minute",
    "excerpt": "Ngoài các chức vụ tại LPBank, bà Kiều Anh còn tham gia HĐQT Công ty Chứng khoán LPBank và Công ty Quản lý Quỹ LPB.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-7a1e38e1424b",
+   "title": "Nhịp đập Thị trường 29/12: Sắc xanh trở lại",
+   "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2912-sac-xanh-tro-lai-1636-1528757.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-29T14:07+07:00",
+   "date_precision": "minute",
+   "excerpt": "Với chứng khoán, sự dẫn dắt đến từ SSI tăng 3.1%, VIX tăng 2.88%, VCI tăng 4.38%, LPS tăng 1.75%, VND tăng 3.56%, TCX tăng 3.4%, hay FTS tăng 6.36% và KAI tăng 2.26% để tiếp nối các diễn biến tích cực gần đây.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -46411,6 +46427,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-dac00eace830",
+   "party": "STB",
+   "kind": "news",
+   "title": "Chân dung nữ CEO 8X vừa được bổ nhiệm tại Sacombank",
+   "url": "https://24hmoney.vn/news/chan-dung-nu-ceo-8x-vua-duoc-bo-nhiem-tai-sacombank-c2a2875989.html?from_source=social",
+   "source": "24hmoney.vn",
+   "source_name": "24HMoney",
+   "published": "2026-12-29T14:47+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Sài Gòn Tài Lộc (Sacombank - mã: STB) vừa bổ nhiệm bà Nguyễn Thị Kiều Anh (sinh năm 1983) làm Tổng Giám đốc. Trước khi đảm nhiệm vị trí này, bà từng có 18 năm công tác tại VPBank và giữ nhiều chức vụ lãnh đạo tại LPBank, trong đó có Trợ lý Chủ tịch HĐQT.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2hIUVJoRWFZeTZtV0FGc3paZ2EwZU1NaTF4VlR2NWVrOGVBSjRHOEc0emlvZlZDaHJ2NTROc1pkd1lidjBMQXZWN1VYX1VRVXZxcTRIYi0tVk9KbGVWUWJXdHpXOUVyTEMxb0QxT1QtcmU5b2dibkV5UnROdXpISm41YW1CM09OMWItdWpSNE1iOTcwNW1ZZDQ2R1k4YWxOcU1FeHZxelZ0V09XZjc2LQ?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-eef6b8c79746",
    "party": "STB",
    "kind": "news",
@@ -50373,6 +50405,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-821915c6d398",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX công bố danh sách 16 tài sản mã hóa được lựa chọn đưa vào giao dịch",
+   "url": "https://thoibaotaichinhvietnam.vn/scex-cong-bo-danh-sach-16-tai-san-ma-hoa-duoc-lua-chon-dua-vao-giao-dich-209235.html",
+   "source": "thoibaotaichinhvietnam.vn",
+   "source_name": "Thời báo Tài chính Việt Nam",
+   "published": "2026-12-29T14:34+07:00",
+   "date_precision": "minute",
+   "excerpt": "Công ty cổ phần Sàn giao dịch Tài sản mã hóa Sacom (SCEX) vừa công bố danh sách 16 tài sản mã hóa được lựa chọn đưa vào giao dịch trên sàn, trong đó có nhiều tài sản phổ biến trên thị trường quốc tế như Bitcoin, Ethereum, Solana và XRP.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV1l3ZmFDMkd5ck1pSHdxYU5JMTlpdld2bm5KQ09GUFk3aFV6ZEVwMy13dk1mRTNheUtYRXA4UEVmNEVzOFBsUEZ6OElCc2g2YTREakprVnlpWFRzdFR3cHV6UlNqYWpmamprQ0NpWnZUdDJzSFgzS1JuX2twWFViMjRNTWVrMWlKTEQ4cmltNHd6YlZaUUUyQnJQTUFzaG5QY1hIVi1rLV9ISFBuVFJXZzNoWXlwNzdEb3c?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-1d7a0de2dbca",
    "party": "SCEX",
    "kind": "news",
@@ -50386,6 +50434,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYUJvdXdkVVFhQjRDUXR2OWVfcnZmakVYZHNTNlV1Rlp3anF1Ymg0bEZEbUtKREJfSHh2ZWhHY0pjMmg1c3RFdWxwdW9kb0ZYTjYyZGM4UWk5V3VGQUp0RndRc0tTbXc0TURGRUdNUnFYQ0xPS1FtQTlmcl81UzRkMWRZZGhnOTQ0cDh0V0taZEs2VDVsaEh1ZG1EaC1GUVNtNHRv?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-b2927cc25a8c",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX công bố danh sách 16 tài sản mã hóa đưa vào giao dịch",
+   "url": "https://1thegioi.vn/scex-cong-bo-danh-sach-16-tai-san-ma-hoa-dua-vao-giao-dich-263978.html",
+   "source": "1thegioi.vn",
+   "source_name": "Một Thế Giới",
+   "published": "2026-12-29T14:11+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 28/12/2026, Công ty Cổ phần Sàn giao dịch Tài sản mã hóa Sacom (SCEX) đã gửi văn bản công bố thông tin tới Bộ Tài chính và Ủy ban Chứng khoán Nhà nước về việc lựa chọn 16 tài sản mã hóa đưa vào giao dịch trên sàn.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkcyTmdpN1FoMEdxdTFadFBCQnZUS3RvRXBDVGZueWhjQzZ5bHNZRjcySnc0WDFfOE1pTWFLMW5ncXJkbENlaUl2cThzUGEwOEdPSlh2SVZpQ0liRnM1Q0FwSThwODRjdlMwOWNIaUFSWW42S2tsTDZxQmRuZmpkaFlSV0FTckplYnFyb1ZiT1poaFRC?oc=5",
    "meta_tried": true
   },
   {
