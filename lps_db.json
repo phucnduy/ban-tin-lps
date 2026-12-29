@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T18:02+07:00",
+  "last_updated": "2026-12-29T18:32+07:00",
   "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-29 18:00:24] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-29 18:00:30] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-29 18:00:36] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-29 18:00:42] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-29 18:00:48] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-29 18:30:23] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-29 18:30:29] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-29 18:30:35] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-29 18:30:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-29 18:30:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-29",
   "rss_body_checked": {
@@ -1666,7 +1666,11 @@
    "https://cafef.vn/tu-doanh-ctck-bat-ngo-ban-gan-150-ty-dong-mot-co-phieu-phien-29-12-188261229174756731.chn": "2026-12-29",
    "https://cafef.vn/chuyen-gi-day-cong-ty-cua-ong-pham-nhat-vuong-truc-tiep-dieu-khien-robot-hinh-nguoi-xuyen-luc-dia-giua-viet-nam-va-my-188261229173623159.chn": "2026-12-29",
    "https://www.tinnhanhchungkhoan.vn/co-phieu-can-quan-tam-ngay-3012-post404027.html": "2026-12-29",
-   "https://www.tinnhanhchungkhoan.vn/chung-khoan-chau-a-doi-mat-nam-2027-nhieu-bien-dong-vi-rui-ro-tu-ai-post403994.html": "2026-12-29"
+   "https://www.tinnhanhchungkhoan.vn/chung-khoan-chau-a-doi-mat-nam-2027-nhieu-bien-dong-vi-rui-ro-tu-ai-post403994.html": "2026-12-29",
+   "https://cafef.vn/mot-dn-nha-nuoc-vua-doi-ten-co-san-pham-made-in-vietnam-xuat-sang-hon-116-quoc-gia-va-vung-lanh-tho-188261229153157674.chn": "2026-12-29",
+   "https://cafef.vn/tong-kiem-toan-nha-nuoc-khan-truong-nghiem-tuc-trien-khai-nhiem-vu-de-tao-buoc-chuyen-dot-pha-hon-nua-trong-nam-2027-18826122918222574.chn": "2026-12-29",
+   "https://cafef.vn/thu-ngan-sach-nam-2026-dat-hon-31-trieu-ty-dong-18826122918045185.chn": "2026-12-29",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2912-bat-ngo-xuat-hien-trong-phien-atc-vn-index-dong-cua-tang-gan-15-diem-1636-1528757.htm": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12389,6 +12393,18 @@
    "published": "2026-12-29T17:47+07:00",
    "date_precision": "minute",
    "excerpt": "LPS đứng thứ hai về giá trị mua ròng với gần 59 tỷ đồng, toàn bộ thông qua giao dịch thỏa thuận. Tiếp đến là VIB và GMD với giá trị mua ròng lần lượt gần 47 tỷ đồng và hơn 36 tỷ đồng.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-3687c70efd27",
+   "title": "Nhịp đập Thị trường 29/12: Bất ngờ xuất hiện trong phiên ATC, VN-Index đóng cửa tăng gần 15 điểm",
+   "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2912-bat-ngo-xuat-hien-trong-phien-atc-vn-index-dong-cua-tang-gan-15-diem-1636-1528757.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-29T17:37+07:00",
+   "date_precision": "minute",
+   "excerpt": "Với chứng khoán, sự dẫn dắt đến từ SSI tăng 3.1%, VIX tăng 2.88%, VCI tăng 4.38%, LPS tăng 1.75%, VND tăng 3.56%, TCX tăng 3.4%, hay FTS tăng 6.36% và KAI tăng 2.26% để tiếp nối các diễn biến tích cực gần đây.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
