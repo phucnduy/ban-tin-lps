@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T18:32+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T19:02+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-29 18:30:23] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-29 18:30:29] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-29 18:30:35] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-29 18:30:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-29 18:30:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-29 19:00:23] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-29 19:00:29] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-29 19:00:35] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-29 19:00:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-29 19:00:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-29",
   "rss_body_checked": {
@@ -1670,7 +1670,12 @@
    "https://cafef.vn/mot-dn-nha-nuoc-vua-doi-ten-co-san-pham-made-in-vietnam-xuat-sang-hon-116-quoc-gia-va-vung-lanh-tho-188261229153157674.chn": "2026-12-29",
    "https://cafef.vn/tong-kiem-toan-nha-nuoc-khan-truong-nghiem-tuc-trien-khai-nhiem-vu-de-tao-buoc-chuyen-dot-pha-hon-nua-trong-nam-2027-18826122918222574.chn": "2026-12-29",
    "https://cafef.vn/thu-ngan-sach-nam-2026-dat-hon-31-trieu-ty-dong-18826122918045185.chn": "2026-12-29",
-   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2912-bat-ngo-xuat-hien-trong-phien-atc-vn-index-dong-cua-tang-gan-15-diem-1636-1528757.htm": "2026-12-29"
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2912-bat-ngo-xuat-hien-trong-phien-atc-vn-index-dong-cua-tang-gan-15-diem-1636-1528757.htm": "2026-12-29",
+   "https://cafef.vn/khoi-ngoai-tro-lai-gom-co-phieu-ngan-hang-vn-index-bat-tang-188261229184937585.chn": "2026-12-29",
+   "https://cafef.vn/ngay-29-12-gui-duoi-100-trieu-dong-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261229175821465.chn": "2026-12-29",
+   "https://cafef.vn/nam-2027-ktnn-len-ke-hoach-trien-khai-170-doan-kiem-toan-voi-tinh-than-khong-ne-tranh-khong-ngai-va-cham-18826122918222574.chn": "2026-12-29",
+   "http://vietstock.vn/2026/12/vietstock-daily-30122026-no-luc-tim-lai-sac-xanh-1636-1529037.htm": "2026-12-29",
+   "http://vietstock.vn/2026/12/hodeco-duoc-duyet-gia-dat-gan-28-ha-tai-the-light-city-dat-o-hon-16-trieu-dongm2-4222-1529098.htm": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
