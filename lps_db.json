@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T16:02+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T16:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-29 16:00:21] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-29 16:00:27] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-29 16:00:33] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-29 16:00:39] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-29 16:00:45] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-29 16:30:21] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-29 16:30:27] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-29 16:30:33] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-29 16:30:39] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-29 16:30:45] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-29",
   "rss_body_checked": {
@@ -1651,7 +1651,9 @@
    "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm": "2026-12-29",
    "https://vneconomy.vn/nha-dau-tu-chung-khoan-my-doi-mat-3-cau-hoi-lon-trong-nam-2027.htm": "2026-12-29",
    "https://vneconomy.vn/co-phieu-ngan-hang-phuc-hoi-an-tuong-khoi-ngoai-mua-rong-gan-560-ty.htm": "2026-12-29",
-   "https://www.tinnhanhchungkhoan.vn/nhieu-bluechip-dao-chieu-tang-vn-index-phuc-hoi-gan-15-diem-trong-phien-ngay-2912-post404014.html": "2026-12-29"
+   "https://www.tinnhanhchungkhoan.vn/nhieu-bluechip-dao-chieu-tang-vn-index-phuc-hoi-gan-15-diem-trong-phien-ngay-2912-post404014.html": "2026-12-29",
+   "https://cafef.vn/tasco-neu-ly-do-dung-chao-ban-hon-3500-ty-dong-trai-phieu-chuyen-doi-188261229150729155.chn": "2026-12-29",
+   "https://vneconomy.vn/dong-usd-vung-gia-o-muc-cao-tien-toi-hoan-tat-mot-nam-tang-manh.htm": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50433,6 +50435,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-79b4e3098d7a",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Hé lộ các tổ chức đứng sau đợt tăng vốn từ 6.8 tỷ lên 10,000 tỷ đồng trong một năm của SCEX",
+   "url": "https://24hmoney.vn/news/he-lo-cac-to-chuc-dung-sau-dot-tang-von-tu-6-8-ty-len-10-000-ty-dong-trong-mot-nam-cua-scex-c80a2876036.html",
+   "source": "24hmoney.vn",
+   "source_name": "24HMoney",
+   "published": "2026-12-29T16:11+07:00",
+   "date_precision": "minute",
+   "excerpt": "Chỉ trong một năm, vốn điều lệ của SCEX gấp khoảng 1,471 lần, từ 6.8 tỷ đồng lên 10,000 tỷ đồng. Đáng chú ý, sau 2 đợt tăng vốn quy mô lớn, 3 cổ đông tổ chức Atomi Digital, ThaiGroup và CTCP Chứng khoán LPS ( HOSE : LPS ) nắm tổng cộng 96.4% vốn doanh nghiệp.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWnpBVFpkdnNfNzg5QUU3aWFDRnhTUjAzS2ZzWXRSRXhjOG4zRDNoMHlhTmdlZU42eGlSc19jdUdJc3lIejVIQ012TGU3R1Q1YzNhNENEX3phOUdId2dJMWtHZWVObm5yOUdmOC1meDB6a1ZISlZuRm1pbUE2ZTM1Tng5TF9tdm1xZHVKdlR5MFEtMmtoM3ZRWGkwWHR0UWstcUtPX3c1cWpNbXBtUXNDVThfdnY5cnczdy1uUFRyUllDR2pPLUl4eXNyMTFqZw?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-b766b7ca6ba2",
    "party": "SCEX",
    "kind": "news",
@@ -50462,6 +50480,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU2p5elFWTy1NSG1BcFdaTHpjb3A2eEs3UGxVbWNGYXRmR1ZqYW0wdG9OWW1Ubkd3cVVFU1FfLUJZNHVUTExPc1RFcERYVzVxOHg3YXZQVnV5bEhEdXRDcld5ckthSEREUGJxaGlIMmttODdveTdVdTk0UXQySG9KWUR3dlhzRU56SEI0?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-376e6d0fb2b0",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX announces 16 cryptocurrency assets slated for trading.",
+   "url": "https://www.vietnam.vn/en/cong-bo-16-loai-tai-san-ma-hoa-du-kien-giao-dich-tren-san-scex",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-29T15:28+07:00",
+   "date_precision": "minute",
+   "excerpt": "After receiving a license from the Ministry of Finance to operate within the framework of the cryptocurrency market pilot program, the SCEX exchange announced the first list of 16 selected cryptocurrencies for trading, marking the next step in the preparation for the exchange's operation.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdFhRMThUeUdDUzZ2SVFjNnl3aGJwMklMX3loV3FUZndSaW01SzNPWmV2b20zdHpzOWlISWV0QTNaQzl2NkViTnMySDJfZ3pGRUhkT0tER05BNzBBS0Y2SUtiZkFwMTZiWWJBcnJ0WkxKQWhIcnAwaE5RTjlmZ3lDR0pJeHgzcDN6blFKQmFUTFZ3dw?oc=5",
    "meta_tried": true
   },
   {
