@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T13:31+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 43 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T14:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1619,7 +1619,12 @@
    "https://cafef.vn/mot-dai-gia-viet-chi-gan-3700-ty-dong-dong-4-co-may-van-tai-bien-tai-trung-quoc-moi-chiec-dai-gan-bang-chieu-cao-toa-nha-45-tang-tong-trong-tai-gan-100000-tan-188261229131930339.chn": "2026-12-29",
    "https://cafef.vn/nam-trong-tay-tai-san-hon-250-ty-tieu-thu-9x-nha-nu-hoang-ca-tra-viet-nam-muon-xuong-tien-ngay-dau-nam-2027-188261229125235045.chn": "2026-12-29",
    "https://cafef.vn/khoan-no-gan-439-ty-dong-cua-ba-huan-long-an-bi-rao-ban-the-chap-ca-dan-ga-18826122913101044.chn": "2026-12-29",
-   "https://cafef.vn/sau-loat-du-an-bat-dong-san-45-ty-usd-mot-tap-doan-viet-nam-muon-lan-san-linh-vuc-ngan-hang-tai-uzbekistan-188261229121720195.chn": "2026-12-29"
+   "https://cafef.vn/sau-loat-du-an-bat-dong-san-45-ty-usd-mot-tap-doan-viet-nam-muon-lan-san-linh-vuc-ngan-hang-tai-uzbekistan-188261229121720195.chn": "2026-12-29",
+   "https://cafef.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-188261229121713596.chn": "2026-12-29",
+   "https://cafef.vn/ngoai-bamboo-airways-hang-hang-khong-nao-dang-no-acv-188261229131250925.chn": "2026-12-29",
+   "https://cafef.vn/man-hinh-spatial-signage-3d-samsung-tao-diem-nhan-cho-nha-ga-t3-san-bay-tan-son-nhat-188261229125214778.chn": "2026-12-29",
+   "https://cafef.vn/shb-ghi-dau-voi-cu-dup-giai-thuong-tu-mastercard-cho-the-tin-dung-ca-nhan-va-doanh-nghiep-2026-188261229115400515.chn": "2026-12-29",
+   "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-2912-thi-truong-phan-hoa-manh-585-1528851.htm": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40417,7 +40422,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40439,7 +40444,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 758
+   "miss404": 759
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40461,7 +40466,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40502,7 +40507,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40871,7 +40876,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40918,7 +40923,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40955,7 +40960,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40984,7 +40989,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -41013,7 +41018,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41167,7 +41172,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41263,7 +41268,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41325,7 +41330,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41454,7 +41459,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41462,7 +41467,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 412,
+   "miss404": 413,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41492,7 +41497,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41521,7 +41526,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41551,7 +41556,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -41794,7 +41799,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-29T11:32+07:00",
-   "checked": "2026-12-29T13:30+07:00",
+   "checked": "2026-12-29T14:00+07:00",
    "fp": {
     "title": "eb35e69e956e2227",
     "body": "c6274db488ea54f7",
@@ -42796,6 +42801,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zdUFnS0V5N1ZSSzMwaHQzb2djNWVWanNVOW5iZnJCWk4tLU44cWlydFpzUFJ6NzdLWlV4Q0J1bnV5SnRtTTNjV3RWcm1tc0F1U3EzbmhaZ1cyXzlhOV9pNUdkczFob0dSYWR0Y1dFUW01TGxDM1E?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-f154b9d9c340",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank bất ngờ thay Chủ tịch",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zdUFnS0V5N1ZSSzMwaHQzb2djNWVWanNVOW5iZnJCWk4tLU44cWlydFpzUFJ6NzdLWlV4Q0J1bnV5SnRtTTNjV3RWcm1tc0F1U3EzbmhaZ1cyXzlhOV9pNUdkczFob0dSYWR0Y1dFUW01TGxDM1E?oc=5",
+   "source": "anninhthudo.vn",
+   "source_name": "Báo Điện tử An ninh Thủ đô",
+   "published": "2026-12-24T15:40+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-2b4f43a1d55a",
@@ -50391,6 +50411,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNS1nb1ZET1RrQ041NnRaU2drZ0hnZ1lWX1VJeTEzU0xDNkdlLTZDNFpkcUZYS2szM3ZSQnlva2NXQ3l6RXRjLS1pTXZ1YkxWME5JLVNsdlFSX0ctTWVfYXZRckZDRmxhOVRNdzhMc3JzUUNER1hNS0J3N0hRU3pWc2x6TkNEaWkxQ3Vqa1poTGY1MHVhdGg2SFlJTXUwdEVncXFzUzNMd3lXYzBoanl2aE12MnJDQXFGYUZaTmhEVENCaHJsY3FDdg?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-61634934eed8",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Bitcoin, Ethereum and USDT in the list of 16 crypto assets traded on SCEX",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbWI2VmVEVURTUFhLbkxDXzRLbkJKMkVac3VGM21mOThYWVpMX212S1FCai1GbDV1akNlU1pxOHNlOVhaTm15ZjM3V0l6S0Rub0pBWHV3aEwyV0c3dlRhdzUwWE5vNFNVek5uem1xdms4SlJodk9Gc1cySi1zZEYxSVNpWlk4UlpMZlNyeDRheThBaFRPTXVZZkRKdURGeFJWRlpnWjJRTzZoeVk0SkFoSC0zRnd4OW1NLXA5b3NNNHdHS0x4RGxyRVdVTHdBUnM?oc=5",
+   "source": "news.laodong.vn",
+   "source_name": "Laodong.vn",
+   "published": "2026-12-29T13:25+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-bc6226a10ab5",
