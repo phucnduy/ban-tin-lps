@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-29T07:30+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-29T08:01+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -1572,7 +1572,11 @@
    "https://www.tinnhanhchungkhoan.vn/quy-trai-phieu-tim-co-hoi-tu-mat-bang-loi-suat-cao-post403868.html": "2026-12-29",
    "https://cafef.vn/doanh-thu-nam-khong-qua-1-ty-dong-nguoi-ban-hang-co-duoc-hoan-thue-san-da-nop-18826122907072667.chn": "2026-12-29",
    "https://www.tinnhanhchungkhoan.vn/lan-song-no-ai-den-cao-trao-post403872.html": "2026-12-29",
-   "https://www.tinnhanhchungkhoan.vn/chon-loc-co-hoi-dau-tu-gia-tri-post403870.html": "2026-12-29"
+   "https://www.tinnhanhchungkhoan.vn/chon-loc-co-hoi-dau-tu-gia-tri-post403870.html": "2026-12-29",
+   "https://cafef.vn/chu-tich-doan-nguyen-duc-dang-ky-mua-50-trieu-co-phieu-hag-188261229073555417.chn": "2026-12-29",
+   "https://cafef.vn/mot-quai-vat-nang-luong-moi-vua-lo-dien-o-ha-tinh-188261229073426915.chn": "2026-12-29",
+   "https://vneconomy.vn/gia-vang-mat-moc-3600-usdoz-vi-usd-phat-huy-vai-tro-ham-tru-an-truoc-bat-on-dia-chinh-tri.htm": "2026-12-29",
+   "https://vneconomy.vn/tin-hieu-dong-tien-tro-lai-hang-loat-ca-map-giam-ty-trong-tien-mat.htm": "2026-12-29"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -40346,7 +40350,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-11-18T11:30+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "0bc953998fe6316a",
     "body": "c6274db488ea54f7",
@@ -40368,7 +40372,7 @@
      "detail": "Trang chi tiết không còn nội dung"
     }
    ],
-   "miss404": 746
+   "miss404": 747
   },
   {
    "id": "cbtt-3c231ab13be3",
@@ -40390,7 +40394,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "aaa9b8f2b5c940c1",
     "body": "5055f4d98f809e77",
@@ -40431,7 +40435,7 @@
    "files": [],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "3594525ee747df3d",
     "body": "e61d0c8591f1e2a5",
@@ -40800,7 +40804,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "a29a3a34724c8ca3",
     "body": "9f8fda353f85a514",
@@ -40847,7 +40851,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "4b2fb100ad2d8aca",
     "body": "393e5099b49afb00",
@@ -40884,7 +40888,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "1520e684cdc37411",
     "body": "850007907daa75ea",
@@ -40913,7 +40917,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-09T10:30+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "25ce76fa8abae7d2",
     "body": "cf89a5b456571249",
@@ -40942,7 +40946,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-10T17:30+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "c9b1cd23cdcfabad",
     "body": "e03980087cc46914",
@@ -41096,7 +41100,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-16T18:00+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "8bb04a825d52f28a",
     "body": "ae4e42717130e88b",
@@ -41192,7 +41196,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T16:30+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "89e44e4df4a776df",
     "body": "ae4e42717130e88b",
@@ -41254,7 +41258,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-17T18:00+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "6b70e29b35f82645",
     "body": "7c603754c11595ec",
@@ -41383,7 +41387,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:00+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "4676df0824862159",
     "body": "b3335477df770fe4",
@@ -41391,7 +41395,7 @@
     "date": "2026-11-27"
    },
    "status": "removed",
-   "miss404": 400,
+   "miss404": 401,
    "changes": [
     {
      "at": "2026-12-18T17:00+07:00",
@@ -41421,7 +41425,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-18T16:30+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "f24c60b3c5749b2b",
     "body": "b3335477df770fe4",
@@ -41450,7 +41454,7 @@
    ],
    "section": "cbtt",
    "first_seen": "2026-12-21T14:30+07:00",
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "9692e5fb0a4ebc1d",
     "body": "30cf37a12f460d80",
@@ -41480,7 +41484,7 @@
    "section": "cbtt",
    "first_seen": "2026-12-21T16:30+07:00",
    "date_guess": true,
-   "checked": "2026-12-29T07:30+07:00",
+   "checked": "2026-12-29T08:00+07:00",
    "fp": {
     "title": "11401cbee633ea6f",
     "body": "2ddd626b4b9f83ce",
@@ -46187,6 +46191,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-3c5b1aeb3ef0",
+   "party": "STB",
+   "kind": "news",
+   "title": "Bà Nguyễn Thị Kiều Anh được bổ nhiệm Tổng giám đốc SACOMBANK",
+   "url": "https://anninhthudo.vn/ba-nguyen-thi-kieu-anh-duoc-bo-nhiem-tong-giam-doc-sacombank-post681919.antd",
+   "source": "anninhthudo.vn",
+   "source_name": "Báo Điện tử An ninh Thủ đô",
+   "published": "2026-12-29T07:28+07:00",
+   "date_precision": "minute",
+   "excerpt": "ANTD.VN - Ngân hàng Nhà nước ngày 28/12 đã có công văn chấp thuận bổ nhiệm chức danh Tổng giám đốc Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) đối với bà Nguyễn Thị Kiều Anh.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSmhrWUdUVHpUQ0dVOEF0NEhZU0VjUi1ob3M3UXA1QWl1UEUzYURwRnlCYmNMUXVMSWJUQzFqMVBhSnp2R19CT195VVIxRUlpR1pXX3lTb1ZlOUJrYlFzelZDU25mT0h1YzVBTi1pWEVmdkk3WXRGci1VU2ZCcHZSTUhLU1NaSHRWaDNQenMtYjdheFY2UV9qOFhBNmgxQUJG?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-2137a054caaa",
    "party": "STB",
    "kind": "news",
@@ -50163,22 +50183,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVk41RUVUbVJ6X1dVQXg3cVJZS1pOLWZNVGpBVVlmcWJFZlM0SXJ6a2RzdF9KOXB6cUprV0NRTFVaTlRnUGR1NXZLQkJTdzBuRXBYV3I3eEZPdkEtOGhvaHJaVzhINUVyOTdwVWV6UzZFQjNSM3FYNDdzdm5wT2lZc0N0TEVLNzk0LXdDRzYwZmhaRFBvaXhjckhHRQ?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-e9297d44b6c4",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK muốn huy động thêm 10.000 tỷ đồng qua kênh trái phiếu",
-   "url": "https://nguoiquansat.vn/sacombank-muon-huy-dong-them-10-000-ty-dong-qua-kenh-trai-phieu-328466.html",
-   "source": "nguoiquansat.vn",
-   "source_name": "nguoiquansat.vn",
-   "published": "2026-11-16T16:44+07:00",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng lên kế hoạch phát hành trái phiếu tăng vốn cấp 2, trong bối cảnh tín dụng tăng 11,8% và tiền gửi khách hàng đạt 775.000 tỷ đồng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONG9yN0E0a2h0SzZ4TjNTS1JsZHEtUm0xTnU1WEZUZWI3UWlCc3B3bjhJalluWnpQZTRScnZfeUZKMlRRSVRLVG1VVWQ1SVI4TnhDeFdVVFphbV83WGRoaGpyTGZvdU85eXJiQmxvTHRTWXk1R3lES1NPRnBXcjVlb1lwV3BRWk01Y1YzTGFoY3R3RXZuaWdIMVlxOE5NVWYt?oc=5",
    "meta_tried": true
   },
   {
