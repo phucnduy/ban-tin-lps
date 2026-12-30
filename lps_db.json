@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T18:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T18:33+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,12 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 18:00:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 18:00:26] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 18:00:32] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 18:00:38] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 18:00:44] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 18:30:31] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 18:30:37] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 18:30:43] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 18:30:49] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 18:30:55] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24",
+   "[2026-12-30 18:33:14] RSS lỗi https://vneconomy.vn/chung-khoan.rss: HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=25)"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -12628,6 +12629,20 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "gn-560524d4e6b4",
+   "title": "LPBS điều chỉnh kế hoạch phân bổ hơn 4.200 tỷ đồng vốn IPO",
+   "url": "https://mekongasean.vn/lpbs-dieu-chinh-ke-hoach-phan-bo-hon-4200-ty-dong-von-ipo-63430.html",
+   "source": "mekongasean.vn",
+   "source_name": "Mekong ASEAN",
+   "published": "2026-12-30T18:20+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBS điều chỉnh phương án sử dụng vốn phù hợp với nhu cầu thực tế và tiến độ triển khai các hạng mục đầu tư, trong đó một phần ngân sách công nghệ được chuyển sang năm 2027.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQldUa1BfMy0tRUREdC1fOHl4Ukl4YzVtM28ydlZnbFk3T3F0WVlIM3FxRnoyZEdvZGdoX2ZmRlNrX0J5SFljeXU5alJJNldpV2YtRTNUcGppdE1JSWZvQVdtYVp3ZDh0d2hOUlAyckRNeEdhRkFZa3NSbVhOU25rUV9FaDRKRDhZT09vYmlaMzlydTE5dGc?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
@@ -42792,6 +42807,18 @@
  ],
  "related": [
   {
+   "id": "rel-hose-2526088",
+   "party": "LPB",
+   "kind": "hose",
+   "title": "LPB: Nghị quyết HĐQT thay đổi địa điểm trụ sở PGD Ninh Hòa",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2526088",
+   "source": "hsx.vn",
+   "published": "2026-12-30T18:17",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam công bố Nghị quyết HĐQT thay đổi địa điểm trụ sở PGD Ninh Hòa như sau:",
+   "excerpt_origin": "hose"
+  },
+  {
    "id": "rel-edb166202e3c",
    "party": "LPB",
    "kind": "news",
@@ -46714,22 +46741,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWFOdkYzX3NPREIzMDZLSFgxbHpidldSWnhnVnk4cWsyeVJGNTN5Wmo2ZXZEcHltdHdCUWUxcXRkQmhiZEVicVZvbFR4V1hUWjMtWDJTbjBJQ1BlQ2hPTWVZeExVVnVDVkZSSXV1SnIwMjRWbTJycGNfMm8zdTR0OTJpUEd4RWkxMVhQVGpIRnhGNG1aRk9WRW1Gd0M?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-037c71a6828c",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank (LPB) bổ nhiệm bà Vũ Nam Hương làm quyền Tổng giám đốc",
-   "url": "https://markettimes.vn/lpbank-lpb-bo-nhiem-ba-vu-nam-huong-lam-quyen-tong-giam-doc-134754.html",
-   "source": "markettimes.vn",
-   "source_name": "Tạp chí Nhịp sống thị trường",
-   "published": "2026-11-23T15:22+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank vừa bổ nhiệm bà Vũ Nam Hương giữ chức quyền Tổng giám đốc từ ngày 23/11, thay ông Vũ Quốc Khánh.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRW1KdzdQMkkzakJROTlGaVR5cUQ2bi1wM0ZZTDBLU1NIOXNEWGFwWVRqU0dfVDJvdzJtX0pjSVFCLXFxUFRFQ2lCVUNiY3VJWGc0ZVFTZFhacU9nRnlNS2NZcnBlb2o3TWhOLWp0T3NlX3hRUnI2QVNOUjhBZW9SUlJFVUgyTUxFTmdwOGJnUHAxTkI5eHdQLVBB?oc=5",
    "meta_tried": true
   },
   {
