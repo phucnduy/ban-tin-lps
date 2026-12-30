@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T11:32+07:00",
-  "last_result": "0 văn bản mới, 2 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T12:02+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 11:30:24] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 11:30:30] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 11:30:36] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 11:30:42] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 11:30:48] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 12:00:25] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 12:00:31] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 12:00:37] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 12:00:43] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 12:00:49] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1616,7 +1616,11 @@
    "https://cafef.vn/petrovietnam-2026-but-pha-tang-truong-vung-tru-cot-nang-luong-188261230100353588.chn": "2026-12-30",
    "https://cafef.vn/co-phan-hoa-va-bai-toan-canh-tranh-cua-doanh-nghiep-dich-vu-ky-thuat-nhin-tu-vinacontrol-188261229191210397.chn": "2026-12-30",
    "https://cafef.vn/vietcombank-dung-hon-20000-ty-dong-de-chia-co-tuc-kho-loi-nhuan-tich-luy-lon-the-nao-188261230111856835.chn": "2026-12-30",
-   "https://www.tinnhanhchungkhoan.vn/phien-giao-dich-sang-3012-vn-index-giang-co-co-phieu-bat-dong-san-tiep-tuc-chiu-ap-luc-ban-post404059.html": "2026-12-30"
+   "https://www.tinnhanhchungkhoan.vn/phien-giao-dich-sang-3012-vn-index-giang-co-co-phieu-bat-dong-san-tiep-tuc-chiu-ap-luc-ban-post404059.html": "2026-12-30",
+   "https://cafef.vn/chu-tich-datvietvac-can-co-che-phat-trien-ky-lan-ty-usd-lap-trung-tam-o-los-angeles-va-seoul-de-xuat-khau-van-hoa-viet-188261230101747314.chn": "2026-12-30",
+   "https://cafef.vn/tung-ban-10000-san-pham-moi-thang-xuat-khau-sang-malaysia-va-thai-lan-mot-thuong-hieu-thoi-trang-viet-bat-ngo-dong-cua-sau-10-nam-188261230115033474.chn": "2026-12-30",
+   "https://cafef.vn/cac-quy-dau-tu-quay-sang-ban-rong-hon-1400-ty-dong-co-phieu-ngan-hang-trong-1-thang-188261230114719313.chn": "2026-12-30",
+   "https://www.tinnhanhchungkhoan.vn/phien-giao-dich-sang-3012-thanh-khoan-sut-giam-vn-index-giang-co-trong-bien-do-hep-post404059.html": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50490,6 +50494,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPelAzS245TUd2NGkxX0EyYkdVVXd5V0hubjAzZ1Q1UjVKaTR2eVFBb01EUUY5VVdBLTl2OUtaNjhtaGxuTGhyUGtuMzVVUUdpNWV3U19PRjBxVnNjRFN2cURycWMzQUlCTVJnLThvbmVLemlId3pyZEFMUlNYaXdLR0NRb1lSZ3RqVENHRjFqRTlldjNiUk05OHhPUTNKSnVUaUUyNw?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-32bc30b50408",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX công bố 16 tài sản mã hóa: Dòng vốn tổ chức chờ phép thử thanh khoản",
+   "url": "https://1thegioi.vn/scex-cong-bo-16-tai-san-ma-hoa-dong-von-to-chuc-cho-phep-thu-thanh-khoan-264027.html",
+   "source": "1thegioi.vn",
+   "source_name": "Một Thế Giới",
+   "published": "2026-12-30T11:21+07:00",
+   "date_precision": "minute",
+   "excerpt": "Việc SCEX công bố danh sách 16 tài sản mã hóa được giao dịch trên sàn hợp pháp tại Việt Nam mở ra kì vọng thu hút dòng vốn từ các tổ chức. Tạp chí Một Thế Giới đã có trao đổi với ông Nguyễn Hà Minh Thông, đại diện CABO Capital về những vấn đề xoay quanh các tài sản mã hóa được giao dịch.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRFE3bk4tSVVtYXVMcUZzSThWRDBHdWNfUDFqem5ETXhOSTIxWHJDR3NpR2FlRm9EMGZJT0lxSnUyc2dsMnpyMmxzZm1tdDc4YTZFbmJFUVhTaFotV0o5RVZyU2lZMDF3WkJicWN0ZjN6ejlocmI3WjN2NFN2MHNsN2pMUFgxcXFhR24xTmlzc1ZIZ1JtX25OSmh2eU96Yk02SjY2MkpOZw?oc=5",
    "meta_tried": true
   },
   {
