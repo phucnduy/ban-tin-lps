@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T17:32+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T18:02+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 17:30:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 17:30:25] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 17:30:32] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 17:30:38] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 17:30:44] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 18:00:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 18:00:26] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 18:00:32] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 18:00:38] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 18:00:44] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1665,7 +1665,11 @@
    "http://vietstock.vn/2026/12/bsc-gop-102-ty-dong-lap-cong-ty-quan-ly-quy-voi-doi-tac-nhat-737-1529450.htm": "2026-12-30",
    "https://cafef.vn/ket-noi-nha-dau-tu-nuoc-ngoai-voi-co-hoi-dau-tu-tai-viet-nam-188261230160223324.chn": "2026-12-30",
    "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3012-vn-index-giang-co-trong-boi-canh-thanh-khoan-sut-giam-1636-1529266.htm": "2026-12-30",
-   "https://www.tinnhanhchungkhoan.vn/nha-dau-tu-ngoai-tiep-tuc-rot-rong-gan-240-ty-dong-trong-phien-3012-post404087.html": "2026-12-30"
+   "https://www.tinnhanhchungkhoan.vn/nha-dau-tu-ngoai-tiep-tuc-rot-rong-gan-240-ty-dong-trong-phien-3012-post404087.html": "2026-12-30",
+   "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn": "2026-12-30",
+   "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn": "2026-12-30",
+   "https://cafef.vn/tan-binh-18-ty-usd-chao-san-chung-khoan-vao-ngay-chot-so-nam-2026-co-gi-dac-biet-188261230173031045.chn": "2026-12-30",
+   "https://www.tinnhanhchungkhoan.vn/co-phieu-can-quan-tam-ngay-3112-post404089.html": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50701,6 +50705,22 @@
    "date_precision": "minute",
    "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc công bố Nghị quyết HĐQT về việc thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 năm 2026 như sau:",
    "excerpt_origin": "hose"
+  },
+  {
+   "id": "rel-bfe6b329676e",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Trước ngày chính thức giao dịch, SCEX cảnh báo nhà đầu tư có thể mất toàn bộ vốn",
+   "url": "https://moneyf.vn/truoc-ngay-chinh-thuc-giao-dich-scex-canh-bao-nha-yd21ijx6",
+   "source": "moneyf.vn",
+   "source_name": "MoneyF",
+   "published": "2026-12-30T17:46+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sàn giao dịch tài sản mã hóa SCEX sẽ chính thức cung cấp dịch vụ từ ngày 05/01/2027, đồng thời cảnh báo nhà đầu tư về nguy cơ mất vốn, thanh khoản thấp và gián đoạn giao dịch.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYUpPMUg1MTI0TlBBQldYZnlzcFh5OFNzTFdxalMyMHdxRDZlVWYxRkpYdVBzMTNHQ0FCSWQ0elF5bVI3XzFCY2FsX1BvZnZoQTNZMi1sX2Fmd3pIZU5NSlRNZmVBZFlkMWJBTlRqZVFQdzFRbzJYN1hybWp2V2dmUGdB?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-4cca02fe5d5c",
