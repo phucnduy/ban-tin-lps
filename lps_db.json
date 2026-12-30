@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T21:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T21:33+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 21:00:21] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 21:00:27] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 21:00:34] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 21:00:40] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 21:00:46] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 21:30:29] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 21:30:35] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 21:30:41] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 21:30:47] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 21:30:53] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1684,7 +1684,11 @@
    "http://vietstock.vn/2026/12/dxg-tinh-rot-them-1050-ty-vao-bluemarq-development-737-1529599.htm": "2026-12-30",
    "http://vietstock.vn/2026/12/dung-11-tai-khoan-thao-tung-co-phieu-tni-mot-ca-nhan-bi-phat-15-ty-dong-739-1529673.htm": "2026-12-30",
    "https://cafef.vn/vinmec-cua-ty-phu-pham-nhat-vuong-sap-mo-phong-kham-tai-nhat-ban-da-thuc-hien-mot-thuong-vu-bi-an-18826123020540619.chn": "2026-12-30",
-   "https://cafef.vn/viettel-idc-khang-dinh-nang-luc-voi-18-giai-thuong-danh-hieu-trong-nam-2026-188261230201210033.chn": "2026-12-30"
+   "https://cafef.vn/viettel-idc-khang-dinh-nang-luc-voi-18-giai-thuong-danh-hieu-trong-nam-2026-188261230201210033.chn": "2026-12-30",
+   "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn": "2026-12-30",
+   "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn": "2026-12-30",
+   "https://cafef.vn/tap-doan-hoa-sen-cua-ong-le-phuoc-vu-muon-mua-lai-toi-da-100-trieu-co-phieu-giam-von-dieu-le-ca-nghin-ty-dong-188261230212446759.chn": "2026-12-30",
+   "https://cafef.vn/ap-dung-lai-thue-vat-10-doanh-nghiep-nguoi-dan-chiu-tac-dong-ra-sao-188261230212029741.chn": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -47342,6 +47346,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-952bd59efbb1",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK tiếp tục hạ lãi suất cho vay khách hàng cá nhân thấp nhất từ 1,5% đến 2%",
+   "url": "https://thitruongtaichinhtiente.vn/sau-khach-hang-doanh-nghiep-sacombank-tiep-tuc-ha-lai-suat-cho-vay-khach-hang-ca-nhan-thap-nhat-tu-1-5-den-2-86490.html",
+   "source": "thitruongtaichinhtiente.vn",
+   "source_name": "thitruongtaichinhtiente.vn",
+   "published": "2026-12-26T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Tiếp tục thực hiện chủ trương của Chính phủ và Ngân hàng Nhà nước (NHNN) về giảm mặt bằng lãi suất, SACOMBANK triển khai thêm gói tín dụng ưu đãi với tổng quy mô 20.000 tỷ đồng, tập trung hỗ trợ nhóm khách hàng cá nhân với mức giảm lãi suất từ 1,5% đến 2%/năm.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNemFoLTUyZGplQTVhNzVScWh5cDFDemNqUnQ2c1lrOFFVNHM5dVhJWDR1NTRSMEZoVE1RMEo3OHJ0NElYRG82WW40TmtCS3RYT3RMcGdzZ1BfQUpOUkw2UjNyc3Jla3o3SnduUGI5UXNoVGlpb0FHdzlKYU5aUkthU0l6cHNpMVVBQ19tUmltSjJYdzgxM3RuX2pCTVMzc3Jvd1dXei1TLVRweXpPelVxbS1MNHVVbGZfajRJb3c5LW40b2ZYMnZ4RktlQVZpN2h1aE5oQzY3anc2bDdpNi1kMl94ZGR5bURBV0E?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-13e0cd9908d5",
    "party": "STB",
    "kind": "news",
@@ -50732,16 +50752,36 @@
    "meta_tried": true
   },
   {
-   "id": "rel-hose-2514509",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Nghị quyết HĐQT về việc thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 năm 2026",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2514509",
-   "source": "hsx.vn",
-   "published": "2026-11-16T14:13",
+   "id": "rel-e8002f756849",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX và MBV hợp tác mang giải pháp tài sản mã hóa đến khách hàng",
+   "url": "https://cafebiz.vn/scex-va-mbv-hop-tac-mang-giai-phap-tai-san-ma-hoa-den-khach-hang-176261230195927371.chn",
+   "source": "cafebiz.vn",
+   "source_name": "CafeBiz",
+   "published": "2026-12-30T21:00+07:00",
    "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc công bố Nghị quyết HĐQT về việc thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 năm 2026 như sau:",
-   "excerpt_origin": "hose"
+   "excerpt": "Công ty Sàn giao dịch tài sản mã hóa Sacom (SCEX) và Ngân hàng Việt Nam Hiện Đại (MBV) hợp tác trong lĩnh vực tài sản mã hóa, kết hợp thế mạnh của một ngân hàng số năng động với năng lực công nghệ tài sản mã hóa của doanh nghiệp hàng đầu về bảo mật, mang đến giải pháp tiếp cận tài sản mã hóa minh bạch, thuận tiện.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU1dQaEtjVVc2RmFGWTRXbk1DTDFrVGFDRGo3Z2pqZGFEa1B2U01yek1xemlEdGZqa0pYeHFNWlBYaE84M1VQYkVNUE5xY3NHMWVKN2tEczlUUzc4bDNERVdOOThrVXBqb3J4UHZVelhwRGFZWHF5UTVMM2ttaWZzQ0JnWXNsemNSMWhQUWlGbVRZOFltTlJaMVFfdUNCNldYRGFSVFJYeWlsQQ?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-40e07725070a",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX sửa điều khoản trách nhiệm: Bỏ giới hạn bồi thường theo phí dịch vụ tháng trước Theo Vietstock",
+   "url": "https://vn.investing.com/news/economy-news/scex-sua-dieu-khoan-trach-nhiem-bo-gioi-han-boi-thuong-theo-phi-dich-vu-thang-truoc-2793792",
+   "source": "vn.investing.com",
+   "source_name": "Investing.com Việt Nam",
+   "published": "2026-12-30T20:31+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ1NlODIzWnVCazdiZWxmWVl2dXpSeGdvSHVCUlpZV21mWTMxVWRTWkhlVjQ1bnZzNTcxQXBwQnM0QzYyYW5obFlmdnhNT0FyMGVhQ0hWdXBZa0hGWWNnVXBJWDlRZVFsaXZOcWQ4d3VGTUVNT0RHSjdmUWZqWmlCQnZMUU5RYm5sZWNiSVctMUhYaUdmbUIzSFdjaTlsOXctNk9JMERXRXk0cG5uYmJyYjBtTE4yR3g4VDBTd3dMcE1DTEJNRHRMOU9PRXljMHc?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-5f44d2424c4a",
