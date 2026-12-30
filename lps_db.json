@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T11:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T11:32+07:00",
+  "last_result": "0 văn bản mới, 2 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 11:00:23] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 11:00:29] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 11:00:35] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 11:00:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 11:00:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 11:30:24] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 11:30:30] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 11:30:36] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 11:30:42] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 11:30:48] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1609,7 +1609,14 @@
    "https://cafef.vn/kinh-bac-du-kien-thanh-lap-them-cong-ty-con-188261230094617049.chn": "2026-12-30",
    "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm": "2026-12-30",
    "https://vneconomy.vn/du-bao-gia-dau-giam-fed-chi-tang-lai-suat-them-mot-lan-trong-nam-2027-co-tinh-den-bong-bong-ai-do-vo.htm": "2026-12-30",
-   "https://www.tinnhanhchungkhoan.vn/mbs-xay-dung-ha-tang-thuc-day-tang-truong-doanh-nghiep-xay-lap-va-thep-post404036.html": "2026-12-30"
+   "https://www.tinnhanhchungkhoan.vn/mbs-xay-dung-ha-tang-thuc-day-tang-truong-doanh-nghiep-xay-lap-va-thep-post404036.html": "2026-12-30",
+   "https://cafef.vn/71-quy-cung-xuong-tien-gom-mot-co-phieu-ngan-hang-chuyen-gi-day-188261230111736987.chn": "2026-12-30",
+   "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn": "2026-12-30",
+   "https://cafef.vn/tap-doan-benh-vien-tnh-bo-nhiem-nu-tong-giam-doc-moi-188261230100733782.chn": "2026-12-30",
+   "https://cafef.vn/petrovietnam-2026-but-pha-tang-truong-vung-tru-cot-nang-luong-188261230100353588.chn": "2026-12-30",
+   "https://cafef.vn/co-phan-hoa-va-bai-toan-canh-tranh-cua-doanh-nghiep-dich-vu-ky-thuat-nhin-tu-vinacontrol-188261229191210397.chn": "2026-12-30",
+   "https://cafef.vn/vietcombank-dung-hon-20000-ty-dong-de-chia-co-tuc-kho-loi-nhuan-tich-luy-lon-the-nao-188261230111856835.chn": "2026-12-30",
+   "https://www.tinnhanhchungkhoan.vn/phien-giao-dich-sang-3012-vn-index-giang-co-co-phieu-bat-dong-san-tiep-tuc-chiu-ap-luc-ban-post404059.html": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12409,6 +12416,31 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "news-2865d041a4c4",
+   "title": "LPS điều chỉnh phương án sử dụng vốn IPO, bổ sung vốn tự doanh trái phiếu",
+   "url": "http://vietstock.vn/2026/12/lps-dieu-chinh-phuong-an-su-dung-von-ipo-bo-sung-von-tu-doanh-trai-phieu-737-1529264.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-30T10:57+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau khi huy động hơn 4,256 tỷ đồng từ đợt IPO, Chứng khoán LPS điều chỉnh phương án phân bổ vốn, chuyển hơn 10 tỷ đồng từ ngân sách đầu tư công nghệ thông tin sang tự doanh trái phiếu và dành gần 3.6 tỷ đồng thanh toán chi phí phát hành.",
+   "excerpt_origin": "rss",
+   "via": "rss"
+  },
+  {
+   "id": "gn-66b04762f407",
+   "title": "LPS điều chuyển hơn 13,6 tỷ đồng vốn IPO: Tăng tiền tự doanh trái phiếu, bổ sung chi phí phát hành",
+   "url": "https://moneyf.vn/lps-dieu-chuyen-hon-136-ty-dong-von-ipo-tang-tien-4l8c95hq",
+   "source": "moneyf.vn",
+   "source_name": "MoneyF",
+   "published": "2026-12-30T11:23+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau khi huy động hơn 4.256 tỷ đồng từ IPO, Chứng khoán LPS điều chỉnh phương án sử dụng vốn, giảm ngân sách công nghệ thông tin để bổ sung hơn 10,1 tỷ đồng cho tự doanh trái phiếu và gần 3,6 tỷ đồng chi phí phát hành.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQW1SN3BIV3M2WEVuXzg0SmJIXzFqN2xNaGhhUFo2ZlFrejR2Q2cyQnBOZ0Z1THVYT0JoVWY1Y09idXlCbU9nbUZvbDBmem45NTVRVjFvei16ckRNTzVfbWV0YV9zQXNvS1B2MkIyV3JhY3hEM08ybXJCT0JUd0ZlWS1n?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
