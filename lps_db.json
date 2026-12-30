@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T06:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T07:02+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 06:30:22] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 06:30:28] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 06:30:34] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 06:30:40] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 06:30:46] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 07:00:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 07:00:25] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 07:00:31] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 07:00:38] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 07:00:44] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1573,7 +1573,10 @@
    "https://cafef.vn/viet-nam-dua-ra-loat-dieu-kien-trong-thuong-vu-13-ty-usd-lien-quan-he-thong-truong-quoc-te-co-gan-8000-hoc-sinh-hoc-phi-toi-609-trieu-dong-nam-188261229232439825.chn": "2026-12-30",
    "https://cafef.vn/so-sanh-lpbank-vib-va-tpbank-ngan-hang-nao-vuot-troi-ve-quy-mo-tang-truong-kha-nang-sinh-loi-va-chat-luong-tai-san-188261229224158642.chn": "2026-12-30",
    "http://vietstock.vn/2026/12/dig-hoan-tat-chuyen-nhuong-them-hon-15-ha-tai-sieu-du-an-dai-phuoc-737-1529191.htm": "2026-12-30",
-   "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-30-12-tai-sjc-pnj-doji-bao-tin-minh-chau-188261230021652764.chn": "2026-12-30"
+   "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-sang-30-12-tai-sjc-pnj-doji-bao-tin-minh-chau-188261230021652764.chn": "2026-12-30",
+   "http://vietstock.vn/2026/12/3012-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1529183.htm": "2026-12-30",
+   "https://www.tinnhanhchungkhoan.vn/thoai-von-nha-nuoc-vao-duong-dua-post403873.html": "2026-12-30",
+   "https://www.tinnhanhchungkhoan.vn/tang-von-de-tra-no-post403880.html": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12320,6 +12323,18 @@
    "published": "2026-12-29T22:42+07:00",
    "date_precision": "minute",
    "excerpt": "Ưu tiên các nhóm ngành như Bán lẻ (FRT), Điện (NT2, POW) cùng các mã riêng lẻ TLG, LPS, NVB, NTP, VPL”.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-450930d7557c",
+   "title": "30/12: Đọc gì trước giờ giao dịch chứng khoán?",
+   "url": "http://vietstock.vn/2026/12/3012-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1529183.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-30T06:02+07:00",
+   "date_precision": "minute",
+   "excerpt": "Đáng chú ý, sau 2 đợt tăng vốn quy mô lớn, 3 cổ đông tổ chức Atomi Digital, ThaiGroup và CTCP Chứng khoán LPS ( HOSE : LPS ) nắm tổng cộng 96.4% vốn doanh nghiệp. >>>",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -42860,6 +42875,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-63c6637bc673",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank bổ nhiệm bà Dương Hoài Liên làm Chủ tịch HĐQT",
+   "url": "https://doanhnghiepkinhtexanh.vn/lpbank-bo-nhiem-ba-duong-hoai-lien-lam-chu-tich-hdqt-a58075.html",
+   "source": "doanhnghiepkinhtexanh.vn",
+   "source_name": "Tạp chí Doanh nghiệp & Kinh tế xanh",
+   "published": "2026-12-24T15:15+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 24/12/2026, Hội đồng Quản trị (HĐQT) Ngân hàng TMCP Lộc Phát Việt Nam (LPBank – mã HOSE: LPB) đã tổ chức cuộc họp và thống nhất phân công nhân sự đảm nhiệm các chức danh lãnh đạo HĐQT.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVnVSVU51RmdlTGo3MWRxSlF0UzFUeUMwTnZqTldHaVM0WTRSMXI2NGNnYWVPcHExUVkxNGNKUFZhN0VWVkdCV3haVnh6S2hPSkZNOG83VGNIeU12cDJWVkQ1T3hxb1h4cXVZZW1MelFXUFBCbFBuYkN0bU15bDlHTmNsZkZib053RjRzQUVnWEJTM0VRVE1GTVlDRmJ5Zw?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-0834650b009a",
    "party": "LPB",
    "kind": "news",
@@ -46395,34 +46426,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRW1KdzdQMkkzakJROTlGaVR5cUQ2bi1wM0ZZTDBLU1NIOXNEWGFwWVRqU0dfVDJvdzJtX0pjSVFCLXFxUFRFQ2lCVUNiY3VJWGc0ZVFTZFhacU9nRnlNS2NZcnBlb2o3TWhOLWp0T3NlX3hRUnI2QVNOUjhBZW9SUlJFVUgyTUxFTmdwOGJnUHAxTkI5eHdQLVBB?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-b695a05b7e62",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Chủ tịch LPBank Hồ Nam Tiến nhận thêm vai trò mới",
-   "url": "https://nguoiquansat.vn/chu-tich-lpbank-ho-nam-tien-nhan-them-vai-tro-moi-329679.html",
-   "source": "nguoiquansat.vn",
-   "source_name": "nguoiquansat.vn",
-   "published": "2026-11-23T15:07+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank đồng thời thay đổi người đại diện theo pháp luật và bổ nhiệm bà Vũ Nam Hương làm Quyền Tổng Giám đốc, có hiệu lực từ ngày 23/11/2026.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcVpEVG00b0I1bnZwLWI0TWozdVhVNXUtRElzWW53bDQyMXdyV3Z3TlU0VFUwd3Flc1Z2YnB6N1BOVkNfZVZwMlZ6bTN5THVpcEt6ejNDYkdzSnRrT0x6SXpzYnN6X2xIRThsSXlaSU1Wd1BvN1RZS25GQTlYMklZUlpkazVsZU0zRzBEeFpn?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2514508",
-   "party": "LPB",
-   "kind": "hose",
-   "title": "LPB: Nghị quyết HĐQT về việc thay đổi địa điểm trụ sở, chi nhánh quản lý và tên gọi của các PGD Tủa Chùa và Sìn Hồ",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2514508",
-   "source": "hsx.vn",
-   "published": "2026-11-16T14:10",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam công bố Nghị quyết HĐQT về việc thay đổi địa điểm trụ sở, chi nhánh quản lý và tên gọi của các PGD Tủa Chùa và Sìn Hồ như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-dac00eace830",
