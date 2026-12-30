@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T15:32+07:00",
-  "last_result": "0 văn bản mới, 2 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T16:02+07:00",
+  "last_result": "0 văn bản mới, 2 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,12 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 15:30:20] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 15:30:26] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 15:30:32] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 15:30:38] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 15:30:44] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24",
-   "[2026-12-30 15:32:04] Google News lỗi (\"LPBS\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22LPBS%22&hl=vi&gl=VN&ceid=VN:vi"
+   "[2026-12-30 16:00:22] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 16:00:28] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 16:00:34] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 16:00:40] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 16:00:46] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1658,7 +1657,10 @@
    "https://cafef.vn/vnpay-ca-lot-top-5-dich-vu-chung-thuc-chu-ky-so-co-chat-luong-tot-nhat-nam-2026-18826123015132249.chn": "2026-12-30",
    "http://vietstock.vn/2026/12/dcm-uoc-loi-nhuan-truoc-thue-dat-2600-ty-dong-nam-2026-737-1529356.htm": "2026-12-30",
    "http://vietstock.vn/2026/12/them-loat-giao-dich-thoa-thuan-co-cau-co-dong-bms-tiep-tuc-bien-dong-739-1529363.htm": "2026-12-30",
-   "https://www.tinnhanhchungkhoan.vn/thi-truong-phan-hoa-vn-index-co-phien-tang-thu-2-lien-tiep-post404083.html": "2026-12-30"
+   "https://www.tinnhanhchungkhoan.vn/thi-truong-phan-hoa-vn-index-co-phien-tang-thu-2-lien-tiep-post404083.html": "2026-12-30",
+   "https://cafef.vn/pnj-dat-hang-18826123015354361.chn": "2026-12-30",
+   "https://cafef.vn/khoi-ngoai-tung-hon-tram-ty-gom-mot-co-phieu-ngan-hang-phien-30-12-188261230150606952.chn": "2026-12-30",
+   "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12567,6 +12569,32 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "news-2a1e7ee48cd8",
+   "title": "Khối ngoại mua ròng phiên thứ ba liên tiếp, tiền nội cực nhỏ",
+   "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm",
+   "source": "vneconomy.vn",
+   "published": "2026-12-30T15:41+07:00",
+   "date_precision": "minute",
+   "excerpt": "VBB và LPS là hai mã kịch trần có thanh khỏa khá nhất. Các mã khớp\nvài tỷ và giá rất khỏe là DTD tăng 6,46%, VAB tăng 6,22%, HDA tăng 6,12%, BWE tăng\n4,76%, NAG tăng 4,6%, HT1 tăng 4,35%...",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "gn-2341df658dc6",
+   "title": "VN-Index thoát hiểm ngoạn mục, VBB và LPS “cháy hàng”, KLB tiếp đà “thăng hoa”",
+   "url": "https://markettimes.vn/vn-index-thoat-hiem-ngoan-muc-vbb-va-lps-chay-hang-klb-tiep-da-thang-hoa-137181.html",
+   "source": "markettimes.vn",
+   "source_name": "Tạp chí Nhịp sống thị trường",
+   "published": "2026-12-30T15:40+07:00",
+   "date_precision": "minute",
+   "excerpt": "Thị trường chứng khoán phiên 30/12 trải qua những nhịp rung lắc mạnh trước khi đảo chiều vào cuối phiên. Dòng tiền bắt đáy giúp VN-Index ngược dòng tăng điểm. Đáng chú ý, VBB và LPS đồng loạt tăng trần trong trạng thái “trắng bên bán”, còn KLB tiếp tục chuỗi tăng nóng, đưa thị giá áp sát 30.000 đồng/cổ phiếu.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFFqak40eFIzRWJzbnduRUptWURLNE5VLXI2YVlRbUt3MnRYMmdvY3dVVlVqUEhDSHlwZTN6RHJQQ0pYUjlDQlZXWTE5WnNXOFBET09pN3F4QjMzQkh0R2hlTm5YRjBmeHFQajlHLUlaWGQ3ZXpaVFpPX2xGNTJnUU1kSjN5RDNOSkxDOXV0WmVtUEs2eUFXem5CY05SVUhHbjN6WUt5U2dyMUU?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
@@ -43072,6 +43100,21 @@
    "meta_tried": true
   },
   {
+   "id": "rel-f154b9d9c340",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank bất ngờ thay Chủ tịch",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zdUFnS0V5N1ZSSzMwaHQzb2djNWVWanNVOW5iZnJCWk4tLU44cWlydFpzUFJ6NzdLWlV4Q0J1bnV5SnRtTTNjV3RWcm1tc0F1U3EzbmhaZ1cyXzlhOV9pNUdkczFob0dSYWR0Y1dFUW01TGxDM1E?oc=5",
+   "source": "anninhthudo.vn",
+   "source_name": "Báo Điện tử An ninh Thủ đô",
+   "published": "2026-12-24T15:40+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
+  },
+  {
    "id": "rel-2b4f43a1d55a",
    "party": "LPB",
    "kind": "news",
@@ -50619,18 +50662,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-hose-2514509",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Nghị quyết HĐQT về việc thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 năm 2026",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2514509",
-   "source": "hsx.vn",
-   "published": "2026-11-16T14:13",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc công bố Nghị quyết HĐQT về việc thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 năm 2026 như sau:",
-   "excerpt_origin": "hose"
-  },
-  {
    "id": "rel-cb07a6e43395",
    "party": "SCEX",
    "kind": "news",
@@ -51592,6 +51623,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmZiOE9rb3VsaVprZ0RhWHVNZkxMa1d6MXlucC1tS2lXQ3NuVXlycHU4Yy1uRmNXYUd3Ym1LajR5Z05NU0hzY0t1WjBZME4xMGE0ZE5jLXJXTWRPa3BSdVdJLS1QRXcySmJJQTFURWhRTW1DVHpwQ0syNDlYRlNHeVhNamhTaWJv?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-2816311e35c5",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sacombank hợp tác với SCEX để đưa dịch vụ tài sản mã hóa lên ứng dụng ngân hàng",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3RDSFRNc205T1JDdUFiZDdZWklXMEk4UkZ1UExuOVdQRTktZG9WbGhwUGZoSFBtUmFPbGxoemVSSDQzb1RsRTdIWS16aUdBSEdHcjhLX0pYV05nS1FWRGFkT0wyZlJtU0RxY2w0c0JKbUhMRHdEd0tMdmgyc0dHNWI5ZjdGdzFvdURwNmxnUXE4cTZORDY5OWE0Q3N3NnhKMmQ0dWtFR0s?oc=5",
+   "source": "bbw.vn",
+   "source_name": "Bloomberg Businessweek Vietnam",
+   "published": "2026-12-04T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-d3998632458b",
