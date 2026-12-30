@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T09:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T09:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 09:00:33] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 09:00:39] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 09:00:45] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 09:00:51] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 09:00:57] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 09:30:25] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 09:30:31] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 09:30:37] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 09:30:43] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 09:30:49] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1589,7 +1589,12 @@
    "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-3012-830-1529190.htm": "2026-12-30",
    "https://cafef.vn/dieu-hanh-lai-suat-nam-2027-giu-nhip-tang-truong-khong-danh-doi-on-dinh-vi-mo-188261230074320719.chn": "2026-12-30",
    "http://vietstock.vn/2026/12/lizen-muon-rut-khoi-lien-danh-khu-cong-nghe-so-tap-trung-yen-binh-hon-3500-ty-737-1529194.htm": "2026-12-30",
-   "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm": "2026-12-30"
+   "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm": "2026-12-30",
+   "https://cafef.vn/giai-the-ban-iv-ve-nghien-cuu-phat-trien-kinh-te-tu-nhan-188261230092714992.chn": "2026-12-30",
+   "https://cafef.vn/16-nam-sau-khi-ban-nha-may-ca-phe-17-trieu-usd-cho-trung-nguyen-vinamilk-lai-muon-san-xuat-ca-phe-188261230092209645.chn": "2026-12-30",
+   "https://cafef.vn/tong-giam-doc-seaprodex-xin-tu-nhiem-sau-hon-8-nam-dieu-hanh-188261230084427121.chn": "2026-12-30",
+   "https://cafef.vn/tap-doan-deo-ca-muon-gom-25-trieu-co-phieu-hhv-18826123008470126.chn": "2026-12-30",
+   "http://vietstock.vn/2026/12/khoang-nong-thanh-thuy-truoc-them-upcom-lai-9-thang-200-trieu-dong-onsen-fuji-con-no-204-ty-dong-737-1529192.htm": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -42870,21 +42875,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-f154b9d9c340",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank bất ngờ thay Chủ tịch",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zdUFnS0V5N1ZSSzMwaHQzb2djNWVWanNVOW5iZnJCWk4tLU44cWlydFpzUFJ6NzdLWlV4Q0J1bnV5SnRtTTNjV3RWcm1tc0F1U3EzbmhaZ1cyXzlhOV9pNUdkczFob0dSYWR0Y1dFUW01TGxDM1E?oc=5",
-   "source": "anninhthudo.vn",
-   "source_name": "Báo Điện tử An ninh Thủ đô",
-   "published": "2026-12-24T15:40+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
-  },
-  {
    "id": "rel-2b4f43a1d55a",
    "party": "LPB",
    "kind": "news",
@@ -48475,21 +48465,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-f67bd5d3df54",
-   "party": "STB",
-   "kind": "news",
-   "title": "Chốt ngày ứng cử, đề cử nhân sự vào HĐQT Sacombank",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUpHWks1dlZxSWFOMm1TQjhhU0xhWFhGQ2xzZUxsUEZmd0ZJbm1zNE8tOVZVdkxBNm42UDJVS3Z6T3JvakJhZFpsN0E5ZDk5SF9QYlpNZkl1NjZnbm1DZWgwTHNxaFhEaHpzcmJPR3djZVpDMlhkZG9TUEJZX0pGRmhxN2UzWEZjdXZuOGZfWQ?oc=5",
-   "source": "viettimes.vn",
-   "source_name": "VIETTIMES",
-   "published": "2026-12-10T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
-  },
-  {
    "id": "rel-69af8a8de90a",
    "party": "STB",
    "kind": "news",
@@ -50447,19 +50422,53 @@
    "meta_tried": true
   },
   {
+   "id": "rel-a24a7f09c0cd",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sàn giao dịch tài sản mã hóa SCEX chính thức hoạt động từ ngày 5/1/2027",
+   "url": "https://thoibaotaichinhvietnam.vn/san-giao-dich-tai-san-ma-hoa-scex-chinh-thuc-hoat-dong-tu-ngay-5-1-2027-209283.html",
+   "source": "thoibaotaichinhvietnam.vn",
+   "source_name": "Thời báo Tài chính Việt Nam",
+   "published": "2026-12-30T09:24+07:00",
+   "date_precision": "minute",
+   "excerpt": "Công ty cổ phần Sàn giao dịch Tài sản mã hóa Sacom (SCEX) vừa công bố thời điểm chính thức cung cấp dịch vụ tài sản mã hóa cho nhà đầu tư từ ngày 5/1/2027. Theo thông báo, mỗi nhà đầu tư chỉ được mở một tài khoản tại SCEX và tự chịu trách nhiệm về quyết định đầu tư của mình.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHFubG90bnNzMGtnSFk2bXRMNVQwZm5GVWg2WDZCdEhUZ09VbHRMVUhPcUI3UHk2NkdUc2tGcG5LV05ZbFdVN1VlbS1JWlBOd1hIazhKa0F4Yk9LT1F6bEdaWGp1a3VpUE5LUmdWNl9hbW01MlJqQmlMbjNPZXVvRmJaMi1UR3ZlaFdZRnRzQVgzdXNfX2NtMlQteVkxLVFSYlQ0eTRfSVRlVUVXTkVZWHpVREI3RGlx?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-0bc2434ef780",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX sẽ cung cấp dịch vụ tài sản mã hoá từ ngày 5/1, cảnh báo nhà đầu tư tự chịu rủi ro",
+   "url": "https://vietnambiz.vn/scex-se-cung-cap-dich-vu-tai-san-ma-hoa-tu-ngay-51-canh-bao-nha-dau-tu-tu-chiu-rui-ro-2026123098332.htm",
+   "source": "vietnambiz.vn",
+   "source_name": "VietnamBiz",
+   "published": "2026-12-30T09:15+07:00",
+   "date_precision": "minute",
+   "excerpt": "Tại SCEX, nhà đầu tư sẽ phải ký xác nhận có trách nhiệm trước và trong quá trình giao dịch tại SCEX, phải tự đánh giá mục tiêu đầu tư, tình hình tài chính và khả năng chịu rủi ro của mình, chỉ sử dụng số tiền có thể chấp nhận mất toàn bộ.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMDlBZnUyUDh5Mi1HOVRWWnZWNlhoNmVOWmV0UlhQSV9GVG9BWVVjSW1ZUk5TWElnSGxTTnlxNFhjOVBrRlJqYWJTWlJHWDZ0MXJRZ29sU2hTZERxVkVUMUExQi05ZXRlMFZoeFpmd3hDaUdhdnVTTEV2a1dYcGpHbm5HVjVhM181RnE1Zm95NlZEY3R0c1U0SXlMMWtfYVFSdmdJd3d4UlVnc2ZwanhrdzFYNjU5Z3RKSDZ0Ri1Gb0pualU?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-09923f10e085",
    "party": "SCEX",
    "kind": "news",
    "title": "Token hóa vàng vật chất lên sàn SCEX: Giao dịch bằng VNĐ, vận hành ra sao?",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVBqeW9ocWFVblAzM1c1eWF2dnZ6cnZDV3Qtd2NZTzlFTFVUUm1xUXhyaUZ1aExYZE1NSnpQcjItNVhYWjQ2OUY3MklTRlBQQkhVQ1dCSllKeWt4YWVEMkJuUXc3VjcwZDI5YVFyOGptWWZVR1ItejVvaGFDZUpJbFN6d0JhUmZrVnpqRHhqaHhBZ2dibEJn?oc=5",
+   "url": "https://vietnamnet.vn/token-hoa-vang-vat-chat-len-san-scex-gay-chu-y-nha-dau-tu-2589790.html",
    "source": "vietnamnet.vn",
    "source_name": "Báo VietNamNet",
    "published": "2026-12-30T08:58+07:00",
    "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
+   "excerpt": "Sự xuất hiện của hai token gắn với vàng vật chất là Tether Gold (XAUT) và PAX Gold (PAXG) trên sàn SCEX đang thu hút sự chú ý của nhà đầu tư tài sản mã hoá tại Việt Nam.",
+   "excerpt_origin": "meta",
    "via": "google",
-   "decode_failed": 1
+   "decode_failed": 1,
+   "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRVBqeW9ocWFVblAzM1c1eWF2dnZ6cnZDV3Qtd2NZTzlFTFVUUm1xUXhyaUZ1aExYZE1NSnpQcjItNVhYWjQ2OUY3MklTRlBQQkhVQ1dCSllKeWt4YWVEMkJuUXc3VjcwZDI5YVFyOGptWWZVR1ItejVvaGFDZUpJbFN6d0JhUmZrVnpqRHhqaHhBZ2dibEJn?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-89c5c313a3ad",
@@ -51245,21 +51254,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmZiOE9rb3VsaVprZ0RhWHVNZkxMa1d6MXlucC1tS2lXQ3NuVXlycHU4Yy1uRmNXYUd3Ym1LajR5Z05NU0hzY0t1WjBZME4xMGE0ZE5jLXJXTWRPa3BSdVdJLS1QRXcySmJJQTFURWhRTW1DVHpwQ0syNDlYRlNHeVhNamhTaWJv?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-2816311e35c5",
-   "party": "SCEX",
-   "kind": "news",
-   "title": "Sacombank hợp tác với SCEX để đưa dịch vụ tài sản mã hóa lên ứng dụng ngân hàng",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3RDSFRNc205T1JDdUFiZDdZWklXMEk4UkZ1UExuOVdQRTktZG9WbGhwUGZoSFBtUmFPbGxoemVSSDQzb1RsRTdIWS16aUdBSEdHcjhLX0pYV05nS1FWRGFkT0wyZlJtU0RxY2w0c0JKbUhMRHdEd0tMdmgyc0dHNWI5ZjdGdzFvdURwNmxnUXE4cTZORDY5OWE0Q3N3NnhKMmQ0dWtFR0s?oc=5",
-   "source": "bbw.vn",
-   "source_name": "Bloomberg Businessweek Vietnam",
-   "published": "2026-12-04T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "decode_failed": 1
   },
   {
    "id": "rel-d3998632458b",
