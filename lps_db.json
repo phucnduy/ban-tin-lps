@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T10:32+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 43 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T11:02+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 10:30:21] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 10:30:27] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 10:30:33] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 10:30:39] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 10:30:45] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 11:00:23] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 11:00:29] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 11:00:35] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 11:00:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 11:00:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1604,7 +1604,12 @@
    "https://cafef.vn/lua-dao-hon-33-ty-tong-giam-doc-trieu-nu-cuoi-khai-ve-nguon-tien-vu-vo-tu-48-quoc-gia-188261230092541898.chn": "2026-12-30",
    "https://cafef.vn/tpbank-chot-ten-tru-so-ngan-hang-con-3000-ty-dong-tai-trung-tam-tai-chinh-quoc-te-188261230100849385.chn": "2026-12-30",
    "https://cafef.vn/hoach-dinh-di-san-dung-nen-co-nghiep-da-kho-trao-truyen-qua-nhieu-the-he-cang-kho-hon-188261230093338319.chn": "2026-12-30",
-   "http://vietstock.vn/2026/12/betrimex-8211-mat-xich-chien-luoc-trong-he-sinh-thai-nong-nghiep-thuc-pham-cua-agris-737-1529209.htm": "2026-12-30"
+   "http://vietstock.vn/2026/12/betrimex-8211-mat-xich-chien-luoc-trong-he-sinh-thai-nong-nghiep-thuc-pham-cua-agris-737-1529209.htm": "2026-12-30",
+   "https://cafef.vn/nganh-dua-viet-nong-len-ba-dang-huynh-uc-my-muon-dua-betrimex-len-san-quoc-te-cong-ty-trung-quoc-thau-tom-doanh-nghiep-tai-mien-tay-188261230095504354.chn": "2026-12-30",
+   "https://cafef.vn/kinh-bac-du-kien-thanh-lap-them-cong-ty-con-188261230094617049.chn": "2026-12-30",
+   "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm": "2026-12-30",
+   "https://vneconomy.vn/du-bao-gia-dau-giam-fed-chi-tang-lai-suat-them-mot-lan-trong-nam-2027-co-tinh-den-bong-bong-ai-do-vo.htm": "2026-12-30",
+   "https://www.tinnhanhchungkhoan.vn/mbs-xay-dung-ha-tang-thuc-day-tang-truong-doanh-nghiep-xay-lap-va-thep-post404036.html": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50453,6 +50458,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPelAzS245TUd2NGkxX0EyYkdVVXd5V0hubjAzZ1Q1UjVKaTR2eVFBb01EUUY5VVdBLTl2OUtaNjhtaGxuTGhyUGtuMzVVUUdpNWV3U19PRjBxVnNjRFN2cURycWMzQUlCTVJnLThvbmVLemlId3pyZEFMUlNYaXdLR0NRb1lSZ3RqVENHRjFqRTlldjNiUk05OHhPUTNKSnVUaUUyNw?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-4ea1cb46d739",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sàn giao dịch tài sản mã hóa SCEX: Ba cổ đông rót 9.640 tỷ đồng, tiềm lực tài chính ra sao?",
+   "url": "https://doanhnhantre.com.vn/san-giao-dich-tai-san-ma-hoa-scex-ba-co-dong-rot-9640-ty-dong-tiem-luc-tai-chinh-ra-sao-d31184.html",
+   "source": "doanhnhantre.com.vn",
+   "source_name": "Tạp chí Doanh nhân trẻ",
+   "published": "2026-12-30T10:31+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) có vốn điều lệ 10.000 tỷ đồng, với 6 cổ đông.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUDVCR1dyeTVmMkswZy03VVR0RmZkRXVreWYwc3VfVzlFOFlVeHlnSXlkbEpKY292TVNmVFBzM2JiNG44cGZvUzF3TmRCX21oc3RoWm1UUmtzaVM2MWpqbFRrLVd2dWs5VEZIVTQ4YjBVS1RZVWNoV09hUlJDbDc3Uk8wNV9tTTZlSXZ2MWJ6VHQzQS1nWTNKM192XzRYR1RXakRqdDg4cU5OdWp1UXNHVXdIbW94d2I5YjJwVGI2RDBhTm5zUUE?oc=5",
    "meta_tried": true
   },
   {
