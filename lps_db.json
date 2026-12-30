@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T21:33+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T22:02+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 21:30:29] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 21:30:35] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 21:30:41] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 21:30:47] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 21:30:53] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 22:00:22] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 22:00:28] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 22:00:34] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 22:00:40] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 22:00:46] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1688,7 +1688,10 @@
    "https://cafef.vn/co-dong-pnj-sap-nhan-giay-moi-hop-qua-email-tin-nhan-dien-thoai-188261230212044429.chn": "2026-12-30",
    "https://cafef.vn/pnj-trieu-tap-dai-hoi-dong-co-dong-bat-thuong-lan-1-188261230211138537.chn": "2026-12-30",
    "https://cafef.vn/tap-doan-hoa-sen-cua-ong-le-phuoc-vu-muon-mua-lai-toi-da-100-trieu-co-phieu-giam-von-dieu-le-ca-nghin-ty-dong-188261230212446759.chn": "2026-12-30",
-   "https://cafef.vn/ap-dung-lai-thue-vat-10-doanh-nghiep-nguoi-dan-chiu-tac-dong-ra-sao-188261230212029741.chn": "2026-12-30"
+   "https://cafef.vn/ap-dung-lai-thue-vat-10-doanh-nghiep-nguoi-dan-chiu-tac-dong-ra-sao-188261230212029741.chn": "2026-12-30",
+   "https://cafef.vn/tu-01-01-2027-mot-ngan-hang-ngung-nap-tien-vao-tai-khoan-theo-cach-sau-188261230160132782.chn": "2026-12-30",
+   "https://cafef.vn/techcombank-hoan-tat-nang-cap-ngan-hang-loi-tren-nen-tang-dien-toan-dam-may-188261230210605496.chn": "2026-12-30",
+   "https://cafef.vn/techcombank-chung-chi-tien-gui-bao-loc-ket-hop-hieu-qua-sinh-loi-va-quyen-chu-dong-dong-tien-188261230210529937.chn": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -46774,6 +46777,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-4ec492c4eeed",
+   "party": "STB",
+   "kind": "news",
+   "title": "TIỆN LỢI SINH TÀI LỘC CÙNG SACOMBANK – Mở tài khoản đón lộc, tiền sinh lời, chi tiêu thêm lợi",
+   "url": "https://www.sacombank.com.vn/trang-chu/khuyen-mai/khcn/chuong-trinh-uu-dai/tien-loi-sinh-tai-loc.html",
+   "source": "sacombank.com.vn",
+   "source_name": "Sacombank",
+   "published": "2026-12-30T20:52+07:00",
+   "date_precision": "minute",
+   "excerpt": "Mở tài khoản thanh toán (TKTT) tại SACOMBANK để tận hưởng nhiều ưu đãi hấp dẫn: nhận Lộc mở tài khoản đến 369.000 đồng, tiền nhàn rỗi tự động sinh lời, đầu tư gia tăng tài sản và chi tiêu thẻ tín dụng hoàn tiền đến 16,8%.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSy1KX1BOMGdVSzB2MzZJRGxFN2hVNzFpN0sycTQ5MGEyTjJoRmR5QkltR3ZReXRfUGdtci1MVDZ2RW1CQjlDTkhKcXZvZGlQOGVrdXJzemNWRGhrME43MnFtaENCeXlTYzVCNF9tSlB4a29ZT3hWRzNuZGtnZm8waWdEOUtYMjd2Tk1aNkRBU25nSnVYWmtKZlUzbFg4QkdPZHlV?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-dac00eace830",
    "party": "STB",
    "kind": "news",
@@ -50733,22 +50752,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3h5OWZpRzV5TFNNS3RIYmVXd1NyQ3cyVTlPWFJXaTY2NV92ZGw5NFpmb21wSFh2UHJJU2I5TkhTb0t5aXkyQkpzSHBEWHlpVGVWdzNER3NjeGVkR2ZiRjhlZkZwd0NtemxtcmlkUDRrRmZOYVhQaVFVaEpwLUstMTdZS090TjI0VWxzTDR3VmV0R0U?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-bdabfa4bf530",
-   "party": "STB",
-   "kind": "news",
-   "title": "SACOMBANK hoàn tất tinh gọn bộ máy, tài sản vượt mốc 1 triệu tỷ đồng",
-   "url": "https://nongthonviet.vn/sacombank-hoan-tat-tinh-gon-bo-may-tai-san-vuot-moc-1-trieu-ty-dong-46711.html",
-   "source": "nongthonviet.vn",
-   "source_name": "Tạp chí Nông Thôn Việt",
-   "published": "2026-11-17T15:09+07:00",
-   "date_precision": "minute",
-   "excerpt": "Hoàn tất sắp xếp bộ máy sau gần một năm tái cấu trúc, SACOMBANK ghi nhận tỷ lệ chi phí trên thu nhập (CIR) giảm còn 32,6%, trong khi tổng tài sản vượt 1 triệu tỷ đồng. Những chuyển động này đánh dấu giai đoạn mới trong quá trình đổi mới hoạt động và thực hiện Đề án tái cơ cấu của ngân hàng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPelAzS245TUd2NGkxX0EyYkdVVXd5V0hubjAzZ1Q1UjVKaTR2eVFBb01EUUY5VVdBLTl2OUtaNjhtaGxuTGhyUGtuMzVVUUdpNWV3U19PRjBxVnNjRFN2cURycWMzQUlCTVJnLThvbmVLemlId3pyZEFMUlNYaXdLR0NRb1lSZ3RqVENHRjFqRTlldjNiUk05OHhPUTNKSnVUaUUyNw?oc=5",
    "meta_tried": true
   },
   {
