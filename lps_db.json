@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T15:02+07:00",
-  "last_result": "0 văn bản mới, 2 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T15:32+07:00",
+  "last_result": "0 văn bản mới, 2 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,12 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 15:00:26] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 15:00:32] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 15:00:38] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 15:00:44] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 15:00:50] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 15:30:20] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 15:30:26] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 15:30:32] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 15:30:38] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 15:30:44] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24",
+   "[2026-12-30 15:32:04] Google News lỗi (\"LPBS\"): 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22LPBS%22&hl=vi&gl=VN&ceid=VN:vi"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1651,7 +1652,13 @@
    "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3012-rung-lac-quanh-nguong-1566-diem-1636-1529266.htm": "2026-12-30",
    "http://vietstock.vn/2026/12/gvr-co-them-thanh-vien-hdqt-den-tu-dai-hoc-kinh-te-tphcm-214-1529337.htm": "2026-12-30",
    "http://vietstock.vn/2026/12/idc-tinh-thoai-sach-von-tai-cang-my-xuan-a-hon-50ha-o-tphcm-truoc-han-van-hanh-nam-2027-737-1529338.htm": "2026-12-30",
-   "https://vneconomy.vn/kis-tang-gap-doi-quy-mo-cuoc-thi-content-challenge-mua-2.htm": "2026-12-30"
+   "https://vneconomy.vn/kis-tang-gap-doi-quy-mo-cuoc-thi-content-challenge-mua-2.htm": "2026-12-30",
+   "https://cafef.vn/vinhomes-bao-lanh-hon-255600-ty-dong-cho-sgc-7-ngan-hang-lon-cung-tham-gia-188261230153007479.chn": "2026-12-30",
+   "https://cafef.vn/nhung-doanh-nghiep-thuoc-bo-xay-dung-lai-nghin-ty-188261230143023152.chn": "2026-12-30",
+   "https://cafef.vn/vnpay-ca-lot-top-5-dich-vu-chung-thuc-chu-ky-so-co-chat-luong-tot-nhat-nam-2026-18826123015132249.chn": "2026-12-30",
+   "http://vietstock.vn/2026/12/dcm-uoc-loi-nhuan-truoc-thue-dat-2600-ty-dong-nam-2026-737-1529356.htm": "2026-12-30",
+   "http://vietstock.vn/2026/12/them-loat-giao-dich-thoa-thuan-co-cau-co-dong-bms-tiep-tuc-bien-dong-739-1529363.htm": "2026-12-30",
+   "https://www.tinnhanhchungkhoan.vn/thi-truong-phan-hoa-vn-index-co-phien-tang-thu-2-lien-tiep-post404083.html": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12533,6 +12540,30 @@
    "published": "2026-12-30T14:11+07:00",
    "date_precision": "minute",
    "excerpt": "Sau khi huy động hơn 4,256 tỷ đồng từ đợt IPO, Chứng khoán LPS điều chỉnh phương án phân bổ vốn, chuyển hơn 10 tỷ đồng từ ngân sách đầu tư công nghệ thông tin sang...",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-9190612731f8",
+   "title": "DCM ước lợi nhuận trước thuế đạt 2,600 tỷ đồng năm 2026",
+   "url": "http://vietstock.vn/2026/12/dcm-uoc-loi-nhuan-truoc-thue-dat-2600-ty-dong-nam-2026-737-1529356.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-30T14:49+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau khi huy động hơn 4,256 tỷ đồng từ đợt IPO, Chứng khoán LPS điều chỉnh phương án phân bổ vốn, chuyển hơn 10 tỷ đồng từ ngân sách đầu tư công nghệ thông tin sang...",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-00cd003f99ed",
+   "title": "Thị trường phân hóa, VN-Index có phiên tăng thứ 2 liên tiếp",
+   "url": "https://www.tinnhanhchungkhoan.vn/thi-truong-phan-hoa-vn-index-co-phien-tang-thu-2-lien-tiep-post404083.html",
+   "source": "tinnhanhchungkhoan.vn",
+   "published": "2026-12-30T15:26+07:00",
+   "date_precision": "minute",
+   "excerpt": "Nhóm chứng khoán cũng tương tự khi DSC và LPS tăng trần lên 6.040 đồng và 19.000 đồng, trong khi VIG giảm 6,5% xuống 3.320 đồng. Bên cạnh đó, VPX tăng 3,17%, TCI tăng 2,52%, AGR tăng gần 2%..., trong khi VIX, VND giảm lần lượt là gần 1,9% và hơn 1,7%. … Trên thị trường chứng quyền , CVNM2618 do LPBS phát hành là mã có thanh khoản tốt nhất với hơn 2,3 triệu đơn vị, đóng cửa tăng 20% lên 180 đồng. Ngoài ra, có 6 mã khớp trên 1 triệu đơn vị, trong đó có 4 mã do LPBS phát hành, 2 mã còn lại do ACBS phát hành.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
