@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T19:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T19:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 19:00:24] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 19:00:30] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 19:00:36] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 19:00:42] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 19:00:48] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 19:30:22] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 19:30:28] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 19:30:34] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 19:30:40] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 19:30:46] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1671,7 +1671,13 @@
    "https://cafef.vn/tan-binh-18-ty-usd-chao-san-chung-khoan-vao-ngay-chot-so-nam-2026-co-gi-dac-biet-188261230173031045.chn": "2026-12-30",
    "https://www.tinnhanhchungkhoan.vn/co-phieu-can-quan-tam-ngay-3112-post404089.html": "2026-12-30",
    "http://vietstock.vn/2026/12/vietstock-daily-31122026-giang-co-trong-than-trong-1636-1529537.htm": "2026-12-30",
-   "https://vneconomy.vn/chau-a-co-the-se-la-bien-so-quyet-dinh-gia-dau-tho-trong-nam-2027.htm": "2026-12-30"
+   "https://vneconomy.vn/chau-a-co-the-se-la-bien-so-quyet-dinh-gia-dau-tho-trong-nam-2027.htm": "2026-12-30",
+   "https://cafef.vn/pnj-tim-thanh-vien-doc-lap-hdqt-han-nhan-ho-so-den-ngay-10-1-188261230190403347.chn": "2026-12-30",
+   "https://vneconomy.vn/khong-phai-lai-suat-tang-truong-loi-nhuan-va-von-ngoai-se-ho-tro-tai-dinh-gia-thi-truong-nam-2027.htm": "2026-12-30",
+   "https://www.tinnhanhchungkhoan.vn/su-kien-chung-khoan-dang-chu-y-ngay-3112-post404092.html": "2026-12-30",
+   "https://www.tinnhanhchungkhoan.vn/nhan-dinh-thi-truong-phien-giao-dich-ngay-3112-on-dinh-danh-muc-kiem-soat-margin-post404091.html": "2026-12-30",
+   "https://www.tinnhanhchungkhoan.vn/thi-truong-tai-chinh-24h-gia-vang-va-dau-tho-giam-manh-post404071.html": "2026-12-30",
+   "https://www.tinnhanhchungkhoan.vn/goc-nhin-ky-thuat-phien-giao-dich-chung-khoan-ngay-3112-tiep-tuc-van-dong-than-trong-post404090.html": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50717,6 +50723,22 @@
    "date_precision": "minute",
    "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc công bố Nghị quyết HĐQT về việc thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 năm 2026 như sau:",
    "excerpt_origin": "hose"
+  },
+  {
+   "id": "rel-5f44d2424c4a",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX sửa điều khoản trách nhiệm: Bỏ giới hạn bồi thường theo phí dịch vụ tháng trước",
+   "url": "https://24hmoney.vn/news/scex-sua-dieu-khoan-trach-nhiem-bo-gioi-han-boi-thuong-theo-phi-dich-vu-thang-truoc-c80a2876581.html",
+   "source": "24hmoney.vn",
+   "source_name": "24HMoney",
+   "published": "2026-12-30T19:14+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 30/12, SCEX cập nhật điều khoản giới hạn trách nhiệm và bồi thường, bỏ quy định chỉ chịu trách nhiệm trong một số trường hợp vi phạm nghiêm trọng và mức bồi thường tối đa gắn với giá trị tài sản hoặc phí dịch vụ khách hàng đã trả. Tuy nhiên, điều khoản mới bổ sung yêu cầu về thời hạn khiếu nại, chứng cứ và quyền xác minh của sàn.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMFJYakZKMU9rdXA3VE96UWYtQmZBT3Y3X20wTVZOVVM2a1dna182aWJYMHA5VW9FRVk3Uld6TGl1alFpamFQZTRUaUE0Zll0akR6QlVBbktoaFY2UVFBWUo4Z2txcGJlcXJaR1RrM0JVcFZlNmZSVl9OUTdzUXVBUW8wV0FCYTZ6aktKamlDYU1LWWpFQWQxdzZBeC10VFR2cTFqN1ZpTExWcWNSZUttVkE1dzBTSUNIVkNvY0dpWENjNzg?oc=5",
+   "meta_tried": true
   },
   {
    "id": "rel-bfe6b329676e",
