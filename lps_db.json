@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T13:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T13:32+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 42 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 13:00:24] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 13:00:30] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 13:00:36] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 13:00:42] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 13:00:48] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 13:30:41] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 13:30:47] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 13:30:53] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 13:30:59] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 13:31:05] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1628,7 +1628,14 @@
    "https://vneconomy.vn/tien-nghi-tet-som-thi-truong-giang-co-bien-do-hep.htm": "2026-12-30",
    "https://cafef.vn/ong-lon-phan-bon-dat-muc-tieu-doanh-thu-21000-ty-dong-nam-2027-san-xuat-gan-1-trieu-tan-ure-188261230125915108.chn": "2026-12-30",
    "https://cafef.vn/sany-viet-nam-mo-rong-mang-luoi-dich-vu-tai-thi-truong-mien-nam-188261230123401911.chn": "2026-12-30",
-   "https://www.tinnhanhchungkhoan.vn/mua-mua-sam-cuoi-nam-tiep-suc-cho-co-phieu-ban-le-post403881.html": "2026-12-30"
+   "https://www.tinnhanhchungkhoan.vn/mua-mua-sam-cuoi-nam-tiep-suc-cho-co-phieu-ban-le-post403881.html": "2026-12-30",
+   "https://cafef.vn/viettel-idc-cloud-lam-chu-cong-nghe-mo-trong-ky-nguyen-da-dam-may-188261230123311119.chn": "2026-12-30",
+   "https://cafef.vn/tu-cot-moc-huan-chuong-lao-dong-hang-nhat-masan-huong-den-chang-duong-phat-trien-moi-188261230122122739.chn": "2026-12-30",
+   "https://cafef.vn/bsr-huong-toi-dau-moc-30-nam-phat-trien-voi-khat-vong-tang-truong-moi-188261230121822142.chn": "2026-12-30",
+   "https://cafef.vn/bsr-trien-khai-du-an-duong-day-dau-noi-va-tram-bien-ap-110-kv-tai-nmld-dung-quat-188261230121227271.chn": "2026-12-30",
+   "https://cafef.vn/xe-may-dien-tang-toc-cuoc-dua-tai-chinh-tieu-dung-them-soi-dong-188261230125302008.chn": "2026-12-30",
+   "http://vietstock.vn/2026/12/chu-thuong-hieu-mi-miliket-du-kien-rot-hon-ngan-ty-xay-nha-may-moi-737-1529330.htm": "2026-12-30",
+   "http://vietstock.vn/2026/12/psi-dua-ty-le-so-huu-tai-hai-khoan-dau-tu-ve-11-de-tuan-thu-luat-cac-to-chuc-tin-dung-739-1529332.htm": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12472,6 +12479,18 @@
    "url": "http://vietstock.vn/2026/12/gs25-van-hanh-465-cua-hang-o-viet-nam-van-chua-co-lai-sau-8-nam-737-1529302.htm",
    "source": "vietstock.vn",
    "published": "2026-12-30T11:50+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau khi huy động hơn 4,256 tỷ đồng từ đợt IPO, Chứng khoán LPS điều chỉnh phương án phân bổ vốn, chuyển hơn 10 tỷ đồng từ ngân sách đầu tư công nghệ thông tin sang...",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-1960d0f650e4",
+   "title": "Chủ thương hiệu mì Miliket dự kiến rót hơn ngàn tỷ xây nhà máy mới",
+   "url": "http://vietstock.vn/2026/12/chu-thuong-hieu-mi-miliket-du-kien-rot-hon-ngan-ty-xay-nha-may-moi-737-1529330.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-30T12:47+07:00",
    "date_precision": "minute",
    "excerpt": "Sau khi huy động hơn 4,256 tỷ đồng từ đợt IPO, Chứng khoán LPS điều chỉnh phương án phân bổ vốn, chuyển hơn 10 tỷ đồng từ ngân sách đầu tư công nghệ thông tin sang...",
    "excerpt_origin": "body",
@@ -42982,6 +43001,21 @@
    "meta_tried": true
   },
   {
+   "id": "rel-f154b9d9c340",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank bất ngờ thay Chủ tịch",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zdUFnS0V5N1ZSSzMwaHQzb2djNWVWanNVOW5iZnJCWk4tLU44cWlydFpzUFJ6NzdLWlV4Q0J1bnV5SnRtTTNjV3RWcm1tc0F1U3EzbmhaZ1cyXzlhOV9pNUdkczFob0dSYWR0Y1dFUW01TGxDM1E?oc=5",
+   "source": "anninhthudo.vn",
+   "source_name": "Báo Điện tử An ninh Thủ đô",
+   "published": "2026-12-24T15:40+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
+  },
+  {
    "id": "rel-2b4f43a1d55a",
    "party": "LPB",
    "kind": "news",
@@ -48572,6 +48606,21 @@
    "meta_tried": true
   },
   {
+   "id": "rel-f67bd5d3df54",
+   "party": "STB",
+   "kind": "news",
+   "title": "Chốt ngày ứng cử, đề cử nhân sự vào HĐQT Sacombank",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaUpHWks1dlZxSWFOMm1TQjhhU0xhWFhGQ2xzZUxsUEZmd0ZJbm1zNE8tOVZVdkxBNm42UDJVS3Z6T3JvakJhZFpsN0E5ZDk5SF9QYlpNZkl1NjZnbm1DZWgwTHNxaFhEaHpzcmJPR3djZVpDMlhkZG9TUEJZX0pGRmhxN2UzWEZjdXZuOGZfWQ?oc=5",
+   "source": "viettimes.vn",
+   "source_name": "VIETTIMES",
+   "published": "2026-12-10T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
+  },
+  {
    "id": "rel-69af8a8de90a",
    "party": "STB",
    "kind": "news",
@@ -50529,6 +50578,21 @@
    "meta_tried": true
   },
   {
+   "id": "rel-aba6a7814ac2",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX cảnh báo 'nhà đầu tư chỉ nên giao dịch bằng số tiền có thể chấp nhận mất'",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcFNabE9ZakZZc2F1ODRqbXVuQXR0VHZRbk5WRmstYXc1WjR3RE0xMFVHMHRubXVFWjRVTmdBUjdMbXRpNVpyYjJNZThMd3R3YXN1b3czMTJvSXZPb2tzZW9RVHV6N1k2WXRVc096SmpBNGNLbk95T211MnU5WWxfbDFYSEl2MWxVWmlnZVN5Tl9UZHF2UVBmVW5zZTlPUHlvc1hsdUFEckR0d0lJU0FvRjF3?oc=5",
+   "source": "nguoiquansat.vn",
+   "source_name": "Người Quan Sát",
+   "published": "2026-12-30T12:49+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
+  },
+  {
    "id": "rel-c98ab4213eac",
    "party": "SCEX",
    "kind": "news",
@@ -51441,6 +51505,21 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmZiOE9rb3VsaVprZ0RhWHVNZkxMa1d6MXlucC1tS2lXQ3NuVXlycHU4Yy1uRmNXYUd3Ym1LajR5Z05NU0hzY0t1WjBZME4xMGE0ZE5jLXJXTWRPa3BSdVdJLS1QRXcySmJJQTFURWhRTW1DVHpwQ0syNDlYRlNHeVhNamhTaWJv?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "rel-2816311e35c5",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sacombank hợp tác với SCEX để đưa dịch vụ tài sản mã hóa lên ứng dụng ngân hàng",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3RDSFRNc205T1JDdUFiZDdZWklXMEk4UkZ1UExuOVdQRTktZG9WbGhwUGZoSFBtUmFPbGxoemVSSDQzb1RsRTdIWS16aUdBSEdHcjhLX0pYV05nS1FWRGFkT0wyZlJtU0RxY2w0c0JKbUhMRHdEd0tMdmgyc0dHNWI5ZjdGdzFvdURwNmxnUXE4cTZORDY5OWE0Q3N3NnhKMmQ0dWtFR0s?oc=5",
+   "source": "bbw.vn",
+   "source_name": "Bloomberg Businessweek Vietnam",
+   "published": "2026-12-04T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "",
+   "excerpt_origin": "",
+   "via": "google",
+   "decode_failed": 1
   },
   {
    "id": "rel-d3998632458b",
