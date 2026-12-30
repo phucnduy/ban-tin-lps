@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T18:33+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T19:02+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,12 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 18:30:31] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 18:30:37] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 18:30:43] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 18:30:49] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 18:30:55] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24",
-   "[2026-12-30 18:33:14] RSS lỗi https://vneconomy.vn/chung-khoan.rss: HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=25)"
+   "[2026-12-30 19:00:24] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 19:00:30] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 19:00:36] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 19:00:42] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 19:00:48] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1670,7 +1669,9 @@
    "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn": "2026-12-30",
    "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn": "2026-12-30",
    "https://cafef.vn/tan-binh-18-ty-usd-chao-san-chung-khoan-vao-ngay-chot-so-nam-2026-co-gi-dac-biet-188261230173031045.chn": "2026-12-30",
-   "https://www.tinnhanhchungkhoan.vn/co-phieu-can-quan-tam-ngay-3112-post404089.html": "2026-12-30"
+   "https://www.tinnhanhchungkhoan.vn/co-phieu-can-quan-tam-ngay-3112-post404089.html": "2026-12-30",
+   "http://vietstock.vn/2026/12/vietstock-daily-31122026-giang-co-trong-than-trong-1636-1529537.htm": "2026-12-30",
+   "https://vneconomy.vn/chau-a-co-the-se-la-bien-so-quyet-dinh-gia-dau-tho-trong-nam-2027.htm": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -42807,6 +42808,22 @@
  ],
  "related": [
   {
+   "id": "rel-75aee17c2c38",
+   "party": "LPB",
+   "kind": "news",
+   "title": "VFF yêu cầu trọng tài 'tập trung cao độ, hạn chế tối đa sai sót' ở lượt về LPBank V.League 1",
+   "url": "https://tienphong.vn/vff-yeu-cau-trong-tai-tap-trung-cao-do-han-che-toi-da-sai-sot-o-luot-ve-lpbank-vleague-1-post1907717.tpo",
+   "source": "tienphong.vn",
+   "source_name": "Báo Tiền Phong",
+   "published": "2026-12-30T18:18+07:00",
+   "date_precision": "minute",
+   "excerpt": "Chiều nay (30/12) tại Trung tâm TDTT Thống Nhất (TP.HCM), Liên đoàn Bóng đá Việt Nam (VFF) phối hợp với Công ty Cổ phần Bóng đá chuyên nghiệp Việt Nam (VPF) tổ chức lễ khai mạc chương trình tập huấn giữa mùa giải 2026/27 dành cho lực lượng giám sát trọng tài, trọng tài và trợ lý trọng tài khu vực phía Nam.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMzVfbTZSelZaLWNzeXM0STBCdy1NMHRycTNLWkR4NWJFNmpsd3pETUlBb1QyUHlKVjNrMzNnMWpBMXJJN0FqSzFndXl1Snk3TklDRjZmMWhsYml2dTdIeHFUS1VhVFBzZEJvWl9saHVjcmxvNEp3bFhMVC1MSG9TRmhoellIdUlsNzkwd3hUZjZwZGI2MkdCS243UlRXcXAzN0F6cjZ6REJNRjUwdlVPek1USXg5X2lTRGl0b0Q2TDZJQ0k?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-hose-2526088",
    "party": "LPB",
    "kind": "hose",
@@ -43268,6 +43285,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNlBlWEdFNTluWXNhXzdieXItUVlzQ3l3a2NDZzRaZ3hjTnQ3bGU3eTh6eWJ4YjNEak9sTjV3WE5CS2JOYVc0ZU9EcUhRWTZnelBqbEJ3alY5ZmozVHdwTDFzaDJNWS1rRnlhQk5zSnNfNHJfOXUtVjk1eWdaUFlRR054VXVWLVJSQy1UNXJrNTk4cFdBYXBuMEwxX2U?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-cb1e33aa322a",
+   "party": "LPB",
+   "kind": "news",
+   "title": "LPBank có Chủ tịch Hội đồng quản trị mới",
+   "url": "https://vtcnews.vn/lpbank-co-chu-tich-hoi-dong-quan-tri-moi-ar1059509.html",
+   "source": "vtcnews.vn",
+   "source_name": "VTC News",
+   "published": "2026-12-24T14:48+07:00",
+   "date_precision": "minute",
+   "excerpt": "Bà Dương Hoài Liên – Thành viên Hội đồng quản trị vừa được phân công đảm nhiệm chức danh Chủ tịch Hội đồng quản trị LPBank thay cho ông Hồ Nam Tiến.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZNnN3WXFYY1dhZ1NUSUk4UWNvdXQtMVlxcm5DRmNCMlNiOTBxNV9nOXNFQzlDcDNxWXNvVXV4cXY3N2VTTTVJZzQwRTczTXJnNXV1XzFFRldjbEJVcV9OaDJjVk1VMDNvMnVMX1R6Y29kM2RHLUFkNlV6OW44TGM?oc=5",
    "meta_tried": true
   },
   {
@@ -46709,38 +46742,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnNTX1BScGtDTzFDN1IySTQwdHNQcDBuVTM2TWdzWlJwNkNmby1nbVlkOUlDUmxMdGpqZlhPbXg0amktbHlMaFA5TkF3Wi1KY01hdzlyRkhoVDNvdDd1RlVTU1NhVUROMGI0TG5xV3ZEeU1SU2FtTndmcm0tQ1d1M2tDWEpoX1VsWHN2R3dB?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-18e7a288570b",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank có quyền tổng giám đốc mới, ông Vũ Quốc Khánh chuyển vị trí",
-   "url": "https://mekongasean.vn/lpbank-co-quyen-tong-giam-doc-moi-ong-vu-quoc-khanh-chuyen-vi-tri-62165.html",
-   "source": "mekongasean.vn",
-   "source_name": "Mekong ASEAN",
-   "published": "2026-11-23T15:46+07:00",
-   "date_precision": "minute",
-   "excerpt": "Bà Vũ Nam Hương được bổ nhiệm làm quyền Tổng giám đốc LPBank từ ngày 23/11, trong khi ông Vũ Quốc Khánh thôi giữ chức tổng giám đốc để đảm nhiệm vai trò cố vấn cấp cao HĐQT ngân hàng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDh2cDlob2pFa2NJSG4yTHoyc0RUZHJUXy1KbDFseEtfRk10a1FLUDBNZ01WZ1pDSTk4YjNtWGt1bEtXSFFidXdFRjhNaVdqY2dQUVlJV1NXUWhiOWh4VElwLXNZSnpCcmQ0UHFPYm1IazBaZWhqTzFuR0tBbWU5WnNVbXc5Y2VSVEREQjcybGFIR3NGMGc4b3AyS1ZuM3p6?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-f44c62da6ff2",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank tất toán lô trái phiếu trước hạn 5 năm",
-   "url": "https://antt.nguoiduatin.vn/lpbank-tat-toan-lo-trai-phieu-truoc-han-5-nam-205261123145554083.htm",
-   "source": "antt.nguoiduatin.vn",
-   "source_name": "An ninh Tiền tệ",
-   "published": "2026-11-23T15:39+07:00",
-   "date_precision": "minute",
-   "excerpt": "LPBank đã mua lại trước hạn trái phiếu mã LPB12412 trị giá 200 tỷ đồng vào ngày 13/11/2026.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOWFOdkYzX3NPREIzMDZLSFgxbHpidldSWnhnVnk4cWsyeVJGNTN5Wmo2ZXZEcHltdHdCUWUxcXRkQmhiZEVicVZvbFR4V1hUWjMtWDJTbjBJQ1BlQ2hPTWVZeExVVnVDVkZSSXV1SnIwMjRWbTJycGNfMm8zdTR0OTJpUEd4RWkxMVhQVGpIRnhGNG1aRk9WRW1Gd0M?oc=5",
    "meta_tried": true
   },
   {
