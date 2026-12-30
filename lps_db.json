@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T20:02+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T20:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 20:00:23] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 20:00:29] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 20:00:35] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 20:00:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 20:00:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 20:30:21] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 20:30:27] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 20:30:33] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 20:30:39] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 20:30:46] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1681,7 +1681,8 @@
    "https://cafef.vn/hop-tac-dien-may-xanh-samsung-2027-mo-rong-lua-chon-san-pham-nang-tam-trai-nghiem-khach-hang-cung-galaxy-ai-188261230181859323.chn": "2026-12-30",
    "https://cafef.vn/hdbank-global-duoc-chap-thuan-chu-truong-thanh-lap-ngan-hang-tai-trung-tam-tai-chinh-quoc-te-viet-nam-san-sang-don-dong-von-toan-cau-188261230193843709.chn": "2026-12-30",
    "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-3012-tu-doanh-don-luc-mua-khoi-ngoai-8216thoi-lan-gio-mat8217-830-1529635.htm": "2026-12-30",
-   "http://vietstock.vn/2026/12/dxg-tinh-rot-them-1050-ty-vao-bluemarq-development-737-1529599.htm": "2026-12-30"
+   "http://vietstock.vn/2026/12/dxg-tinh-rot-them-1050-ty-vao-bluemarq-development-737-1529599.htm": "2026-12-30",
+   "http://vietstock.vn/2026/12/dung-11-tai-khoan-thao-tung-co-phieu-tni-mot-ca-nhan-bi-phat-15-ty-dong-739-1529673.htm": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50786,6 +50787,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYUpPMUg1MTI0TlBBQldYZnlzcFh5OFNzTFdxalMyMHdxRDZlVWYxRkpYdVBzMTNHQ0FCSWQ0elF5bVI3XzFCY2FsX1BvZnZoQTNZMi1sX2Fmd3pIZU5NSlRNZmVBZFlkMWJBTlRqZVFQdzFRbzJYN1hybWp2V2dmUGdB?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-df554f450866",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SACOM (SCEX), a cryptocurrency exchange owned by businessman Thuy, launched on January 5th.",
+   "url": "https://www.vietnam.vn/en/san-giao-dich-tai-san-ma-hoa-sacom-scex-cua-bau-thuy-ra-mat-ngay-5-1",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-30T17:38+07:00",
+   "date_precision": "minute",
+   "excerpt": "Holding License No. 01 from the Ministry of Finance, SCEX will be the first legally licensed cryptocurrency exchange in Vietnam to open its doors to investors, with a capital of 10,000 billion VND and the mark of \"Chairman Thuy\".",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZUFBQk1wOXN3OGRWN01iQ2ZTX2pFeUxNWEtsVTNjMU5lTUZ0bnZGeFQ2X3p3U3BoN3hSMDdsZnNEZVFyeEloa1RSUHhLQkpUWXYtX1ltRXBBeGUxb1VRR1BYVU1UNERLUW1rZjFnRDhMSDdFYXpHZVU1RVpBQl9DSS1ISTFsMGJuOERpV2s1TkY4dF94bld6LXJB?oc=5",
    "meta_tried": true
   },
   {
