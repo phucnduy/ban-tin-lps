@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T08:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T08:32+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 08:00:22] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 08:00:28] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 08:00:34] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 08:00:40] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 08:00:46] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 08:30:25] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 08:30:31] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 08:30:37] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 08:30:43] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 08:30:49] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1584,7 +1584,9 @@
    "https://cafef.vn/canh-giac-bay-dat-coc-doi-tien-moi-tien-le-dip-tet-188261230074824476.chn": "2026-12-30",
    "https://vneconomy.vn/gia-vang-tiep-tuc-truot-doc-usd-khong-ngung-tang.htm": "2026-12-30",
    "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm": "2026-12-30",
-   "https://vneconomy.vn/tac-dong-cua-mat-bang-lai-suat-cao-van-tao-ap-luc-cho-chung-khoan-trong-nam-2027.htm": "2026-12-30"
+   "https://vneconomy.vn/tac-dong-cua-mat-bang-lai-suat-cao-van-tao-ap-luc-cho-chung-khoan-trong-nam-2027.htm": "2026-12-30",
+   "https://cafef.vn/hai-cong-ty-thoai-sach-von-tai-vidipha-188261230073539083.chn": "2026-12-30",
+   "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-3012-830-1529190.htm": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12346,6 +12348,20 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "gn-c201284b5ed0",
+   "title": "LPBS: Thông báo Giấy chứng nhận đăng ký doanh nghiệp thay đổi lần thứ 22 Công ty Cổ phần Chứng khoán LPBank",
+   "url": "https://vietstock.vn/2026/07/lpbs-thong-bao-giay-chung-nhan-dang-ky-doanh-nghiep-thay-doi-lan-thu-22-cong-ty-co-phan-chung-khoan-lpbank-737-1464149.htm",
+   "source": "vietstock.vn",
+   "source_name": "Vietstock",
+   "published": "2026-07-08T14:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPBS: Thông báo Giấy chứng nhận đăng ký doanh nghiệp thay đổi lần thứ 22 Công ty Cổ phần Chứng khoán LPBank",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOclhfYmRaOUIxdmtqMWM4UWtmNDFLcm1JeDV4T2lLeWk1cnlCMTVFbWpiT3ZldWJzTWJ6cGxKMkJ3YUhmSi1SNjVOaGtHVVpZUVBjbGd4U08waXJ2a2NVcHEtdWlUTng3UUVfaDZ5ZDEwMWpyUHFwdnhUdEJNRE1sdGFyVW9zNllQdXJUV3ZKNDRPOS0xdmRJR0pxMGVBdXcxYy1VYmdyamhodWJPUmp6Z3ZtUk9ZNW96R0JEbXpXZW5zZzJiRkJzRmlpbEhZalZGdkJDRTNLUTJVUWs5V2JfNGNxY1Vodw?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [
@@ -50395,22 +50411,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPelAzS245TUd2NGkxX0EyYkdVVXd5V0hubjAzZ1Q1UjVKaTR2eVFBb01EUUY5VVdBLTl2OUtaNjhtaGxuTGhyUGtuMzVVUUdpNWV3U19PRjBxVnNjRFN2cURycWMzQUlCTVJnLThvbmVLemlId3pyZEFMUlNYaXdLR0NRb1lSZ3RqVENHRjFqRTlldjNiUk05OHhPUTNKSnVUaUUyNw?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-a5d3c3ca3198",
-   "party": "STB",
-   "kind": "news",
-   "title": "TOP 10 ngân hàng lãi nhiều nhất từ dịch vụ 9 tháng đầu năm 2026: Techcombank dẫn đầu, Sacombank tăng trưởng đột biến",
-   "url": "https://vietnambiz.vn/top-10-ngan-hang-lai-nhieu-nhat-tu-dich-vu-9-thang-dau-nam-2026-techcombank-dan-dau-sacombank-tang-truong-dot-bien-20261117205321643.htm",
-   "source": "vietnambiz.vn",
-   "source_name": "VietnamBiz",
-   "published": "2026-11-17T15:00+07:00",
-   "date_precision": "minute",
-   "excerpt": "Techcombank tiếp tục giữ vị trí quán quân về lãi thuần từ hoạt động dịch vụ trong 9 tháng đầu năm 2026, trong khi Sacombank vươn lên vị trí thứ ba với mức tăng trưởng gần 254% so với cùng kỳ.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY1FpalRSYjdCeVI0cnFRR01fSGE0d1JGZ3dWMVVxZG01bkt5S1dIQmtBWXVKZFhNRUpVUmVHNDFhb1U4NGFqX1poT2t2MWE4VXhaZnQwcWVTeTNRaWNNOThBZHB6QzRCNjBPZ0w1UHB4eTV0cGExcWhOUjJkTmc5ci1sVjFIcktYVmhMbDdLLXdEZFhVdFF2THloa1NXS1RfVHVWT2V5ZndJVmg1dXJPNXBKTFZxbXpwREZMbGt2ODZ3YlZjOHc0MmtDeDRnN1FBMlo5R0xaTXEtelduRDdiQWpTU3BLZkpIbGNlSjFZcw?oc=5",
    "meta_tried": true
   },
   {
