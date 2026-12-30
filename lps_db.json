@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-30T09:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-30T10:02+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-30 09:30:25] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-30 09:30:31] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-30 09:30:37] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-30 09:30:43] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-30 09:30:49] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-30 10:00:24] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-30 10:00:30] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-30 10:00:36] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-30 10:00:43] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-30 10:00:49] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-30",
   "rss_body_checked": {
@@ -1594,7 +1594,8 @@
    "https://cafef.vn/16-nam-sau-khi-ban-nha-may-ca-phe-17-trieu-usd-cho-trung-nguyen-vinamilk-lai-muon-san-xuat-ca-phe-188261230092209645.chn": "2026-12-30",
    "https://cafef.vn/tong-giam-doc-seaprodex-xin-tu-nhiem-sau-hon-8-nam-dieu-hanh-188261230084427121.chn": "2026-12-30",
    "https://cafef.vn/tap-doan-deo-ca-muon-gom-25-trieu-co-phieu-hhv-18826123008470126.chn": "2026-12-30",
-   "http://vietstock.vn/2026/12/khoang-nong-thanh-thuy-truoc-them-upcom-lai-9-thang-200-trieu-dong-onsen-fuji-con-no-204-ty-dong-737-1529192.htm": "2026-12-30"
+   "http://vietstock.vn/2026/12/khoang-nong-thanh-thuy-truoc-them-upcom-lai-9-thang-200-trieu-dong-onsen-fuji-con-no-204-ty-dong-737-1529192.htm": "2026-12-30",
+   "http://vietstock.vn/2026/12/10-su-kien-chung-khoan-noi-bat-nam-2026-830-1528860.htm": "2026-12-30"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12370,6 +12371,18 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOclhfYmRaOUIxdmtqMWM4UWtmNDFLcm1JeDV4T2lLeWk1cnlCMTVFbWpiT3ZldWJzTWJ6cGxKMkJ3YUhmSi1SNjVOaGtHVVpZUVBjbGd4U08waXJ2a2NVcHEtdWlUTng3UUVfaDZ5ZDEwMWpyUHFwdnhUdEJNRE1sdGFyVW9zNllQdXJUV3ZKNDRPOS0xdmRJR0pxMGVBdXcxYy1VYmdyamhodWJPUmp6Z3ZtUk9ZNW96R0JEbXpXZW5zZzJiRkJzRmlpbEhZalZGdkJDRTNLUTJVUWs5V2JfNGNxY1Vodw?oc=5",
    "meta_tried": true
+  },
+  {
+   "id": "news-4de7d3450874",
+   "title": "10 sự kiện chứng khoán nổi bật năm 2026",
+   "url": "http://vietstock.vn/2026/12/10-su-kien-chung-khoan-noi-bat-nam-2026-830-1528860.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-30T09:02+07:00",
+   "date_precision": "minute",
+   "excerpt": "Các thương vụ nổi bật như Điện Máy Xanh, Chứng khoán LPBank, Nông nghiệp Hòa Phát, Đầu tư Quốc tế Hoàng Anh Gia Lai, Amy Grupo, Hạ tầng Gelex, DatVietVAC…",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
   }
  ],
  "cbtt": [
