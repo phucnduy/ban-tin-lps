@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2027-01-01T00:44+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2027-01-01T05:48+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,12 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2027-01-01 00:00:23] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2027-01-01 00:00:29] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2027-01-01 00:00:35] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2027-01-01 00:00:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2027-01-01 00:00:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2027-01-01 05:44:53] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2027-01-01 05:44:59] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2027-01-01 05:45:05] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2027-01-01 05:45:11] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2027-01-01 05:45:17] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24",
+   "[2027-01-01 05:47:41] RSS lỗi https://vneconomy.vn/chung-khoan.rss: HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=25)"
   ],
   "last_full_verify": "2027-01-01",
   "rss_body_checked": {
@@ -1609,7 +1610,8 @@
    "https://cafef.vn/ceo-vng-kelly-wong-thay-nha-sang-lap-le-hong-minh-lam-tong-giam-doc-ctcp-greennode-188261231232947452.chn": "2027-01-01",
    "https://cafef.vn/cong-ty-cua-ty-phu-pham-nhat-vuong-trung-3-du-an-dien-gio-hon-10500-ty-dong-he-lo-gia-dien-trung-thau-188261231232839459.chn": "2027-01-01",
    "https://cafef.vn/gan-13000-ty-dong-cua-nha-dau-tu-ngoai-vua-do-vao-mot-co-phieu-ngan-hang-viet-nam-188261231232657095.chn": "2027-01-01",
-   "https://cafef.vn/dai-gia-tran-kim-chung-muon-dua-ai-ra-dong-ruong-mien-tay-vua-khoi-cong-to-hop-2109-ty-dong-dat-muc-tieu-quy-tu-5000-ky-su-18826123114581237.chn": "2027-01-01"
+   "https://cafef.vn/dai-gia-tran-kim-chung-muon-dua-ai-ra-dong-ruong-mien-tay-vua-khoi-cong-to-hop-2109-ty-dong-dat-muc-tieu-quy-tu-5000-ky-su-18826123114581237.chn": "2027-01-01",
+   "http://vietstock.vn/2027/01/hose-ban-hanh-chi-so-cho-bang-prime-va-standard-830-1530305.htm": "2027-01-01"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -42935,6 +42937,22 @@
    "excerpt_origin": "hose"
   },
   {
+   "id": "rel-8a872087d6a5",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Hấp dẫn cuộc đua Vua phá lưới LPBank V.League 2026/27",
+   "url": "https://vtvgo.vn/watch/59Qm",
+   "source": "vtvgo.vn",
+   "source_name": "VTVgo",
+   "published": "2026-12-31T07:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "V.League mùa này đã khép lại giai đoạn lượt đi, và danh sách những cầu thủ ghi bàn hiệu quả nhất mùa cho. Sự tỏa sáng ấn tượng của Đình Bắc trong những trận đấu vừa qua hâm nóng cuộc đua Vua phá lưới giữa các ngoại binh và các chân sút nội tại V.League mùa này.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE4weFNyV0VJTDVjMTJQVzNlTU8yMWlPM0RUcGdra2Z0OEdZQ1UwX2RJWkpIUGM1dzZyUERmY0xxSXI?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-75aee17c2c38",
    "party": "LPB",
    "kind": "news",
@@ -46856,19 +46874,19 @@
    "meta_tried": true
   },
   {
-   "id": "rel-527e1fd628c1",
-   "party": "LPB",
+   "id": "rel-0de581697b40",
+   "party": "STB",
    "kind": "news",
-   "title": "Chân dung Quyền Tổng Giám đốc LPBank Vũ Nam Hương: Là cựu sinh viên Kinh tế Quốc dân, 36 tuổi làm Tổng Giám đốc Tập đoàn đầu tư IPA, 43 tuổi điều hành ngân hàng tư nhân quy mô 700.000 tỷ",
-   "url": "https://cafef.vn/chan-dung-quyen-tong-giam-doc-lpbank-vu-nam-huong-la-cuu-sinh-vien-kinh-te-quoc-dan-36-tuoi-lam-tong-giam-doc-tap-doan-dau-tu-ipa-43-tuoi-dieu-hanh-ngan-hang-tu-nhan-quy-mo-700000-ty-188261123161322732.chn",
+   "title": "Ngày 31/12, gửi dưới 100 triệu đồng 12 tháng tại Agribank, BIDV, Vietcombank, VietinBank, MB, VPBank, Techcombank, Sacombank, SHB, HDBank, ACB... nhận được bao nhiêu tiền lãi?",
+   "url": "https://cafef.vn/ngay-31-12-gui-duoi-100-trieu-dong-12-thang-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261231143842348.chn",
    "source": "cafef.vn",
    "source_name": "CafeF",
-   "published": "2026-11-23T16:05+07:00",
+   "published": "2026-12-31T14:36+07:00",
    "date_precision": "minute",
-   "excerpt": "Trước khi được giao điều hành LPBank, bà Vũ Nam Hương có gần 16 năm gắn bó với VNDirect, từng giữ chức Giám đốc Tài chính, Tổng Giám đốc Tập đoàn Đầu tư IPA và tham gia Hội đồng Quản trị Bảo hiểm Bưu điện (PTI).",
+   "excerpt": "Với khoản tiền gửi tiết kiệm kỳ hạn 12 tháng, khách hàng có thể được hưởng lãi suất lên tới 7%/năm. Trong đó, 20 ngân hàng đang niêm yết lãi suất từ 6%/năm trở lên, bao gồm cả những ngân hàng có quy mô lớn nhất hệ thống.",
    "excerpt_origin": "meta",
    "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQcjFvN0FELUtrNURFUzZuZHViVDhHc2I2dFJuREVhSFhoQ3dWRnUwdjYybG91NkN6ZF9kdUw1VkRDTXI0cENmUGxJYlFaeTdQTUtKZDlQbU91UUhQVUpNcVFYUkstTHNOb19DTWVOMjZJVmx2dkp6dTkxOVNiNEFXRDkxV2lNeGlBdzlDMmg3dHNuVGJvZGprZjdDdlNyWlNtTHNFM2EtRElKc2Jqd21JRzFGTkVYMzdZaEFwbDFadS1MNW9XVndIdE9YaS10dmVYclRqN3hBZnphQUtxcjRtWVZwbVRGZFJaZmd5TkdYdUJDSEYyd05hNi1mLW1sQ3BUdHhxdzlyRDZYZ1IwcEZLVjZZeHFIeDJndHBRcy03S2JmcTNOaGRHWWtRdEdmNXZjR0dmMllFS3VxWGxyaEduUWM5ak0?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQV2dqWUxpRHNLTFg4VWNNVTdMRDloV21INnYtZHZJekFsa2Zld2NYbUJEWERrbzFKTUpoemh3R2lkVmxOdjU3dEpMNkR5ZkUzcjBNU1NMWDdjdU9IaW5iNVhVMFB3TW1zUnlPR2J3elhIV21NMHcyMWVDWmNMRVRYekExRFZvN0VnQnpiQkctSFFweUpiTmFRblZ5Zm5qaGpLbi1WM2dKTktDZ0pTamFoREZKWFI3Q2FoaG93TXE2YWQ0VTJ6dGpmM1AtSjV0cUhvYmswdDQwYWY4SHFkTno3YVUySFNUbHRmaDV5ZlcxYl9FdEJsN2dXRDFnODZyY0FGVDlIVGp5WjBiZnFsSFFFSnJxOE1IS2dMSzNkaUNtNU1EM3NHOFZZ?oc=5",
    "meta_tried": true
   },
   {
@@ -50832,18 +50850,6 @@
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVEE4c3dtcTJOZFlWdnpfOFZNNkRqUmJzS3dmbmcta2tLZWd0UlNKUS0xWGZYUDZORVI4Z01KektOdHBzd2JjRVJTWkFieURhMkpKa0kxZ1NybUdRSWRlU21ZNnBmT1VCd29VRHp4Z3E1NnRDaE5rdDl3cmE5R3hsbkwxdkdoYlF6Vy1MMUJ3UFhlZ1lrbGdMb0RnV2sxVzIzOTM0dDN3ODhULVZ6TTd3?oc=5",
    "meta_tried": true
-  },
-  {
-   "id": "rel-hose-2514509",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Nghị quyết HĐQT về việc thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 năm 2026",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2514509",
-   "source": "hsx.vn",
-   "published": "2026-11-16T14:13",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc công bố Nghị quyết HĐQT về việc thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 năm 2026 như sau:",
-   "excerpt_origin": "hose"
   },
   {
    "id": "rel-76b7d043f2b8",
