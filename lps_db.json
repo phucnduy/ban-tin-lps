@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-31T16:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 1 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-31T17:02+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 41 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-31 16:30:24] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-31 16:30:30] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-31 16:30:36] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-31 16:30:42] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-31 16:30:48] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-31 17:00:20] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-31 17:00:26] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-31 17:00:32] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-31 17:00:38] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-31 17:00:44] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-31",
   "rss_body_checked": {
@@ -1675,7 +1675,10 @@
    "http://vietstock.vn/2026/12/ree-energy-lap-phap-nhan-trien-khai-cum-dien-gio-21-ngan-ty-tai-vinh-long-737-1529895.htm": "2026-12-31",
    "https://vneconomy.vn/xanh-lien-3-phien-cuoi-nam-vn-index-van-giam-1146-ca-nam-2026.htm": "2026-12-31",
    "https://www.tinnhanhchungkhoan.vn/ket-thuc-nam-2026-vn-index-loi-hen-moc-1580-diem-post404150.html": "2026-12-31",
-   "https://cafef.vn/ngay-cuoi-nam-2026-viet-nam-co-them-mot-ngan-hang-can-moc-tai-san-3-trieu-ty-dong-188261231160448354.chn": "2026-12-31"
+   "https://cafef.vn/ngay-cuoi-nam-2026-viet-nam-co-them-mot-ngan-hang-can-moc-tai-san-3-trieu-ty-dong-188261231160448354.chn": "2026-12-31",
+   "http://vietstock.vn/2026/12/vua-giai-trinh-co-phieu-ctp-tiep-tuc-nam-san-830-1529919.htm": "2026-12-31",
+   "http://vietstock.vn/2026/12/nang-hang-thi-truong-chung-khoan-viet-nam-mot-trong-cac-dau-an-noi-bat-cua-nganh-tai-chinh-nam-2026-830-1529949.htm": "2026-12-31",
+   "https://www.tinnhanhchungkhoan.vn/vinacapital-du-bao-vn-index-tang-10-13-nam-2027-ky-vong-buoc-ngoat-lai-suat-post404147.html": "2026-12-31"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -42977,6 +42980,18 @@
  ],
  "related": [
   {
+   "id": "rel-hose-2526467",
+   "party": "LPB",
+   "kind": "hose",
+   "title": "LPB: Thông báo công văn của NHNN về chấp thuận cho LPB thay đổi địa điểm Phòng GD Quảng Uyên",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2526467",
+   "source": "hsx.vn",
+   "published": "2026-12-31T16:57",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam thông báo công văn của NHNN về chấp thuận cho LPB thay đổi địa điểm Phòng GD Quảng Uyên như sau:",
+   "excerpt_origin": "hose"
+  },
+  {
    "id": "rel-75aee17c2c38",
    "party": "LPB",
    "kind": "news",
@@ -46911,22 +46926,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQcjFvN0FELUtrNURFUzZuZHViVDhHc2I2dFJuREVhSFhoQ3dWRnUwdjYybG91NkN6ZF9kdUw1VkRDTXI0cENmUGxJYlFaeTdQTUtKZDlQbU91UUhQVUpNcVFYUkstTHNOb19DTWVOMjZJVmx2dkp6dTkxOVNiNEFXRDkxV2lNeGlBdzlDMmg3dHNuVGJvZGprZjdDdlNyWlNtTHNFM2EtRElKc2Jqd21JRzFGTkVYMzdZaEFwbDFadS1MNW9XVndIdE9YaS10dmVYclRqN3hBZnphQUtxcjRtWVZwbVRGZFJaZmd5TkdYdUJDSEYyd05hNi1mLW1sQ3BUdHhxdzlyRDZYZ1IwcEZLVjZZeHFIeDJndHBRcy03S2JmcTNOaGRHWWtRdEdmNXZjR0dmMllFS3VxWGxyaEduUWM5ak0?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-fae9ca6ac3b1",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Chân dung Quyền Tổng Giám đốc LPBank Vũ Nam Hương",
-   "url": "https://nguoiquansat.vn/chan-dung-quyen-tong-giam-doc-lpbank-vu-nam-huong-329692.html",
-   "source": "nguoiquansat.vn",
-   "source_name": "nguoiquansat.vn",
-   "published": "2026-11-23T15:48+07:00",
-   "date_precision": "minute",
-   "excerpt": "Bà Vũ Nam Hương có gần 16 năm gắn bó với VNDirect trước khi chuyển sang LPBank vào tháng 3/2024.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnNTX1BScGtDTzFDN1IySTQwdHNQcDBuVTM2TWdzWlJwNkNmby1nbVlkOUlDUmxMdGpqZlhPbXg0amktbHlMaFA5TkF3Wi1KY01hdzlyRkhoVDNvdDd1RlVTU1NhVUROMGI0TG5xV3ZEeU1SU2FtTndmcm0tQ1d1M2tDWEpoX1VsWHN2R3dB?oc=5",
    "meta_tried": true
   },
   {
@@ -50889,6 +50888,34 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVEE4c3dtcTJOZFlWdnpfOFZNNkRqUmJzS3dmbmcta2tLZWd0UlNKUS0xWGZYUDZORVI4Z01KektOdHBzd2JjRVJTWkFieURhMkpKa0kxZ1NybUdRSWRlU21ZNnBmT1VCd29VRHp4Z3E1NnRDaE5rdDl3cmE5R3hsbkwxdkdoYlF6Vy1MMUJ3UFhlZ1lrbGdMb0RnV2sxVzIzOTM0dDN3ODhULVZ6TTd3?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-hose-2514509",
+   "party": "STB",
+   "kind": "hose",
+   "title": "STB: Nghị quyết HĐQT về việc thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 năm 2026",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2514509",
+   "source": "hsx.vn",
+   "published": "2026-11-16T14:13",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc công bố Nghị quyết HĐQT về việc thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 năm 2026 như sau:",
+   "excerpt_origin": "hose"
+  },
+  {
+   "id": "rel-6dfdd3bdf2fa",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX triển khai bảo hiểm rủi ro tài sản số trước ngày vận hành",
+   "url": "https://1thegioi.vn/scex-trien-khai-bao-hiem-rui-ro-tai-san-so-truoc-ngay-van-hanh-264166.html",
+   "source": "1thegioi.vn",
+   "source_name": "Một Thế Giới",
+   "published": "2026-12-31T16:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trước thời điểm vận hành vào 6/1/2027, Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa SACOM (SCEX) cho biết đã triển khai nhiều lớp bảo mật và thu xếp bảo hiểm rủi ro tài sản số với sự tham gia của hai nhà tái bảo hiểm quốc tế Relm và Markel.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQblRuaE1PVGxrVmdTU2lQU0k2MGxYdDAtZVNzMXpCYktqcEFDSnE5SjlzUTFoeUtVTHpVbmhCd0hTRVEtd1lYYXpGTzNNS2pnNC1pREdsZGxrSkZCVFRENlVxSFoyUTdDc2hraGlNSEx2UzNGT2JjZXhPdVAtZXFnNnNNWXNTQjM5QkJtM3NSVmFPV1JXZXRTMWVn?oc=5",
    "meta_tried": true
   },
   {
