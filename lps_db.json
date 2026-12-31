@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-31T09:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-31T10:03+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,12 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-31 09:30:34] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-31 09:30:40] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-31 09:30:46] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-31 09:30:52] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-31 09:30:58] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-31 10:00:36] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-31 10:00:42] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-31 10:00:49] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-31 10:00:55] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-31 10:01:01] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24",
+   "[2026-12-31 10:03:21] RSS lỗi https://vneconomy.vn/chung-khoan.rss: HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=25)"
   ],
   "last_full_verify": "2026-12-31",
   "rss_body_checked": {
@@ -1601,7 +1602,11 @@
    "https://cafef.vn/lich-nghi-tet-duong-lich-2027-cua-he-thong-ngan-hang-188261231084800992.chn": "2026-12-31",
    "http://vietstock.vn/2026/12/doi-moi-quan-tri-va-dieu-hanh-2027-giai-phap-toi-uu-loi-nhuan-va-dong-tien-cua-antesco-ant-737-1529511.htm": "2026-12-31",
    "https://cafef.vn/ong-nguyen-tu-quang-bkav-da-dau-tu-2000-ty-mat-de-lam-cong-nghe-loi-hien-ke-bien-hoa-lac-thanh-silicon-valley-188261231092015375.chn": "2026-12-31",
-   "https://vneconomy.vn/quy-ngoai-dinh-gia-re-se-som-tro-thanh-dong-luc-ho-tro-thi-truong-trong-nam-2027.htm": "2026-12-31"
+   "https://vneconomy.vn/quy-ngoai-dinh-gia-re-se-som-tro-thanh-dong-luc-ho-tro-thi-truong-trong-nam-2027.htm": "2026-12-31",
+   "https://cafef.vn/ree-lap-hai-cong-ty-de-lam-dien-gio-hon-21000-ty-dong-von-dieu-le-ban-dau-chi-80-ty-dong-188261231094859302.chn": "2026-12-31",
+   "https://cafef.vn/cong-an-canh-bao-nguoi-dan-go-ngay-ung-dung-sau-truoc-khi-bi-mat-sach-tien-trong-tai-khoan-ngan-hang-188261231092334928.chn": "2026-12-31",
+   "https://www.tinnhanhchungkhoan.vn/dau-tu-cong-2027-co-hoi-lon-nha-thau-nao-co-the-but-pha-post404078.html": "2026-12-31",
+   "https://www.tinnhanhchungkhoan.vn/thao-tung-co-phieu-tni-mot-ca-nhan-bi-phat-15-ty-dong-post404107.html": "2026-12-31"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50734,6 +50739,38 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3h5OWZpRzV5TFNNS3RIYmVXd1NyQ3cyVTlPWFJXaTY2NV92ZGw5NFpmb21wSFh2UHJJU2I5TkhTb0t5aXkyQkpzSHBEWHlpVGVWdzNER3NjeGVkR2ZiRjhlZkZwd0NtemxtcmlkUDRrRmZOYVhQaVFVaEpwLUstMTdZS090TjI0VWxzTDR3VmV0R0U?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-bac3ff8ad156",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sàn giao dịch tài sản mã hóa SACOM sẽ bắt đầu giao dịch từ ngày 5/1/2027",
+   "url": "https://dantri.com.vn/kinh-doanh/san-giao-dich-tai-san-ma-hoa-sacom-se-bat-dau-giao-dich-tu-ngay-512027-20261231084424935.htm",
+   "source": "dantri.com.vn",
+   "source_name": "Báo Dân trí",
+   "published": "2026-12-31T10:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "(Dân trí) - Với Giấy phép số 01 của Bộ Tài chính, SCEX sẽ là sàn tài sản mã hóa hợp pháp đầu tiên tại Việt Nam mở cửa đón nhà đầu tư, với số vốn 10.000 tỷ đồng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYlZNUnBuYzdYcTZ4eXlabDJ1b2xodU9lbDRHb0FoVVhpTnRWZHU0VXlCS2pFVlF1NUtMVVlwVFJXM3ppN1dIZUZLVjNYLVNFT1dmNnB1YWlzUHZDNllmTG1vN0h5TFlPOGdtYkJwUFpDamJJaHR3SkNiTzRKR2VWSGFkYW1MMWlma21SbkpOaVVNNU1fbUZFc1A4QlpWcmNvRl9iU0hFUjdtbEhvaGVpV0lSSUdsdDBxUkZjaWFnSG0xSkk?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-ad3a10d4c57c",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Hé lộ dàn lãnh đạo tại sàn giao dịch tài sản mã hóa SCEX mới được cấp phép",
+   "url": "https://doanhnghiephoinhap.vn/he-lo-dan-lanh-dao-tai-san-giao-dich-tai-san-ma-hoa-scex-moi-duoc-cap-phep-158062.html",
+   "source": "doanhnghiephoinhap.vn",
+   "source_name": "Tạp chí Doanh nghiệp và Hội nhập",
+   "published": "2026-12-31T09:48+07:00",
+   "date_precision": "minute",
+   "excerpt": "Theo danh sách công bố, HĐQT SCEX có 7 thành viên, trong đó 2 nhân vật quen thuộc là ông Nguyễn Duy Khoa hiện đang là Chủ tịch Chứng khoán LPS và ông Nguyễn Xuân Thái là con trai bầu Thụy.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3gxM21ZZGxiQ2RUVkRJU2ZsbXZ5clg4em5xOEx1SF9OaGtnTmRUaU8zTDJIeHZ1VlhSa3hONzhxbnRUQ2hJNF9wMGxLMGJheU9OUTU4VVZrSEIxeW12NE1TRHBnWFpyeEZOOFp3bjUwd1Q1eHpLOHVNYmVJMV8taXQ1VUJNdjV3UU4xdGRjXzg3X0xublpHS2NGd3JCbng0WDd2MWRlVk10Ujh2ZnY5Q2JSZE1NcGM?oc=5",
    "meta_tried": true
   },
   {
