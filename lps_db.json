@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-31T08:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-31T09:02+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-31 08:30:20] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-31 08:30:26] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-31 08:30:32] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-31 08:30:38] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-31 08:30:44] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-31 09:00:18] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-31 09:00:24] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-31 09:00:30] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-31 09:00:36] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-31 09:00:42] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-31",
   "rss_body_checked": {
@@ -1597,7 +1597,9 @@
    "https://cafef.vn/mb-va-vetc-ra-mat-drive-pass-toi-uu-chi-phi-cho-chu-xe-188261230210454649.chn": "2026-12-31",
    "https://cafef.vn/them-lanh-dao-cap-cao-vietcombank-dang-ky-mua-co-phieu-vcb-de-dau-tu-188261231080018174.chn": "2026-12-31",
    "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-cuoi-cung-cua-nam-2026-830-1529606.htm": "2026-12-31",
-   "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm": "2026-12-31"
+   "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm": "2026-12-31",
+   "https://cafef.vn/lich-nghi-tet-duong-lich-2027-cua-he-thong-ngan-hang-188261231084800992.chn": "2026-12-31",
+   "http://vietstock.vn/2026/12/doi-moi-quan-tri-va-dieu-hanh-2027-giai-phap-toi-uu-loi-nhuan-va-dong-tien-cua-antesco-ant-737-1529511.htm": "2026-12-31"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12625,6 +12627,18 @@
    "url": "http://vietstock.vn/2026/12/kbc-lap-them-cong-ty-con-khai-thac-ha-tang-tai-can-tho-737-1529726.htm",
    "source": "vietstock.vn",
    "published": "2026-12-31T06:54+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sau khi huy động hơn 4,256 tỷ đồng từ đợt IPO, Chứng khoán LPS điều chỉnh phương án phân bổ vốn, chuyển hơn 10 tỷ đồng từ ngân sách đầu tư công nghệ thông tin sang...",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-12a8ea0c971d",
+   "title": "Đổi mới quản trị và điều hành 2027: Giải pháp tối ưu lợi nhuận và dòng tiền của Antesco (ANT)",
+   "url": "http://vietstock.vn/2026/12/doi-moi-quan-tri-va-dieu-hanh-2027-giai-phap-toi-uu-loi-nhuan-va-dong-tien-cua-antesco-ant-737-1529511.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-31T08:02+07:00",
    "date_precision": "minute",
    "excerpt": "Sau khi huy động hơn 4,256 tỷ đồng từ đợt IPO, Chứng khoán LPS điều chỉnh phương án phân bổ vốn, chuyển hơn 10 tỷ đồng từ ngân sách đầu tư công nghệ thông tin sang...",
    "excerpt_origin": "body",
