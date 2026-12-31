@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-31T10:03+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-31T10:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,12 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-31 10:00:36] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-31 10:00:42] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-31 10:00:49] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-31 10:00:55] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-31 10:01:01] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24",
-   "[2026-12-31 10:03:21] RSS lỗi https://vneconomy.vn/chung-khoan.rss: HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=25)"
+   "[2026-12-31 10:30:28] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-31 10:30:34] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-31 10:30:40] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-31 10:30:46] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-31 10:30:52] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-31",
   "rss_body_checked": {
@@ -1606,7 +1605,18 @@
    "https://cafef.vn/ree-lap-hai-cong-ty-de-lam-dien-gio-hon-21000-ty-dong-von-dieu-le-ban-dau-chi-80-ty-dong-188261231094859302.chn": "2026-12-31",
    "https://cafef.vn/cong-an-canh-bao-nguoi-dan-go-ngay-ung-dung-sau-truoc-khi-bi-mat-sach-tien-trong-tai-khoan-ngan-hang-188261231092334928.chn": "2026-12-31",
    "https://www.tinnhanhchungkhoan.vn/dau-tu-cong-2027-co-hoi-lon-nha-thau-nao-co-the-but-pha-post404078.html": "2026-12-31",
-   "https://www.tinnhanhchungkhoan.vn/thao-tung-co-phieu-tni-mot-ca-nhan-bi-phat-15-ty-dong-post404107.html": "2026-12-31"
+   "https://www.tinnhanhchungkhoan.vn/thao-tung-co-phieu-tni-mot-ca-nhan-bi-phat-15-ty-dong-post404107.html": "2026-12-31",
+   "https://cafef.vn/hd-securities-chao-san-hose-voi-von-hoa-18-ty-usd-tieng-cong-cuoi-nam-khoi-dau-mot-chan-troi-moi-188261231102143605.chn": "2026-12-31",
+   "https://cafef.vn/gia-vang-ngay-cuoi-cung-nam-2026-tiep-tuc-giam-cap-nhat-moi-nhat-phu-quy-btmc-doji-sjc-btmh-188261231101438609.chn": "2026-12-31",
+   "https://cafef.vn/robot-hinh-nguoi-cua-ty-phu-pham-nhat-vuong-chinh-thuc-lam-viec-tai-tttm-vincom-18826123110024255.chn": "2026-12-31",
+   "https://cafef.vn/pv-gas-cng-ve-dich-vuot-muc-ke-hoach-2026-tien-phong-kinh-doanh-thi-diem-hydrogen-188261230201410274.chn": "2026-12-31",
+   "https://cafef.vn/thi-truong-bao-hiem-nhan-tho-viet-nam-bancassurance-dinh-hinh-lai-cuoc-choi-188261231100832743.chn": "2026-12-31",
+   "https://cafef.vn/ghe-tram-the-vikki-san-qua-hap-dan-tai-countdown-swanbay-2027-188261231100227726.chn": "2026-12-31",
+   "http://vietstock.vn/2026/12/ngay-31122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1529541.htm": "2026-12-31",
+   "https://vneconomy.vn/diem-danh-nhung-rui-ro-anh-huong-toi-thi-truong-chung-khoan-2027.htm": "2026-12-31",
+   "https://vneconomy.vn/co-phieu-ngan-hang-re-nhat-nhieu-nam-co-hoi-nao-cho-2027.htm": "2026-12-31",
+   "https://vneconomy.vn/gioi-chuc-fed-lo-ngai-ve-lam-phat-du-bao-lai-suat-tiep-tuc-tang.htm": "2026-12-31",
+   "https://vneconomy.vn/dieu-gi-khien-gia-co-phieu-tesla-truot-doc-trong-nam-2026.htm": "2026-12-31"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50755,6 +50765,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYlZNUnBuYzdYcTZ4eXlabDJ1b2xodU9lbDRHb0FoVVhpTnRWZHU0VXlCS2pFVlF1NUtMVVlwVFJXM3ppN1dIZUZLVjNYLVNFT1dmNnB1YWlzUHZDNllmTG1vN0h5TFlPOGdtYkJwUFpDamJJaHR3SkNiTzRKR2VWSGFkYW1MMWlma21SbkpOaVVNNU1fbUZFc1A4QlpWcmNvRl9iU0hFUjdtbEhvaGVpV0lSSUdsdDBxUkZjaWFnSG0xSkk?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-0379bac9d20e",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Thị trường tài sản mã hóa bước vào giai đoạn siết giám sát, SCEX được cấp phép đầu tiên",
+   "url": "https://kinhtemoitruong.vn/thi-truong-tai-san-ma-hoa-buoc-vao-giai-doan-siet-giam-sat-scex-duoc-cap-phep-dau-tien-120966.html",
+   "source": "kinhtemoitruong.vn",
+   "source_name": "kinhtemoitruong.vn",
+   "published": "2026-12-31T10:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trong số 5 ứng viên lập sàn, SCEX là đơn vị đầu tiên được Bộ Tài chính cấp phép, 4 doanh nghiệp còn lại tiếp tục hoàn thiện hồ sơ.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMzlwLWROYVIxcXR0Sk9la3FHNU1KSldDeHJ0TjYwTktiMmp1S295UmpfcEIzdmJSMEU2TDVMX0dIN3B4QjRDTHVBYlI0RGlOUVdOeG0xYkdDZVJRMjFMVVNDRTlmMkQyb1lUNU1SRVJNUVRUY3lEWmFseHpNM2ZYU0lkOTBwVTFCTHpEeE9yWF9HTWdhMjJGaXh6Y21FdHBpRTJQZnIxVThPV2VrbmtVT21xQ3V6ZmsyUjBBTzJ4ajh6WHc?oc=5",
    "meta_tried": true
   },
   {
