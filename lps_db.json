@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-31T21:33+07:00",
+  "last_updated": "2026-12-31T22:02+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-31 21:30:22] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-31 21:30:28] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-31 21:30:34] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-31 21:30:40] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-31 21:30:46] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-31 22:00:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-31 22:00:25] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-31 22:00:31] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-31 22:00:37] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-31 22:00:43] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-31",
   "rss_body_checked": {
@@ -1701,7 +1701,9 @@
    "https://cafef.vn/pvchem-pvc-dat-doanh-thu-ky-luc-7500-ty-dong-trien-khai-tang-von-gan-gap-doi-188261231203931544.chn": "2026-12-31",
    "https://cafef.vn/tap-doan-cua-ty-phu-pham-nhat-vuong-ung-ho-them-hon-36000-ty-dong-de-lam-mot-viec-co-y-nghia-o-viet-nam-188261231203750569.chn": "2026-12-31",
    "https://cafef.vn/ca-dieu-tra-hang-loat-giao-dich-tri-gia-hon-1000-ty-dong-thang-bat-le-thi-my-le-sn-1995-va-8-nguoi-188261231153105586.chn": "2026-12-31",
-   "http://vietstock.vn/2026/12/10-co-phieu-giam-manh-nhat-nam-2026-830-1528154.htm": "2026-12-31"
+   "http://vietstock.vn/2026/12/10-co-phieu-giam-manh-nhat-nam-2026-830-1528154.htm": "2026-12-31",
+   "https://cafef.vn/suc-hut-dang-sau-man-hinh-3d-khong-can-kinh-tai-san-bay-tan-son-nhat-188261231192758099.chn": "2026-12-31",
+   "https://cafef.vn/ngay-cuoi-nam-he-sinh-thai-tai-chinh-cua-ty-phu-nguyen-thi-phuong-thao-lien-tiep-mang-tin-vui-toi-hang-chuc-nghin-co-dong-188261231213324074.chn": "2026-12-31"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
