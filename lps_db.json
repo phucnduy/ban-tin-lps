@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-31T15:32+07:00",
+  "last_updated": "2026-12-31T16:02+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-31 15:30:24] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-31 15:30:30] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-31 15:30:36] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-31 15:30:42] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-31 15:30:48] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-31 16:00:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-31 16:00:25] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-31 16:00:31] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-31 16:00:37] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-31 16:00:43] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-31",
   "rss_body_checked": {
@@ -1665,7 +1665,16 @@
    "https://cafef.vn/bao-quoc-te-noi-gi-ve-truc-thang-dau-tien-do-viet-nam-che-tao-188261231143409541.chn": "2026-12-31",
    "https://cafef.vn/tet-duong-lich-2027-nguoi-dan-duoc-mien-phi-chiem-nguong-ten-lua-may-bay-khong-nguoi-lai-tung-bay-ra-truong-sa-cua-viettel-188261231141209513.chn": "2026-12-31",
    "https://cafef.vn/gui-tiet-kiem-chi-tieu-the-bidv-de-trung-vang-xe-hoi-188261231150800907.chn": "2026-12-31",
-   "https://vneconomy.vn/bitcoin-la-tai-san-chinh-giam-gia-manh-nhat-the-gioi-nam-nay.htm": "2026-12-31"
+   "https://vneconomy.vn/bitcoin-la-tai-san-chinh-giam-gia-manh-nhat-the-gioi-nam-nay.htm": "2026-12-31",
+   "https://cafef.vn/vinamilk-chinh-thuc-chot-ngay-mien-nhiem-tong-giam-doc-mai-kieu-lien-188261231153621998.chn": "2026-12-31",
+   "https://cafef.vn/novaland-lai-roi-188261231155542336.chn": "2026-12-31",
+   "https://cafef.vn/sau-27-phien-khong-biet-giam-mot-co-phieu-ngan-hang-bat-ngo-nam-san-dung-ngay-cuoi-nam-188261231155428884.chn": "2026-12-31",
+   "https://cafef.vn/hd-securities-ngay-chao-san-thanh-khoan-vo-dich-thi-truong-von-hoa-vuot-nguong-2-ty-usd-18826123115311759.chn": "2026-12-31",
+   "https://cafef.vn/khoi-ngoai-tung-hang-tram-ty-dong-gom-manh-loat-co-phieu-ngan-hang-trong-phien-cuoi-nam-188261231151914842.chn": "2026-12-31",
+   "https://cafef.vn/baoviet-bank-trien-khai-chuong-trinh-uu-dai-ky-niem-18-nam-thanh-lap-188261231150028572.chn": "2026-12-31",
+   "http://vietstock.vn/2026/12/ree-energy-lap-phap-nhan-trien-khai-cum-dien-gio-21-ngan-ty-tai-vinh-long-737-1529895.htm": "2026-12-31",
+   "https://vneconomy.vn/xanh-lien-3-phien-cuoi-nam-vn-index-van-giam-1146-ca-nam-2026.htm": "2026-12-31",
+   "https://www.tinnhanhchungkhoan.vn/ket-thuc-nam-2026-vn-index-loi-hen-moc-1580-diem-post404150.html": "2026-12-31"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50880,6 +50889,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3h5OWZpRzV5TFNNS3RIYmVXd1NyQ3cyVTlPWFJXaTY2NV92ZGw5NFpmb21wSFh2UHJJU2I5TkhTb0t5aXkyQkpzSHBEWHlpVGVWdzNER3NjeGVkR2ZiRjhlZkZwd0NtemxtcmlkUDRrRmZOYVhQaVFVaEpwLUstMTdZS090TjI0VWxzTDR3VmV0R0U?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-91748946372e",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sàn tài sản mã hóa SCEX hé lộ kế hoạch vận hành từ đầu năm 2027",
+   "url": "https://nhaquanly.vn/san-tai-san-ma-hoa-scex-he-lo-ke-hoach-van-hanh-tu-dau-nam-2027-a20384.html",
+   "source": "nhaquanly.vn",
+   "source_name": "Nhaquanly",
+   "published": "2026-12-31T15:34+07:00",
+   "date_precision": "minute",
+   "excerpt": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa SACOM (SCEX) dự kiến chính thức cung cấp dịch vụ từ ngày 5/1/2027, sau khi được Bộ Tài chính cấp giấy phép tổ chức thị trường giao dịch tài sản mã hóa. Doanh nghiệp có vốn điều lệ 10.000 tỷ đồng và công bố một số giải pháp bảo mật, bảo hiểm nhằm kiểm soát rủi ro trong quá trình vận hành.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbmlZWjRNVGdfUzJYSHJfVjRQREN3VTZObi1DZFB3dGlualJKWi1YT05PUlR6anZtRkFndzFBVGYwbFM5M3lsVUFVX2MyV24tTl9aeGFXSmpzS0hSbUhxaGVkX2x1dVJNc01OaDJIVzQ3Xy1MUTYtWWVGYlJDb3MyLVBuaU5HWnZhdnNvV0ZTNzlvVG5EeG51VTJGYUk?oc=5",
    "meta_tried": true
   },
   {
