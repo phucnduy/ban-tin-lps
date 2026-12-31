@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-31T14:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-31T14:32+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-31 14:00:24] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-31 14:00:30] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-31 14:00:36] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-31 14:00:42] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-31 14:00:48] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-31 14:30:22] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-31 14:30:28] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-31 14:30:34] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-31 14:30:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-31 14:30:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-31",
   "rss_body_checked": {
@@ -1649,7 +1649,12 @@
    "https://cafef.vn/hoa-phat-tuyen-bo-nhan-tong-don-hang-21000-tan-mac-thep-trong-nam-2026-188261231133647345.chn": "2026-12-31",
    "https://cafef.vn/grab-ra-mat-grabacademy-trong-khuon-kho-sang-kien-grabforgood-nang-cao-ky-nang-so-cho-cong-dong-188261231122857737.chn": "2026-12-31",
    "https://cafef.vn/chu-sieu-du-an-do-thi-lan-bien-can-gio-duoc-cho-phep-khai-thac-85-trieu-m3-khoang-san-188261231133001606.chn": "2026-12-31",
-   "https://cafef.vn/nhnn-co-tan-thong-doc-lai-suat-tang-manh-cuoc-dua-tang-von-nhung-diem-nhan-lon-cua-nganh-ngan-hang-nam-2026-188261231111656224.chn": "2026-12-31"
+   "https://cafef.vn/nhnn-co-tan-thong-doc-lai-suat-tang-manh-cuoc-dua-tang-von-nhung-diem-nhan-lon-cua-nganh-ngan-hang-nam-2026-188261231111656224.chn": "2026-12-31",
+   "https://cafef.vn/nha-dau-tu-chung-khoan-viet-nam-co-the-duoc-giao-dich-xuyen-trua-va-t0-ngay-trong-nam-2027-188261231141659115.chn": "2026-12-31",
+   "https://cafef.vn/san-tai-san-ma-hoa-scex-cua-bau-thuy-mo-cua-tu-ngay-5-1-mua-bao-hiem-rui-ro-tai-san-so-188261231135925702.chn": "2026-12-31",
+   "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm": "2026-12-31",
+   "https://vneconomy.vn/ban-thao-trai-phieu-kho-bac-my-trong-nam-2026-dua-loi-suat-len-muc-cao-nhat-25-nam.htm": "2026-12-31",
+   "https://vneconomy.vn/du-bao-fed-cat-giam-lai-suat-vao-nua-cuoi-nam-2027-giup-tai-dinh-gia-va-cai-thien-von-ngoai-vao-viet-nam.htm": "2026-12-31"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12715,6 +12720,18 @@
    "published": "2026-12-31T12:02+07:00",
    "date_precision": "minute",
    "excerpt": "Nhóm chứng khoán ngoài HDX, SSI và TCX mạnh cũng có 9 cổ phiếu khác tăng hơn 1%:\nDSC tăng 7%, LPS tăng 5,8%, VPX tăng 4,2%, BMS tăng 4,1%, VIG tăng 2,1%.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-825e97b8421e",
+   "title": "Sàn tài sản mã hóa SCEX của “bầu Thụy” mở cửa từ ngày 5/1, mua bảo hiểm rủi ro tài sản số",
+   "url": "https://cafef.vn/san-tai-san-ma-hoa-scex-cua-bau-thuy-mo-cua-tu-ngay-5-1-mua-bao-hiem-rui-ro-tai-san-so-188261231135925702.chn",
+   "source": "cafef.vn",
+   "published": "2026-12-31T14:12+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ba cổ đông tổ chức nắm 96,4% vốn, gồm Atomi Digital (42,4%), Tập đoàn ThaiGroup (39%) và Chứng khoán LPS (15%).",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
