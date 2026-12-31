@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-31T11:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-31T12:03+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,12 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-31 11:30:20] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-31 11:30:26] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-31 11:30:32] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-31 11:30:38] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-31 11:30:44] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-31 12:00:34] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-31 12:00:40] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-31 12:00:46] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-31 12:00:52] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-31 12:00:58] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24",
+   "[2026-12-31 12:03:19] RSS lỗi https://vneconomy.vn/chung-khoan.rss: HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=25)"
   ],
   "last_full_verify": "2026-12-31",
   "rss_body_checked": {
@@ -1630,7 +1631,9 @@
    "https://cafef.vn/tan-thong-doc-thong-tu-50-lai-suat-tang-manh-lan-song-ai-nhung-dau-an-lon-cua-nganh-ngan-hang-nam-2026-188261231111656224.chn": "2026-12-31",
    "https://cafef.vn/msb-dua-the-tin-dung-mwave-den-gan-hon-voi-chu-ho-kinh-doanh-188261231103714225.chn": "2026-12-31",
    "https://cafef.vn/kieu-hoi-vietcombank-nhan-giai-sao-vang-dat-viet-va-hai-giai-quoc-te-188261231103626379.chn": "2026-12-31",
-   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-sang-3112-thi-truong-tiep-da-tang-nhe-an-tuong-tan-binh-hdx-post404135.html": "2026-12-31"
+   "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-sang-3112-thi-truong-tiep-da-tang-nhe-an-tuong-tan-binh-hdx-post404135.html": "2026-12-31",
+   "https://cafef.vn/hd-securities-chao-san-hose-tieng-cong-cuoi-nam-khoi-dau-mot-chan-troi-moi-188261231102143605.chn": "2026-12-31",
+   "https://cafef.vn/pho-chu-tich-shb-do-quang-vinh-chia-se-tai-phien-cap-cao-dien-dan-kinh-te-tu-nhan-viet-nam-2026-188261231101537376.chn": "2026-12-31"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50796,6 +50799,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-d2d279b82f8f",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX sửa điều khoản bồi thường, bỏ mức trần gắn với giá trị tài sản và phí giao dịch",
+   "url": "https://nguoiquansat.vn/scex-sua-dieu-khoan-boi-thuong-bo-muc-tran-gan-voi-gia-tri-tai-san-va-phi-giao-dich-336199.html",
+   "source": "nguoiquansat.vn",
+   "source_name": "Người Quan Sát",
+   "published": "2026-12-31T11:51+07:00",
+   "date_precision": "minute",
+   "excerpt": "Quy định mới của SCEX mở rộng phạm vi trách nhiệm, song vẫn duy trì yêu cầu chứng minh thiệt hại và các điều kiện miễn trừ.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWERad1NJcVhmeWJycmw2cXBkOXlTS0NXZV9GT2NCOWNFYXJWeTJoZnZOSEtBb256OUtHUDVFZDZ2RUMxdDBVbURKRVNaWHplWnlROHNQUkt1TjlBbEprOEY1bTZ4UFpOTWkwS2hxRTl3RU5RZllMSFdCMXpSdXBrYnk2VGl4N1V1dl9ncWkyWXR5VzVXV013ZWdiYU9aN0x0RW1tb3RTNkhTM2lSVTlla3RPc2RSaWJPR2Jr?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-5d7515db9eba",
    "party": "SCEX",
    "kind": "news",
@@ -50873,6 +50892,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3gxM21ZZGxiQ2RUVkRJU2ZsbXZ5clg4em5xOEx1SF9OaGtnTmRUaU8zTDJIeHZ1VlhSa3hONzhxbnRUQ2hJNF9wMGxLMGJheU9OUTU4VVZrSEIxeW12NE1TRHBnWFpyeEZOOFp3bjUwd1Q1eHpLOHVNYmVJMV8taXQ1VUJNdjV3UU4xdGRjXzg3X0xublpHS2NGd3JCbng0WDd2MWRlVk10Ujh2ZnY5Q2JSZE1NcGM?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-b0ad0c0e384f",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Chính Thức cấp phép sàn giao dịch tài sản mã hóa Sacom",
+   "url": "https://24hmoney.vn/news/chinh-thuc-cap-phep-san-giao-dich-tai-san-ma-hoa-sacom-c30a2876586.html",
+   "source": "24hmoney.vn",
+   "source_name": "24HMoney",
+   "published": "2026-12-31T09:08+07:00",
+   "date_precision": "minute",
+   "excerpt": "Việc Bộ Tài chính chính thức cấp giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa cho Công ty Cổ phần Sàn Giao dịch Tài sản mã hóa Sacom (SCEX) vào ngày 28/12/2026 là cột mốc lịch sử, đánh dấu bước chuyển của thị trường tiền số Việt Nam từ \"vùng xám\" sang giai đoạn triển khai thí điểm có kiểm soát.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVMzS3VEaV9iX1VjMlhIeHBiWEVWcTRVSVBmbkZKWWpuYnRwaXIwcEhmMjVpWnBDTl9QN1E4czhhOGJBdDNWNTBHamF1YjZCNlpLbkZNaThtRFBHR3JtWlN1UXRiVHJqdWxOQUU5NlFUMkEtVkMtWDcxYWxnLTJLVDA5TWxOc2x5Z0J6SkU1Nk5CdFZ4amt4TGhUSVc?oc=5",
    "meta_tried": true
   },
   {
