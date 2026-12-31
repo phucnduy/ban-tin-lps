@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-31T15:02+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-31T15:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-31 15:00:21] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-31 15:00:27] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-31 15:00:33] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-31 15:00:39] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-31 15:00:45] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-31 15:30:24] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-31 15:30:30] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-31 15:30:36] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-31 15:30:42] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-31 15:30:48] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-31",
   "rss_body_checked": {
@@ -1660,7 +1660,12 @@
    "https://cafef.vn/hd-saison-chia-co-tuc-bang-tien-55-mo-ra-giai-doan-phat-trien-moi-voi-mo-hinh-cong-ty-co-phan-188261231145735722.chn": "2026-12-31",
    "https://cafef.vn/ngay-31-12-gui-duoi-100-trieu-dong-12-thang-tai-agribank-bidv-vietcombank-vietinbank-mb-vpbank-techcombank-sacombank-shb-hdbank-acb-nhan-duoc-bao-nhieu-tien-lai-188261231143842348.chn": "2026-12-31",
    "https://cafef.vn/nhung-su-kien-diem-nhan-lon-cua-nganh-ngan-hang-nam-2026-188261231111656224.chn": "2026-12-31",
-   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-nhom-von-hoa-lon-tao-luc-nang-vn-index-lien-tuc-cai-thien-diem-so-1636-1529808.htm": "2026-12-31"
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-nhom-von-hoa-lon-tao-luc-nang-vn-index-lien-tuc-cai-thien-diem-so-1636-1529808.htm": "2026-12-31",
+   "https://cafef.vn/triet-pha-duong-day-lap-hon-500-cong-ty-ma-mua-ban-hoa-don-100000-ty-dong-188261231144341588.chn": "2026-12-31",
+   "https://cafef.vn/bao-quoc-te-noi-gi-ve-truc-thang-dau-tien-do-viet-nam-che-tao-188261231143409541.chn": "2026-12-31",
+   "https://cafef.vn/tet-duong-lich-2027-nguoi-dan-duoc-mien-phi-chiem-nguong-ten-lua-may-bay-khong-nguoi-lai-tung-bay-ra-truong-sa-cua-viettel-188261231141209513.chn": "2026-12-31",
+   "https://cafef.vn/gui-tiet-kiem-chi-tieu-the-bidv-de-trung-vang-xe-hoi-188261231150800907.chn": "2026-12-31",
+   "https://vneconomy.vn/bitcoin-la-tai-san-chinh-giam-gia-manh-nhat-the-gioi-nam-nay.htm": "2026-12-31"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50875,6 +50880,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3h5OWZpRzV5TFNNS3RIYmVXd1NyQ3cyVTlPWFJXaTY2NV92ZGw5NFpmb21wSFh2UHJJU2I5TkhTb0t5aXkyQkpzSHBEWHlpVGVWdzNER3NjeGVkR2ZiRjhlZkZwd0NtemxtcmlkUDRrRmZOYVhQaVFVaEpwLUstMTdZS090TjI0VWxzTDR3VmV0R0U?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-f2c460cf0104",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX lên tiếng về tin đồn Rainbet góp vốn và hình ảnh trụ sở sai lệch",
+   "url": "https://vietnambiz.vn/scex-len-tieng-ve-tin-don-rainbet-gop-von-va-hinh-anh-tru-so-sai-lech-20261231158527.htm",
+   "source": "vietnambiz.vn",
+   "source_name": "VietnamBiz",
+   "published": "2026-12-31T15:16+07:00",
+   "date_precision": "minute",
+   "excerpt": "SCEX cho biết Rainbet không phải là cổ đông, không góp vốn vào SCEX và không có quan hệ hợp tác, kinh doanh với SCEX.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd3YzZXM2MXlHbjdhaEo1UUFlQ29ncGl0X3FzeDRzdW43dk5hYkJQVjR6eHFldWMxTkFxdVZEa0RMN2p3cjAtZUxJYnB4c3hEQS1CcWRMb2pKaVJNOUNPOWV1dTdlLXp6WEJYbUlZZUw1WVFXdVV3OVdiQVFaMUhUUTVpenlaM1VOWndEbFlnQm5fYndQTlE4dUYyM29teUlHSmYxU0xmaEwtUkxIUWpR?oc=5",
    "meta_tried": true
   },
   {
