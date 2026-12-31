@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-31T10:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-31T11:02+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 2 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-31 10:30:28] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-31 10:30:34] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-31 10:30:40] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-31 10:30:46] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-31 10:30:52] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-31 11:00:21] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-31 11:00:28] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-31 11:00:34] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-31 11:00:40] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-31 11:00:46] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-31",
   "rss_body_checked": {
@@ -1616,7 +1616,13 @@
    "https://vneconomy.vn/diem-danh-nhung-rui-ro-anh-huong-toi-thi-truong-chung-khoan-2027.htm": "2026-12-31",
    "https://vneconomy.vn/co-phieu-ngan-hang-re-nhat-nhieu-nam-co-hoi-nao-cho-2027.htm": "2026-12-31",
    "https://vneconomy.vn/gioi-chuc-fed-lo-ngai-ve-lam-phat-du-bao-lai-suat-tiep-tuc-tang.htm": "2026-12-31",
-   "https://vneconomy.vn/dieu-gi-khien-gia-co-phieu-tesla-truot-doc-trong-nam-2026.htm": "2026-12-31"
+   "https://vneconomy.vn/dieu-gi-khien-gia-co-phieu-tesla-truot-doc-trong-nam-2026.htm": "2026-12-31",
+   "https://cafef.vn/khi-lanh-dao-doanh-nghiep-viet-roi-vi-tri-chuyen-giao-cho-the-he-f1-188261231103953482.chn": "2026-12-31",
+   "https://cafef.vn/mot-ca-nhan-dung-11-tai-khoan-de-thao-tung-co-phieu-tni-bi-phat-15-ty-dong-188261231103650126.chn": "2026-12-31",
+   "https://cafef.vn/chu-tich-cong-ty-cp-van-tai-duong-sat-he-lo-chien-luoc-phia-sau-muc-tieu-doanh-thu-6300-ty-dong-nam-2027-188261231103559572.chn": "2026-12-31",
+   "https://cafef.vn/vi-sao-techcombank-hdbank-vpbank-mb-vietcombank-o-at-thanh-lap-ngan-hang-con-188261231105341488.chn": "2026-12-31",
+   "https://cafef.vn/vietbank-duoc-vinh-danh-top-100-sao-vang-dat-viet-2026-188261231103810671.chn": "2026-12-31",
+   "https://cafef.vn/tpbank-bank-of-say-hi-tu-nguoi-mo-duong-den-nha-kien-tao-he-sinh-thai-trai-nghiem-fandom-188261231101708594.chn": "2026-12-31"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -42821,6 +42827,36 @@
      "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2525918/20261229%20-%20LPS%20-%20CBTT%20thay%20doi%20phuog%20an%20su%20dung%20von%20tu%20dot%20chao%20ban%20CP%20ra%20cong%20chung.pdf"
     }
    ]
+  },
+  {
+   "id": "hose-2526259",
+   "hose_id": 2526259,
+   "title": "Trích Nghị quyết HĐQT về giao dịch với LPBA",
+   "type": "Tin tổ chức niêm yết",
+   "posted": "2026-12-31T10:53",
+   "summary": "Công ty Cổ phần Chứng khoán LPS công bố Trích Nghị quyết HĐQT về giao dịch với LPBA như sau:",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2526259",
+   "files": [
+    {
+     "label": "20261230 - LPS - CBTT NQ LPS giao dich voi LPBA_signed.pdf",
+     "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2526259/20261230%20-%20LPS%20-%20CBTT%20NQ%20LPS%20giao%20dich%20voi%20LPBA_signed.pdf"
+    }
+   ]
+  },
+  {
+   "id": "hose-2526255",
+   "hose_id": 2526255,
+   "title": "Trích Nghị quyết HĐQT về việc phê duyệt giao dịch với Sacomlife",
+   "type": "Tin tổ chức niêm yết",
+   "posted": "2026-12-31T10:51",
+   "summary": "Công ty Cổ phần Chứng khoán LPS công bố Trích Nghị quyết HĐQT về việc phê duyệt giao dịch với Sacomlife như sau:",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2526255",
+   "files": [
+    {
+     "label": "20261230 - LPS - Phe duyet giao dich voi Sacomlife_signed.pdf",
+     "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2526255/20261230%20-%20LPS%20-%20Phe%20duyet%20giao%20dich%20voi%20Sacomlife_signed.pdf"
+    }
+   ]
   }
  ],
  "related": [
@@ -50781,6 +50817,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMzlwLWROYVIxcXR0Sk9la3FHNU1KSldDeHJ0TjYwTktiMmp1S295UmpfcEIzdmJSMEU2TDVMX0dIN3B4QjRDTHVBYlI0RGlOUVdOeG0xYkdDZVJRMjFMVVNDRTlmMkQyb1lUNU1SRVJNUVRUY3lEWmFseHpNM2ZYU0lkOTBwVTFCTHpEeE9yWF9HTWdhMjJGaXh6Y21FdHBpRTJQZnIxVThPV2VrbmtVT21xQ3V6ZmsyUjBBTzJ4ajh6WHc?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-ad8cf84c325a",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sàn tài sản mã hóa SCEX cho chọn số tài khoản đẹp, bắt buộc ký hồ sơ bằng mực xanh",
+   "url": "https://doanhnhan.baophapluat.vn/san-tai-san-ma-hoa-scex-cho-chon-so-tai-khoan-dep-bat-buoc-ky-ho-so-bang-muc-xanh.html",
+   "source": "doanhnhan.baophapluat.vn",
+   "source_name": "Báo Pháp Luật Việt Nam",
+   "published": "2026-12-31T09:57+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trong tài liệu quy trình nghiệp vụ dài 77 trang công bố trước ngày vận hành 5/1/2027, Công ty cổ phần Sàn giao dịch Tài sản mã hóa Sacom (SCEX) cho phép nhà đầu tư mở tài khoản tại quầy được đăng ký số tài khoản đẹp theo quy định riêng. Sàn giới hạn mỗi nhà đầu tư chỉ mở tối đa một tài khoản và yêu cầu ký toàn bộ hồ sơ bằng bút mực xanh trước mặt nhân viên.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMnF2YTBCT2RUWkRadXJPQ1A4MWhRWGlfNXplWHZIUkhWa2p4T2s4cm9TN3VnMDJRUEkzQUJ6bkV0UW1CRXZsY3dJMjJSZUVzT2JLd2pnYkpTNDcyLVpuYnJoYS04emFYb1BTWVg4MUJMYzFlMmp2aWR3eUt1U0VSUEhnNElVQmtpSy1iRHJkRzFVY2N5YmNaV0JUelE2UEY3UFlrUmFxMVljTVhQNlh5NnpERGNrSUpMbm1N?oc=5",
    "meta_tried": true
   },
   {
