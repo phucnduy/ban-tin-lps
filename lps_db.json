@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-31T12:03+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-31T12:32+07:00",
+  "last_result": "0 văn bản mới, 2 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,12 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-31 12:00:34] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-31 12:00:40] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-31 12:00:46] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-31 12:00:52] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-31 12:00:58] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24",
-   "[2026-12-31 12:03:19] RSS lỗi https://vneconomy.vn/chung-khoan.rss: HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=25)"
+   "[2026-12-31 12:30:22] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-31 12:30:28] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-31 12:30:35] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-31 12:30:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-31 12:30:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-31",
   "rss_body_checked": {
@@ -1633,7 +1632,12 @@
    "https://cafef.vn/kieu-hoi-vietcombank-nhan-giai-sao-vang-dat-viet-va-hai-giai-quoc-te-188261231103626379.chn": "2026-12-31",
    "https://www.tinnhanhchungkhoan.vn/giao-dich-chung-khoan-sang-3112-thi-truong-tiep-da-tang-nhe-an-tuong-tan-binh-hdx-post404135.html": "2026-12-31",
    "https://cafef.vn/hd-securities-chao-san-hose-tieng-cong-cuoi-nam-khoi-dau-mot-chan-troi-moi-188261231102143605.chn": "2026-12-31",
-   "https://cafef.vn/pho-chu-tich-shb-do-quang-vinh-chia-se-tai-phien-cap-cao-dien-dan-kinh-te-tu-nhan-viet-nam-2026-188261231101537376.chn": "2026-12-31"
+   "https://cafef.vn/pho-chu-tich-shb-do-quang-vinh-chia-se-tai-phien-cap-cao-dien-dan-kinh-te-tu-nhan-viet-nam-2026-188261231101537376.chn": "2026-12-31",
+   "https://cafef.vn/truc-thang-viettel-cat-canh-thu-nghiem-thanh-cong-co-gi-188261231122739456.chn": "2026-12-31",
+   "https://cafef.vn/con-trai-ca-ty-phu-pham-nhat-vuong-lam-ceo-tai-mot-cong-ty-bat-dong-san-44-ty-dong-188261231122248157.chn": "2026-12-31",
+   "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-xuat-hien-rung-lac-nhung-vn-index-kip-bat-lai-tu-tham-chieu-1636-1529808.htm": "2026-12-31",
+   "http://vietstock.vn/2026/12/vinhomes-bao-lanh-hon-2556-ngan-ty-cho-lien-danh-lam-duong-sat-do-thi-737-1529825.htm": "2026-12-31",
+   "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm": "2026-12-31"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12675,6 +12679,30 @@
    "published": "2026-12-31T08:02+07:00",
    "date_precision": "minute",
    "excerpt": "Sau khi huy động hơn 4,256 tỷ đồng từ đợt IPO, Chứng khoán LPS điều chỉnh phương án phân bổ vốn, chuyển hơn 10 tỷ đồng từ ngân sách đầu tư công nghệ thông tin sang...",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-342ac5db09c3",
+   "title": "Nhịp đập Thị trường 31/12: Xuất hiện rung lắc nhưng VN-Index kịp bật lại từ tham chiếu",
+   "url": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3112-xuat-hien-rung-lac-nhung-vn-index-kip-bat-lai-tu-tham-chieu-1636-1529808.htm",
+   "source": "vietstock.vn",
+   "published": "2026-12-31T11:47+07:00",
+   "date_precision": "minute",
+   "excerpt": "Với chứng khoán, HDX chào sàn tăng 9.51%, TCX tăng 2.36%, hay LPS tăng trần. Tại nhóm ngân hàng, VCB tăng 1.47%, TCB tăng 1.37% là những cái tên khá nổi bật.",
+   "excerpt_origin": "body",
+   "via": "rss",
+   "mention_only": true
+  },
+  {
+   "id": "news-e694525d8847",
+   "title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
+   "url": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm",
+   "source": "vneconomy.vn",
+   "published": "2026-12-31T12:02+07:00",
+   "date_precision": "minute",
+   "excerpt": "Nhóm chứng khoán ngoài HDX, SSI và TCX mạnh cũng có 9 cổ phiếu khác tăng hơn 1%:\nDSC tăng 7%, LPS tăng 5,8%, VPX tăng 4,2%, BMS tăng 4,1%, VIG tăng 2,1%.",
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
@@ -50796,6 +50824,38 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3h5OWZpRzV5TFNNS3RIYmVXd1NyQ3cyVTlPWFJXaTY2NV92ZGw5NFpmb21wSFh2UHJJU2I5TkhTb0t5aXkyQkpzSHBEWHlpVGVWdzNER3NjeGVkR2ZiRjhlZkZwd0NtemxtcmlkUDRrRmZOYVhQaVFVaEpwLUstMTdZS090TjI0VWxzTDR3VmV0R0U?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-386b74a4957f",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX mua bảo hiểm rủi ro tài sản số trước ngày mở sàn",
+   "url": "https://www.vietnam.vn/scex-mua-bao-hiem-rui-ro-tai-san-so-truoc-ngay-mo-san",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-31T12:25+07:00",
+   "date_precision": "minute",
+   "excerpt": "(ĐTTCO) - Trước thời điểm chính thức vận hành từ ngày 5-1-2027, CTCP Sàn giao dịch tài sản mã hóa Sacom (SCEX) đã triển khai chương trình bảo hiểm rủi ro tài sản số, nhằm tăng cường năng lực ứng phó và khắc phục tổn thất khi xảy ra sự cố.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnlNUFZlMjJQRWI5QWxhWkROck00dGE5SEZ5X1ROTmVGLVpnc1RiUmJlRUVfVVMxQWFyekI2QXdvWl9iek9JQ0o1OUYtZl9ORFo1dEJlX1prbjBjc0I1LWhpYmw2dmM5SWN6aTFvNmZrb3djMnNVQi1yMVZSZEJ4eVV3?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-38b9a1f71b94",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sàn tài sản mã hóa SCEX của “bầu Thụy” mở cửa từ ngày 5/1, mua bảo hiểm rủi ro tài sản số",
+   "url": "https://kienthuc.net.vn/san-tai-san-ma-hoa-scex-cua-bau-thuy-mo-cua-tu-ngay-51-mua-bao-hiem-rui-ro-tai-san-so-post1655820.html",
+   "source": "kienthuc.net.vn",
+   "source_name": "Báo Tri thức và Cuộc sống",
+   "published": "2026-12-31T12:17+07:00",
+   "date_precision": "minute",
+   "excerpt": "Với Giấy phép số 01 của Bộ Tài chính và vốn điều lệ 10.000 tỷ đồng, sàn tài sản mã hóa mang dấu ấn “bầu Thụy” sẽ đón nhà đầu tư từ ngày 5/1/2027. Trước ngày mở cửa, SCEX đã công bố 16 tài sản giao dịch, triển khai nhiều lớp bảo mật và mua bảo hiểm rủi ro tài sản số với sự tham gia của hai công ty tái bảo hiểm quốc tế chính.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM2pGSVFFcEVlWnRTYUZqSE83aWVGQTNuem1xNTF0dUhSX24ybWxYVlg2ZjkyX2JYR3hvaXhBX3o3OGJrTFJYZ3JTdlNpZXJmNW9ZWmM0RGk4RTVYSm4xT0JDb2M3VnB6Z3VwSVhCa0p4ZUtkWnlZcG9sM28tMmowUlBIbElFUmwxaGRyYWxnbE5QQ3otTFp2MnV6ZmJpQjltMDd3cGFyNll4b3BudzRlMnJwT05vckd2V21lQkhDNjNHczRE?oc=5",
    "meta_tried": true
   },
   {
