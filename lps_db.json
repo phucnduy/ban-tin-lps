@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2027-01-01T06:02+07:00",
-  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2027-01-01T06:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2027-01-01 06:00:21] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2027-01-01 06:00:28] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2027-01-01 06:00:34] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2027-01-01 06:00:40] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2027-01-01 06:00:46] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2027-01-01 06:30:17] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2027-01-01 06:30:23] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2027-01-01 06:30:29] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2027-01-01 06:30:35] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2027-01-01 06:30:41] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2027-01-01",
   "rss_body_checked": {
@@ -1610,7 +1610,8 @@
    "https://cafef.vn/cong-ty-cua-ty-phu-pham-nhat-vuong-trung-3-du-an-dien-gio-hon-10500-ty-dong-he-lo-gia-dien-trung-thau-188261231232839459.chn": "2027-01-01",
    "https://cafef.vn/gan-13000-ty-dong-cua-nha-dau-tu-ngoai-vua-do-vao-mot-co-phieu-ngan-hang-viet-nam-188261231232657095.chn": "2027-01-01",
    "https://cafef.vn/dai-gia-tran-kim-chung-muon-dua-ai-ra-dong-ruong-mien-tay-vua-khoi-cong-to-hop-2109-ty-dong-dat-muc-tieu-quy-tu-5000-ky-su-18826123114581237.chn": "2027-01-01",
-   "http://vietstock.vn/2027/01/hose-ban-hanh-chi-so-cho-bang-prime-va-standard-830-1530305.htm": "2027-01-01"
+   "http://vietstock.vn/2027/01/hose-ban-hanh-chi-so-cho-bang-prime-va-standard-830-1530305.htm": "2027-01-01",
+   "https://cafef.vn/duoi-long-dat-mot-tinh-mien-bac-co-gan-20-ty-lit-nuoc-nong-nhiet-do-len-toi-53-do-c-du-do-day-gan-8000-be-boi-olympic-doanh-nghiep-khai-thac-sap-len-san-188270101002449168.chn": "2027-01-01"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -50862,6 +50863,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVEE4c3dtcTJOZFlWdnpfOFZNNkRqUmJzS3dmbmcta2tLZWd0UlNKUS0xWGZYUDZORVI4Z01KektOdHBzd2JjRVJTWkFieURhMkpKa0kxZ1NybUdRSWRlU21ZNnBmT1VCd29VRHp4Z3E1NnRDaE5rdDl3cmE5R3hsbkwxdkdoYlF6Vy1MMUJ3UFhlZ1lrbGdMb0RnV2sxVzIzOTM0dDN3ODhULVZ6TTd3?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-44ecd0003bea",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "Sàn tài sản mã hóa SCEX của “bầu Thụy” ấn định ngày mở cửa, mua bảo hiểm rủi ro tài sản số",
+   "url": "https://markettimes.vn/san-tai-san-ma-hoa-scex-cua-bau-thuy-an-dinh-ngay-mo-cua-mua-bao-hiem-rui-ro-tai-san-so-137314.html",
+   "source": "markettimes.vn",
+   "source_name": "Tạp chí Nhịp sống thị trường",
+   "published": "2027-01-01T06:14+07:00",
+   "date_precision": "minute",
+   "excerpt": "Sở hữu vốn điều lệ 10.000 tỷ đồng và là một trong những đơn vị đầu tiên được Bộ Tài chính cấp phép tổ chức thị trường giao dịch tài sản mã hóa, SCEX dự kiến chính thức cung cấp dịch vụ từ ngày 5/1/2027. Đáng chú ý, doanh nghiệp đã triển khai chương trình bảo hiểm rủi ro tài sản số với sự tham gia của hai nhà tái bảo hiểm quốc tế là Relm và Markel.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMFNmZDZXLWhoaFBuWEJXMHVIdkR6UUV3NUt5a1ZudnhKa3JHTjhnaWNZZ1Flc1B6UHBlbGVQSm9uRUV4VXRvV0ZISEY0VzFEN0FiOFNsN3J1dURvX3lVTzhTNDR0eDk4S2o5dDNUcUQtSVBUX2ZjUjN4eDJoQzROSGJPTlVJdFJORlBJZ0d0Z0ZDU0luLUdGY25qOWdPczR3QnI3eGoxbWQ4eE1kRHZEYmU1YWxRc1dNSVhBR0JzSQ?oc=5",
    "meta_tried": true
   },
   {
