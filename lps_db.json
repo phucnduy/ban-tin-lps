@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2026-12-31T16:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2026-12-31T16:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 1 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2026-12-31 16:00:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2026-12-31 16:00:25] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2026-12-31 16:00:31] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2026-12-31 16:00:37] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2026-12-31 16:00:43] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2026-12-31 16:30:24] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2026-12-31 16:30:30] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2026-12-31 16:30:36] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2026-12-31 16:30:42] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2026-12-31 16:30:48] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2026-12-31",
   "rss_body_checked": {
@@ -1674,7 +1674,8 @@
    "https://cafef.vn/baoviet-bank-trien-khai-chuong-trinh-uu-dai-ky-niem-18-nam-thanh-lap-188261231150028572.chn": "2026-12-31",
    "http://vietstock.vn/2026/12/ree-energy-lap-phap-nhan-trien-khai-cum-dien-gio-21-ngan-ty-tai-vinh-long-737-1529895.htm": "2026-12-31",
    "https://vneconomy.vn/xanh-lien-3-phien-cuoi-nam-vn-index-van-giam-1146-ca-nam-2026.htm": "2026-12-31",
-   "https://www.tinnhanhchungkhoan.vn/ket-thuc-nam-2026-vn-index-loi-hen-moc-1580-diem-post404150.html": "2026-12-31"
+   "https://www.tinnhanhchungkhoan.vn/ket-thuc-nam-2026-vn-index-loi-hen-moc-1580-diem-post404150.html": "2026-12-31",
+   "https://cafef.vn/ngay-cuoi-nam-2026-viet-nam-co-them-mot-ngan-hang-can-moc-tai-san-3-trieu-ty-dong-188261231160448354.chn": "2026-12-31"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -42957,6 +42958,21 @@
      "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2526255/20261230%20-%20LPS%20-%20Phe%20duyet%20giao%20dich%20voi%20Sacomlife_signed.pdf"
     }
    ]
+  },
+  {
+   "id": "hose-2526359",
+   "hose_id": 2526359,
+   "title": "Nghị quyết HĐQT về việc phê duyệt giao dịch với nhóm người có liên quan",
+   "type": "Tin tổ chức niêm yết",
+   "posted": "2026-12-31T16:04",
+   "summary": "Công ty Cổ phần Chứng khoán LPS thông báo Nghị quyết HĐQT về việc phê duyệt giao dịch với nhóm người có liên quan như sau:",
+   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2526359",
+   "files": [
+    {
+     "label": "20261231 - LPS - Nghi quyet Phe duyet giao dich voi Nhom NCLQ_signed.pdf",
+     "url": "https://staticfile.hsx.vn/Uploads/UploadDocuments/2526359/20261231%20-%20LPS%20-%20Nghi%20quyet%20Phe%20duyet%20giao%20dich%20voi%20Nhom%20NCLQ_signed.pdf"
+    }
+   ]
   }
  ],
  "related": [
@@ -50873,22 +50889,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVEE4c3dtcTJOZFlWdnpfOFZNNkRqUmJzS3dmbmcta2tLZWd0UlNKUS0xWGZYUDZORVI4Z01KektOdHBzd2JjRVJTWkFieURhMkpKa0kxZ1NybUdRSWRlU21ZNnBmT1VCd29VRHp4Z3E1NnRDaE5rdDl3cmE5R3hsbkwxdkdoYlF6Vy1MMUJ3UFhlZ1lrbGdMb0RnV2sxVzIzOTM0dDN3ODhULVZ6TTd3?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-76afa52d1deb",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank hoàn tất tinh gọn bộ máy",
-   "url": "https://dantri.com.vn/kinh-doanh/sacombank-hoan-tat-tinh-gon-bo-may-20261117151825271.htm",
-   "source": "dantri.com.vn",
-   "source_name": "Báo Dân trí",
-   "published": "2026-11-17T15:27+07:00",
-   "date_precision": "minute",
-   "excerpt": "(Dân trí) - Ngày 17/11, Ngân hàng TMCP Sài Gòn Tài Lộc (Sacombank) tuyên bố đã hoàn tất tinh gọn bộ máy, ổn định đội ngũ và sẵn sàng cho giai đoạn phát triển mới.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd3h5OWZpRzV5TFNNS3RIYmVXd1NyQ3cyVTlPWFJXaTY2NV92ZGw5NFpmb21wSFh2UHJJU2I5TkhTb0t5aXkyQkpzSHBEWHlpVGVWdzNER3NjeGVkR2ZiRjhlZkZwd0NtemxtcmlkUDRrRmZOYVhQaVFVaEpwLUstMTdZS090TjI0VWxzTDR3VmV0R0U?oc=5",
    "meta_tried": true
   },
   {
