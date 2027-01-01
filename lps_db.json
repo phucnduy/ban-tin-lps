@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2027-01-01T12:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2027-01-01T13:02+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2027-01-01 12:30:23] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2027-01-01 12:30:29] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2027-01-01 12:30:35] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2027-01-01 12:30:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2027-01-01 12:30:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2027-01-01 13:00:15] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2027-01-01 13:00:21] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2027-01-01 13:00:27] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2027-01-01 13:00:33] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2027-01-01 13:00:39] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2027-01-01",
   "rss_body_checked": {
@@ -1634,7 +1634,9 @@
    "http://vietstock.vn/2027/01/10-co-phieu-tang-manh-nhat-nam-2026-830-1528127.htm": "2027-01-01",
    "http://vietstock.vn/2027/01/dan-von-cho-nen-kinh-te-tu-mo-rong-sang-nang-chat-luong-761-1529851.htm": "2027-01-01",
    "https://cafef.vn/bsr-du-kien-loi-nhuan-truoc-thue-nam-2027-vuot-5000-ty-dong-188270101121719251.chn": "2027-01-01",
-   "https://cafef.vn/chu-tich-novaland-va-to-chuc-lien-quan-bi-ban-giai-chap-co-phieu-188270101121602155.chn": "2027-01-01"
+   "https://cafef.vn/chu-tich-novaland-va-to-chuc-lien-quan-bi-ban-giai-chap-co-phieu-188270101121602155.chn": "2027-01-01",
+   "https://cafef.vn/tu-1-1-2027-viet-nam-chinh-thuc-thong-ke-tai-san-ma-hoa-188270101123731063.chn": "2027-01-01",
+   "https://vneconomy.vn/thi-truong-hang-hoa-co-ban-2026-gia-dau-tho-va-cao-su-tang-manh-nhat.htm": "2027-01-01"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -51443,6 +51445,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa1FDdG4xWFBXT0xsN29IeVRXaU5fNEo0cG05RjRFWEJQQXhHQ3lhMWwyZ2U0VFp3eTBwanRORVZQOXYyVkxHQW92cWdudVllS2ZoN0JiMWVqOXAtbW1lVFlBT0tFYnFtTkdVdjMzVERKOVN4YUVUQUJ4RGhEWlJMYkFtVUI4UFU0cFI5eU5wZy1WVHZMWGN0YzhWTGtjR3BiTHdYZ3YtQ0Zuc0ZUNDZhakp3MHB3ajJCZFh6YnNJSGFkOFdvbkt2aHVXWlN4dlpGcEFrQjN2WV85SEo3UWR3?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-044a29c70edf",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX cảnh báo rủi ro nhà đầu tư có thể không rút được tài sản mã hóa ra ví cá nhân",
+   "url": "https://vietstock.vn/2026/12/scex-canh-bao-rui-ro-nha-dau-tu-co-the-khong-rut-duoc-tai-san-ma-hoa-ra-vi-ca-nhan-16312-1529211.htm",
+   "source": "vietstock.vn",
+   "source_name": "Vietstock",
+   "published": "2026-12-30T09:52+07:00",
+   "date_precision": "minute",
+   "excerpt": "Nhà đầu tư giao dịch tại SCEX có thể bị hạn chế rút tài sản mã hóa (TSMH) ra ví cá nhân hoặc chuyển sang các tổ chức cung cấp dịch vụ ở nước ngoài, tùy loại tài sản và quy định áp dụng. Điều này có thể ảnh hưởng đến khả năng bán hoặc chuyển tài sản khi giá tại SCEX bất lợi hoặc tài sản bị tạm ngừng giao dịch, hủy niêm yết.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcTAyaWNLWjNrSGZoSDBsODlGQlhVZVhYYm41N1pQREFIQXFwWGVKTDlDR0FGaERHYjJUa0V4aWRBMzhaUVQ4UmJ5OHdURVhuNDNpUUcyZ0RFOGtnTWFwX1dacFBPeGd2d2d3OGRDTXd5b25FM0JCaWVUT19GYkNUT2h5NWtpWDBvV0Vaakx5c2JLZ1pqb3Q4N0dJdXl0T2tkaThXcW1waHF6UVlNLW9VeVhKZHBxVklHS1dCQjVXT1VSbi1EaDNGYg?oc=5",
    "meta_tried": true
   },
   {
