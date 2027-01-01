@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2027-01-01T10:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2027-01-01T10:33+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,12 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2027-01-01 10:00:18] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2027-01-01 10:00:24] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2027-01-01 10:00:30] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2027-01-01 10:00:36] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2027-01-01 10:00:42] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2027-01-01 10:30:16] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2027-01-01 10:30:22] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2027-01-01 10:30:28] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2027-01-01 10:30:34] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2027-01-01 10:30:40] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24",
+   "[2027-01-01 10:33:02] RSS lỗi https://vneconomy.vn/chung-khoan.rss: HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=25)"
   ],
   "last_full_verify": "2027-01-01",
   "rss_body_checked": {
@@ -50888,6 +50889,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVEE4c3dtcTJOZFlWdnpfOFZNNkRqUmJzS3dmbmcta2tLZWd0UlNKUS0xWGZYUDZORVI4Z01KektOdHBzd2JjRVJTWkFieURhMkpKa0kxZ1NybUdRSWRlU21ZNnBmT1VCd29VRHp4Z3E1NnRDaE5rdDl3cmE5R3hsbkwxdkdoYlF6Vy1MMUJ3UFhlZ1lrbGdMb0RnV2sxVzIzOTM0dDN3ODhULVZ6TTd3?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-c932a4a278a1",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX làm rõ thông tin liên quan đến cổ đông",
+   "url": "https://1thegioi.vn/scex-lam-ro-thong-tin-lien-quan-den-co-dong-264202.html",
+   "source": "1thegioi.vn",
+   "source_name": "Một Thế Giới",
+   "published": "2027-01-01T10:04+07:00",
+   "date_precision": "minute",
+   "excerpt": "Trước những thông tin không chính xác lan truyền trên mạng xã hội về cổ đông, nguồn vốn và trụ sở hoạt động, Công ty cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) đã lên tiếng.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjUtd3o4YkxEaDJuZVJmUjhpWlJsVkx3TkFsamFaUDJ4NmRmQ2NiV1JoT2RDRW5SODVBdGFqNFliYzZHdVE4Y2I1OVRWZTJ6eVE3NUlUYkJ5Rm16WUVBblpfeVZXYXFLVG0tYmdtVnhDeUdxWDBtVU1STTF5S3JEdQ?oc=5",
    "meta_tried": true
   },
   {
