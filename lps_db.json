@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2027-01-02T06:08+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 36 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2027-01-02T06:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,16 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2027-01-02 06:04:20] Google News lỗi (\"cổ phiếu LPS\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22c%E1%BB%95%20phi%E1%BA%BFu%20LPS%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 06:04:48] Google News lỗi (\"LPBS\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LPBS%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 06:05:08] Google News lỗi (\"Chứng khoán LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ch%E1%BB%A9ng%20kho%C3%A1n%20LPBank%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 06:05:37] Google News lỗi (\"LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LPBank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 06:06:01] Google News lỗi (\"Ngân hàng Lộc Phát\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ng%C3%A2n%20h%C3%A0ng%20L%E1%BB%99c%20Ph%C3%A1t%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 06:06:29] Google News lỗi (\"Sacombank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sacombank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 06:06:55] Google News lỗi (\"SCEX\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SCEX%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 06:07:27] Google News lỗi (\"tài sản mã hóa Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22t%C3%A0i%20s%E1%BA%A3n%20m%C3%A3%20h%C3%B3a%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 06:07:58] Google News lỗi (\"Sacom Life\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sacom%20Life%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 06:08:31] Google News lỗi (\"Nhân thọ Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Nh%C3%A2n%20th%E1%BB%8D%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
+   "[2027-01-02 06:30:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2027-01-02 06:30:25] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2027-01-02 06:30:32] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2027-01-02 06:30:38] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2027-01-02 06:30:44] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2027-01-02",
   "rss_body_checked": {
@@ -47293,6 +47288,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-ed14022e76de",
+   "party": "STB",
+   "kind": "news",
+   "title": "SACOMBANK kiến tạo hạ tầng thanh toán, đồng hành phát triển giao thông xanh",
+   "url": "https://congthuong.vn/sacombank-kien-tao-ha-tang-thanh-toan-dong-hanh-phat-trien-giao-thong-xanh-487016.html",
+   "source": "congthuong.vn",
+   "source_name": "Báo Công Thương",
+   "published": "2026-12-28T15:13+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngân hàng TMCP Sài Gòn Tài Lộc (SACOMBANK) không ngừng mở rộng hạ tầng thanh toán hiện đại, góp phần đưa giao thông xanh đến gần hơn với đời sống người dân.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc3FQbEg5dW5TaGt1TDFPd0ktYkM4MXlWdlY3Wlk1VERfYmcxRTdJcTFuWWZtaXR4NmVnYjRNYXpPWDg2cVkxYV9LdWRzUW5jWjFXN1dPeFhINGpQM3oxVTdCY0F1ME9lZFp2QmJNSE1CdUlSZXJTNlVJQV9rOTFxNUswQnBIU0tvQzFLS0p5QVpYS1h0Y0VTVi1YTzl4TGgyMFZmYk92MGgwUVFx?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-2b6d855c1a1c",
    "party": "STB",
    "kind": "news",
@@ -50811,18 +50822,6 @@
    "meta_tried": true
   },
   {
-   "id": "rel-hose-2514509",
-   "party": "STB",
-   "kind": "hose",
-   "title": "STB: Nghị quyết HĐQT về việc thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 năm 2026",
-   "url": "https://www.hsx.vn/vi/tin-tuc/tin-to-chuc-niem-yet/2514509",
-   "source": "hsx.vn",
-   "published": "2026-11-16T14:13",
-   "date_precision": "minute",
-   "excerpt": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc công bố Nghị quyết HĐQT về việc thông qua phương án phát hành và sử dụng số tiền thu được từ đợt chào bán trái phiếu riêng lẻ tăng vốn cấp 2 năm 2026 như sau:",
-   "excerpt_origin": "hose"
-  },
-  {
    "id": "rel-8571ba136771",
    "party": "SCEX",
    "kind": "news",
@@ -52119,6 +52118,22 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVXV2YnVFVU9JMXFtVDRIdHBDVzZaeTZNQ0VJY21tcGlIclFRUlVPWEp3SktJcVp1RDdFZm5tc2Fiako2ajVVcGd6aEUtVks5YkluYnFnTno2aUlsYl8yRUxmVWpHY1pHbFV1dmlnMHpQVWYwLWlVUWNnYjg3Z2tyTmFnS1k5aGVzQW4tSXl5Y0tYWkNTblRUcVQ3ZktCN3Z6a0hiZDBpRmZ6U0s2ZDVRbkUtUTJMMVFVQnNwRWx6MG9Sc09y?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "rel-4463104a683b",
+   "party": "SCEX",
+   "kind": "news",
+   "title": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp được cấp phép tại Việt Nam",
+   "url": "https://www.vietnam.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-duoc-cap-phep-tai-viet-nam",
+   "source": "vietnam.vn",
+   "source_name": "Vietnam.vn",
+   "published": "2026-12-24T15:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "Ngày 24.12.2026, Công ty cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom (SCEX) chính thức được cấp Giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam theo Nghị quyết 05/2025/NQ-CP (Giấy phép số 01/GP-BTC ngày 24.12.2026).",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2xWclpoclpIb2o3RTJGcWR0S0RBYW8yeWxYT0NOT3ZfVi1PVTYxWUx6MHRBZVdZMnlWZ3FCLVR6MFFCLXpZUm5DMDc1MjNPZzNvalQtaXJpMkRKLS1xc3pJcmJZcUNaXzNaR291Y0VaTnJ2SkRCOFZ3c0RnTExzVVAwMGtkNTR0YzQyYnc0TTd6aGVEUWhn?oc=5",
    "meta_tried": true
   },
   {
