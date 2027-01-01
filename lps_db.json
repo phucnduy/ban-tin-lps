@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2027-01-01T13:02+07:00",
+  "last_updated": "2027-01-01T13:32+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 40 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2027-01-01 13:00:15] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2027-01-01 13:00:21] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2027-01-01 13:00:27] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2027-01-01 13:00:33] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2027-01-01 13:00:39] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2027-01-01 13:30:18] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2027-01-01 13:30:24] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2027-01-01 13:30:31] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2027-01-01 13:30:37] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2027-01-01 13:30:43] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2027-01-01",
   "rss_body_checked": {
@@ -1636,7 +1636,8 @@
    "https://cafef.vn/bsr-du-kien-loi-nhuan-truoc-thue-nam-2027-vuot-5000-ty-dong-188270101121719251.chn": "2027-01-01",
    "https://cafef.vn/chu-tich-novaland-va-to-chuc-lien-quan-bi-ban-giai-chap-co-phieu-188270101121602155.chn": "2027-01-01",
    "https://cafef.vn/tu-1-1-2027-viet-nam-chinh-thuc-thong-ke-tai-san-ma-hoa-188270101123731063.chn": "2027-01-01",
-   "https://vneconomy.vn/thi-truong-hang-hoa-co-ban-2026-gia-dau-tho-va-cao-su-tang-manh-nhat.htm": "2027-01-01"
+   "https://vneconomy.vn/thi-truong-hang-hoa-co-ban-2026-gia-dau-tho-va-cao-su-tang-manh-nhat.htm": "2027-01-01",
+   "https://cafef.vn/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-cac-ngan-hang-lam-gi-de-giu-chan-dong-von-gia-re-188270101130647497.chn": "2027-01-01"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -42976,6 +42977,22 @@
  ],
  "related": [
   {
+   "id": "rel-1c21cbc42e49",
+   "party": "LPB",
+   "kind": "news",
+   "title": "Nguyễn Đình Bắc được bình chọn là Vận động viên được yêu mến nhất Cúp Chiến thắng 2026 đồng hành bởi LPBank",
+   "url": "https://www.vtvcab.vn/bai-viet/nguyen-dinh-bac-duoc-binh-chon-la-van-dong-vien-duoc-yeu-men-nhat-cup-chien-thang-2026-dong-hanh-boi-lpbank",
+   "source": "vtvcab.vn",
+   "source_name": "VTVcab - Truyền hình Cáp Việt Nam",
+   "published": "2027-01-01T11:42+07:00",
+   "date_precision": "minute",
+   "excerpt": "Truyền hình Cáp Việt Nam VTVcab chuyên cung cấp các thông tin gói cước sản phẩm, chính sách sử dụng dịch vụ lắp đặt truyền hình và Internet Cáp Quang VTVcab.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZUQ4YWk5b0dDRXkzLVpEUkdRZWhYVkdUb1F3YmxUSmRjczYwTDBFOUg0dGJGaW1rMUpTMGFRd29sZmxhUXZBYzhwckdJM05yTFNwc2pIcG9CS254Q0hBNHVlWDFmVHYySldZdGdDREh1WGlJQnUyMHVGcHdSeWJRSUJtRFhybjFodTZtSkUtVkg5Q1ptZHpfSXNRRURBSUhIcnA4R19YX0k3dWlTZlpoSG5ZWVh4VUYtaGlLWFZvam1aNnVEekF2QWNJVlpPQlJudGx6Uw?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-hose-2526467",
    "party": "LPB",
    "kind": "hose",
@@ -46906,22 +46923,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMlVhN1Y3M0RsWWxhT3VpQTRTVWh6Vy1JdHI2TmlJR2k3TS1LcExGTFlGNEJBRzhtMXNteHpVRUZSbXMwNDdyNUtSejQ2Mm9IRkdITEhUdkxnOU9naTdBcF9aS21BdnROOC1MeGRhQjNpWW1hZnlidWpiSUtWWDNsbm1SODZERi11eDQwemhEcXQwVTBhLTY5TjdsdXlDQ0VWXzVxa0VsTG1pdGc?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-9224c71022a5",
-   "party": "LPB",
-   "kind": "news",
-   "title": "LPBank bổ nhiệm Quyền Tổng Giám đốc mới: Hé lộ chân dung bà Vũ Nam Hương",
-   "url": "https://www.vietnambusinessinsider.vn/lpbank-bo-nhiem-quyen-tong-giam-doc-moi-he-lo-chan-dung-ba-vu-nam-huong-a57025.html",
-   "source": "vietnambusinessinsider.vn",
-   "source_name": "Cộng đồng Kinh doanh Việt Nam",
-   "published": "2026-11-23T16:14+07:00",
-   "date_precision": "minute",
-   "excerpt": "",
-   "excerpt_origin": "",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVG1oVUhCb1pOYnRvRmw4U0ZQZmxWWkhaLTYzVVl3WHlublVzemFtbVQ4Q2FTR2k2WXltNmUwRG13LXZkSUR1YmpnRDhSSTl6Ty0yLWxidTFCUTI0MHBTNjBwSUd5dkNubWZlOHZDQ2NqellpOTQ5NmV2NDJEN1R1bVp0ZUxDT29lVVBsTnRqVDBndHlBWEZweHl6R1hUcWprZm5sMnVJcFYxdkw0bjhWckd6RDlIbklXelFXSkZB?oc=5",
    "meta_tried": true
   },
   {
