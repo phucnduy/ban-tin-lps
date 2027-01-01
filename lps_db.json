@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2027-01-02T00:44+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2027-01-02T05:34+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 37 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2027-01-02 00:00:37] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2027-01-02 00:00:43] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2027-01-02 00:00:49] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2027-01-02 00:00:56] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2027-01-02 00:01:02] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2027-01-02 05:32:45] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2027-01-02 05:32:51] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2027-01-02 05:32:57] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2027-01-02 05:33:03] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2027-01-02 05:33:09] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2027-01-02",
   "rss_body_checked": {
@@ -12672,6 +12672,20 @@
    "excerpt_origin": "body",
    "via": "rss",
    "mention_only": true
+  },
+  {
+   "id": "gn-6dcaf0e352b5",
+   "title": "Chứng khoán LPBank: Một thành viên HĐQT độc lập rời ghế sau hơn 4 tháng nhậm chức",
+   "url": "https://vietnambusinessinsider.vn/chung-khoan-lpbank-mot-thanh-vien-hdqt-doc-lap-roi-ghe-sau-hon-4-thang-nham-chuc-a53821.html",
+   "source": "vietnambusinessinsider.vn",
+   "source_name": "Cộng đồng Kinh doanh Việt Nam",
+   "published": "2026-06-10T14:00+07:00",
+   "date_precision": "minute",
+   "excerpt": "CTCP Chứng khoán LPBank (LPBS) vừa công bố thông tin về việc nhận được đơn từ nhiệm của thành viên độc lập HĐQT.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0puNzRDZWIxclZZR1p5eGhHTVBrU0Q3YmNqZVRJdlRpVVJGN1NyUkh6WUE1WndZTHV4Z2VxajFLaXRod0JTbW9DQXljV1pRVlgxalhsaERXNVBJZzBDbWltaVFfVXBUR21ENWdxS3NSVlVCa2NxSENUQjdLa2J6NWJEeFJ4UEctbHd1ejREWTRIZHFQd05RTTVoNm9LQWZYSm1QM182OXBKR1NkZGZsYkg5UHBCN0lEb0gwdnJsblJJM1Zf?oc=5",
+   "meta_tried": true
   }
  ],
  "cbtt": [

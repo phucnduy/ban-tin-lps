@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:44+07:00",
+ "generated": "2027-01-02T05:34+07:00",
  "since": "2026-12-31",
  "documents": 0,
  "files": 1,
@@ -7,12 +7,12 @@
   [
    {
     "rel": "ban-tin-lps.html",
-    "size": 3016919,
+    "size": 3017574,
     "url": "https://raw.githubusercontent.com/phucnduy/ban-tin-lps/main/ban-tin-lps.html",
     "sha256": null
    }
   ]
  ],
  "notes": [],
- "db_last_updated": "2027-01-02T00:44+07:00"
+ "db_last_updated": "2027-01-02T05:34+07:00"
 }
