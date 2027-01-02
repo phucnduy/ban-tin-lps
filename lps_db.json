@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2027-01-02T15:38+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 37 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2027-01-02T16:03+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,16 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2027-01-02 15:34:30] Google News lỗi (\"cổ phiếu LPS\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22c%E1%BB%95%20phi%E1%BA%BFu%20LPS%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 15:34:58] Google News lỗi (\"LPBS\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LPBS%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 15:35:26] Google News lỗi (\"Chứng khoán LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ch%E1%BB%A9ng%20kho%C3%A1n%20LPBank%22&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 15:36:01] Google News lỗi (\"LPBank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22LPBank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 15:36:24] Google News lỗi (\"Ngân hàng Lộc Phát\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Ng%C3%A2n%20h%C3%A0ng%20L%E1%BB%99c%20Ph%C3%A1t%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 15:36:58] Google News lỗi (\"Sacombank\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sacombank%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 15:37:30] Google News lỗi (\"SCEX\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SCEX%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 15:38:01] Google News lỗi (\"tài sản mã hóa Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22t%C3%A0i%20s%E1%BA%A3n%20m%C3%A3%20h%C3%B3a%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 15:38:25] Google News lỗi (\"Sacom Life\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sacom%20Life%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi",
-   "[2027-01-02 15:38:57] Google News lỗi (\"Nhân thọ Sacom\"): 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Nh%C3%A2n%20th%E1%BB%8D%20Sacom%22%20when%3A30d&hl=vi&gl=VN&ceid=VN:vi"
+   "[2027-01-02 16:00:22] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2027-01-02 16:00:28] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2027-01-02 16:00:34] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2027-01-02 16:00:41] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2027-01-02 16:00:47] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2027-01-02",
   "rss_body_checked": {
@@ -1571,7 +1566,10 @@
    "https://cafef.vn/gia-vang-se-dao-chieu-tang-hay-tiep-tuc-giam-sau-trong-nam-2027-188270102123912216.chn": "2027-01-02",
    "http://vietstock.vn/2027/01/chung-khoan-toan-cau-nam-2026-indonesia-giam-hon-40-viet-nam-nam-trong-top-3-giam-manh-nhat-773-1530063.htm": "2027-01-02",
    "https://cafef.vn/becamex-group-dat-muc-tieu-loi-nhuan-sau-thue-nam-2027-vuot-4200-ty-dong-188270102145649279.chn": "2027-01-02",
-   "https://cafef.vn/46-giay-tu-huy-khien-de-che-gucci-muoi-mat-voi-gioi-sieu-giau-sep-lon-vi-khach-vip-nhu-bo-sua-vat-den-kiet-suc-188270102151448166.chn": "2027-01-02"
+   "https://cafef.vn/46-giay-tu-huy-khien-de-che-gucci-muoi-mat-voi-gioi-sieu-giau-sep-lon-vi-khach-vip-nhu-bo-sua-vat-den-kiet-suc-188270102151448166.chn": "2027-01-02",
+   "https://cafef.vn/van-phu-muon-thoai-von-mot-cong-ty-lien-ket-188270102145725502.chn": "2027-01-02",
+   "https://cafef.vn/nha-may-bo-quoc-phong-lam-ra-phao-hoa-thap-sang-dem-giao-thua-cua-nguoi-viet-doanh-thu-dat-5366-ty-dong-thu-nhap-binh-quan-cua-nguoi-lao-dong-325-trieu-dong-thang-188270102153352674.chn": "2027-01-02",
+   "https://cafef.vn/de-tet-la-niem-vui-thay-vi-noi-lo-chi-tieu-18827010215415409.chn": "2027-01-02"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
