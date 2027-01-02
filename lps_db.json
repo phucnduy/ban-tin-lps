@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2027-01-02T16:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2027-01-02T17:03+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2027-01-02 16:30:18] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2027-01-02 16:30:24] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2027-01-02 16:30:30] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2027-01-02 16:30:36] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2027-01-02 16:30:42] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2027-01-02 17:00:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2027-01-02 17:00:25] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2027-01-02 17:00:31] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2027-01-02 17:00:37] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2027-01-02 17:00:43] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2027-01-02",
   "rss_body_checked": {
@@ -1570,7 +1570,9 @@
    "https://cafef.vn/van-phu-muon-thoai-von-mot-cong-ty-lien-ket-188270102145725502.chn": "2027-01-02",
    "https://cafef.vn/nha-may-bo-quoc-phong-lam-ra-phao-hoa-thap-sang-dem-giao-thua-cua-nguoi-viet-doanh-thu-dat-5366-ty-dong-thu-nhap-binh-quan-cua-nguoi-lao-dong-325-trieu-dong-thang-188270102153352674.chn": "2027-01-02",
    "https://cafef.vn/de-tet-la-niem-vui-thay-vi-noi-lo-chi-tieu-18827010215415409.chn": "2027-01-02",
-   "https://cafef.vn/cac-ngan-hang-co-542000-ty-loi-nhuan-tich-luy-vietcombank-vietinbank-va-bidv-chiem-gan-mot-nua-18827010122522219.chn": "2027-01-02"
+   "https://cafef.vn/cac-ngan-hang-co-542000-ty-loi-nhuan-tich-luy-vietcombank-vietinbank-va-bidv-chiem-gan-mot-nua-18827010122522219.chn": "2027-01-02",
+   "https://cafef.vn/mobifone-vuon-len-dung-thu-2-nganh-vien-thong-ve-loi-nhuan-188270102165739728.chn": "2027-01-02",
+   "https://cafef.vn/lai-suat-ngay-2-1-tai-mb-vpbank-techcombank-agribank-bidv-vietcombank-vietinbank-sacombank-shb-hdbank-acb-18827010216285626.chn": "2027-01-02"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -44384,6 +44386,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-c75ba54d8bfb",
+   "party": "LPB",
+   "kind": "news",
+   "title": "PGBank liên tiếp bổ nhiệm nhân sự cấp cao, cựu lãnh đạo LPBank trở lại ngành ngân hàng!!",
+   "url": "https://vietnambusinessinsider.vn/pgbank-lien-tiep-bo-nhiem-nhan-su-cap-cao-cuu-lanh-dao-lpbank-tro-lai-nganh-ngan-hang-a57404.html",
+   "source": "vietnambusinessinsider.vn",
+   "source_name": "Cộng đồng Kinh doanh Việt Nam",
+   "published": "2026-12-15T10:13+07:00",
+   "date_precision": "minute",
+   "excerpt": "PGBank vừa bổ nhiệm ông Phạm Doãn Sơn, cựu Phó Chủ tịch thường trực HĐQT kiêm Tổng Giám đốc LPBank, làm Phó Tổng Giám đốc thường trực với nhiệm kỳ 3 năm kể từ ngày 14/12/2026.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY25ITFJFbWp3N1dMUnF3RmVNa0VzcmllODFHZVFrbFdHNDhzT3BWUUV2VEM5UFNZS0gzOWFZcG9EVkJBcVJJLWxENU1VZG90T0NfcFBfME5YaXF2MzhhT012TE5kdU54RExFZF9JZkRsemJ4Ui1DU19UeG9fRXNETnJoOEdqRWVWR0Q2WWtVanZkMVlWclVpUThxR29TWEJEVmFXdEdvM0ktcEVVM0gwbENhcjRWMWdtbHBWT3BEb05vSDQ2bVlqNUhMTQ?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-a439b33fc43a",
    "party": "LPB",
    "kind": "news",
@@ -46868,22 +46886,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa1pBMlVJaVdXUkZqNDF2SVoyU0I3cmZ2OWlCbVBkODlwdkRuaTVXdzhiMTNfdDlDZHotWklhcTA2cjc0QVV2ckVaWFVURHRRUUI5MHREU1hfOU5jdERVVm15X1p3ZnRDenFRWDJiREdURmYwdWo4Sk9TcE8xNGU5NUxUOW0xOFc2VGc?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-58327fe98120",
-   "party": "LPB",
-   "kind": "news",
-   "title": "Thay đổi “ghế nóng” tại LPBank: Bà Vũ Nam Hương làm Quyền Tổng Giám đốc",
-   "url": "https://anninhthudo.vn/thay-doi-ghe-nong-tai-lpbank-ba-vu-nam-huong-lam-quyen-tong-giam-doc-post676712.antd",
-   "source": "anninhthudo.vn",
-   "source_name": "Báo Điện tử An ninh Thủ đô",
-   "published": "2026-11-23T16:39+07:00",
-   "date_precision": "minute",
-   "excerpt": "ANTD.VN - Ngân hàng TMCP Lộc Phát Việt Nam (LPBank, mã chứng khoán: LPB) vừa công bố thông tin về việc thay đổi nhân sự cấp cao.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMlVhN1Y3M0RsWWxhT3VpQTRTVWh6Vy1JdHI2TmlJR2k3TS1LcExGTFlGNEJBRzhtMXNteHpVRUZSbXMwNDdyNUtSejQ2Mm9IRkdITEhUdkxnOU9naTdBcF9aS21BdnROOC1MeGRhQjNpWW1hZnlidWpiSUtWWDNsbm1SODZERi11eDQwemhEcXQwVTBhLTY5TjdsdXlDQ0VWXzVxa0VsTG1pdGc?oc=5",
    "meta_tried": true
   },
   {
