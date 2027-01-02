@@ -12,7 +12,7 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2027-01-02T17:03+07:00",
+  "last_updated": "2027-01-02T17:32+07:00",
   "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2027-01-02 17:00:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2027-01-02 17:00:25] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2027-01-02 17:00:31] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2027-01-02 17:00:37] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2027-01-02 17:00:43] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2027-01-02 17:30:18] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2027-01-02 17:30:24] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2027-01-02 17:30:30] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2027-01-02 17:30:36] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2027-01-02 17:30:42] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2027-01-02",
   "rss_body_checked": {
@@ -46889,6 +46889,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-3c2635dec165",
+   "party": "STB",
+   "kind": "news",
+   "title": "Lãi suất ngày 2/1 tại MB, VPBank, Techcombank, Agribank, BIDV, Vietcombank, VietinBank, Sacombank, SHB, HDBank, ACB...",
+   "url": "https://cafef.vn/lai-suat-ngay-2-1-tai-mb-vpbank-techcombank-agribank-bidv-vietcombank-vietinbank-sacombank-shb-hdbank-acb-18827010216285626.chn",
+   "source": "cafef.vn",
+   "source_name": "CafeF",
+   "published": "2027-01-02T16:27+07:00",
+   "date_precision": "minute",
+   "excerpt": "Thị trường tiền gửi đầu năm 2027 ghi nhận sự phân hóa đáng kể về lãi suất giữa các ngân hàng cũng như giữa các kỳ hạn gửi tiền.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeTBVRVcwRlVnakdoaGI3TlMyUm83cVdGMjJkOFN4cjA3czdLX2FMUVVhcGNMRzM4bjY3SG5BbUV3ZHhkVWZXR29kYTlESU1RQ3dILXYzdE04RUlOVWd1QW1pbDdTX3MzZlRFNkJsYWI5ZmFTc3FYdV9vdUQzWllGNXRfU3U1WGpKeDJzckFMdmQ1czY1MTl4RHJnTGNVXy11cmhOY3lxTHFsSjdZQU9iMGtxckVXYnROcXo0R1NHT0phckRZcmtnblFDc1p6YS1zRUg2SlMtVk0wSFdu?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-7c0cbe6f777f",
    "party": "STB",
    "kind": "news",
@@ -50848,22 +50864,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX2E0Y3RfSkRMa3lZcldxbkhueTFLZVdZamJEN2hGNlVqMWM5LVNKUENZa3F1RVV3TjZ4RG5sNWtrRGk2bDkzUFd0bVJtOTA5aTY2OExtU0FWS2VnV1JKLTNnNm82RUJwdzZEd2kweW1fVldiaFpfYnNaNzRzdUlKcFRGVm44aUhvV2F0STFCQlhzbzBmbWt6cUtfc2hzZC1uVkdfa0ZLVk1lNnJCTHlIb3BGV3d1X2FTVzZyNkVKblYtZUNrWkZ5X1ozdmc?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-9a08f18566e0",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank muốn trở thành ngân hàng đứng đầu về thu nhập nhân viên",
-   "url": "https://cafef.vn/sacombank-muon-tro-thanh-ngan-hang-dung-dau-ve-thu-nhap-nhan-vien-188261117165252386.chn",
-   "source": "cafef.vn",
-   "source_name": "CafeF",
-   "published": "2026-11-17T16:51+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sacombank đặt mục tiêu đưa thu nhập bình quân của cán bộ nhân viên lên vị trí số một ngành ngân hàng, gắn với năng suất và hiệu quả công việc.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFI0N2tMcFpJS1ZRNHJSUDJSNGpjX1VsT0R0WTFVUzhpNG04UF93OHNyMjJlaTczN0JGbmprUmZMcThaOWk0dFRBWlRIem0xenpxaDc2cHpVU2g2dEJsaTh6eGkycjM2ZW41ZWRjQTZyZF9iVWEzZDdvd2NOT0d5eDBoeENIUkVrN0dQVjJkM1lnZ2xfOWcxWWlORXM0WHFsckdDR3I3ejM?oc=5",
    "meta_tried": true
   },
   {
