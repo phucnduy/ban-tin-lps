@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2027-01-02T06:32+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2027-01-02T07:03+07:00",
+  "last_result": "0 văn bản mới, 1 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,12 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2027-01-02 06:30:19] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2027-01-02 06:30:25] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2027-01-02 06:30:32] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2027-01-02 06:30:38] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2027-01-02 06:30:44] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2027-01-02 07:00:17] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2027-01-02 07:00:23] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2027-01-02 07:00:29] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2027-01-02 07:00:35] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2027-01-02 07:00:41] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24",
+   "[2027-01-02 07:03:04] RSS lỗi https://vneconomy.vn/chung-khoan.rss: HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=25)"
   ],
   "last_full_verify": "2027-01-02",
   "rss_body_checked": {
@@ -1541,7 +1542,9 @@
    "https://cafef.vn/lai-suat-tiet-kiem-ngay-1-1-tai-acb-shb-lpbank-bidv-vietcombank-gui-online-500-trieu-tien-lai-chenh-bao-nhieu-so-voi-gui-tai-quay-18827010121512496.chn": "2027-01-01",
    "https://cafef.vn/bi-loai-khoi-ro-vn-diamond-mot-co-phieu-bat-dong-san-bat-ngo-duoc-cac-quy-gom-rong-gan-30-trieu-don-vi-188270101224701258.chn": "2027-01-02",
    "https://cafef.vn/mot-ca-map-dinh-dam-tren-thi-truong-chung-khoan-viet-nam-bi-rut-rong-hon-19000-ty-dong-trong-3-nam-188270101224555908.chn": "2027-01-02",
-   "https://cafef.vn/gan-2-ty-usd-von-ngoai-dang-cho-giai-ngan-vao-chung-khoan-viet-nam-1882701012244391.chn": "2027-01-02"
+   "https://cafef.vn/gan-2-ty-usd-von-ngoai-dang-cho-giai-ngan-vao-chung-khoan-viet-nam-1882701012244391.chn": "2027-01-02",
+   "https://cafef.vn/sp-global-ratings-danh-gia-tich-cuc-khuon-kho-trai-phieu-ben-vung-cua-2-ngan-hang-viet-nam-188270101175246795.chn": "2027-01-02",
+   "https://cafef.vn/cac-ngan-hang-co-hon-542000-ty-loi-nhuan-tich-luy-vietcombank-vietinbank-va-bidv-chiem-gan-mot-nua-18827010122522219.chn": "2027-01-02"
   },
   "history_cleaned": "2026-11-06T09:00+07:00: bỏ 2294 dòng (lặp 'xuất hiện trở lại' và đợt 404 hàng loạt)"
  },
@@ -12685,6 +12688,20 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0puNzRDZWIxclZZR1p5eGhHTVBrU0Q3YmNqZVRJdlRpVVJGN1NyUkh6WUE1WndZTHV4Z2VxajFLaXRod0JTbW9DQXljV1pRVlgxalhsaERXNVBJZzBDbWltaVFfVXBUR21ENWdxS3NSVlVCa2NxSENUQjdLa2J6NWJEeFJ4UEctbHd1ejREWTRIZHFQd05RTTVoNm9LQWZYSm1QM182OXBKR1NkZGZsYkg5UHBCN0lEb0gwdnJsblJJM1Zf?oc=5",
+   "meta_tried": true
+  },
+  {
+   "id": "gn-0caca0eebad7",
+   "title": "LPS: ban hành Trích Nghị quyết số 138A/2026/NQ-HĐQT về việc Phê duyệt điều chỉnh việc ký kết và thực hiện giao dịch giữa Công ty Cổ phần Chứng khoán và Công ty Cổ phần Quản lý Quỹ LPB",
+   "url": "https://vietstock.vn/2026/12/lps-ban-hanh-trich-nghi-quyet-so-138a-2026-nqhdqt-ve-viec-phe-duyet-dieu-chinh-viec-ky-ket-va-thuc-hien-giao-dich-giua-cong-ty-co-phan-chung-khoan-v-830-1529634.htm",
+   "source": "vietstock.vn",
+   "source_name": "Vietstock",
+   "published": "2026-12-30T17:43+07:00",
+   "date_precision": "minute",
+   "excerpt": "LPS: ban hành Trích Nghị quyết số 138A/2026/NQ-HĐQT về việc Phê duyệt điều chỉnh việc ký kết và thực hiện giao dịch giữa Công ty Cổ phần Chứng khoán và Công ty Cổ phần Quản lý Quỹ LPB",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQUXJZQ0JKaXNBM0daOHYxVzFtQk15Z2NWQXdGVUhXX0dXU01DbkJmdW05MWtPRFZOTEhpdGg1cV8xTE1qMngwazN3d2hIVG9nc0M3RjZ2R1I1QjlrM1cwbXdOSXZWbmdNNFYyZ1dCYjZfeVRDZ2d3Y2JGZVAzYjlydjhMaGV0bHl2TlNiWmRsbFM3amswdU1uRGxKSEpVNFpFakJiSFdOQXZLT21Kd081TFdwQTFhVEM2NmxNQXk0dHRlVGZ0d1JNc0FubGhCWWVVYWI0MFdQQUx0Q2ZmeVBqSXVDY1Vjd3FuaXF2UU1USUc3OU1mdmd3NFpMNmMtenpxMHIzdG9WLVktaUR5OHNTRmdUUW5QeDUyZXpLUUZB?oc=5",
    "meta_tried": true
   }
  ],
