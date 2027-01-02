@@ -12,8 +12,8 @@
   ],
   "schema_version": 2,
   "cbtt_full_done": true,
-  "last_updated": "2027-01-02T11:02+07:00",
-  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 38 tin bên liên quan, 0 thay đổi văn bản",
+  "last_updated": "2027-01-02T11:32+07:00",
+  "last_result": "0 văn bản mới, 0 tin mới, 0 tin HOSE mới, 39 tin bên liên quan, 0 thay đổi văn bản",
   "hose_full_done": true,
   "section_done_cbtt": true,
   "section_done_ttc": true,
@@ -26,11 +26,11 @@
    "STB": 2271
   },
   "last_errors": [
-   "[2027-01-02 11:00:21] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
-   "[2027-01-02 11:00:27] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
-   "[2027-01-02 11:00:33] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
-   "[2027-01-02 11:00:39] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
-   "[2027-01-02 11:00:45] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
+   "[2027-01-02 11:30:18] Công bố thông tin: lỗi tải https://www.lpbs.com.vn/cong-bo-thong-tin-cat19: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/cong-bo-thong-tin-cat19",
+   "[2027-01-02 11:30:24] Thông tin tài chính: lỗi tải https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/thong-tin-tai-chinh-cat17",
+   "[2027-01-02 11:30:30] Báo cáo thường niên: lỗi tải https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/bao-cao-thuong-nien-cat18",
+   "[2027-01-02 11:30:36] Điều lệ và quy chế: lỗi tải https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/dieu-le-va-quy-che-cong-ty-cat12",
+   "[2027-01-02 11:30:42] Tin tức LPS: lỗi tải https://www.lpbs.com.vn/tin-tuc-lps-news24: 403 Client Error: Forbidden for url: https://www.lpbs.com.vn/tin-tuc-lps-news24"
   ],
   "last_full_verify": "2027-01-02",
   "rss_body_checked": {
@@ -46879,6 +46879,22 @@
    "meta_tried": true
   },
   {
+   "id": "rel-7c0cbe6f777f",
+   "party": "STB",
+   "kind": "news",
+   "title": "Vòng 1/8 Cúp QG-SACOMBANK 2026/27: Đường đua không phải một chiều",
+   "url": "https://thethaovanhoa.vn/vong-1-8-cup-qg-sacombank-2026-27-duong-dua-khong-phai-mot-chieu-2026123021135846.htm",
+   "source": "thethaovanhoa.vn",
+   "source_name": "thethaovanhoa.vn",
+   "published": "2027-01-02T05:55+07:00",
+   "date_precision": "minute",
+   "excerpt": "Guồng quay bóng đá nước nhà chào năm mới 2027 với những trận đấu ở vòng 1/8 Cúp QG 2026/27.",
+   "excerpt_origin": "meta",
+   "via": "google",
+   "google_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLVRMVUY0X3hXbV9tM0cyMGpka29WN0lJdnNvM3ZmSmJQSi1hRTNuUjhjamZpRUNPOHZtMzdiVndIcDdJeEFQOTQwV1BaVUx2OUxSYVpPWGtXUXlZSUFZcHRxdkxtQkp0SFFka2QwelQyUnBhLVcwaEhsZ1FNQktYRTlYSjZGOEVqUlBSMjlnMndTYlVnaTI3RjlUbjQzYlIyU2plc0pYSGJTVzdaT1Rj?oc=5",
+   "meta_tried": true
+  },
+  {
    "id": "rel-0de581697b40",
    "party": "STB",
    "kind": "news",
@@ -50838,22 +50854,6 @@
    "excerpt_origin": "meta",
    "via": "google",
    "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFI0N2tMcFpJS1ZRNHJSUDJSNGpjX1VsT0R0WTFVUzhpNG04UF93OHNyMjJlaTczN0JGbmprUmZMcThaOWk0dFRBWlRIem0xenpxaDc2cHpVU2g2dEJsaTh6eGkycjM2ZW41ZWRjQTZyZF9iVWEzZDdvd2NOT0d5eDBoeENIUkVrN0dQVjJkM1lnZ2xfOWcxWWlORXM0WHFsckdDR3I3ejM?oc=5",
-   "meta_tried": true
-  },
-  {
-   "id": "rel-7be271f233aa",
-   "party": "STB",
-   "kind": "news",
-   "title": "Sacombank đặt mục tiêu giảm mạnh chi phí sau tinh gọn bộ máy",
-   "url": "https://bnews.vn/sacombank-dat-muc-tieu-giam-manh-chi-phi-sau-tinh-gon-bo-may/444726.html",
-   "source": "bnews.vn",
-   "source_name": "Bnews.vn",
-   "published": "2026-11-17T16:40+07:00",
-   "date_precision": "minute",
-   "excerpt": "Sacombank hướng đến mục tiêu đưa tỷ lệ chi phí trên thu nhập (CIR) về 27%, đồng thời nâng thu nhập bình quân cán bộ nhân viên lên nhóm dẫn đầu ngành ngân hàng.",
-   "excerpt_origin": "meta",
-   "via": "google",
-   "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODZOUWF6Ny1jcUFqTW9BbFlrc284Ukd0RFg4Nkg5VkV3OWhuNEMybVR0OGV1OVNDWm5RWXlPYWZCekxZNGFka0dCRHdQbzIxQXZkVmRQSWJtU3MyeTVOdGk5am9VdEh3MXBMemZUaV9KR3JLaktWaTNlcVNROFhpdmc3b3BDVDk5dmlxa1NLMnNra1E?oc=5",
    "meta_tried": true
   },
   {
